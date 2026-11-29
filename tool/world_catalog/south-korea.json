@@ -1,0 +1,413 @@
+{
+ "foods": [
+  {
+   "name": "Bibimbap",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "healthy",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Warm rice topped with seasoned vegetables, beef and a fried egg, mixed with gochujang.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Cooked rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef mince",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Spinach",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Gochujang",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sesame oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blanch the spinach and sprouts for 2 minutes each and season with sesame oil.",
+    "Stir-fry the carrot for 3 minutes and the beef for 6 minutes.",
+    "Fry the eggs for 3 minutes.",
+    "Arrange everything over warm rice with gochujang and mix."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Kimchi Jjigae",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "spicy",
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 3,
+   "description": "Spicy stew of aged kimchi, pork and tofu.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Aged kimchi",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pork belly",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tofu",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Gochugaru",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Fry the pork and kimchi for 5 minutes.",
+    "Add gochugaru and water and simmer for 20 minutes.",
+    "Add the tofu and simmer for 5 minutes.",
+    "Top with spring onions."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Bulgogi",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Thinly sliced beef marinated in soy, pear and sesame, then quickly grilled.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef sirloin",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Asian pear",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sesame oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blend pear, soy, garlic, sugar and sesame oil and coat the beef.",
+    "Marinate for 30 minutes.",
+    "Cook in a hot pan for 6 minutes.",
+    "Scatter spring onions on top."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Japchae",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Glossy sweet potato glass noodles stir-fried with vegetables and sesame.",
+   "prepMin": 25,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sweet potato noodles",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spinach",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mushrooms",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sesame oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the noodles for 7 minutes and drain.",
+    "Stir-fry the carrot and mushrooms for 5 minutes and wilt the spinach for 1 minute.",
+    "Toss with the noodles, soy, sugar and sesame oil for 2 minutes."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Tteokbokki",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "spicy",
+    "street-food"
+   ],
+   "spiceLevel": 3,
+   "description": "Chewy rice cakes in a sweet-spicy gochujang sauce.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Rice cakes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Gochujang",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Gochugaru",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Fish cakes",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Soak the rice cakes for 10 minutes.",
+    "Boil water with gochujang, gochugaru and sugar for 5 minutes.",
+    "Add rice cakes and fish cakes and simmer for 10 minutes until the sauce thickens."
+   ],
+   "kcalPerServing": 480
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Sikhye",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "sweet",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet malt-rice drink with floating rice grains, enjoyed after meals.",
+   "prepMin": 20,
+   "cookMin": 240,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Barley malt powder",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cooked rice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Steep the malt in water for 60 minutes and strain.",
+    "Add the rice and keep warm for 4 hours.",
+    "Boil with sugar for 15 minutes and chill."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  },
+  {
+   "name": "Yuja Cha",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Citron tea made by stirring honeyed yuja preserve into hot water.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Yuja marmalade",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Hot water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Spoon the yuja into mugs.",
+    "Add hot water and stir for 1 minute."
+   ],
+   "kcalPerServing": 90,
+   "isHot": true
+  }
+ ]
+}

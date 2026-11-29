@@ -1,0 +1,371 @@
+{
+ "foods": [
+  {
+   "name": "Coconut Fish",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood",
+    "healthy",
+    "gluten-free",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh reef fish marinated in coconut cream and lime, a Pacific island staple.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fresh tuna or reef fish, cubed",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cube the fish and toss with lime juice for 10 minutes.",
+    "Add chopped onion, tomato and salt.",
+    "Pour over the coconut cream and chill for 20 minutes before serving."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Chicken Fried Rice",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "chicken",
+    "rice",
+    "comfort",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "A much-loved everyday dish, shaped by Chinese influence in the islands.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cooked rice, cold",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken breast, diced",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Mixed vegetables",
+     "amount": 1,
+     "unit": "cup",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry the chicken in oil for 7 minutes until cooked through.",
+    "Push aside, scramble the eggs for 2 minutes.",
+    "Add the rice, vegetables and soy sauce and fry for 6 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Pan-fried Tuna with Lime",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh tuna steaks seared quickly and finished with lime.",
+   "prepMin": 5,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Tuna steaks",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Season the tuna with salt and pepper.",
+    "Heat the coconut oil and sear the steaks for 3 minutes per side.",
+    "Squeeze over lime and serve."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Chow Mein Noodles",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "comfort",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Stir-fried noodles with vegetables, a Nauruan potluck favourite.",
+   "prepMin": 10,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Egg noodles",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage, shredded",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the noodles for 4 minutes and drain.",
+    "Fry the garlic, carrot and cabbage in oil for 5 minutes.",
+    "Add noodles and soy sauce and toss for 3 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Banana Coconut Pudding",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert",
+    "vegan",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Ripe bananas simmered in coconut milk until soft and fragrant.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ripe bananas",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Slice the bananas.",
+    "Simmer coconut milk with sugar and salt for 5 minutes.",
+    "Add bananas and cook gently for 10 minutes. Serve warm."
+   ],
+   "kcalPerServing": 260
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Fresh Coconut Water",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Straight from the nut, the island's natural thirst-quencher.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Young coconuts",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice cubes",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Open the coconuts and pour the water into glasses.",
+    "Add ice and a squeeze of lime."
+   ],
+   "kcalPerServing": 50,
+   "isHot": false
+  },
+  {
+   "name": "Lime and Ginger Tea",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "quick"
+   ],
+   "description": "A warming tea of fresh ginger and lime juice.",
+   "prepMin": 3,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ginger, sliced",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer the ginger in water for 10 minutes.",
+    "Strain, add lime juice and honey, and serve hot."
+   ],
+   "kcalPerServing": 35,
+   "isHot": true
+  }
+ ]
+}

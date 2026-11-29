@@ -1,0 +1,365 @@
+{
+ "foods": [
+  {
+   "name": "Phở Bò",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Beef noodle soup.",
+   "prepMin": 20,
+   "cookMin": 180,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef bones",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice noodles",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef sirloin",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Star anise",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer bones with spices 150 minutes.",
+    "Soak noodles.",
+    "Pour broth over noodles and raw beef."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Bánh Mì",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "pork",
+    "quick"
+   ],
+   "spiceLevel": 1,
+   "description": "Baguette sandwich.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Baguette",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Pork",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mayonnaise",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grill pork 8 minutes.",
+    "Fill baguettes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Gỏi Cuốn",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "healthy",
+    "seafood"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh summer rolls.",
+   "prepMin": 25,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice paper",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Prawns",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Rice vermicelli",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lettuce",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil prawns 3 minutes.",
+    "Cook vermicelli 4 minutes.",
+    "Roll."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Bún Chả",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Grilled pork with noodles.",
+   "prepMin": 25,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice vermicelli",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate 30 minutes.",
+    "Grill 15 minutes.",
+    "Serve in sauce."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Cơm Tấm",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Broken rice with grilled pork.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Broken rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork chops",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate 30 minutes.",
+    "Grill 10 minutes per side."
+   ],
+   "kcalPerServing": 640
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Cà Phê Sữa Đá",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Vietnamese iced coffee.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Condensed milk",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Hot water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Brew 5 minutes.",
+    "Pour over milk and ice."
+   ],
+   "kcalPerServing": 160,
+   "isHot": false
+  },
+  {
+   "name": "Nước Mía",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Sugarcane juice.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Sugarcane",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Kumquat",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Press.",
+    "Serve cold."
+   ],
+   "kcalPerServing": 140,
+   "isHot": false
+  }
+ ]
+}

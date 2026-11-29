@@ -1,0 +1,347 @@
+{
+ "foods": [
+  {
+   "name": "Dholl Puri",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "vegan",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Split pea flatbread.",
+   "prepMin": 60,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Yellow split peas",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil peas 20 minutes and grind.",
+    "Fill dough.",
+    "Cook 3 minutes per side."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Chicken Biryani",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "chicken",
+    "rice",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Spiced rice with chicken.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Basmati rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Yoghurt",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Biryani spice",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate 30 minutes.",
+    "Cook chicken 25 minutes.",
+    "Layer rice and steam 30 minutes."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Fish Vindaye",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Fish in mustard and turmeric.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fish",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Mustard seeds",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry fish.",
+    "Simmer sauce 10 minutes.",
+    "Add fish."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Gateaux Piments",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "fried",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Chilli split pea fritters.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Split peas",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak peas.",
+    "Blend and mix.",
+    "Fry 4 minutes."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Rougaille",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Creole tomato stew.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sausage",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry sausage.",
+    "Add tomato and simmer 25 minutes."
+   ],
+   "kcalPerServing": 380
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Alouda",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Milk drink with basil seeds.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Basil seeds",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vanilla",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak seeds 15 minutes.",
+    "Mix."
+   ],
+   "kcalPerServing": 200,
+   "isHot": false,
+   "category": "drink"
+  },
+  {
+   "name": "Vanilla Tea",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Mauritian vanilla tea.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Tea",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Vanilla pod",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Split the vanilla pod and steep it in hot water with the tea for 5 minutes.",
+    "Strain and serve."
+   ],
+   "kcalPerServing": 30,
+   "isHot": true,
+   "category": "drink"
+  }
+ ]
+}

@@ -16,6 +16,33 @@ const kAisleDefaultCost = <String, Map<String, double>>{
   'frozen': {'uk': 2.0, 'us': 2.5, 'ng': 1800, 'gh': 18},
 };
 
+/// Static per-kg / per-litre UK prices by aisle, used when a recipe doesn't carry costs.
+const _perKgUk = {'produce': 2.2, 'meat': 8.5, 'fish': 9.0, 'spices': 14.0, 'pantry': 1.8, 'dairy': 4.0, 'drinks': 1.2, 'bakery': 2.5, 'frozen': 4.0};
+const _perPieceUk = {'produce': 0.35, 'meat': 1.2, 'fish': 1.5, 'spices': 0.1, 'pantry': 0.5, 'dairy': 0.25, 'drinks': 0.5, 'bakery': 0.3, 'frozen': 0.8};
+const _unitPieceUk = {'can': 0.85, 'bunch': 0.8, 'clove': 0.05, 'slice': 0.12, 'sprig': 0.1, 'handful': 0.3, 'pinch': 0.02};
+const _fx = {'uk': 1.0, 'us': 1.3, 'ng': 1100.0, 'gh': 13.0};
+
+/// Static estimate for one ingredient line (used for community recipes without costs).
+double estimateCost(Ingredient i, String location, {double scale = 1}) {
+  final loc = priceLocation(location);
+  final given = i.cost[loc];
+  if (given != null) return given * scale;
+  final fx = _fx[loc]!;
+  final amount = i.amount * scale;
+  switch (familyOf(i.unit)) {
+    case UnitFamily.mass:
+      return toBase(amount, i.unit) / 1000 * (_perKgUk[i.aisle] ?? 3) * fx;
+    case UnitFamily.volume:
+      // spoons of spices/oil cost pennies; liquids priced per litre.
+      final ml = toBase(amount, i.unit);
+      return ml / 1000 * (i.aisle == 'spices' ? 14.0 : (_perKgUk[i.aisle] ?? 2)) * fx;
+    case UnitFamily.toTaste:
+      return 0.02 * fx;
+    case UnitFamily.count:
+      return amount * (_unitPieceUk[i.unit] ?? _perPieceUk[i.aisle] ?? 0.4) * fx;
+  }
+}
+
 const kAisleOrder = ['produce', 'meat', 'fish', 'spices', 'pantry', 'dairy', 'drinks', 'bakery', 'frozen'];
 
 /// Static price table location — "other" uses US prices.
@@ -73,8 +100,7 @@ class ShoppingListBuilder {
         final uk = mergeUnitKey(ing.unit);
         final amount = uk == 'to taste' ? 0.0 : toBase(ing.amount * scale, ing.unit);
         line.amounts[uk] = (line.amounts[uk] ?? 0) + amount;
-        final c = ing.cost[loc] ?? kAisleDefaultCost[ing.aisle]?[loc] ?? 0;
-        line.cost += c * scale;
+        line.cost += estimateCost(ing, loc, scale: scale);
         line.recipeTitles.add(r.title);
       }
     }

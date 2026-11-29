@@ -2,6 +2,7 @@ import 'package:flutter/foundation.dart';
 
 import '../data/content_repository.dart';
 import '../models/country.dart';
+import '../models/filters.dart';
 import '../models/recipe.dart';
 import '../models/pantry.dart';
 
@@ -13,6 +14,27 @@ class ContentProvider extends ChangeNotifier {
   List<Country> countries = const [];
   final Map<String, Recipe> _recipes = {};
   final Map<String, PantryItem?> _pantry = {};
+
+  List<Recipe>? _all;
+
+  /// Signature (fully curated) countries, in launch order.
+  List<Country> get signatureCountries => countries.where((c) => c.signature).toList();
+
+  /// Every food recipe (paged through the repository) — for Fridge To Feast / Budget.
+  Future<List<Recipe>> allRecipes() async {
+    if (_all != null) return _all!;
+    final out = <Recipe>[];
+    Object? cursor;
+    var more = true;
+    while (more) {
+      final p = await repo.recipes(const RecipeQuery(), cursor: cursor, limit: 500);
+      out.addAll(p.items);
+      cursor = p.cursor;
+      more = p.hasMore && p.items.isNotEmpty;
+    }
+    remember(out);
+    return _all = out;
+  }
 
   Future<void> init() async {
     countries = await repo.countries();

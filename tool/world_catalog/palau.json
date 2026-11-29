@@ -1,0 +1,342 @@
+{
+ "foods": [
+  {
+   "name": "Coconut Fish Soup",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "fish",
+    "seafood",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh reef fish simmered in a light coconut broth with ginger.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Reef fish fillets",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ginger, sliced",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer the onion and ginger in water and coconut milk for 8 minutes.",
+    "Add the fish and cook for 12 minutes until flaky.",
+    "Season with salt and serve."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Taro in Coconut Cream",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft boiled taro, a Pacific staple, finished in coconut cream.",
+   "prepMin": 10,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Taro, peeled",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil taro in salted water for 25 minutes until tender.",
+    "Drain and warm gently in the coconut cream for 8 minutes.",
+    "Garnish with spring onion."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Boiled Cassava with Coconut",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Tapioca root, boiled and served with fresh coconut.",
+   "prepMin": 5,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cassava, peeled",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh coconut, grated",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil the cassava in salted water for 30 minutes until soft.",
+    "Drain and serve topped with grated coconut."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Grilled Reef Fish with Lime",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood",
+    "grill",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Whole reef fish grilled with a little salt and lime, as eaten around the islands.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Whole reef fish, cleaned",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Coconut oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Score the fish and rub with salt and oil.",
+    "Grill for 7 minutes per side.",
+    "Squeeze lime over before serving."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Chicken and Pumpkin Soup",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A mild, comforting soup of chicken and sweet pumpkin.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken thighs",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pumpkin, cubed",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger, sliced",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer chicken, onion and ginger in water for 20 minutes.",
+    "Add pumpkin and cook for 15 minutes.",
+    "Season with salt."
+   ],
+   "kcalPerServing": 320
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Fresh Coconut Water",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Natural, lightly sweet and served in the nut.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Young coconuts",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Chop open the coconuts.",
+    "Serve the water over ice with lime."
+   ],
+   "kcalPerServing": 45,
+   "isHot": false
+  },
+  {
+   "name": "Ginger Tea",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "quick"
+   ],
+   "description": "A simple warming tea of fresh ginger and honey.",
+   "prepMin": 3,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ginger, sliced",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer ginger in water for 10 minutes.",
+    "Strain and add honey."
+   ],
+   "kcalPerServing": 40,
+   "isHot": true
+  }
+ ]
+}

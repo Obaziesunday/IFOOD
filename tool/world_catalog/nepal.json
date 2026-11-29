@@ -1,0 +1,424 @@
+{
+ "foods": [
+  {
+   "name": "Dal Bhat",
+   "aliases": [
+    "Dal Bhat Tarkari"
+   ],
+   "category": "main",
+   "tags": [
+    "vegan",
+    "healthy",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Nepal's daily plate: lentil soup, rice and seasonal vegetables.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Yellow lentils",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Basmati rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ghee",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ginger, grated",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil the lentils with turmeric in 1 litre of water for 25 minutes until soft.",
+    "Cook the rice for 15 minutes.",
+    "Heat ghee, fry cumin, ginger and tomato for 5 minutes, and pour over the dal."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Momo",
+   "aliases": [
+    "Chicken momo"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Nepal's famous steamed dumplings, filled with spiced meat and served with tomato achar.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced chicken",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger, grated",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ground cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Knead the flour with 120 ml water into a dough and rest for 20 minutes.",
+    "Mix the mince with onion, garlic, ginger, cumin and coriander.",
+    "Roll small rounds, fill and pleat.",
+    "Steam for 15 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Thukpa",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "A warming Himalayan noodle soup with vegetables and spices.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Wheat noodles",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken breast, sliced",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garam masala",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry onion, garlic and garam masala for 4 minutes.",
+    "Add chicken, carrot and 1 litre water and simmer for 20 minutes.",
+    "Add noodles and cook for 6 minutes."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Aloo Tama",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "vegetarian",
+    "vegan"
+   ],
+   "spiceLevel": 2,
+   "description": "A tangy Nepali curry of potatoes and fermented bamboo shoots.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes, cubed",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bamboo shoots",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black-eyed peas, cooked",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cumin seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry the cumin and turmeric in oil for 1 minute.",
+    "Add tomatoes and cook for 5 minutes.",
+    "Add potatoes, bamboo shoots, beans and 300 ml water and simmer for 25 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Sel Roti",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "sweet",
+    "fried",
+    "vegetarian",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "A ring-shaped rice bread fried for festivals like Tihar.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ghee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ground cardamom",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix flour, sugar, cardamom, ghee and milk into a smooth thick batter.",
+    "Heat the oil.",
+    "Pour rings of batter into the oil and fry for 3 minutes per side until golden."
+   ],
+   "kcalPerServing": 230
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Masala Chai",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy",
+    "quick"
+   ],
+   "description": "Sweet spiced milk tea, brewed on every Nepali street corner.",
+   "prepMin": 3,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ground ginger",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cardamom pods",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil water with the spices for 3 minutes.",
+    "Add tea and milk and simmer for 4 minutes.",
+    "Strain and sweeten."
+   ],
+   "kcalPerServing": 130,
+   "isHot": true
+  },
+  {
+   "name": "Sweet Lassi",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Cool, creamy yogurt drink with a hint of cardamom.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Plain yogurt",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cold water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ground cardamom",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk yogurt, water and sugar until frothy.",
+    "Add cardamom and chill before serving."
+   ],
+   "kcalPerServing": 180,
+   "isHot": false
+  }
+ ]
+}

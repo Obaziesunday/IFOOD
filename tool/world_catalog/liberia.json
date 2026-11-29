@@ -1,0 +1,384 @@
+{
+ "foods": [
+  {
+   "name": "Jollof Rice",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "spicy",
+    "party"
+   ],
+   "spiceLevel": 2,
+   "description": "Tomato-rich rice, a West African favourite.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Long-grain rice",
+     "amount": 3,
+     "unit": "cup",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chicken stock",
+     "amount": 750,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onion and paste for 10 minutes.",
+    "Add the stock, chilli and rice.",
+    "Cook covered for 30 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Palm Butter",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken in palm nut sauce served over rice.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Palm butter",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried fish",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Rice",
+     "amount": 2,
+     "unit": "cup",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown the chicken for 10 minutes.",
+    "Add palm butter, onion and chilli and simmer for 45 minutes.",
+    "Serve over rice."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Cassava Leaf",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "spicy",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Pounded cassava leaves cooked with meat and palm oil.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cassava leaves",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried fish",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer meat for 30 minutes.",
+    "Add leaves, oil, onion and chilli and cook for 1 hour."
+   ],
+   "kcalPerServing": 500
+  },
+  {
+   "name": "Fufu with Pepper Soup",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "spicy",
+    "soup"
+   ],
+   "spiceLevel": 3,
+   "description": "Stretchy fufu dipped in hot pepper soup.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cassava fufu flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pepper soup spice",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer chicken with spices for 40 minutes.",
+    "Stir fufu flour in boiling water for 10 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Liberian Rice Bread",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet banana and rice flour bread.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Rice flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ripe bananas",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mash bananas with butter, sugar and eggs.",
+    "Mix in the flour.",
+    "Bake at 180C for 45 minutes."
+   ],
+   "kcalPerServing": 260
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Ginger Beer (Liberian)",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "spicy"
+   ],
+   "spiceLevel": 0,
+   "description": "Fiery ginger drink.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Fresh ginger",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemons",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Blend ginger with water and strain.",
+    "Add sugar and lemon and chill for 1 hour."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false,
+   "category": "drink"
+  },
+  {
+   "name": "Sorrel Drink",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Hibiscus drink.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried hibiscus",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ginger",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil hibiscus and ginger for 15 minutes.",
+    "Strain, sweeten and chill."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false,
+   "category": "drink"
+  }
+ ]
+}

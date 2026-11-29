@@ -1,0 +1,322 @@
+{
+ "foods": [
+  {
+   "name": "Ikan Pepes",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Fish steamed in banana leaf with herbs.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fish",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Banana leaf",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix fish with ingredients.",
+    "Wrap in leaf.",
+    "Steam 25 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Batar Da'an",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "healthy",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Maize, beans and pumpkin stew.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried corn",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Kidney beans",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak corn and beans overnight 8 hours.",
+    "Boil 35 minutes.",
+    "Add pumpkin and aromatics 15 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Sautéed Water Spinach",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Water spinach quickly fried with garlic.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Water spinach",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry garlic 1 minute.",
+    "Add greens 4 minutes."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Sweet Potato and Bean Soup",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "vegan",
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet potatoes and beans simmered into a simple home soup.",
+   "prepMin": 10,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sweet potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beans",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer beans 20 minutes.",
+    "Add potato and onion 15 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Katupa",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice parcels boiled in woven coconut leaf, eaten at celebrations.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix rice, coconut milk and salt.",
+    "Pack into leaf parcels or foil.",
+    "Boil for 45 minutes."
+   ],
+   "kcalPerServing": 280
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Timorese Coffee",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Mountain-grown coffee.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pour hot water over grounds.",
+    "Steep 4 minutes."
+   ],
+   "kcalPerServing": 5,
+   "isHot": true
+  },
+  {
+   "name": "Coconut Water",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh coconut water.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Coconut",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Open.",
+    "Serve chilled."
+   ],
+   "kcalPerServing": 50,
+   "isHot": false
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "foods": [
+  {
+   "name": "Kapana",
+   "aliases": [
+    "Katutura kapana"
+   ],
+   "category": "street",
+   "tags": [
+    "beef",
+    "grill",
+    "street-food",
+    "quick"
+   ],
+   "spiceLevel": 1,
+   "description": "Sizzling strips of beef grilled over coals at Katutura's open markets and served with chilli salt.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef rump, sliced",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chilli powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Toss the beef with oil and half the salt.",
+    "Grill over hot coals for 12 minutes, turning often, until browned at the edges.",
+    "Mix the chilli powder with remaining salt for dipping and serve with chopped tomato and onion."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Potjiekos",
+   "aliases": [
+    "Potjie"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "A layered stew simmered slowly in a three-legged cast-iron pot over the fire.",
+   "prepMin": 25,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef shin, cubed",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potato",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef stock",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown the beef and onions in the pot for 10 minutes.",
+    "Add the stock and tomato paste, cover, and simmer on low for 90 minutes.",
+    "Layer in the carrots and potatoes without stirring and cook for 45 minutes more."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Oshifima with Spinach and Meat",
+   "aliases": [
+    "Oshifima",
+    "Omahangu porridge"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Pearl millet porridge, the staple of northern Namibia, eaten by hand with a savoury relish.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pearl millet (mahangu) flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Beef stew meat",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Spinach",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer the beef with onion for 30 minutes until tender, add tomato and cook 5 minutes.",
+    "Stir in the spinach and cook for 5 minutes.",
+    "Bring the water to the boil, sprinkle in the flour and stir hard for 8 minutes into a thick porridge.",
+    "Serve rolled into balls with the relish."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Biltong",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "beef",
+    "gluten-free",
+    "quick"
+   ],
+   "spiceLevel": 1,
+   "description": "Spiced, air-dried beef strips, Namibia's favourite snack and road-trip companion.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef topside, in strips",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coarse salt",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ground coriander seed",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Brown vinegar",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rub the beef with vinegar and leave for 30 minutes.",
+    "Mix the salt, coriander, pepper and sugar and rub into the meat.",
+    "Rest it in the fridge for 6 hours, then hang to dry in a ventilated spot for 3 to 5 days."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Kalahari Truffle and Mushroom Omelette",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian",
+    "breakfast",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "A tribute to the prized desert truffles of the Kalahari, here with ordinary mushrooms.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Mushrooms, sliced",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cream",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry the mushrooms in butter for 5 minutes.",
+    "Whisk eggs with cream and salt.",
+    "Pour over the mushrooms and cook for 4 minutes, folding once."
+   ],
+   "kcalPerServing": 320
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Rooibos Iced Tea",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "quick"
+   ],
+   "description": "South-western Africa's caffeine-free red bush tea, chilled with lemon.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rooibos tea",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the water and steep the rooibos for 5 minutes.",
+    "Strain, stir in honey and chill for 2 hours.",
+    "Serve over ice with lemon slices."
+   ],
+   "kcalPerServing": 40,
+   "isHot": false
+  },
+  {
+   "name": "Rooibos Latte",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "dairy",
+    "quick"
+   ],
+   "description": "Warm red bush tea topped with frothy milk and a touch of honey.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Rooibos tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brew the rooibos in just-boiled water for 5 minutes.",
+    "Heat and froth the milk.",
+    "Pour together and stir in honey."
+   ],
+   "kcalPerServing": 110,
+   "isHot": true
+  }
+ ]
+}

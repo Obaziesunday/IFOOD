@@ -1,0 +1,380 @@
+{
+ "foods": [
+  {
+   "name": "Bryndzové Halušky",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Small potato dumplings tossed with tangy sheep cheese bryndza and crispy bacon, Slovakia's national dish.",
+   "prepMin": 25,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bryndza sheep cheese",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Smoked bacon",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Grate the potatoes finely and mix with the flour and salt into a thick batter.",
+    "Press the batter through a halušky sieve into boiling salted water and cook for 5 minutes until they float.",
+    "Fry the diced bacon for 8 minutes until crisp.",
+    "Toss the drained dumplings with the bryndza and top with the bacon and its fat."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Kapustnica",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "pork",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Christmas sauerkraut soup with smoked sausage and ribs, finished with paprika.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Sauerkraut",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked pork ribs",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Klobása sausage",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Dried mushrooms",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer the ribs and dried mushrooms in the water for 40 minutes.",
+    "Add the sauerkraut and fry onion with paprika, then stir in.",
+    "Add the sliced sausage and simmer for 40 minutes more.",
+    "Season and serve hot with bread."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Pirohy",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft potato dumplings filled with potato and cheese, boiled and served with fried onion.",
+   "prepMin": 40,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cottage cheese",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Knead the flour, egg and warm water into a dough and rest for 20 minutes.",
+    "Mash the boiled potatoes with the cheese for the filling.",
+    "Fill rounds of dough, seal and boil for 8 minutes until they float.",
+    "Fry the sliced onions in butter for 10 minutes and spoon over."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Segedínsky Guláš",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Pork and sauerkraut goulash enriched with sour cream, popular in pubs.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork shoulder",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sauerkraut",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Caraway seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown the diced pork with the onions for 10 minutes.",
+    "Stir in paprika, caraway and the sauerkraut with 300 ml of water.",
+    "Simmer for 75 minutes until tender.",
+    "Stir in the sour cream and heat for 5 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Lokše",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin potato flatbreads cooked dry on a griddle and brushed with goose fat or butter.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mash the boiled potatoes and knead with the flour and salt into a dough.",
+    "Roll into thin rounds.",
+    "Cook on a hot dry pan for 2 minutes per side.",
+    "Brush with melted butter and fold."
+   ],
+   "kcalPerServing": 350
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Horúci Čaj",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot tea with honey and lemon sipped across Slovak winters.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil the water and steep the tea for 4 minutes.",
+    "Add honey and lemon juice and stir for 1 minute."
+   ],
+   "kcalPerServing": 60,
+   "isHot": true
+  },
+  {
+   "name": "Bazový Sirup",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Elderflower cordial diluted with cold water, a summer favourite in Slovak homes.",
+   "prepMin": 15,
+   "cookMin": 5,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Elderflower syrup",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cold water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Stir the syrup into the cold water.",
+    "Add lemon slices and ice, chill for 10 minutes and serve."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  }
+ ]
+}

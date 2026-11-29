@@ -1,0 +1,384 @@
+{
+ "foods": [
+  {
+   "name": "Ćevapi",
+   "aliases": [
+    "Cevapi"
+   ],
+   "category": "street",
+   "tags": [
+    "beef",
+    "grill",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Small grilled minced meat sausages served in flatbread with onion and kajmak.",
+   "prepMin": 20,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Minced lamb",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Baking soda",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flatbread",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Mix meats, garlic, soda and salt and rest 4 hours.",
+    "Shape into fingers.",
+    "Grill for 10 to 12 minutes.",
+    "Serve with onion in flatbread."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Pljeskavica",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "grill",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "A big spiced grilled burger patty of beef and pork.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lepinja bread",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Mix meats with onion, garlic, paprika and salt.",
+    "Shape thin patties.",
+    "Grill 6 to 7 minutes per side."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Sarma",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Pickled cabbage rolls with rice and meat, long-simmered for winter feasts.",
+   "prepMin": 40,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pickled cabbage",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Smoked ribs",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    }
+   ],
+   "steps": [
+    "Mix mince, rice, onion and paprika.",
+    "Roll in cabbage leaves.",
+    "Pack with ribs and water and simmer for 2 hours."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Prebranac",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegan",
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked white beans with onion and paprika.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried white beans",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Paprika",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Bay leaves",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak beans overnight; boil for 60 minutes.",
+    "Fry onions for 12 minutes with paprika.",
+    "Combine, add bay and bake at 200C for 30 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Gibanica",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "baked",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Layered filo pie with cheese and egg.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Filo pastry",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Feta",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cottage cheese",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sparkling water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Mix cheese and eggs.",
+    "Layer filo, filling, oil and sparkling water in a tray.",
+    "Bake at 200C for 40 minutes."
+   ],
+   "kcalPerServing": 380
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Jogurt",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "quick"
+   ],
+   "description": "Cold drinking yogurt, a Serbian breakfast.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Plain yogurt",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cold water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk yogurt, water and salt.",
+    "Chill."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  },
+  {
+   "name": "Domaća Kafa",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "quick"
+   ],
+   "description": "Strong boiled coffee, served in a small cup with a sweet.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Finely ground coffee",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Bring water and sugar to a boil.",
+    "Add coffee and let it rise twice.",
+    "Pour into cups."
+   ],
+   "kcalPerServing": 20,
+   "isHot": true
+  }
+ ]
+}

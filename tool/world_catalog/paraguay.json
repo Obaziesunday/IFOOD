@@ -1,0 +1,381 @@
+{
+ "foods": [
+  {
+   "name": "Sopa Paraguaya",
+   "aliases": [
+    "Paraguayan soup"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "baked",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Despite its name, a moist cornbread of cheese and onion, Paraguay's national dish.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh cheese",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Cook onions in butter for 8 minutes.",
+    "Mix with cornmeal, crumbled cheese, eggs and milk.",
+    "Bake at 200C for 40 minutes until golden."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Chipa",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "baked",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Chewy cheese-and-cassava-starch rolls, sold hot from baskets in every town.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Cassava starch",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cheese, grated",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix all ingredients into a firm dough.",
+    "Shape into rings or rolls.",
+    "Bake at 200C for 25 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Bori Bori",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Chicken soup with cornmeal and cheese dumplings.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cornmeal",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cheese, grated",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer the chicken with onion and pepper for 30 minutes.",
+    "Mix cornmeal, cheese and a little water into a dough; roll small balls.",
+    "Drop into the soup and cook for 15 minutes."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Asado Paraguayo",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "grill",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Barbecued beef ribs and sausage, a weekend ritual.",
+   "prepMin": 10,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef ribs",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sausages",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coarse salt",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Season ribs with salt.",
+    "Grill over embers for 80 minutes, turning occasionally.",
+    "Add sausages for the last 20 minutes."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Mbejú",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "gluten-free",
+    "dairy",
+    "vegetarian",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft pan-cooked cassava starch and cheese pancake.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cassava starch",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cheese, grated",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix starch, cheese, milk and salt into a crumbly mixture.",
+    "Spread in a hot buttered pan.",
+    "Cook for 4 minutes per side."
+   ],
+   "kcalPerServing": 260
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Tereré",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "caffeinated",
+    "quick"
+   ],
+   "description": "Ice-cold yerba mate, steeped with fresh herbs, sipped all day.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Yerba mate",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice-cold water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Fresh mint",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Fill a guampa with yerba mate.",
+    "Add ice and mint.",
+    "Pour cold water over and sip through a bombilla."
+   ],
+   "kcalPerServing": 5,
+   "isHot": false
+  },
+  {
+   "name": "Mate Cocido",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "quick"
+   ],
+   "description": "Hot yerba mate tea, sweetened and often served with milk.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Yerba mate",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat water to just below boiling.",
+    "Steep the mate for 4 minutes.",
+    "Strain and sweeten."
+   ],
+   "kcalPerServing": 50,
+   "isHot": true
+  }
+ ]
+}

@@ -1,0 +1,334 @@
+{
+ "foods": [
+  {
+   "name": "Kisra",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegan",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin fermented sorghum flatbread cooked on a hot griddle.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sorghum flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix flour, water and salt and ferment for 12 hours.",
+    "Heat a flat pan.",
+    "Pour thin layers and cook for 2 minutes each."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Bamia",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Okra stewed with beef, tomatoes and onions.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Okra",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown the beef for 8 minutes.",
+    "Fry onion and garlic for 4 minutes.",
+    "Add tomatoes, paste and water and simmer for 25 minutes.",
+    "Add okra and cook for 15 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Ful Medames",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegan",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-cooked fava beans mashed with oil, lemon and cumin.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Fava beans",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Heat the beans with garlic for 10 minutes.",
+    "Mash lightly.",
+    "Stir in oil, lemon and cumin for 2 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Asida",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Dense wheat porridge dome served with a stew.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Wheat flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 700,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the water.",
+    "Beat in the flour for 10 minutes.",
+    "Shape into a dome."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Grilled Tilapia",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Nile fish grilled with garlic and lemon.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Tilapia",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate the fish for 20 minutes.",
+    "Grill for 8 minutes per side."
+   ],
+   "kcalPerServing": 340
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Karkadé",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Hibiscus infusion served chilled.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried hibiscus",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil hibiscus in water for 10 minutes.",
+    "Strain, sweeten and chill for 1 hour."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Spiced Tea",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Black tea with ginger and sugar.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil water with ginger for 5 minutes.",
+    "Add tea, steep 4 minutes and sweeten."
+   ],
+   "kcalPerServing": 70,
+   "isHot": true
+  }
+ ]
+}

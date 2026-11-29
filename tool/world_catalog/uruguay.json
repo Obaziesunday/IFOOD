@@ -1,0 +1,339 @@
+{
+ "foods": [
+  {
+   "name": "Chivito",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "beef",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Steak sandwich with egg, ham and cheese.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Beef steak",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Bread rolls",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Ham",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "meat"
+    },
+    {
+     "name": "Mozzarella",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry steak 6 minutes.",
+    "Fry eggs 3 minutes.",
+    "Assemble."
+   ],
+   "kcalPerServing": 820
+  },
+  {
+   "name": "Asado",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "grill",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Beef ribs grilled over embers.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef ribs",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sausages",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Salt meat.",
+    "Grill ribs 80 minutes on low heat.",
+    "Grill sausages 15 minutes."
+   ],
+   "kcalPerServing": 720
+  },
+  {
+   "name": "Milanesa",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Breaded beef cutlet.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef cutlets",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Dip in egg and crumbs.",
+    "Fry 4 minutes per side."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Olimpico",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Club sandwich.",
+   "prepMin": 10,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "White bread",
+     "amount": 6,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Chicken",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Ham",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "meat"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil eggs 8 minutes.",
+    "Layer."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Dulce de Leche Alfajores",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Sandwich cookies.",
+   "prepMin": 30,
+   "cookMin": 12,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cornflour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dulce de leche",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix dough 5 minutes.",
+    "Cut and bake 12 minutes at 180C.",
+    "Sandwich."
+   ],
+   "kcalPerServing": 220
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Mate",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Yerba mate sipped from a gourd, the national companion.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Yerba mate",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Hot water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fill gourd.",
+    "Pour 75C water."
+   ],
+   "kcalPerServing": 5,
+   "isHot": true
+  },
+  {
+   "name": "Mate Cocido",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Mate leaves boiled and strained like a tea, often with sugar.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Yerba mate",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil 4 minutes.",
+    "Strain."
+   ],
+   "kcalPerServing": 10,
+   "isHot": true
+  }
+ ]
+}

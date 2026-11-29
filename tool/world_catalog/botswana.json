@@ -1,0 +1,314 @@
+{
+ "foods": [
+  {
+   "name": "Seswaa",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-boiled beef pounded until shredded, the national dish.",
+   "prepMin": 10,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Cover the beef with water and salt.",
+    "Simmer for 3 hours.",
+    "Pound with a wooden pestle.",
+    "Season."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Bogobe",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegan",
+    "comfort",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Sorghum porridge.",
+   "prepMin": 5,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sorghum meal",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil water.",
+    "Stir in sorghum.",
+    "Cook for 25 minutes."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Morogo",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Wild leafy greens sautéed with onion and tomato.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Spinach",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onion for 5 minutes.",
+    "Add tomatoes and cook for 5 minutes.",
+    "Add greens for 5 minutes."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Serobe",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-cooked tripe stew.",
+   "prepMin": 30,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Tripe",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Clean tripe thoroughly.",
+    "Simmer in water for 3 hours."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Phaphatha",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Pan-cooked flatbread.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead a dough and rest for 15 minutes.",
+    "Roll out and cook for 3 minutes per side."
+   ],
+   "kcalPerServing": 230
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Ginger Beer",
+   "aliases": [],
+   "category": "drink",
+   "isHot": false,
+   "tags": [
+    "cold-drink",
+    "spicy",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Homemade ginger drink.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Fresh ginger",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer ginger for 10 minutes.",
+    "Add sugar and lemon.",
+    "Chill."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Mageu",
+   "aliases": [],
+   "category": "drink",
+   "isHot": false,
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "A lightly sour, creamy fermented maize drink, sold in cartons and homemade alike.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Maize meal",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the water and whisk in the maize meal.",
+    "Simmer for 20 minutes, stirring often.",
+    "Cool, stir in flour and sugar and rest overnight."
+   ],
+   "kcalPerServing": 130
+  }
+ ]
+}

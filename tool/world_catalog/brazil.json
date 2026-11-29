@@ -1,0 +1,383 @@
+{
+ "foods": [
+  {
+   "name": "Feijoada",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "pork",
+    "beef",
+    "comfort",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Black beans slow-cooked with smoked pork and sausage, Brazil's national dish.",
+   "prepMin": 30,
+   "cookMin": 150,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Black beans",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Smoked sausage",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pork ribs",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Bacon",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bay leaves",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak the beans overnight.",
+    "Simmer with meats and bay for 2 hours.",
+    "Fry onion and garlic and stir in.",
+    "Cook for 20 minutes more."
+   ],
+   "kcalPerServing": 700
+  },
+  {
+   "name": "Pão de Queijo",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "baked",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Chewy cheese breads made with tapioca flour.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 20,
+   "ingredients": [
+    {
+     "name": "Tapioca starch",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cheese",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 80,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil milk and oil.",
+    "Mix into the starch.",
+    "Add eggs and cheese.",
+    "Bake at 200C for 25 minutes."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Moqueca",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "fish",
+    "seafood",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Fish stew with coconut milk, peppers and dendê palm oil.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peppers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate fish with lime for 15 minutes.",
+    "Layer with vegetables.",
+    "Add coconut milk and simmer for 20 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Coxinha",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "chicken",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Teardrop-shaped chicken croquettes.",
+   "prepMin": 45,
+   "cookMin": 20,
+   "servings": 16,
+   "ingredients": [
+    {
+     "name": "Chicken breast",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken stock",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make dough with stock and flour for 8 minutes.",
+    "Fill with shredded chicken.",
+    "Crumb and fry for 4 minutes."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Brigadeiro",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Fudgy chocolate truffles rolled in sprinkles.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 20,
+   "ingredients": [
+    {
+     "name": "Condensed milk",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cocoa powder",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Chocolate sprinkles",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook the first three over low heat for 10 minutes.",
+    "Cool and roll balls in sprinkles."
+   ],
+   "kcalPerServing": 80
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Caipirinha Limão (Alcohol-free)",
+   "aliases": [],
+   "category": "drink",
+   "isHot": false,
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Muddled lime and sugar topped with sparkling water.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Limes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sparkling water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Muddle lime and sugar.",
+    "Add ice and sparkling water."
+   ],
+   "kcalPerServing": 70
+  },
+  {
+   "name": "Guaraná",
+   "aliases": [],
+   "category": "drink",
+   "isHot": false,
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet, fizzy guaraná soda over ice.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Guaraná soda",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "slice",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fill glass with ice.",
+    "Pour soda."
+   ],
+   "kcalPerServing": 90
+  }
+ ]
+}

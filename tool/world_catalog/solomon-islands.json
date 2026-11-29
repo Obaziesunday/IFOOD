@@ -1,0 +1,340 @@
+{
+ "foods": [
+  {
+   "name": "Poi",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Pounded or mashed taro cooked until smooth, a staple starch across the islands.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Taro",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Peel and cube the taro.",
+    "Boil for 35 minutes until very soft.",
+    "Mash for 10 minutes until smooth and stretchy.",
+    "Serve warm."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Fish in Coconut Milk",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood",
+    "gluten-free",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Whole reef fish simmered gently in coconut milk with greens.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fish fillets",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spinach",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soften the onion and ginger in a pot for 5 minutes.",
+    "Pour in the coconut milk and bring to a gentle simmer.",
+    "Add the fish and cook for 12 minutes.",
+    "Stir in the spinach for 3 minutes and finish with lime."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Cassava Pudding",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "vegan",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Grated cassava baked with coconut cream and sugar until sticky and sweet.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cassava",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Banana",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Grate the cassava finely.",
+    "Mix with coconut cream, sugar and mashed banana.",
+    "Spread in a tin and bake at 180C for 40 minutes until set.",
+    "Cool for 10 minutes before slicing."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Kumara Soup",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "vegan",
+    "soup",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet potato soup thickened with coconut milk.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sweet potatoes",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soften the onion for 5 minutes.",
+    "Add the sweet potato and water and simmer for 20 minutes.",
+    "Blend with the coconut milk.",
+    "Heat for 5 minutes and season."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Roasted Taro and Greens",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Taro roasted until crisp at the edges with island cabbage and coconut cream.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Taro",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spinach",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cube and roast the taro at 200C for 25 minutes.",
+    "Wilt the sliced onion and spinach in a pan for 4 minutes.",
+    "Add coconut cream and heat for 3 minutes.",
+    "Combine and serve."
+   ],
+   "kcalPerServing": 280
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Fresh Coconut Water",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Straight from a young green coconut, naturally sweet and cooling.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Young coconuts",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Chop the top off each coconut.",
+    "Add a squeeze of lime and ice.",
+    "Drink straight away."
+   ],
+   "kcalPerServing": 50,
+   "isHot": false
+  },
+  {
+   "name": "Lemongrass Tea",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Fragrant tea made from lemongrass stalks and sweetened with sugar.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Lemongrass",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Bruise the lemongrass.",
+    "Simmer in water for 10 minutes.",
+    "Strain and sweeten."
+   ],
+   "kcalPerServing": 25,
+   "isHot": true
+  }
+ ]
+}

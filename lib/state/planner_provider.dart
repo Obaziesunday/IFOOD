@@ -57,12 +57,20 @@ class PlannerProvider extends ChangeNotifier {
     notifyListeners();
   }
 
-  void setMeal(int day, MealType t, String recipeId, {DateTime? week}) {
+  void setMeal(int day, MealType t, String recipeId, {DateTime? week, int? servings}) {
     final wk = weekKey(week ?? _week);
     final list = _plans.putIfAbsent(wk, () => []);
     list.removeWhere((m) => m.day == day && m.mealType == t);
-    list.add(PlannedMeal(day: day, mealType: t, recipeId: recipeId));
+    list.add(PlannedMeal(day: day, mealType: t, recipeId: recipeId, servings: servings));
     _persist(wk);
+  }
+
+  /// Replaces this week's plan (used by Eat On A Budget).
+  void replaceWeek(List<PlannedMeal> meals) {
+    _plans[_wk] = [...meals];
+    _checked.remove(_wk);
+    _mult.remove(_wk);
+    _persist(_wk);
   }
 
   void removeMeal(int day, MealType t) {

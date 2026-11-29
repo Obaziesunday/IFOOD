@@ -1,0 +1,369 @@
+{
+ "foods": [
+  {
+   "name": "Zigni",
+   "aliases": [
+    "Tsebhi"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "spicy",
+    "comfort"
+   ],
+   "spiceLevel": 3,
+   "description": "Berbere-spiced beef stew served on injera.",
+   "prepMin": 20,
+   "cookMin": 75,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Berbere",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Niter kibbeh",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cook onions dry for 15 minutes.",
+    "Add niter kibbeh, berbere and paste for 10 minutes.",
+    "Add beef and water and simmer for 60 minutes."
+   ],
+   "kcalPerServing": 540
+  },
+  {
+   "name": "Shiro",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 2,
+   "description": "Chickpea flour stew with berbere.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Shiro powder",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Berbere",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onions for 10 minutes.",
+    "Add garlic, berbere and water.",
+    "Whisk in powder and simmer for 15 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Injera",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegan",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Sourdough flatbread made from teff.",
+   "prepMin": 30,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Teff flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix flour and water and ferment for 3 days.",
+    "Pour onto a hot pan.",
+    "Cook for 3 minutes covered."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Ful",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Mashed fava beans with onion and oil.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Fava beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Heat the beans for 15 minutes.",
+    "Mash with oil and chilli.",
+    "Top with onion and tomato."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Hilbet",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Lentil and fava bean dip.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lentil flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk flour into hot water and cook for 15 minutes.",
+    "Add garlic, lemon and oil.",
+    "Taste, adjust the seasoning and serve."
+   ],
+   "kcalPerServing": 280
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Spris",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Layered avocado and mango juice, a favourite in Asmara cafes.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Avocado",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mango",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blend avocado with milk and sugar.",
+    "Blend mango with lime in a separate jug.",
+    "Layer the two in a tall glass and chill for 15 minutes."
+   ],
+   "kcalPerServing": 300,
+   "isHot": false
+  },
+  {
+   "name": "Eritrean Coffee",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Ceremony coffee brewed in a jebena with cardamom.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Coffee beans",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Roast and grind the beans.",
+    "Boil in a jebena for 10 minutes.",
+    "Serve in small cups."
+   ],
+   "kcalPerServing": 20,
+   "isHot": true
+  }
+ ]
+}

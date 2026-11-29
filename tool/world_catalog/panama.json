@@ -1,0 +1,381 @@
+{
+ "foods": [
+  {
+   "name": "Sancocho",
+   "aliases": [
+    "Sancocho panameño"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Panama's national comfort soup of chicken, yuca, otoe and culantro.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Yuca",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Corn on the cob",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Culantro or coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer chicken, onion and garlic in 1.5 litres of water for 20 minutes.",
+    "Add yuca and corn and cook for 25 minutes.",
+    "Add culantro and cook for 5 minutes."
+   ],
+   "kcalPerServing": 440
+  },
+  {
+   "name": "Arroz con Pollo",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Panamanian chicken and rice with peas and sofrito.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Long grain rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken pieces",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peas",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Chicken stock",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Brown the chicken for 8 minutes.",
+    "Add onion and pepper and cook for 5 minutes.",
+    "Add rice and stock, cover and simmer for 25 minutes, adding peas for the last 5."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Ropa Vieja",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "'Old clothes': shredded beef simmered in tomato sauce with peppers.",
+   "prepMin": 15,
+   "cookMin": 120,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef flank",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ground cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer beef in water for 90 minutes and shred.",
+    "Fry onion, pepper and garlic for 6 minutes with cumin.",
+    "Add tomato and beef and cook for 15 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Patacones",
+   "aliases": [
+    "Tostones"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "fried",
+    "street-food",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Twice-fried green plantain discs, crunchy and salty.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green plantains",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Slice and fry plantains for 3 minutes, flatten them.",
+    "Fry again for 3 minutes until golden.",
+    "Salt and serve."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Hojaldras",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "fried",
+    "breakfast",
+    "vegetarian",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Puffy fried dough, a classic Panamanian breakfast.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Warm water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix dry ingredients and water into a soft dough; rest 15 minutes.",
+    "Roll thin and cut into rounds.",
+    "Fry for 2 minutes per side until puffed."
+   ],
+   "kcalPerServing": 300
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Chicheme",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "dairy"
+   ],
+   "description": "Sweet creamy corn drink with cinnamon and vanilla.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cracked sweet corn",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer corn in water with cinnamon for 35 minutes.",
+    "Blend with milk and sugar.",
+    "Strain and chill."
+   ],
+   "kcalPerServing": 220,
+   "isHot": false
+  },
+  {
+   "name": "Panamanian Coffee",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "quick"
+   ],
+   "description": "Smooth highland coffee, served black or with hot milk.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar, to taste",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Bring water to a boil.",
+    "Pour over the coffee and steep for 4 minutes.",
+    "Strain and serve."
+   ],
+   "kcalPerServing": 10,
+   "isHot": true
+  }
+ ]
+}

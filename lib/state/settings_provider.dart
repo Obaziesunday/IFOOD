@@ -13,7 +13,22 @@ class SettingsProvider extends ChangeNotifier {
     _voice = _prefs.getBool('voice') ?? true;
     _chefMode = _prefs.getBool('chefMode') ?? false;
     _autoSwap = _prefs.getBool('autoSwap') ?? true;
+    _measurement = _prefs.getString('measurement');
+    _alerts = _prefs.getBool('alerts') ?? true;
   }
+
+  String? _measurement;
+  late bool _alerts;
+
+  /// null = follow each country's default; else cups / grams / gramsSpoons.
+  String? get measurementOverride => _measurement;
+
+  /// Timer + "add ingredient now" sound and vibration.
+  bool get alerts => _alerts;
+
+  void setMeasurementOverride(String? v) =>
+      _set(() => _measurement = v, () => v == null ? _prefs.remove('measurement') : _prefs.setString('measurement', v));
+  void setAlerts(bool v) => _set(() => _alerts = v, () => _prefs.setBool('alerts', v));
 
   final SharedPreferences _prefs;
   late String _lang;

@@ -13,6 +13,71 @@ class LibraryProvider extends ChangeNotifier {
     _history = (jsonDecode(_prefs.getString('history') ?? '[]') as List)
         .map((e) => CookSessionRecord.fromJson(e as Map))
         .toList();
+    _requests = (jsonDecode(_prefs.getString('myRequests') ?? '[]') as List).cast<Map>().map(Map<String, dynamic>.from).toList();
+    _saved$ = (jsonDecode(_prefs.getString('moneySaved') ?? '{}') as Map).map((k, v) => MapEntry('$k', (v as num).toDouble()));
+    _rescued = _prefs.getInt('dishesRescued') ?? 0;
+    _budget = _prefs.getString('budgetPlan') == null ? null : Map<String, dynamic>.from(jsonDecode(_prefs.getString('budgetPlan')!) as Map);
+    _fridge = (_prefs.getStringList('fridge') ?? const []).toSet();
+  }
+
+  late List<Map<String, dynamic>> _requests;
+  late Map<String, double> _saved$;
+  late int _rescued;
+  Map<String, dynamic>? _budget;
+  late Set<String> _fridge;
+
+  // ---- Profile stats ----
+  int get dishesCooked => _history.length;
+  Set<String> get countriesCooked => _history.map((h) => h.countryId).where((c) => c.isNotEmpty).toSet();
+  int get dishesRescued => _rescued;
+
+  /// Money saved per price location (uk/us/ng/gh).
+  Map<String, double> get moneySaved => Map.unmodifiable(_saved$);
+
+  /// Taste Passport: first date each country was cooked.
+  Map<String, DateTime> get passport {
+    final out = <String, DateTime>{};
+    for (final h in _history) {
+      if (h.countryId.isEmpty) continue;
+      final prev = out[h.countryId];
+      if (prev == null || h.startTime.isBefore(prev)) out[h.countryId] = h.startTime;
+    }
+    return out;
+  }
+
+  List<Map<String, dynamic>> get requests => List.unmodifiable(_requests.reversed);
+  Map<String, dynamic>? get budgetPlan => _budget;
+  Set<String> get fridge => Set.unmodifiable(_fridge);
+
+  void addSaving(String location, double amount) {
+    if (amount <= 0) return;
+    _saved$[location] = (_saved$[location] ?? 0) + amount;
+    _prefs.setString('moneySaved', jsonEncode(_saved$));
+    notifyListeners();
+  }
+
+  void addRescue() {
+    _rescued++;
+    _prefs.setInt('dishesRescued', _rescued);
+    notifyListeners();
+  }
+
+  void addRequest({required String dishName, required String countryId, required String type}) {
+    _requests.add({'dishName': dishName, 'countryId': countryId, 'type': type, 'at': DateTime.now().toIso8601String()});
+    _prefs.setString('myRequests', jsonEncode(_requests));
+    notifyListeners();
+  }
+
+  void setBudgetPlan(Map<String, dynamic> summary) {
+    _budget = summary;
+    _prefs.setString('budgetPlan', jsonEncode(summary));
+    notifyListeners();
+  }
+
+  void setFridge(Set<String> items) {
+    _fridge = {...items};
+    _prefs.setStringList('fridge', _fridge.toList());
+    notifyListeners();
   }
 
   final SharedPreferences _prefs;

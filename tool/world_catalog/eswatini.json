@@ -1,0 +1,355 @@
+{
+ "foods": [
+  {
+   "name": "Pap with Beef Stew",
+   "aliases": [
+    "Sishwala"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Maize meal porridge with beef stew.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Maize meal",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown beef and onions for 15 minutes.",
+    "Add tomatoes, carrots and water and simmer for 75 minutes.",
+    "Cook maize meal in 1.5 litres water for 20 minutes."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Sidvudvu",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "comfort",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Pumpkin and maize meal porridge.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pumpkin",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Maize meal",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Butter",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer pumpkin until soft for 15 minutes.",
+    "Mash and stir in maize meal.",
+    "Cook for 15 minutes."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Umncweba",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "beef",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Dried cured beef strips, like biltong.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coarse salt",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rub beef strips with salt, coriander and vinegar.",
+    "Hang to dry for 3 days.",
+    "Slice and serve."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Tindlubu",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled ground beans, also called jugo beans.",
+   "prepMin": 10,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Jugo beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak the beans overnight.",
+    "Boil for 90 minutes.",
+    "Season."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Chicken and Vegetable Stew",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken and vegetable stew.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown the chicken for 10 minutes.",
+    "Add onion and tomato for 5 minutes.",
+    "Add vegetables and water and simmer for 35 minutes."
+   ],
+   "kcalPerServing": 480
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Emahewu",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Fermented maize drink.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Maize meal",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Cook the maize meal in water for 15 minutes.",
+    "Cool and ferment for 24 hours.",
+    "Sweeten and serve."
+   ],
+   "kcalPerServing": 140,
+   "isHot": false
+  },
+  {
+   "name": "Rooibos Tea",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm red bush tea.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Rooibos tea bags",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil the water.",
+    "Steep the tea for 5 minutes and sweeten.",
+    "Pour into glasses and serve hot."
+   ],
+   "kcalPerServing": 10,
+   "isHot": true
+  }
+ ]
+}

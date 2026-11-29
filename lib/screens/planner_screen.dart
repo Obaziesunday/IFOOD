@@ -15,6 +15,7 @@ import '../state/settings_provider.dart';
 import '../widgets/food_image.dart';
 import '../widgets/recipe_card.dart';
 import '../widgets/sheets.dart';
+import 'login_screen.dart';
 import 'shopping_list_screen.dart';
 
 class ShoppingData {
@@ -231,8 +232,10 @@ class _Slot extends StatelessWidget {
   final MealType mealType;
 
   Future<void> _pick(BuildContext context) async {
+    if (!await requireLogin(context, 'login_reason_plan') || !context.mounted) return;
     final settings = context.read<SettingsProvider>();
     final r = await showRecipePicker(context, initialCountryId: settings.countryId);
+    if (!context.mounted) return;
     if (r == null || !context.mounted) return;
     context.read<PlannerProvider>().setMeal(day, mealType, r.id);
     context.read<AnalyticsService>().planCreated(r.id, day, mealType.name);

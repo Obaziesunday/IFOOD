@@ -1,0 +1,287 @@
+{
+ "foods": [
+  {
+   "name": "Sadza with Beef Stew",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Maize porridge with beef.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Maize meal",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Stew beef 70 minutes.",
+    "Cook sadza 15 minutes."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Muriwo une Dovi",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Greens in peanut butter.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Greens",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cook greens 10 minutes.",
+    "Add peanut butter 8 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Mazondo",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Cow trotters stew.",
+   "prepMin": 15,
+   "cookMin": 120,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Trotters",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer 120 minutes.",
+    "Serve warm and enjoy."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Boerewors",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "grill",
+    "pork",
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Grilled sausage.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Boerewors",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Grill 20 minutes.",
+    "Serve warm and enjoy."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Mapopo Candy",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Papaya candy.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Papaya",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cook 30 minutes.",
+    "Cool."
+   ],
+   "kcalPerServing": 140
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Maheu",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Maize drink.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Maize meal",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Cook 30 minutes.",
+    "Chill."
+   ],
+   "kcalPerServing": 130,
+   "isHot": false
+  },
+  {
+   "name": "Ginger Tea",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Ginger tea.",
+   "prepMin": 3,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ginger",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil 10 minutes.",
+    "Strain."
+   ],
+   "kcalPerServing": 60,
+   "isHot": true
+  }
+ ]
+}

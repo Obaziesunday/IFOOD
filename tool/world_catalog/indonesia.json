@@ -1,0 +1,419 @@
+{
+ "foods": [
+  {
+   "name": "Nasi Goreng",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "quick",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Indonesia's beloved fried rice with sweet soy sauce, topped with a fried egg.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Cooked rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Shallots",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Kecap manis",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Red chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pound the shallots, garlic and chilli to a paste.",
+    "Fry the paste in oil for 2 minutes, add the rice and kecap manis and stir-fry for 5 minutes.",
+    "Fry the eggs for 3 minutes and serve on top."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Chicken Satay (Sate Ayam)",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "chicken",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Marinated chicken skewers grilled over charcoal with peanut sauce.",
+   "prepMin": 30,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken thighs",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Kecap manis",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Roasted peanuts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate the chicken pieces in kecap manis and garlic for 30 minutes.",
+    "Thread on skewers and grill for 12 minutes, turning often.",
+    "Simmer the ground peanuts with coconut milk for 5 minutes and serve as a sauce."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Beef Rendang",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "spicy",
+    "festive",
+    "impressive"
+   ],
+   "spiceLevel": 2,
+   "description": "Beef slow-cooked in coconut milk and spices until dark and dry, from Minang West Sumatra.",
+   "prepMin": 30,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef chuck",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Galangal",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red chillies",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Shallots",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blend the chillies, shallots, garlic and galangal into a paste.",
+    "Simmer the beef, paste, lemongrass and coconut milk for 2 hours 30 minutes, stirring often.",
+    "Cook until the sauce is thick and the oil separates."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Gado-Gado",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "vegetarian",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Blanched vegetables, tofu and egg dressed in warm peanut sauce.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green beans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Firm tofu",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Kecap manis",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the potatoes for 15 minutes and the eggs for 8 minutes.",
+    "Blanch the beans and cabbage for 3 minutes each, and fry the tofu for 6 minutes.",
+    "Warm the peanut butter with kecap manis and a splash of water for 3 minutes and pour over the arranged vegetables."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Soto Ayam",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "A turmeric-yellow chicken soup with noodles, egg and fresh herbs.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Glass noodles",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer the chicken with turmeric, lemongrass and garlic in 1.5 litres of water for 40 minutes.",
+    "Shred the chicken and soak the noodles for 5 minutes.",
+    "Serve the broth over noodles, chicken, sliced boiled egg and spring onion."
+   ],
+   "kcalPerServing": 350
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Es Teh Manis (Sweet Iced Tea)",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "sweet",
+    "refreshing",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong sweet black tea served over ice, Indonesia's everyday drink.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Black tea bags",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Steep the tea in hot water for 5 minutes.",
+    "Stir in the sugar, cool, and pour over ice."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false,
+   "category": "drink"
+  },
+  {
+   "name": "Wedang Jahe (Ginger Drink)",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Warming ginger and palm sugar drink.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Fresh ginger",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Bruise the ginger and lemongrass.",
+    "Simmer with water and palm sugar for 15 minutes and strain."
+   ],
+   "kcalPerServing": 70,
+   "isHot": true,
+   "category": "drink"
+  }
+ ]
+}

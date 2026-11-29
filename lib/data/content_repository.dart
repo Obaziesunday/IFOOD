@@ -12,7 +12,22 @@ class TrendingInfo {
 
 /// Source of all content. Every list method is cursor-paginated with no upper bound.
 abstract class ContentRepository {
+  /// Every country (used for lookups / theming). UI lists use [countriesPage].
   Future<List<Country>> countries();
+
+  /// Paginated, searchable country list. Signature countries first, then A–Z.
+  Future<PageResult<Country>> countriesPage({String search = '', String? region, Object? cursor, int limit = kPageSize});
+
+  /// "Be the first to add a recipe" — goes to moderation, never straight into the app.
+  Future<void> submitRecipe({
+    required String countryId,
+    required String dishName,
+    required String ingredients,
+    required String steps,
+    required String kind,
+    String? userId,
+    String? authorName,
+  });
 
   /// Recipes or drinks matching [query]; signature dishes come first.
   Future<PageResult<Recipe>> recipes(RecipeQuery query, {Object? cursor, int limit = kPageSize});

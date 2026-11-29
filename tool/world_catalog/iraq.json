@@ -1,0 +1,399 @@
+{
+ "foods": [
+  {
+   "name": "Masgouf",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "grill",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Split carp or sea bream grilled by an open fire with tomato and lemon, Baghdad's signature dish.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Whole carp or bream",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tamarind paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Butterfly the fish and rub with salt, tamarind and lemon juice.",
+    "Grill skin side down for 25 minutes, then turn for 15 minutes.",
+    "Serve with grilled onion and tomato."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Dolma",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "rice",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Vegetables stuffed with spiced rice and minced lamb and cooked in tomato broth.",
+   "prepMin": 50,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Vine leaves",
+     "amount": 30,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced lamb",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix the lamb, rice, onion, parsley and tomato paste.",
+    "Roll a spoonful in each leaf and pack tightly in a pot.",
+    "Cover with water and lemon juice and simmer for 1 hour."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Tashreeb",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Lamb and chickpea stew poured over torn bread.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chickpeas",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Flatbread",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Brown the lamb and onion for 10 minutes.",
+    "Add the tomatoes, turmeric, chickpeas and 1 litre of water and simmer for 1 hour 20 minutes.",
+    "Tear the bread into bowls and ladle the stew over."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Kubba Halab",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Crisp rice shells filled with spiced minced beef and fried.",
+   "prepMin": 60,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Baharat",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil for frying",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook the rice for 20 minutes until very soft, then mash to a dough.",
+    "Brown the beef, onion and baharat for 8 minutes for the filling.",
+    "Fill shells and deep-fry for 4 minutes until golden."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Kleicha",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Date-filled cardamom cookies baked for Eid.",
+   "prepMin": 40,
+   "cookMin": 20,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dates",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Rub the butter into the flour, add sugar and milk, and knead for 5 minutes.",
+    "Fill rounds of dough with date paste and cardamom.",
+    "Bake at 180C for 20 minutes."
+   ],
+   "kcalPerServing": 170
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Chai Iraqi (Iraqi Tea)",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong tea with cardamom, served in small glasses.",
+   "prepMin": 3,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cardamom pods",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil the water with the cardamom for 3 minutes.",
+    "Add the tea and simmer for 7 minutes, then strain and sweeten."
+   ],
+   "kcalPerServing": 40,
+   "isHot": true,
+   "category": "drink"
+  },
+  {
+   "name": "Sharbat Limon (Lemon Drink)",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "A sweet-tart lemon drink served ice cold.",
+   "prepMin": 10,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lemons",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 6,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Dissolve the sugar in warm water for 5 minutes.",
+    "Add lemon juice and mint and chill for 1 hour."
+   ],
+   "kcalPerServing": 100,
+   "isHot": false,
+   "category": "drink"
+  }
+ ]
+}

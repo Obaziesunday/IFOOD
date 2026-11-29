@@ -1,0 +1,411 @@
+{
+ "foods": [
+  {
+   "name": "Byrek",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "baked",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Flaky filo pie layered with spinach and feta, sold in bakeries all over Albania.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Filo pastry",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Spinach",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Feta cheese",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 5,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook the chopped onion and spinach in 1 tbsp oil for 8 minutes and cool.",
+    "Mix with crumbled feta and eggs.",
+    "Layer oiled filo sheets in a tray with the filling and brush the top with oil.",
+    "Bake at 180C for 40 minutes until golden."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Tavë Kosi",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "baked",
+    "comfort",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked lamb and rice under a golden yoghurt custard, often called the national dish.",
+   "prepMin": 20,
+   "cookMin": 75,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb shoulder",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Plain yoghurt",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dried oregano",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Roast the lamb with the butter at 190C for 40 minutes.",
+    "Add the rice and a little water and bake for 15 minutes.",
+    "Whisk the yoghurt, eggs and flour and pour over the lamb.",
+    "Bake for 25 minutes until set and golden, sprinkled with oregano."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Fërgesë",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Peppers and tomatoes baked with soft cheese until bubbling, a Tirana favourite.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Red peppers",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Feta cheese",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cottage cheese",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dried oregano",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Roast the peppers at 200C for 20 minutes, peel and chop.",
+    "Simmer the peppers and chopped tomatoes in the butter for 15 minutes.",
+    "Stir in both cheeses until melted.",
+    "Bake in a dish for 15 minutes and serve with bread."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Qofte të Fërguara",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Herby fried meatballs seasoned with mint and onion, a staple of Albanian tables.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Eggs",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dried mint",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix the beef with grated onion, garlic, egg, breadcrumbs, mint and salt.",
+    "Shape into small patties and rest for 15 minutes.",
+    "Fry in hot oil for 4 minutes per side until browned through."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Trilece",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "A light sponge soaked in three milks and topped with caramel, loved across the Balkans.",
+   "prepMin": 30,
+   "cookMin": 30,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Whole milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Condensed milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Double cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Whisk eggs with 150 g sugar, fold in the flour and bake at 180C for 30 minutes.",
+    "Mix the three milks and pour over the warm sponge, then chill for 2 hours.",
+    "Melt the remaining sugar for 6 minutes into caramel and pour over the top."
+   ],
+   "kcalPerServing": 420
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Boza",
+   "aliases": [],
+   "category": "drink",
+   "isHot": false,
+   "tags": [
+    "cold-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "A thick, lightly sweet millet drink sold by street vendors, traditionally a winter treat.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Millet flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk the flour into the water and simmer for 30 minutes, stirring often.",
+    "Stir in sugar and cool.",
+    "Chill for 2 hours and serve dusted with cinnamon."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Mountain Tea",
+   "aliases": [],
+   "category": "drink",
+   "isHot": true,
+   "tags": [
+    "hot-drink",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Sideritis mountain tea, an Albanian herbal cup served with honey.",
+   "prepMin": 2,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Dried mountain tea",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "slice",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil the water and add the dried herb.",
+    "Simmer for 5 minutes.",
+    "Strain into cups and stir in honey and a slice of lemon."
+   ],
+   "kcalPerServing": 30
+  }
+ ]
+}

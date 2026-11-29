@@ -1,0 +1,394 @@
+{
+ "foods": [
+  {
+   "name": "Fungi and Pepperpot",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "A cornmeal-okra pudding served with a rich spinach and meat stew, Antigua's national dish.",
+   "prepMin": 30,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Okra",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salted beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Spinach",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer the beef with onion and thyme for 50 minutes.",
+    "Add chopped spinach and pumpkin and cook for 25 minutes.",
+    "Boil the okra for 10 minutes, then stir in the cornmeal over low heat for 10 minutes until thick.",
+    "Shape the fungi into balls and serve with the pepperpot."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Ducana",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Steamed parcels of grated sweet potato, coconut and spice, traditionally served with saltfish.",
+   "prepMin": 25,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Sweet potato",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Grated coconut",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix the grated sweet potato with coconut, flour, sugar and spices.",
+    "Wrap spoonfuls in foil or banana leaf.",
+    "Boil or steam for 1 hour."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Saltfish Sauté",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Flaked saltfish sautéed with onion, tomato and peppers.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Saltfish",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet peppers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 2,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak the saltfish overnight, then boil for 15 minutes and flake.",
+    "Fry onion and peppers for 6 minutes.",
+    "Add tomatoes, thyme and fish and cook for 8 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Johnny Cakes",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "fried",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Golden fried dough rounds, lovely split and filled with saltfish or cheese.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rub the butter into the flour, baking powder, sugar and salt.",
+    "Add water to make a soft dough and rest for 15 minutes.",
+    "Shape into rounds and fry for 4 minutes per side until golden."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Pumpkin Soup",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A smooth, golden pumpkin soup with thyme and pepper.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pumpkin",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 2,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable stock",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soften onion and garlic for 5 minutes.",
+    "Add pumpkin, thyme and stock and simmer for 25 minutes.",
+    "Blend until smooth."
+   ],
+   "kcalPerServing": 180
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Sorrel Drink",
+   "aliases": [],
+   "category": "drink",
+   "isHot": false,
+   "tags": [
+    "cold-drink",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "A deep red hibiscus drink spiced with ginger and cloves.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Dried sorrel",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cloves",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer sorrel, ginger and cloves in the water for 15 minutes.",
+    "Strain and stir in the sugar.",
+    "Chill for 2 hours."
+   ],
+   "kcalPerServing": 80
+  },
+  {
+   "name": "Ginger Beer",
+   "aliases": [],
+   "category": "drink",
+   "isHot": false,
+   "tags": [
+    "cold-drink",
+    "spicy",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "A fiery homemade ginger drink.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Fresh ginger",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer the grated ginger with half the water for 10 minutes.",
+    "Add the sugar and lime juice.",
+    "Dilute and chill for 1 hour."
+   ],
+   "kcalPerServing": 90
+  }
+ ]
+}

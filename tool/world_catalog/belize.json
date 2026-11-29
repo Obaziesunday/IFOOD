@@ -1,0 +1,368 @@
+{
+ "foods": [
+  {
+   "name": "Rice and Beans with Stew Chicken",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "chicken",
+    "rice",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Coconut rice and red beans with stewed chicken, Belize's Sunday plate.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Red kidney beans",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Recado rojo",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate chicken in recado for 30 minutes.",
+    "Brown and simmer with onion and water for 35 minutes.",
+    "Cook rice and beans in coconut milk for 25 minutes."
+   ],
+   "kcalPerServing": 680
+  },
+  {
+   "name": "Hudut",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Garifuna fish stew in coconut broth with mashed plantain.",
+   "prepMin": 25,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Green plantains",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Okra",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer fish, garlic, coconut milk and okra for 20 minutes.",
+    "Boil plantains for 20 minutes and mash.",
+    "Serve together."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Fry Jacks",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian",
+    "fried",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Puffy fried dough triangles.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix dough and rest for 15 minutes.",
+    "Cut triangles.",
+    "Fry for 2 minutes per side."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Salbutes",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "chicken",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Crisp fried tortillas with chicken, cabbage and tomato.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Corn masa",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken breast",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Poach chicken for 15 minutes and shred.",
+    "Shape and fry masa for 2 minutes per side.",
+    "Top with chicken."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Cochinita Pibil",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "spicy"
+   ],
+   "spiceLevel": 1,
+   "description": "Achiote-marinated pork slow-roasted until tender.",
+   "prepMin": 20,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pork shoulder",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Recado rojo",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Orange juice",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate pork overnight.",
+    "Roast covered at 160C for 3 hours."
+   ],
+   "kcalPerServing": 540
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Seaweed Drink",
+   "aliases": [],
+   "category": "drink",
+   "isHot": false,
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Milky drink made from Irish moss.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Irish moss",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Condensed milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer moss in water for 20 minutes.",
+    "Blend with milk and sweeten."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Limeade",
+   "aliases": [],
+   "category": "drink",
+   "isHot": false,
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold fresh limeade.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Limes",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Juice limes.",
+    "Stir in sugar and water.",
+    "Chill."
+   ],
+   "kcalPerServing": 80
+  }
+ ]
+}

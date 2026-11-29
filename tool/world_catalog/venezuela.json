@@ -1,0 +1,343 @@
+{
+ "foods": [
+  {
+   "name": "Arepas",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Griddled corn cakes with cheese.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pre-cooked cornmeal",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Warm water",
+     "amount": 450,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Mozzarella",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix dough 3 minutes.",
+    "Shape cakes.",
+    "Griddle 6 minutes per side.",
+    "Fill with cheese."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Pabellón Criollo",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "rice",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Shredded beef, black beans, rice and plantain.",
+   "prepMin": 20,
+   "cookMin": 150,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flank steak",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Black beans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ripe plantains",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer beef 120 minutes and shred.",
+    "Cook beans 30 minutes.",
+    "Cook rice 18 minutes.",
+    "Fry plantains 5 minutes."
+   ],
+   "kcalPerServing": 780
+  },
+  {
+   "name": "Hallacas",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Christmas parcels in banana leaf.",
+   "prepMin": 90,
+   "cookMin": 90,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Olives",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cook filling 30 minutes.",
+    "Wrap.",
+    "Boil 90 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Cachapas",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet corn pancakes.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sweetcorn",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cornmeal",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cheese",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Blend corn.",
+    "Cook 4 minutes per side."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Tequeños",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Cheese sticks in pastry.",
+   "prepMin": 30,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "White cheese",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough.",
+    "Wrap cheese.",
+    "Fry 4 minutes."
+   ],
+   "kcalPerServing": 300
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Papelón con Limón",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Unrefined cane sugar limeade.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Panela",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Limes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Dissolve panela.",
+    "Add lime and ice."
+   ],
+   "kcalPerServing": 100,
+   "isHot": false
+  },
+  {
+   "name": "Chicha Venezolana",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice and milk drink.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Condensed milk",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil rice 40 minutes.",
+    "Blend with milk and condensed milk."
+   ],
+   "kcalPerServing": 240,
+   "isHot": false
+  }
+ ]
+}

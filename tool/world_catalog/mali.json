@@ -1,0 +1,335 @@
+{
+ "foods": [
+  {
+   "name": "Tigadèguènan",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken in a peanut sauce.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice",
+     "amount": 2,
+     "unit": "cup",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown chicken for 10 minutes.",
+    "Add paste, onion and water and simmer for 35 minutes.",
+    "Stir in peanut butter for 10 minutes."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Jollof Rice (Zaame)",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Tomato rice.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 3,
+     "unit": "cup",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Stock",
+     "amount": 700,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry paste 8 minutes.",
+    "Add rice and stock, cook 30 minutes."
+   ],
+   "kcalPerServing": 500
+  },
+  {
+   "name": "Fakoye",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Jute leaf sauce with fish.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Jute leaves",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked fish",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer onion and fish 15 minutes.",
+    "Add leaves 20 minutes."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Maafe",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Peanut stew with beef.",
+   "prepMin": 15,
+   "cookMin": 75,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sweet potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown beef for 10 minutes.",
+    "Add the rest and 700 ml water for 1 hour."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Fonio with Vegetables",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Fonio grain with vegetables.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fonio",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Steam fonio 5 minutes.",
+    "Fry vegetables 5 minutes and mix."
+   ],
+   "kcalPerServing": 300
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Bissap",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Hibiscus drink.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried hibiscus",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil 15 minutes.",
+    "Strain, sweeten and chill."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false,
+   "category": "drink"
+  },
+  {
+   "name": "Gingembre",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "spicy",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Ginger juice.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Ginger",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Blend and strain.",
+    "Chill."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false,
+   "category": "drink"
+  }
+ ]
+}

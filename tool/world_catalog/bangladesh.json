@@ -1,0 +1,372 @@
+{
+ "foods": [
+  {
+   "name": "Hilsa Curry",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Hilsa fish steaks in a mustard sauce, Bangladesh's national fish.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Hilsa steaks",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Mustard seeds",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Green chillies",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Mustard oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grind mustard seeds with chillies to a paste.",
+    "Marinate fish with turmeric and salt for 10 minutes.",
+    "Fry in oil for 3 minutes.",
+    "Add paste and water and simmer for 10 minutes."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Kacchi Biryani",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "lamb",
+    "rice",
+    "festive",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Raw marinated mutton layered with rice and cooked sealed.",
+   "prepMin": 40,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Basmati rice",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mutton",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Yoghurt",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Biryani masala",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ghee",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Marinate the mutton in yoghurt and spices for 4 hours.",
+    "Fry onions for 15 minutes.",
+    "Layer with par-boiled rice.",
+    "Seal and cook for 1 hour."
+   ],
+   "kcalPerServing": 720
+  },
+  {
+   "name": "Khichuri",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "vegetarian",
+    "comfort",
+    "rice"
+   ],
+   "spiceLevel": 1,
+   "description": "Rice and lentils cooked with spices, perfect for rainy days.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Red lentils",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ghee",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry onion and cumin in ghee for 5 minutes.",
+    "Add rice, lentils, turmeric and 900 ml water.",
+    "Simmer for 25 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Beef Bhuna",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Slowly fried beef curry.",
+   "prepMin": 20,
+   "cookMin": 75,
+   "servings": 5,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Mustard oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onions for 10 minutes.",
+    "Add beef and spices.",
+    "Cook covered for 1 hour."
+   ],
+   "kcalPerServing": 510
+  },
+  {
+   "name": "Mishti Doi",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet caramelised yoghurt set in clay pots.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Whole milk",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain yoghurt",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil milk down for 20 minutes.",
+    "Caramelise the sugar and stir in.",
+    "Add yoghurt and set for 8 hours."
+   ],
+   "kcalPerServing": 220
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Borhani",
+   "aliases": [],
+   "category": "drink",
+   "isHot": false,
+   "tags": [
+    "cold-drink",
+    "spicy",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "A salty-spicy mint yoghurt drink served with biryani.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain yoghurt",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green chillies",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Blend all with 400 ml water.",
+    "Chill for 30 minutes."
+   ],
+   "kcalPerServing": 80
+  },
+  {
+   "name": "Cha",
+   "aliases": [],
+   "category": "drink",
+   "isHot": true,
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet milk tea.",
+   "prepMin": 3,
+   "cookMin": 8,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil water with tea for 4 minutes.",
+    "Add milk and sugar and simmer for 3 minutes."
+   ],
+   "kcalPerServing": 100
+  }
+ ]
+}

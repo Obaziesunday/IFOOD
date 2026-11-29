@@ -1,0 +1,420 @@
+{
+ "foods": [
+  {
+   "name": "Chicken Paprikash (Paprikás csirke)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken simmered in a velvety sweet-paprika and soured-cream sauce, served with nokedli.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken thighs",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet paprika",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lard or oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken stock",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soured cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry the finely chopped onions in the lard for 10 minutes until golden and soft.",
+    "Take off the heat, stir in the paprika, then add the chicken and stock.",
+    "Cover and simmer for 35 minutes until the chicken is tender.",
+    "Whisk the flour into the soured cream, stir it in and simmer gently for 5 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Goulash (Gulyásleves)",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "The classic Hungarian herdsmen's beef and paprika soup with potatoes.",
+   "prepMin": 20,
+   "cookMin": 100,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef shin",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet paprika",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soften the onions in oil for 8 minutes, then stir in the paprika off the heat.",
+    "Add the cubed beef, tomato and 1.5 litres of water and simmer for 1 hour 15 minutes.",
+    "Add the carrots and potatoes and simmer for 25 minutes more until tender."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Lángos",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Deep-fried yeast dough topped with garlic, soured cream and cheese, a fairground favourite.",
+   "prepMin": 90,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Strong bread flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Dried yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soured cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Grated cheese",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil for frying",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix the flour, yeast, milk and a pinch of salt into a soft dough and rest for 1 hour.",
+    "Stretch the dough into 4 discs and fry each for 2 minutes per side in hot oil.",
+    "Rub with crushed garlic and top with soured cream and cheese."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Stuffed Cabbage (Töltött káposzta)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Sour cabbage leaves wrapped around spiced pork and rice, simmered in paprika sauce.",
+   "prepMin": 40,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pickled cabbage leaves",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet paprika",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Smoked sausage",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Soured cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix the pork, rice, chopped onion and paprika for the filling.",
+    "Roll a spoonful into each cabbage leaf and pack them in a pot with the sausage.",
+    "Cover with water and simmer for 1 hour 30 minutes, then serve with soured cream."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Dobos Torte",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Five thin sponge layers with chocolate buttercream and a glossy caramel top.",
+   "prepMin": 60,
+   "cookMin": 40,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Icing sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Caster sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk eggs with icing sugar for 8 minutes, fold in the flour and bake thin layers for 8 minutes each at 200C.",
+    "Melt the chocolate, cool it and beat it into the butter for the filling.",
+    "Melt the caster sugar to caramel for 5 minutes, pour over one layer and stack with the filling."
+   ],
+   "kcalPerServing": 520
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Bodzaszörp (Elderflower Cordial)",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "A fragrant summer cordial diluted with cold water.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Elderflower heads",
+     "amount": 20,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemons",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Dissolve the sugar in hot water, then cool for 30 minutes.",
+    "Add the flowers and sliced lemons and steep for 24 hours.",
+    "Strain, then dilute 1 part cordial to 5 parts cold water."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false,
+   "category": "drink"
+  },
+  {
+   "name": "Forró csokoládé (Hungarian Hot Chocolate)",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "sweet",
+    "dairy",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick, rich hot chocolate ladled out on cold days.",
+   "prepMin": 5,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cornflour",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Warm the milk for 3 minutes.",
+    "Whisk in the chocolate, sugar and cornflour and simmer for 5 minutes until thick."
+   ],
+   "kcalPerServing": 300,
+   "isHot": true,
+   "category": "drink"
+  }
+ ]
+}

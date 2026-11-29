@@ -1,0 +1,387 @@
+{
+ "foods": [
+  {
+   "name": "Wiener Schnitzel",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "fried",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A thin breaded veal cutlet fried golden, served with lemon and potato salad.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Veal escalopes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Pound the veal thin and season.",
+    "Coat in flour, egg and breadcrumbs.",
+    "Fry in hot butter for 3 minutes per side.",
+    "Serve with lemon."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Tafelspitz",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled beef simmered with root vegetables, served with horseradish and apple.",
+   "prepMin": 20,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef rump",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Celeriac",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Horseradish",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bay leaves",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cover the beef, onion and bay with water and simmer for 2 hours.",
+    "Add the vegetables and cook for 30 minutes.",
+    "Slice and serve with broth and horseradish."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Kaiserschmarrn",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "A fluffy shredded pancake with raisins and icing sugar.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Raisins",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Icing sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk flour, yolks and milk and fold in whipped whites.",
+    "Pour into a buttered pan with raisins.",
+    "Cook for 4 minutes per side, then tear into pieces.",
+    "Dust with icing sugar."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Apfelstrudel",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Paper-thin pastry rolled around cinnamon apples and raisins.",
+   "prepMin": 40,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Filo pastry",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Apples",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Raisins",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Toss sliced apples with sugar, raisins and cinnamon.",
+    "Layer buttered pastry and roll up around the filling.",
+    "Bake at 190C for 40 minutes.",
+    "Serve warm."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Käsespätzle",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft egg noodles layered with melting cheese and crisp onions.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Gruyere cheese",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix flour, eggs, milk and salt into a batter.",
+    "Press into boiling water and cook for 3 minutes.",
+    "Layer with cheese and bake at 180C for 10 minutes.",
+    "Top with onions fried for 10 minutes."
+   ],
+   "kcalPerServing": 680
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Apfelsaftschorle",
+   "aliases": [],
+   "category": "drink",
+   "isHot": false,
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Apple juice topped with sparkling water.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Apple juice",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sparkling water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Fill a glass with ice.",
+    "Pour in the juice.",
+    "Top with sparkling water."
+   ],
+   "kcalPerServing": 60
+  },
+  {
+   "name": "Wiener Melange",
+   "aliases": [],
+   "category": "drink",
+   "isHot": true,
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Viennese coffee with steamed milk foam.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Espresso",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Whole milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pull the espresso.",
+    "Steam the milk for 3 minutes.",
+    "Pour and top with foam."
+   ],
+   "kcalPerServing": 110
+  }
+ ]
+}

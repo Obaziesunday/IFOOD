@@ -1,0 +1,378 @@
+{
+ "foods": [
+  {
+   "name": "Oka",
+   "aliases": [
+    "Oka i'a"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood",
+    "refreshing",
+    "healthy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Raw fish cured in lime juice and finished with coconut cream, Samoa's take on ceviche.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fresh tuna, diced",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Limes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate the fish in lime juice for 10 minutes.",
+    "Add onion, tomato and cucumber.",
+    "Fold in the coconut cream and serve chilled."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Palusami",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Taro leaves filled with coconut cream and onion, baked in parcels.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Taro leaves or spinach bunches",
+     "amount": 16,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Foil",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix coconut cream, onion and salt.",
+    "Spoon into bundles of leaves and wrap in foil.",
+    "Bake at 180C for 40 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Panikeke",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried",
+    "vegetarian",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried banana pancakes, a sweet Samoan treat.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ripe bananas",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mash bananas and mix with flour, sugar, baking powder and water.",
+    "Fry spoonfuls in oil for 3 minutes per side."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Sapasui",
+   "aliases": [
+    "Samoan chop suey"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Samoan glass-noodle stir-fry with beef and soy, a potluck staple.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Glass noodles",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef, sliced",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ginger, grated",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak noodles for 10 minutes.",
+    "Fry beef with ginger for 5 minutes, add onion and carrot for 5 minutes.",
+    "Add noodles and soy, toss for 4 minutes."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Koko Alaisa",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "sweet",
+    "breakfast",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm cocoa rice pudding in coconut milk.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cocoa powder",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer rice in water for 15 minutes.",
+    "Add coconut milk, cocoa and sugar and cook for 15 minutes."
+   ],
+   "kcalPerServing": 340
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Koko Samoa",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "quick"
+   ],
+   "description": "Traditional hot cocoa made from roasted Samoan cacao.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Cocoa powder",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil water, whisk in cocoa and sugar.",
+    "Simmer for 5 minutes and add nutmeg."
+   ],
+   "kcalPerServing": 130,
+   "isHot": true
+  },
+  {
+   "name": "Coconut Water",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Chilled young coconut water.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Young coconuts",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice cubes",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Open coconuts.",
+    "Pour over ice."
+   ],
+   "kcalPerServing": 45,
+   "isHot": false
+  }
+ ]
+}

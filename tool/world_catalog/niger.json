@@ -1,0 +1,400 @@
+{
+ "foods": [
+  {
+   "name": "Kilishi",
+   "aliases": [
+    "Kilichi"
+   ],
+   "category": "snack",
+   "tags": [
+    "beef",
+    "grill",
+    "gluten-free"
+   ],
+   "spiceLevel": 3,
+   "description": "Thin, spiced and sun-dried grilled beef coated in a peanut-pepper paste.",
+   "prepMin": 30,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef topside, sliced thin",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Roasted peanuts, ground",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cayenne pepper",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ground ginger",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Dry the beef slices in the sun or a 70C oven for 3 hours.",
+    "Mix peanuts, cayenne, ginger, salt and garlic with 3 tbsp water into a paste and brush on.",
+    "Grill over embers for 10 minutes, turning once."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Dambou",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Fluffy steamed millet or couscous grains tossed with moringa or greens and onion.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Millet couscous",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Moringa or spinach leaves",
+     "amount": 2,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peanut oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Moisten the millet couscous with water and steam for 15 minutes.",
+    "Add chopped greens and steam for 8 minutes.",
+    "Toss with fried onion, oil and salt."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Riz Gras",
+   "aliases": [
+    "Riz au gras"
+   ],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "chicken",
+    "party"
+   ],
+   "spiceLevel": 2,
+   "description": "Niger's festive tomato-flavoured rice with chicken and vegetables.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 5,
+   "ingredients": [
+    {
+     "name": "Long grain rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken pieces",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown the chicken in oil for 10 minutes.",
+    "Add blended tomato, onion and tomato paste and simmer for 15 minutes.",
+    "Add rice, carrot and 600 ml water, cover and cook for 25 minutes."
+   ],
+   "kcalPerServing": 540
+  },
+  {
+   "name": "Beef Brochettes",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "beef",
+    "grill",
+    "street-food",
+    "spicy",
+    "quick"
+   ],
+   "spiceLevel": 2,
+   "description": "Street-corner skewers of beef rubbed with peanut and chilli spice, called suya's Sahel cousin.",
+   "prepMin": 15,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef sirloin, cubed",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Ground peanuts",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ground ginger",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix peanuts, chilli, ginger and oil; coat the beef.",
+    "Thread on skewers.",
+    "Grill for 10 to 12 minutes, turning often. Serve with onion rings."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Okra Sauce with Millet Boule",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "fish",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Slippery, savoury okra sauce with smoked fish, served with a ball of millet porridge.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Okra, sliced",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked fish",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm or peanut oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Millet flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Fry the onion in oil for 5 minutes.",
+    "Add okra, fish and 300 ml water and simmer for 20 minutes.",
+    "Whisk the flour into 500 ml boiling water and stir for 10 minutes into a thick boule.",
+    "Serve the sauce with the boule."
+   ],
+   "kcalPerServing": 380
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Bissap",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Deep-red chilled hibiscus drink sold across the Sahel.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried hibiscus flowers",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil hibiscus in water for 10 minutes.",
+    "Strain and stir in sugar and mint.",
+    "Chill for 2 hours."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Fura da Nono",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "quick"
+   ],
+   "description": "Millet balls mashed into fermented milk, a Sahelian refresher.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Millet flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ground ginger",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Fermented milk (nono) or plain yogurt",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix flour with spices and water into a dough; roll into balls.",
+    "Boil the balls for 10 minutes, cool and crumble into a bowl.",
+    "Stir in the fermented milk and sugar and serve cold."
+   ],
+   "kcalPerServing": 260,
+   "isHot": false
+  }
+ ]
+}

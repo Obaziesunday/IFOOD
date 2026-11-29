@@ -17,6 +17,7 @@ import '../state/settings_provider.dart';
 import '../widgets/video_player.dart';
 import 'cook_finish_screen.dart';
 import 'photo_check_screen.dart';
+import 'rescue_screen.dart';
 
 /// Cooking terms explained in Beginner mode. key → word stems found in English steps.
 const kGlossary = <String, List<String>>{
@@ -195,7 +196,7 @@ class _CookModeScreenState extends State<CookModeScreen> {
     final r = _s.recipe!;
     final lang = context.lang;
     final voiceOn = context.read<SettingsProvider>().voice;
-    _feedback.alert();
+    if (context.read<SettingsProvider>().alerts) _feedback.alert();
     switch (e) {
       case AlertEvent(:final stepIndex, :final alertIndex):
         final msg = r.steps[stepIndex].alertText(alertIndex, lang);
@@ -302,7 +303,7 @@ class _CookModeScreenState extends State<CookModeScreen> {
         floatingActionButtonLocation: FloatingActionButtonLocation.endFloat,
         floatingActionButton: r.hasVideo
             ? Padding(
-                padding: const EdgeInsets.only(bottom: 84),
+                padding: const EdgeInsets.only(bottom: 140),
                 child: FloatingActionButton.extended(
                   heroTag: 'video',
                   backgroundColor: const Color(0xFFFF0000),
@@ -453,7 +454,22 @@ class _CookModeScreenState extends State<CookModeScreen> {
               ),
             ),
             Padding(
-              padding: const EdgeInsets.fromLTRB(16, 4, 16, 12),
+              padding: const EdgeInsets.fromLTRB(16, 4, 16, 0),
+              child: SizedBox(
+                width: double.infinity,
+                height: 48,
+                child: FilledButton.icon(
+                  style: FilledButton.styleFrom(backgroundColor: const Color(0xFFD9553B), foregroundColor: Colors.white),
+                  onPressed: () => Navigator.of(context).push(MaterialPageRoute(
+                    builder: (_) => RescueScreen(recipe: r, fromCookMode: true),
+                  )),
+                  icon: const Text('🛟', style: TextStyle(fontSize: 20)),
+                  label: Text(context.tr('rescue_my_dish')),
+                ),
+              ),
+            ),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
               child: Row(children: [
                 IconButton.filledTonal(
                   tooltip: context.tr('previous_step'),

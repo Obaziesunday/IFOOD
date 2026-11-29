@@ -1,0 +1,376 @@
+{
+ "foods": [
+  {
+   "name": "Khorovats",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "grill",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Marinated pork skewers grilled over charcoal, the Armenian barbecue.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pork neck",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lavash",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Cut pork into chunks and toss with sliced onion and pepper.",
+    "Marinate for 2 hours.",
+    "Skewer and grill for 15 minutes, turning often.",
+    "Serve with tomatoes and lavash."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Dolma",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Vine leaves stuffed with lamb, rice and herbs.",
+   "prepMin": 40,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Vine leaves",
+     "amount": 40,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced lamb",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato puree",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix lamb, rice, grated onion, herbs and salt.",
+    "Roll in blanched vine leaves.",
+    "Pack in a pot and add tomato water.",
+    "Simmer for 45 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Harissa",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A porridge of wheat and chicken beaten to a creamy texture, the national comfort dish.",
+   "prepMin": 15,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Whole wheat",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken thighs",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak the wheat overnight.",
+    "Simmer with the chicken in 2 litres of water for 3 hours.",
+    "Beat with a wooden spoon until smooth and stringy.",
+    "Serve with melted butter."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Lahmajoun",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "lamb",
+    "baked",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Crisp flatbreads topped with spiced minced lamb.",
+   "prepMin": 30,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced lamb",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Make a dough with flour, yeast and water and rest for 1 hour.",
+    "Mix lamb, tomatoes, onion and spices.",
+    "Roll thin rounds and spread with topping.",
+    "Bake at 250C for 8 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Ghapama",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "baked",
+    "festive",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "A whole pumpkin stuffed with rice, nuts and dried fruit and baked until soft.",
+   "prepMin": 20,
+   "cookMin": 75,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Small pumpkin",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Rice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dried apricots",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Cook the rice for 12 minutes and mix with the fruit, nuts and honey.",
+    "Cut the pumpkin lid and scoop out the seeds.",
+    "Fill and top with butter.",
+    "Bake at 180C for 1 hour."
+   ],
+   "kcalPerServing": 410
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Tahn",
+   "aliases": [],
+   "category": "drink",
+   "isHot": false,
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "A salted yoghurt drink with mint, served ice cold.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain yoghurt",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cold water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Dried mint",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk yoghurt and water.",
+    "Add salt and mint.",
+    "Chill for 30 minutes."
+   ],
+   "kcalPerServing": 70
+  },
+  {
+   "name": "Armenian Coffee",
+   "aliases": [],
+   "category": "drink",
+   "isHot": true,
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Finely ground coffee brewed slowly in a small pot.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix all in a small pot.",
+    "Heat gently for 4 minutes until foam rises.",
+    "Pour into small cups."
+   ],
+   "kcalPerServing": 10
+  }
+ ]
+}

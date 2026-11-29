@@ -1,0 +1,386 @@
+{
+ "foods": [
+  {
+   "name": "Beshbarmak",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "festive",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled meat on wide noodles with onion broth, the national dish whose name means 'five fingers'.",
+   "prepMin": 40,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb or beef on the bone",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer the meat in water for 2 hours.",
+    "Knead a dough with flour, eggs and water, rest for 20 minutes, roll thin and cut into squares.",
+    "Boil the noodles in the broth for 8 minutes and top with meat and onions cooked in broth for 5 minutes."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Manty",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Large steamed dumplings of hand-cut lamb and onion.",
+   "prepMin": 50,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Butter",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead the dough and rest for 30 minutes.",
+    "Fill rounds with chopped lamb and onion and pleat closed.",
+    "Steam for 45 minutes."
+   ],
+   "kcalPerServing": 540
+  },
+  {
+   "name": "Baursaki",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Puffy fried dough pieces, served at every celebration.",
+   "prepMin": 90,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Dried yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil for frying",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make a soft dough and prove for 1 hour.",
+    "Cut into squares and fry for 4 minutes until golden."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Shelpek",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Round flatbread fried in oil until blistered.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead the dough and rest for 15 minutes.",
+    "Roll into thin discs.",
+    "Fry for 2 minutes per side."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Plov",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Spiced rice cooked with lamb, carrots and onions.",
+   "prepMin": 20,
+   "cookMin": 70,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown the lamb and onions for 10 minutes.",
+    "Add the carrots, spices and 600 ml water and simmer for 25 minutes.",
+    "Add the rice and garlic head and cook covered for 30 minutes."
+   ],
+   "kcalPerServing": 640
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Kumis-Style Ayran",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "A cold fermented milk drink, the alcohol-free cousin of kumis.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain yoghurt",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cold water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk the yoghurt, water and salt together.",
+    "Chill for 30 minutes."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false,
+   "category": "drink"
+  },
+  {
+   "name": "Kazakh Milk Tea (Shay)",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong black tea with plenty of warm milk.",
+   "prepMin": 3,
+   "cookMin": 8,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Butter",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil the tea in water for 5 minutes.",
+    "Add milk and butter and heat for 3 minutes."
+   ],
+   "kcalPerServing": 70,
+   "isHot": true,
+   "category": "drink"
+  }
+ ]
+}

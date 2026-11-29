@@ -1,0 +1,363 @@
+{
+ "foods": [
+  {
+   "name": "Wagashi",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Soft West African cheese fried and served in a spicy tomato sauce.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fried cheese",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry the sliced onion for 5 minutes.",
+    "Add chopped tomatoes and chilli and cook for 8 minutes.",
+    "Stir in the cheese and heat for 2 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Amiwo",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Red maize paste cooked in tomato and palm oil, a Fon staple.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blend tomatoes, onion and chilli and cook in palm oil for 15 minutes.",
+    "Add the cornmeal gradually.",
+    "Stir over low heat for 12 minutes until thick."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Poulet Bicyclette",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "grill"
+   ],
+   "spiceLevel": 2,
+   "description": "Free-range chicken grilled with onion, garlic and chilli.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate the chicken with the blended aromatics for 1 hour.",
+    "Grill or roast at 200C for 45 minutes, turning once."
+   ],
+   "kcalPerServing": 600
+  },
+  {
+   "name": "Igname Pilée",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Pounded yam served with a tomato or peanut sauce.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Yam",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the peeled yam for 25 minutes.",
+    "Pound until smooth and stretchy.",
+    "Cook a sauce of tomato, onion and peanut butter for 15 minutes and serve."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Aloko",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "vegan",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Ripe plantain fried until caramelised, served with a pepper sauce.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ripe plantains",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Slice the plantains.",
+    "Fry for 3 minutes per side.",
+    "Serve with chilli and onion relish."
+   ],
+   "kcalPerServing": 320
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Bissap",
+   "aliases": [],
+   "category": "drink",
+   "isHot": false,
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled hibiscus drink with ginger.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried hibiscus",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer hibiscus and ginger for 15 minutes.",
+    "Strain and sweeten.",
+    "Chill for 2 hours."
+   ],
+   "kcalPerServing": 80
+  },
+  {
+   "name": "Jus de Gingembre",
+   "aliases": [],
+   "category": "drink",
+   "isHot": false,
+   "tags": [
+    "cold-drink",
+    "spicy",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fiery ginger juice sweetened with lemon.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Fresh ginger",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Blend ginger with water and strain.",
+    "Add lemon juice and sugar.",
+    "Chill."
+   ],
+   "kcalPerServing": 70
+  }
+ ]
+}

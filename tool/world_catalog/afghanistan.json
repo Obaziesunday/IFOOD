@@ -1,0 +1,443 @@
+{
+ "foods": [
+  {
+   "name": "Kabuli Pulao",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "lamb",
+    "rice",
+    "festive",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Fragrant rice crowned with sweet carrots and raisins over tender lamb, Afghanistan's national dish.",
+   "prepMin": 25,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Basmati rice",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb shanks",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Raisins",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cardamom pods",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown the sliced onion in the oil for 10 minutes, add the lamb and cover with water, then simmer for 1 hour until tender.",
+    "Remove the lamb, measure the stock and cook the soaked rice in it with cumin and cardamom for 15 minutes.",
+    "Fry julienned carrots and raisins with a little sugar for 8 minutes.",
+    "Layer rice and lamb, steam covered for 20 minutes and top with the carrots and raisins."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Mantu",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "street-food",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Steamed dumplings filled with spiced beef and onion, served under yoghurt and a tomato-lentil sauce.",
+   "prepMin": 60,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain yoghurt",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomato puree",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yellow split peas",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried mint",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead the flour with water into a firm dough and rest for 30 minutes.",
+    "Mix the beef with chopped onion, salt and pepper, then wrap spoonfuls in squares of dough.",
+    "Steam the dumplings for 30 minutes.",
+    "Simmer the split peas with tomato puree for 25 minutes and serve over the mantu with garlic yoghurt and mint."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Bolani",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "vegan",
+    "street-food",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin crisp flatbread stuffed with spiced potato and spring onion, fried until golden.",
+   "prepMin": 40,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 5,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ground coriander",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead flour with water and a pinch of salt and rest for 30 minutes.",
+    "Boil the potatoes for 15 minutes, mash and mix with chopped onions, coriander and spices.",
+    "Roll the dough thin, fill half, fold over and seal.",
+    "Fry in a little oil for 3 minutes per side until golden."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Qorma-e-Sabzi",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "lamb",
+    "comfort",
+    "gluten-free"
+   ],
+   "spiceLevel": 1,
+   "description": "A slow-cooked lamb and spinach stew, a deep green family favourite eaten with rice or naan.",
+   "prepMin": 20,
+   "cookMin": 70,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb shoulder",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Spinach",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown the chopped onion in the oil for 10 minutes and add the lamb, garlic and turmeric.",
+    "Add 400 ml water and simmer covered for 45 minutes.",
+    "Stir in the chopped spinach and dill and cook for 15 minutes more.",
+    "Serve with rice or fresh naan."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Aushak",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Leek and chive dumplings topped with garlic yoghurt and a rich tomato sauce, a classic from Kabul.",
+   "prepMin": 60,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 350,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Leeks",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chives",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain yoghurt",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomato puree",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried mint",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Make a dough from flour and water and rest for 20 minutes.",
+    "Cook the finely chopped leeks and chives with salt for 10 minutes.",
+    "Fill thin rounds of dough, fold into half-moons and boil for 8 minutes.",
+    "Serve topped with tomato sauce simmered for 15 minutes, garlic yoghurt and mint."
+   ],
+   "kcalPerServing": 430
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Green Tea with Cardamom",
+   "aliases": [],
+   "category": "drink",
+   "isHot": true,
+   "tags": [
+    "hot-drink",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Afghanistan's everyday tea, scented with crushed cardamom and offered to every guest.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green tea leaves",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cardamom pods",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 4,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Bring the water to the boil with the crushed cardamom for 3 minutes.",
+    "Add the tea leaves and steep for 3 minutes.",
+    "Strain into small glasses and sweeten to taste."
+   ],
+   "kcalPerServing": 5
+  },
+  {
+   "name": "Doogh",
+   "aliases": [],
+   "category": "drink",
+   "isHot": false,
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "A cool, salty yoghurt drink with mint, served alongside rich rice dishes.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain yoghurt",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cold water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Dried mint",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Whisk the yoghurt with the water until smooth.",
+    "Stir in salt, mint and finely grated cucumber.",
+    "Chill for 30 minutes and serve over ice."
+   ],
+   "kcalPerServing": 70
+  }
+ ]
+}

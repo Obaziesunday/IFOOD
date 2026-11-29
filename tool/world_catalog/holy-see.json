@@ -1,0 +1,348 @@
+{
+ "foods": [
+  {
+   "name": "Cacio e Pepe",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "quick",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Roman pasta with pecorino and black pepper.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Spaghetti",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pecorino Romano",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Toast pepper for 1 minute.",
+    "Boil pasta for 9 minutes, keeping some water.",
+    "Mix with cheese and pasta water until creamy."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Saltimbocca alla Romana",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "quick",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Veal with prosciutto and sage.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Veal cutlets",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Prosciutto",
+     "amount": 8,
+     "unit": "slice",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sage",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Top each cutlet with prosciutto and sage.",
+    "Fry in butter for 3 minutes per side.",
+    "Taste, adjust the seasoning and serve."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Carciofi alla Romana",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Braised artichokes with mint and garlic.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Artichokes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Trim the artichokes.",
+    "Stuff with mint and garlic.",
+    "Braise in oil and water for 30 minutes."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Supplì",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried rice balls with mozzarella.",
+   "prepMin": 40,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cooked risotto rice",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mozzarella",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Wrap rice around mozzarella.",
+    "Coat in egg and crumbs.",
+    "Fry for 5 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Pasta all'Amatriciana",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Tomato and guanciale pasta.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Bucatini",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Guanciale",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pecorino",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry guanciale for 8 minutes.",
+    "Add tomatoes and chilli for 15 minutes.",
+    "Toss with pasta and cheese."
+   ],
+   "kcalPerServing": 560
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Spremuta d'Arancia",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Freshly squeezed orange juice.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Oranges",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Squeeze oranges.",
+    "Serve right away.",
+    "Pour into glasses and serve well chilled."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  },
+  {
+   "name": "Cioccolata Calda",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick Italian hot chocolate.",
+   "prepMin": 5,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Dark chocolate",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cornflour",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat milk for 4 minutes.",
+    "Whisk in chocolate and cornflour for 4 minutes.",
+    "Pour into glasses and serve hot."
+   ],
+   "kcalPerServing": 340,
+   "isHot": true
+  }
+ ]
+}

@@ -1,0 +1,355 @@
+{
+ "foods": [
+  {
+   "name": "Beshbarmak",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "festive",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled meat with noodles and onions.",
+   "prepMin": 40,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer meat for 2 hours.",
+    "Roll and cut dough, boil noodles for 8 minutes.",
+    "Top with meat and onions."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Lagman",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Hand-pulled noodles in a meat and vegetable sauce.",
+   "prepMin": 40,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Peppers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Pull noodles and boil for 4 minutes.",
+    "Fry beef and vegetables for 15 minutes.",
+    "Add water and simmer for 30 minutes and pour over noodles."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Oromo",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Steamed rolled meat and potato pie.",
+   "prepMin": 60,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Lamb",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Roll thin dough and spread with filling.",
+    "Roll up and coil in a steamer.",
+    "Steam for 60 minutes."
+   ],
+   "kcalPerServing": 500
+  },
+  {
+   "name": "Boorsok",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Golden fried dough pieces.",
+   "prepMin": 60,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dried yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil for frying",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Prove the dough for 45 minutes.",
+    "Cut into diamonds and fry for 4 minutes."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Plov",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice with lamb and carrot.",
+   "prepMin": 20,
+   "cookMin": 70,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown lamb for 10 minutes.",
+    "Add carrot and water for 25 minutes.",
+    "Add rice and cook covered for 30 minutes."
+   ],
+   "kcalPerServing": 640
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Maksym (Millet Drink)",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "A cool, lightly sweet millet drink, served at gatherings.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Millet",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the millet for 20 minutes.",
+    "Strain, sweeten and chill for 1 hour."
+   ],
+   "kcalPerServing": 150,
+   "isHot": false,
+   "category": "drink"
+  },
+  {
+   "name": "Kyrgyz Milk Tea",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Black tea with milk.",
+   "prepMin": 3,
+   "cookMin": 8,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil the tea for 5 minutes.",
+    "Add milk and heat for 3 minutes."
+   ],
+   "kcalPerServing": 70,
+   "isHot": true,
+   "category": "drink"
+  }
+ ]
+}

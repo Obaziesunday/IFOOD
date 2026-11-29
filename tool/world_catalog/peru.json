@@ -1,0 +1,420 @@
+{
+ "foods": [
+  {
+   "name": "Ceviche",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood",
+    "refreshing",
+    "gluten-free",
+    "quick"
+   ],
+   "spiceLevel": 2,
+   "description": "Fresh fish cured in lime juice with chilli and red onion, Peru's national dish.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Firm white fish, cubed",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Limes",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Aji amarillo chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet potato, boiled",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Slice the onion and rinse.",
+    "Toss fish with lime juice, chilli and salt and rest for 5 minutes.",
+    "Serve at once with coriander and sweet potato."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Lomo Saltado",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "fried",
+    "quick"
+   ],
+   "spiceLevel": 1,
+   "description": "Quick stir-fried beef with onion, tomato and fries, a Chinese-Peruvian classic.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef sirloin, strips",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Red onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes, cut for fries",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry the potatoes until golden.",
+    "Stir-fry beef over high heat for 4 minutes.",
+    "Add onion and tomato for 3 minutes with soy and vinegar.",
+    "Toss with fries."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Aji de Gallina",
+   "aliases": [
+    "Ají de gallina"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Shredded chicken in a creamy yellow-chilli and walnut sauce.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken breast",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Aji amarillo paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bread, soaked in milk",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes, boiled",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer chicken for 20 minutes and shred.",
+    "Fry onion and aji paste for 8 minutes.",
+    "Blend with bread, walnuts and stock, return the chicken and simmer for 10 minutes. Serve over potatoes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Causa Limeña",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Chilled layered mashed yellow potato with lime and chilli.",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Yellow potatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Aji amarillo paste",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Limes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Avocados",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil potatoes for 25 minutes and mash.",
+    "Mix with aji, lime juice, oil and salt.",
+    "Layer with mashed avocado, chill for 1 hour."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Anticuchos",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "beef",
+    "grill",
+    "street-food",
+    "quick"
+   ],
+   "spiceLevel": 2,
+   "description": "Skewered marinated beef heart, grilled over coals.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef heart, cubed",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Aji panca paste",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ground cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate beef in aji, vinegar, garlic, cumin and oil for 4 hours.",
+    "Thread on skewers.",
+    "Grill for 8 to 10 minutes, basting."
+   ],
+   "kcalPerServing": 300
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Chicha Morada",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "description": "Purple corn drink spiced with cloves and cinnamon.",
+   "prepMin": 10,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Purple corn",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Pineapple peel",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cloves",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil corn, pineapple peel, cinnamon and cloves for 45 minutes.",
+    "Strain, add sugar and lime juice.",
+    "Chill."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Emoliente",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "quick"
+   ],
+   "description": "A warm herbal drink of toasted barley, flaxseed and herbs, sold by street vendors.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Toasted barley",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Flaxseed",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer barley and flaxseed in water for 15 minutes.",
+    "Strain, add lime juice and honey."
+   ],
+   "kcalPerServing": 70,
+   "isHot": true
+  }
+ ]
+}

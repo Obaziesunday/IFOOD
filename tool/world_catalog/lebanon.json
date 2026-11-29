@@ -1,0 +1,390 @@
+{
+ "foods": [
+  {
+   "name": "Tabbouleh",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Parsley salad with bulgur, tomato and lemon.",
+   "prepMin": 25,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flat-leaf parsley",
+     "amount": 3,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bulgur",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak bulgur for 20 minutes.",
+    "Chop everything finely.",
+    "Toss with lemon, oil and salt."
+   ],
+   "kcalPerServing": 170
+  },
+  {
+   "name": "Kibbeh",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "baked",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Spiced lamb and bulgur shells with a pine nut filling.",
+   "prepMin": 45,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Bulgur",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced lamb",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pine nuts",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend bulgur, 300 g lamb and onion for the shell.",
+    "Fry the rest with nuts for 8 minutes for the filling.",
+    "Layer in a tin and bake at 190C for 40 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Fattoush",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Crunchy salad with toasted pita and sumac.",
+   "prepMin": 15,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pita",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Radishes",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sumac",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Toast pita for 5 minutes at 200C.",
+    "Chop vegetables.",
+    "Toss all with lemon, oil and sumac."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Shish Taouk",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "grill"
+   ],
+   "spiceLevel": 0,
+   "description": "Garlic-yoghurt marinated chicken skewers.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken breast",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Plain yoghurt",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate chicken for 30 minutes.",
+    "Thread onto skewers.",
+    "Grill for 15 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Mujaddara",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Lentils and rice topped with fried onions.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Brown lentils",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 5,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer lentils for 15 minutes.",
+    "Add rice and cook for 20 minutes.",
+    "Fry onions for 20 minutes until deep brown and top."
+   ],
+   "kcalPerServing": 480
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Jallab",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "sweet",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Date and rose-water drink with pine nuts.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Date syrup",
+     "amount": 120,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rose water",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Pine nuts",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice",
+     "amount": 2,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Stir all together.",
+    "Serve over ice."
+   ],
+   "kcalPerServing": 150,
+   "isHot": false,
+   "category": "drink"
+  },
+  {
+   "name": "Ayran Lebanese (Laban Ayran)",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Yoghurt drink.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain yoghurt",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cold water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Dried mint",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk the yoghurt, water and mint together.",
+    "Chill for 20 minutes and serve."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false,
+   "category": "drink"
+  }
+ ]
+}

@@ -27,6 +27,45 @@ class FirestoreContentRepository extends ContentRepository {
     return _countries = snap.docs.map((d) => Country.fromJson({...d.data(), 'id': d.id})).toList();
   }
 
+  @override
+  Future<PageResult<Country>> countriesPage({String search = '', String? region, Object? cursor, int limit = kPageSize}) async {
+    Query<Map<String, dynamic>> q = db.collection('countries');
+    final toks = tokens(search)..sort((a, b) => b.length.compareTo(a.length));
+    if (toks.isNotEmpty) q = q.where('searchKeywords', arrayContains: toks.first.length > 15 ? toks.first.substring(0, 15) : toks.first);
+    if (region != null) q = q.where('region', isEqualTo: region);
+    q = q.orderBy('order').limit(limit);
+    if (cursor is DocumentSnapshot) q = q.startAfterDocument(cursor);
+    final snap = await q.get();
+    return PageResult(
+      items: snap.docs.map((d) => Country.fromJson({...d.data(), 'id': d.id})).toList(),
+      cursor: snap.docs.isEmpty ? cursor : snap.docs.last,
+      hasMore: snap.docs.length == limit,
+    );
+  }
+
+  @override
+  Future<void> submitRecipe({
+    required String countryId,
+    required String dishName,
+    required String ingredients,
+    required String steps,
+    required String kind,
+    String? userId,
+    String? authorName,
+  }) async {
+    await db.collection('submitted_recipes').add({
+      'countryId': countryId,
+      'dishName': dishName,
+      'ingredients': ingredients,
+      'steps': steps,
+      'kind': kind,
+      'userId': userId,
+      'authorName': authorName,
+      'status': 'pending_review',
+      'createdAt': FieldValue.serverTimestamp(),
+    });
+  }
+
   CollectionReference<Map<String, dynamic>> _col(RecipeQuery q) =>
       db.collection(q.kind == RecipeKind.drink || q.filter == RecipeFilter.drinks ? 'drinks' : 'recipes');
 

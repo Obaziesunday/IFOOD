@@ -47,8 +47,8 @@ Map<String, dynamic> sig(String cid, int i, {bool video = false}) => {
 LocalContentRepository repoWith(int signatures, {int catalogFoods = 0}) {
   final files = <String, String>{
     'assets/data/countries.json': jsonEncode([
-      {'id': 'nigeria', 'name': 'Nigeria', 'adjective': 'Nigerian', 'measurementDefault': 'cups'},
-      {'id': 'mexico', 'name': 'Mexico', 'adjective': 'Mexican'},
+      {'id': 'nigeria', 'name': 'Nigeria', 'adjective': 'Nigerian', 'measurementDefault': 'cups', 'signature': true},
+      {'id': 'mexico', 'name': 'Mexico', 'adjective': 'Mexican', 'signature': true},
     ]),
     'assets/data/recipes/nigeria.json': jsonEncode([for (var i = 0; i < signatures; i++) sig('nigeria', i, video: i == 0)]),
     'assets/data/catalog/nigeria.json': jsonEncode({

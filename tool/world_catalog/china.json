@@ -1,0 +1,354 @@
+{
+ "foods": [
+  {
+   "name": "Kung Pao Chicken",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "spicy",
+    "fried"
+   ],
+   "spiceLevel": 2,
+   "description": "Stir-fried chicken with peanuts and dried chillies.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken breast",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Peanuts",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dried chillies",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice vinegar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sichuan pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Marinate chicken for 15 minutes.",
+    "Fry chillies for 1 minute.",
+    "Stir-fry chicken for 5 minutes and add sauce and peanuts for 2 minutes."
+   ],
+   "kcalPerServing": 440
+  },
+  {
+   "name": "Mapo Tofu",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "spicy",
+    "vegetarian"
+   ],
+   "spiceLevel": 3,
+   "description": "Silken tofu in a numbing, fiery sauce.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tofu",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Doubanjiang",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sichuan pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry pork for 4 minutes.",
+    "Add doubanjiang and 200 ml water.",
+    "Simmer tofu for 8 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Dumplings (Jiaozi)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Pork and cabbage dumplings.",
+   "prepMin": 60,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chinese cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough and rest for 30 minutes.",
+    "Fill circles.",
+    "Boil for 8 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Egg Fried Rice",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "vegetarian",
+    "rice",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Wok-fried rice with eggs and spring onions.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Cooked rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Scramble eggs for 1 minute.",
+    "Add rice and stir-fry for 5 minutes.",
+    "Season."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Peking Duck Pancakes",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "impressive",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp duck wrapped in pancakes with hoisin.",
+   "prepMin": 30,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Duck",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pancakes",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Hoisin sauce",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Dry the duck.",
+    "Roast at 180C for 1 hour 30 minutes.",
+    "Carve and serve in pancakes."
+   ],
+   "kcalPerServing": 620
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Jasmine Tea",
+   "aliases": [],
+   "category": "drink",
+   "isHot": true,
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Fragrant jasmine green tea.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Jasmine tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat the water to about 80C.",
+    "Steep the tea for 3 minutes, strain and serve."
+   ],
+   "kcalPerServing": 5
+  },
+  {
+   "name": "Soy Milk",
+   "aliases": [],
+   "category": "drink",
+   "isHot": true,
+   "tags": [
+    "hot-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh sweetened soy milk.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Soybeans",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak overnight.",
+    "Blend and simmer for 15 minutes.",
+    "Strain."
+   ],
+   "kcalPerServing": 110
+  }
+ ]
+}

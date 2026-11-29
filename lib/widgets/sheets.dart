@@ -10,6 +10,7 @@ import '../state/content_provider.dart';
 import '../state/planner_provider.dart';
 import '../state/recipe_pager.dart';
 import '../state/settings_provider.dart';
+import '../screens/all_countries_screen.dart';
 import 'recipe_card.dart';
 import 'search_fallback.dart';
 
@@ -132,7 +133,7 @@ class _RecipePickerState extends State<_RecipePicker> {
   void initState() {
     super.initState();
     final content = context.read<ContentProvider>();
-    _country = widget.initialCountryId ?? content.countries.first.id;
+    _country = widget.initialCountryId ?? content.signatureCountries.first.id;
     _pager = RecipePager(content.repo, RecipeQuery(countryId: _country), onLoaded: content.remember)..loadMore();
     _scroll.addListener(() {
       if (_scroll.position.pixels > _scroll.position.maxScrollExtent - 400) _pager.loadMore();
@@ -166,7 +167,10 @@ class _RecipePickerState extends State<_RecipePicker> {
           scrollDirection: Axis.horizontal,
           padding: const EdgeInsets.symmetric(horizontal: 16),
           children: [
-            for (final c in content.countries)
+            for (final c in [
+              if (!(content.country(_country)?.signature ?? true)) content.country(_country)!,
+              ...content.signatureCountries,
+            ])
               Padding(
                 padding: const EdgeInsets.only(right: 8),
                 child: ChoiceChip(
@@ -178,6 +182,17 @@ class _RecipePickerState extends State<_RecipePicker> {
                   },
                 ),
               ),
+            ActionChip(
+              avatar: const Icon(Icons.public_rounded, size: 18),
+              label: Text(context.tr('more_countries')),
+              onPressed: () async {
+                final c = await pickCountry(context);
+                if (c != null) {
+                  setState(() => _country = c.id);
+                  _update();
+                }
+              },
+            ),
           ],
         ),
       ),

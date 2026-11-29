@@ -1,0 +1,355 @@
+{
+ "foods": [
+  {
+   "name": "Irish Stew",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Lamb, potatoes and onions slow-cooked with nothing fancy, just good ingredients.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb neck",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lamb stock",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Layer the lamb, onions and carrots in a heavy pot with thyme.",
+    "Add the stock and simmer for 1 hour 15 minutes.",
+    "Add the sliced potatoes and cook for 45 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Colcannon",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Mashed potato with cabbage, spring onions and plenty of butter.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green cabbage",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil the potatoes for 20 minutes and mash.",
+    "Cook the shredded cabbage in butter for 6 minutes.",
+    "Mix the cabbage, spring onions and warm milk into the mash."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Soda Bread",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "A quick, rustic loaf raised with baking soda and buttermilk.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bicarbonate of soda",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Buttermilk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix the dry ingredients, then stir in the buttermilk to a soft dough.",
+    "Shape into a round and cut a cross on top.",
+    "Bake at 200C for 40 minutes."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Boxty",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian",
+    "comfort",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Traditional Irish potato pancakes, crisp outside and soft inside.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Raw potatoes",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mashed potato",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Buttermilk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Grate the raw potato and squeeze dry.",
+    "Mix with the mash, flour and buttermilk.",
+    "Fry spoonfuls in butter for 4 minutes per side."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Coddle",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A Dublin one-pot of sausages, bacon and potatoes in a light broth.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork sausages",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Back bacon",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Layer the sausages, bacon, onions and potatoes in a pot.",
+    "Add water to cover and simmer gently for 1 hour.",
+    "Scatter with parsley and serve."
+   ],
+   "kcalPerServing": 550
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Irish Breakfast Tea",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong Assam-style black tea with milk.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea bags",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Pour boiling water over the tea bags and steep for 4 minutes.",
+    "Add milk and serve."
+   ],
+   "kcalPerServing": 40,
+   "isHot": true,
+   "category": "drink"
+  },
+  {
+   "name": "Hot Chocolate with Irish Cream Flavour",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Alcohol-free hot chocolate with a swirl of cream.",
+   "prepMin": 5,
+   "cookMin": 6,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cream",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Warm the milk for 3 minutes.",
+    "Whisk in chocolate and sugar and heat for 3 minutes, then top with cream."
+   ],
+   "kcalPerServing": 320,
+   "isHot": true,
+   "category": "drink"
+  }
+ ]
+}

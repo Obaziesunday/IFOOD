@@ -1,0 +1,383 @@
+{
+ "foods": [
+  {
+   "name": "Karjalanpiirakka",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "baked",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Rye pastry filled with rice porridge, topped with egg butter.",
+   "prepMin": 45,
+   "cookMin": 25,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Rye flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Rice",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Cook rice in milk for 30 minutes.",
+    "Roll rye dough into thin ovals and fill.",
+    "Bake at 250C for 15 minutes.",
+    "Serve with egg butter."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Lohikeitto",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "fish",
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Salmon and potato soup with cream and dill.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Salmon",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Leek",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Allspice",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer potatoes and leek in 800 ml water for 15 minutes.",
+    "Add salmon and cream and cook for 8 minutes.",
+    "Finish with dill."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Karelian Stew",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-cooked meat stew with allspice and onion.",
+   "prepMin": 20,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Allspice",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Bay leaf",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Layer meat and onions in a pot.",
+    "Cook covered at 150C for 3 hours.",
+    "Serve with mashed potatoes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Leipäjuusto",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Squeaky baked cheese served warm with cloudberry jam.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Leipäjuusto",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cloudberry jam",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Warm the cheese in a pan for 3 minutes.",
+    "Serve with jam.",
+    "Taste, adjust the seasoning and serve."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Mustikkapiirakka",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "baked",
+    "sweet",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Blueberry pie.",
+   "prepMin": 20,
+   "cookMin": 35,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Blueberries",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 125,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make crust from flour, butter and sugar and press into a tin.",
+    "Fill with blueberries.",
+    "Pour over egg and cream custard.",
+    "Bake at 200C for 35 minutes."
+   ],
+   "kcalPerServing": 340
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Kotikalja",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Homemade light rye malt drink, non-alcoholic.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rye bread",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Steep toasted rye in hot water for 6 hours.",
+    "Strain, sweeten and chill.",
+    "Pour into glasses and serve well chilled."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Glögi Zero",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm spiced blackcurrant drink with almonds.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Blackcurrant juice",
+     "amount": 750,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cloves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Raisins",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Almonds",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat juice with spices for 15 minutes.",
+    "Add raisins and almonds.",
+    "Pour into glasses and serve hot."
+   ],
+   "kcalPerServing": 150,
+   "isHot": true
+  }
+ ]
+}

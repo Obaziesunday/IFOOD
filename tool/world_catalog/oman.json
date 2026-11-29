@@ -1,0 +1,399 @@
+{
+ "foods": [
+  {
+   "name": "Shuwa",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "festive",
+    "impressive"
+   ],
+   "spiceLevel": 1,
+   "description": "Spiced lamb slow-cooked for hours, traditionally in an underground oven for Eid.",
+   "prepMin": 30,
+   "cookMin": 240,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb shoulder",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Ground cumin",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ground coriander",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix spices, garlic, vinegar and oil into a paste and rub on the lamb.",
+    "Marinate for 12 hours.",
+    "Wrap in foil and bake at 150C for 4 hours until falling apart."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Majboos",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Omani spiced rice with chicken, fragrant with dried lime.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Basmati rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken pieces",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried limes (loomi)",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baharat",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown the chicken for 10 minutes.",
+    "Add onion, tomato, dried limes, baharat and 800 ml water and simmer for 20 minutes.",
+    "Add soaked rice and cook for 20 minutes."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Harees",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "comfort",
+    "chicken",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "A silky porridge of wheat and meat, a Ramadan staple.",
+   "prepMin": 10,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cracked wheat",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken thighs",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ghee",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer chicken and wheat in water for 3 hours, stirring occasionally.",
+    "Shred the chicken and beat the porridge smooth.",
+    "Top with melted ghee."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Mishkak",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "beef",
+    "grill",
+    "street-food",
+    "quick"
+   ],
+   "spiceLevel": 1,
+   "description": "Marinated meat skewers grilled over charcoal and served with flatbread.",
+   "prepMin": 15,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef or lamb, cubed",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ground coriander",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix garlic, vinegar, spices and oil.",
+    "Marinate meat for 2 hours.",
+    "Thread on skewers and grill for 10 to 12 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Omani Halwa",
+   "aliases": [
+    "Halwa"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert",
+    "vegetarian",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "A glossy, sticky sweet of cornflour, sugar, ghee and cardamom with nuts.",
+   "prepMin": 10,
+   "cookMin": 50,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Cornflour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ghee",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ground cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Almonds",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rosewater",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Dissolve cornflour and sugar in 1 litre water.",
+    "Cook, stirring, for 40 minutes, adding ghee gradually.",
+    "Stir in cardamom and almonds, then set for 3 hours."
+   ],
+   "kcalPerServing": 320
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Omani Kahwa",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "quick"
+   ],
+   "description": "Light cardamom and saffron coffee served with dates.",
+   "prepMin": 2,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ground Arabic coffee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 750,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ground cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Saffron",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the water with cardamom and saffron for 3 minutes.",
+    "Add coffee and simmer for 5 minutes.",
+    "Strain and serve in small cups."
+   ],
+   "kcalPerServing": 15,
+   "isHot": true
+  },
+  {
+   "name": "Laban",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Cold salted buttermilk to cool the Gulf heat.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Buttermilk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Stir salt into the buttermilk.",
+    "Serve over ice with mint."
+   ],
+   "kcalPerServing": 60,
+   "isHot": false
+  }
+ ]
+}

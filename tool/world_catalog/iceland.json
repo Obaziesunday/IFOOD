@@ -1,0 +1,376 @@
+{
+ "foods": [
+  {
+   "name": "Plokkfiskur (Fish Stew)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A comforting mash of poached white fish, potatoes and white sauce.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish fillets",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil the potatoes for 15 minutes, then poach the fish in simmering water for 6 minutes.",
+    "Soften the onion in butter for 5 minutes, stir in the flour, then add the milk and cook for 5 minutes.",
+    "Fold in the flaked fish and chopped potato and heat for 3 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Kjötsúpa (Lamb Soup)",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Hearty lamb and root vegetable soup, a staple of Icelandic homes.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb shoulder on the bone",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Swede",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Rice",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cover the lamb with 2 litres of water, bring to the boil and skim for 5 minutes.",
+    "Add the rice and onion and simmer for 45 minutes.",
+    "Add the chopped vegetables and simmer for 30 minutes until tender."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Rúgbrauð (Rye Bread)",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Dark, sweet, dense rye bread traditionally baked slowly in the ground near hot springs.",
+   "prepMin": 15,
+   "cookMin": 480,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Rye flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Golden syrup",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix all the ingredients into a loose batter and pour into a lidded tin.",
+    "Bake at 100C for 8 hours.",
+    "Cool for 1 hour and serve sliced with butter."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Skyr with Berries",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian",
+    "healthy",
+    "quick",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick, tangy Icelandic cultured dairy topped with berries and a little honey.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Skyr",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Blueberries",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oats",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Spoon the skyr into two bowls.",
+    "Top with berries, honey and oats and serve straight away."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Pylsur (Icelandic Hot Dog)",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "The national snack: a lamb-based sausage in a bun with crispy onions and sweet mustard.",
+   "prepMin": 5,
+   "cookMin": 8,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb hot dogs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Hot dog buns",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Crispy fried onions",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raw onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet brown mustard",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Remoulade",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer the sausages for 6 minutes.",
+    "Warm the buns for 2 minutes.",
+    "Fill with sausage, both onions, mustard and remoulade."
+   ],
+   "kcalPerServing": 360
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Hot Chocolate (Heitt súkkulaði)",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "sweet",
+    "dairy",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Warming cocoa with cream for the long Nordic winter.",
+   "prepMin": 5,
+   "cookMin": 6,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cocoa powder",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Whipped cream",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Warm the milk with cocoa and sugar for 5 minutes, whisking.",
+    "Pour into mugs and top with cream."
+   ],
+   "kcalPerServing": 280,
+   "isHot": true,
+   "category": "drink"
+  },
+  {
+   "name": "Malt and Appelsín",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "sweet",
+    "refreshing",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "The classic Icelandic Christmas mix of malt drink and orange soda.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Malt drink",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Orange soda",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Pour the malt drink and orange soda over ice.",
+    "Stir gently and serve straight away."
+   ],
+   "kcalPerServing": 150,
+   "isHot": false,
+   "category": "drink"
+  }
+ ]
+}

@@ -1,0 +1,381 @@
+{
+ "foods": [
+  {
+   "name": "Pupusas",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "comfort",
+    "pork"
+   ],
+   "spiceLevel": 1,
+   "description": "Stuffed corn tortillas filled with cheese, beans or pork.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Masa harina",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Warm water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Mozzarella",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Refried beans",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicharrón",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix masa with water into dough.",
+    "Fill balls with cheese, beans and pork and flatten.",
+    "Cook on a hot griddle for 4 minutes per side.",
+    "Serve with curtido."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Curtido",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Lightly fermented cabbage slaw for pupusas.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cabbage",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oregano",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Chilli flakes",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Slice the vegetables thinly.",
+    "Mix with vinegar, oregano and chilli.",
+    "Rest for 2 hours."
+   ],
+   "kcalPerServing": 40
+  },
+  {
+   "name": "Sopa de Pata",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "beef",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Cow-foot and tripe soup with vegetables.",
+   "prepMin": 30,
+   "cookMin": 180,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Beef trotters",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tripe",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Corn",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plantain",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Yuca",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer meats for 120 minutes.",
+    "Add vegetables and cook for 45 minutes.",
+    "Add cilantro."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Yuca Frita",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried cassava with pork and curtido.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Yuca",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil yuca for 15 minutes.",
+    "Cut into batons.",
+    "Fry for 8 minutes until golden."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Pastelitos",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Fried pastry turnovers filled with meat or potato.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make a dough and rest for 15 minutes.",
+    "Fill with cooked beef and potato mixture.",
+    "Fry for 5 minutes per side."
+   ],
+   "kcalPerServing": 310
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Horchata de Morro",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Seed-and-spice drink with cinnamon.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Morro seeds",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Grind seeds and soak in water for 4 hours.",
+    "Strain and sweeten.",
+    "Pour into glasses and serve well chilled."
+   ],
+   "kcalPerServing": 140,
+   "isHot": false
+  },
+  {
+   "name": "Atol de Elote",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm sweet corn drink.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sweet corn",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Blend corn with milk.",
+    "Simmer with sugar and cinnamon for 20 minutes.",
+    "Pour into glasses and serve hot."
+   ],
+   "kcalPerServing": 230,
+   "isHot": true
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "foods": [
+  {
+   "name": "Daraba",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Okra stew with tomatoes and meat.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Okra",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried shrimp",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "fish"
+    }
+   ],
+   "steps": [
+    "Brown beef 10 minutes.",
+    "Add everything with 400 ml water and simmer for 30 minutes."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Boule",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegan",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Millet dough ball eaten with sauce.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Millet flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil water.",
+    "Stir in flour for 15 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Salatit Batinjan",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Aubergine salad with lemon and garlic.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Aubergines",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Roast aubergines at 200C for 25 minutes.",
+    "Mash with the rest."
+   ],
+   "kcalPerServing": 130
+  },
+  {
+   "name": "Poisson Salé",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish"
+   ],
+   "spiceLevel": 1,
+   "description": "Salted dried fish stew.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried fish",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peanut oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak fish.",
+    "Simmer in tomato sauce for 25 minutes."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Kisser",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin millet crepes.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Millet flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix batter and rest for 30 minutes.",
+    "Cook thin on a hot pan."
+   ],
+   "kcalPerServing": 150
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Karkanji",
+   "aliases": [],
+   "category": "drink",
+   "isHot": false,
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Hibiscus drink.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried hibiscus",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer for 15 minutes.",
+    "Strain and chill."
+   ],
+   "kcalPerServing": 80
+  },
+  {
+   "name": "Ginger Tea",
+   "aliases": [],
+   "category": "drink",
+   "isHot": true,
+   "tags": [
+    "hot-drink",
+    "spicy"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot sweet ginger tea.",
+   "prepMin": 3,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Slice the ginger and simmer in the water for 8 minutes.",
+    "Strain and sweeten with sugar."
+   ],
+   "kcalPerServing": 30
+  }
+ ]
+}

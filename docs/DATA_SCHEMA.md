@@ -178,3 +178,23 @@ Missing key or empty `youtubeVideoId` ⇒ the app hides the video section entire
 | uk | sunday-roast, full-english, fish-and-chips, shepherds-pie, chicken-tikka-masala | builders-tea, pimms-zero |
 
 Full id = `<countryId>-<slug>`, e.g. `jamaica-ackee-saltfish`, `uk-pimms-zero`.
+
+## 6. World countries (PRD v3.0)
+
+All ~195 countries are in `assets/data/countries.json`. The original 10 have `"signature": true`
+(fully curated); the rest have `"signature": false` and start with Community recipes only.
+Extra fields: `iso2`, `region`, `signature`, `searchKeywords` (added by the seeder).
+
+Source for the non-signature countries lives in `tool/world_meta/<id>.json`:
+
+```json
+{
+  "id": "france", "iso2": "FR", "name": "France", "adjective": "French",
+  "greeting": "Bienvenue !", "greetingMeaning": "Welcome (French)",
+  "measurementDefault": "grams", "primaryColor": "#0055A4", "secondaryColor": "#FFFFFF",
+  "accentColor": "#EF4135", "heroEmoji": "🥖", "region": "Europe",
+  "nameTranslations": { "fr": "France", "es": "Francia", "pt": "França", "pcm": "France", "hi": "फ़्रांस" }
+}
+```
+Their dishes use the normal catalog format (`assets/data/catalog/<id>.json`, §3) with at least
+4 foods and 2 drinks to start. Validate with `python3 tool/validate_world.py <batch.json>`.

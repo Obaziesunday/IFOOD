@@ -12,7 +12,14 @@ import '../state/settings_provider.dart';
 import '../state/taste_provider.dart';
 import '../widgets/recipe_card.dart';
 import '../widgets/sheets.dart';
+import '../services/auth_service.dart';
+import 'all_countries_screen.dart';
+import 'budget_screen.dart';
 import 'country_detail_screen.dart';
+import 'fridge_screen.dart';
+import 'login_screen.dart';
+import 'rescue_screen.dart';
+import 'shell.dart';
 import 'pantry_search_screen.dart';
 import 'search_screen.dart';
 
@@ -59,7 +66,7 @@ class _HomeScreenState extends State<HomeScreen> {
         : (await repo.recipes(RecipeQuery(countryId: s.countryId, filter: RecipeFilter.signature))).items;
 
     final rec = <Recipe>[];
-    for (final cid in ordered.take(3)) {
+    for (final cid in ordered.where((id) => content.country(id)?.signature ?? false).take(3)) {
       rec.addAll((await repo.recipes(RecipeQuery(countryId: cid, filter: RecipeFilter.signature), limit: 6)).items);
     }
     rec.sort((a, b) => taste.score(b).compareTo(taste.score(a)));
@@ -104,7 +111,7 @@ class _HomeScreenState extends State<HomeScreen> {
     final taste = context.watch<TasteProvider>();
     final selected = content.country(s.countryId);
     final countries = taste
-        .orderCountries(content.countries.map((c) => c.id).toList())
+        .orderCountries(content.signatureCountries.map((c) => c.id).toList())
         .map(content.country)
         .whereType<Country>()
         .toList();
@@ -136,9 +143,11 @@ class _HomeScreenState extends State<HomeScreen> {
                   icon: const Icon(Icons.language_rounded),
                   onPressed: () => showLanguageSheet(context),
                 ),
+                _Avatar(),
               ]),
             ),
           ),
+          const SliverToBoxAdapter(child: _HeadlineFeatures()),
           SliverToBoxAdapter(
             child: Padding(
               padding: const EdgeInsets.fromLTRB(20, 14, 20, 0),
@@ -156,16 +165,25 @@ class _HomeScreenState extends State<HomeScreen> {
               ),
             ),
           ),
-          SliverToBoxAdapter(child: SectionHeader(context.tr('cook_the_world'), subtitle: context.tr('pick_a_country'))),
+          SliverToBoxAdapter(
+            child: SectionHeader(
+              context.tr('cook_the_world'),
+              subtitle: context.tr('pick_a_country'),
+              action: context.tr('all_n_countries', {'n': content.countries.length}),
+              onAction: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const AllCountriesScreen())),
+            ),
+          ),
           SliverToBoxAdapter(
             child: SizedBox(
               height: 176,
               child: ListView.separated(
                 scrollDirection: Axis.horizontal,
                 padding: const EdgeInsets.symmetric(horizontal: 20),
-                itemCount: countries.length,
+                itemCount: countries.length + 1,
                 separatorBuilder: (_, _) => const SizedBox(width: 12),
-                itemBuilder: (ctx, i) => CountryCard(country: countries[i], selected: countries[i].id == s.countryId),
+                itemBuilder: (ctx, i) => i == countries.length
+                    ? _AllCountriesCard(total: content.countries.length)
+                    : CountryCard(country: countries[i], selected: countries[i].id == s.countryId),
               ),
             ),
           ),
@@ -313,6 +331,160 @@ class _PantryPromo extends StatelessWidget {
             ),
             const Icon(Icons.chevron_right_rounded),
           ]),
+        ),
+      ),
+    );
+  }
+}
+
+class _Avatar extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    final auth = context.watch<AuthService>();
+    final t = Theme.of(context);
+    final photo = auth.photoBytes;
+    return Padding(
+      padding: const EdgeInsets.only(right: 8),
+      child: InkWell(
+        customBorder: const CircleBorder(),
+        onTap: () => Shell.goToTab(context, 4),
+        child: CircleAvatar(
+          radius: 18,
+          backgroundColor: t.colorScheme.primary,
+          backgroundImage: photo == null ? null : MemoryImage(photo),
+          child: photo != null
+              ? null
+              : Text(auth.displayName.isNotEmpty ? auth.displayName[0].toUpperCase() : '👤',
+                  style: TextStyle(color: t.colorScheme.onPrimary, fontWeight: FontWeight.w700)),
+        ),
+      ),
+    );
+  }
+}
+
+/// Fridge To Feast · Eat On A Budget · Rescue My Dish — top of Home.
+class _HeadlineFeatures extends StatelessWidget {
+  const _HeadlineFeatures();
+
+  @override
+  Widget build(BuildContext context) {
+    Future<void> go(Widget screen, {String? loginReason}) async {
+      if (loginReason != null && !await requireLogin(context, loginReason)) return;
+      if (context.mounted) Navigator.push(context, MaterialPageRoute(builder: (_) => screen));
+    }
+
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(20, 16, 20, 0),
+      child: Column(children: [
+        _FeatureCard(
+          emoji: '🧊',
+          title: context.tr('fridge_to_feast'),
+          body: context.tr('fridge_card_sub'),
+          colors: const [Color(0xFF2E7D6B), Color(0xFF58B09C)],
+          onTap: () => go(const FridgeScreen(), loginReason: 'login_reason_fridge'),
+          big: true,
+        ),
+        const SizedBox(height: 10),
+        Row(children: [
+          Expanded(
+            child: _FeatureCard(
+              emoji: '💷',
+              title: context.tr('eat_on_a_budget'),
+              body: context.tr('budget_card_sub'),
+              colors: const [Color(0xFF8A5A00), Color(0xFFE0A43B)],
+              onTap: () => go(const BudgetScreen(), loginReason: 'login_reason_budget'),
+            ),
+          ),
+          const SizedBox(width: 10),
+          Expanded(
+            child: _FeatureCard(
+              emoji: '🛟',
+              title: context.tr('rescue_my_dish'),
+              body: context.tr('rescue_card_sub'),
+              colors: const [Color(0xFFB23A2E), Color(0xFFE56B4E)],
+              onTap: () => go(const RescueScreen()),
+            ),
+          ),
+        ]),
+      ]),
+    );
+  }
+}
+
+class _FeatureCard extends StatelessWidget {
+  const _FeatureCard({
+    required this.emoji,
+    required this.title,
+    required this.body,
+    required this.colors,
+    required this.onTap,
+    this.big = false,
+  });
+  final String emoji, title, body;
+  final List<Color> colors;
+  final VoidCallback onTap;
+  final bool big;
+
+  @override
+  Widget build(BuildContext context) {
+    return Material(
+      borderRadius: BorderRadius.circular(kRadius),
+      clipBehavior: Clip.antiAlias,
+      child: Ink(
+        decoration: BoxDecoration(gradient: LinearGradient(colors: colors, begin: Alignment.topLeft, end: Alignment.bottomRight)),
+        child: InkWell(
+          onTap: onTap,
+          child: Padding(
+            padding: EdgeInsets.all(big ? 18 : 14),
+            child: big
+                ? Row(children: [
+                    Text(emoji, style: const TextStyle(fontSize: 40)),
+                    const SizedBox(width: 14),
+                    Expanded(
+                      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                        Text(title, style: const TextStyle(fontFamily: 'Poppins', fontWeight: FontWeight.w700, fontSize: 19, color: Colors.white)),
+                        const SizedBox(height: 2),
+                        Text(body, style: const TextStyle(color: Colors.white, fontSize: 13)),
+                      ]),
+                    ),
+                    const Icon(Icons.arrow_forward_rounded, color: Colors.white),
+                  ])
+                : SizedBox(
+                    height: 112,
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                      Text(emoji, style: const TextStyle(fontSize: 28)),
+                      const Spacer(),
+                      Text(title, style: const TextStyle(fontFamily: 'Poppins', fontWeight: FontWeight.w700, fontSize: 15, color: Colors.white)),
+                      Text(body, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(color: Colors.white, fontSize: 12)),
+                    ]),
+                  ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _AllCountriesCard extends StatelessWidget {
+  const _AllCountriesCard({required this.total});
+  final int total;
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    return SizedBox(
+      width: 150,
+      child: Card(
+        child: InkWell(
+          onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const AllCountriesScreen())),
+          child: Padding(
+            padding: const EdgeInsets.all(14),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              const Text('🌍', style: TextStyle(fontSize: 32)),
+              const Spacer(),
+              Text(context.tr('all_n_countries', {'n': total}), style: t.textTheme.titleSmall),
+              Text(context.tr('search_any_country'), style: t.textTheme.bodySmall),
+            ]),
+          ),
         ),
       ),
     );

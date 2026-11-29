@@ -1,0 +1,427 @@
+{
+ "foods": [
+  {
+   "name": "Hainanese Chicken Rice",
+   "aliases": [
+    "Chicken rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Poached chicken with fragrant rice cooked in its own stock, served with chilli and ginger sauce.",
+   "prepMin": 25,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Whole chicken",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Jasmine rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sesame oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer the chicken in water with ginger and spring onions for 40 minutes until just cooked, then plunge into iced water for 10 minutes.",
+    "Fry minced garlic and ginger in a little chicken fat for 2 minutes, add the rice and stir for 2 minutes.",
+    "Cook the rice in some of the chicken stock for 20 minutes until fluffy.",
+    "Slice the chicken, brush with sesame oil and serve on the rice with cucumber and chilli sauce."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Chilli Crab",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "spicy",
+    "impressive",
+    "party"
+   ],
+   "spiceLevel": 3,
+   "description": "Whole crab in a sweet, tangy, gently spicy tomato-chilli sauce thickened with egg, best mopped up with fried buns.",
+   "prepMin": 25,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Mud crabs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomato ketchup",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 5,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Clean and chop the crabs into large pieces.",
+    "Fry garlic and ginger in oil for 2 minutes, then stir in ketchup, chilli sauce, sugar and 200 ml of water.",
+    "Add the crab, cover and cook for 12 minutes until the shells turn bright red.",
+    "Swirl in the beaten eggs and cook for 2 minutes until ribboned."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Laksa",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "seafood",
+    "spicy",
+    "comfort"
+   ],
+   "spiceLevel": 3,
+   "description": "Rice noodles in a spicy, creamy coconut curry broth topped with prawns, tofu puffs and cockles.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Laksa paste",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice vermicelli",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Prawns",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tofu puffs",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish stock",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry the laksa paste in oil for 3 minutes until fragrant.",
+    "Add the stock and simmer for 10 minutes, then stir in the coconut milk and heat for 5 minutes.",
+    "Cook the vermicelli for 4 minutes, drain and divide between bowls.",
+    "Poach the prawns in the broth for 3 minutes and ladle over the noodles with tofu and sprouts."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Char Kway Teow",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "seafood",
+    "street-food",
+    "fried"
+   ],
+   "spiceLevel": 2,
+   "description": "Wok-fried flat rice noodles with prawns, egg, bean sprouts and dark soy, smoky and glossy.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Flat rice noodles",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Prawns",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dark soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chives",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry the garlic in hot oil for 30 seconds.",
+    "Add the prawns and cook for 2 minutes, then push aside and scramble the eggs for 1 minute.",
+    "Add the noodles, soy sauce and sprouts and toss over high heat for 4 minutes.",
+    "Stir through the chives and serve straight away."
+   ],
+   "kcalPerServing": 740
+  },
+  {
+   "name": "Kaya Toast",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "sweet",
+    "breakfast",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp toast sandwiching butter and kaya coconut jam, served with soft-boiled eggs.",
+   "prepMin": 10,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "White bread",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Kaya jam",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "White pepper",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Toast the bread for 3 minutes until golden on both sides.",
+    "Spread kaya and slice butter generously between two slices.",
+    "Boil the eggs for 6 minutes, crack into a bowl and season with soy sauce and pepper.",
+    "Dip the toast into the runny eggs."
+   ],
+   "kcalPerServing": 380
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Teh Tarik",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong black tea sweetened with condensed milk and \"pulled\" between two cups until frothy.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea leaves",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Condensed milk",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Evaporated milk",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil the water and steep the tea for 5 minutes.",
+    "Strain into a jug with the condensed and evaporated milk.",
+    "Pour back and forth between two jugs for 1 minute until frothy."
+   ],
+   "kcalPerServing": 170,
+   "isHot": true
+  },
+  {
+   "name": "Bandung",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled milk scented with rose syrup, a pink drink loved across Singapore.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Rose syrup",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cold milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Evaporated milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Stir the rose syrup into the cold milk and evaporated milk for 1 minute.",
+    "Pour over ice and serve."
+   ],
+   "kcalPerServing": 150,
+   "isHot": false
+  }
+ ]
+}

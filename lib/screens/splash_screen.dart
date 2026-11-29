@@ -3,7 +3,9 @@ import 'package:provider/provider.dart';
 
 import '../core/l10n.dart';
 import '../core/theme.dart';
+import '../services/auth_service.dart';
 import '../state/settings_provider.dart';
+import 'login_screen.dart';
 import 'onboarding_screen.dart';
 import 'shell.dart';
 
@@ -46,9 +48,10 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
     Future.delayed(const Duration(milliseconds: 1400), () {
       if (!mounted) return;
       final done = context.read<SettingsProvider>().onboarded;
+      final chosen = context.read<AuthService>().hasChosen;
       Navigator.of(context).pushReplacement(PageRouteBuilder(
         transitionDuration: const Duration(milliseconds: 450),
-        pageBuilder: (_, _, _) => done ? const Shell() : const OnboardingScreen(),
+        pageBuilder: (_, _, _) => !chosen ? const LoginScreen() : (done ? const Shell() : const OnboardingScreen()),
         transitionsBuilder: (_, a, _, child) => FadeTransition(opacity: a, child: child),
       ));
     });

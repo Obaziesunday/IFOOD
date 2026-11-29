@@ -1,0 +1,400 @@
+{
+ "foods": [
+  {
+   "name": "Chelo Kabab Koobideh",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "lamb",
+    "grill",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Minced meat kebabs grilled on skewers, served over saffron rice.",
+   "prepMin": 25,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef or lamb",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Basmati rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Saffron",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Grate the onion, squeeze dry and knead into the meat for 5 minutes.",
+    "Mould onto flat skewers and grill for 12 minutes, turning once.",
+    "Serve over buttery saffron rice with grilled tomatoes."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Ghormeh Sabzi",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A deep green herb stew with kidney beans, dried limes and lamb.",
+   "prepMin": 30,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb shoulder",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Parsley",
+     "amount": 2,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fenugreek leaves",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Kidney beans",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dried limes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown the lamb with the onion for 10 minutes.",
+    "Fry the chopped herbs for 15 minutes and add to the pot with water and dried limes.",
+    "Simmer for 1 hour 45 minutes, adding the beans for the final 15 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Fesenjan",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "festive",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Chicken in a sweet-and-sour sauce of ground walnuts and pomegranate molasses.",
+   "prepMin": 20,
+   "cookMin": 75,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken thighs",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pomegranate molasses",
+     "amount": 120,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Toast and grind the walnuts and fry for 5 minutes.",
+    "Add 600 ml water, molasses and cinnamon, and simmer for 45 minutes.",
+    "Add the browned chicken and onion and cook 25 minutes until the sauce is dark and rich."
+   ],
+   "kcalPerServing": 610
+  },
+  {
+   "name": "Tahdig",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "rice",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Crispy golden saffron rice crust from the bottom of the pot.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Basmati rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain yoghurt",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Saffron",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg yolk",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Par-boil the rice for 7 minutes and drain.",
+    "Mix some rice with yoghurt, saffron and egg yolk and press into a buttered pot.",
+    "Pile on the remaining rice and steam on low for 45 minutes, then flip out."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Kuku Sabzi",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "A herb-packed baked omelette eaten at Nowruz.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Barberries",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Chop the herbs finely and beat with the eggs, walnuts and barberries.",
+    "Pour into a hot oiled pan and cook covered on low for 12 minutes.",
+    "Flip and cook for 8 minutes more."
+   ],
+   "kcalPerServing": 230
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Doogh",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Salted yoghurt drink with mint, served ice cold.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain yoghurt",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cold water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Dried mint",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk the yoghurt with the water.",
+    "Add mint and salt and chill for 30 minutes."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false,
+   "category": "drink"
+  },
+  {
+   "name": "Persian Black Tea (Chai)",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Fragrant tea brewed strong and sipped through a sugar cube.",
+   "prepMin": 3,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Loose black tea",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cardamom pods",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Rose petals",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Bring water to the boil.",
+    "Add the tea, cardamom and rose petals and steep for 10 minutes on low heat."
+   ],
+   "kcalPerServing": 20,
+   "isHot": true,
+   "category": "drink"
+  }
+ ]
+}

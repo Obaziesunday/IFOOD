@@ -1,0 +1,387 @@
+{
+ "foods": [
+  {
+   "name": "Chicken Adobo",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "The unofficial national dish: chicken braised in soy, vinegar, garlic and bay.",
+   "prepMin": 10,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken thighs",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cane vinegar",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bay leaves",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Black peppercorns",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Combine chicken, soy, vinegar, garlic, bay and peppercorns.",
+    "Simmer for 35 minutes.",
+    "Reduce the sauce for 8 minutes to glaze."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Sinigang na Baboy",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Sour tamarind pork soup with vegetables.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork ribs",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tamarind paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Radish",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water spinach",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Long green chillies",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil pork in 1.5 litres water for 40 minutes.",
+    "Add tomato, radish and tamarind mix and simmer 10 minutes.",
+    "Add greens and chillies for 5 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Pancit Canton",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "chicken",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Stir-fried egg noodles with vegetables and chicken, served at birthdays for long life.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Egg noodles",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken breast, sliced",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry garlic and chicken for 6 minutes.",
+    "Add vegetables and soy for 4 minutes.",
+    "Add noodles with 150 ml water and toss for 4 minutes."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Lumpiang Shanghai",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "pork",
+    "fried",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Crispy fried spring rolls filled with seasoned pork.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Minced pork",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Lumpia wrappers",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix pork, grated carrot, onion, egg and salt.",
+    "Roll into thin wrappers.",
+    "Fry for 5 minutes until golden."
+   ],
+   "kcalPerServing": 270
+  },
+  {
+   "name": "Halo-Halo",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert",
+    "dairy",
+    "refreshing",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Shaved ice with sweet beans, jelly, fruit, evaporated milk and ube ice cream.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Shaved ice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sweet red beans",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut jelly",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Evaporated milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ube ice cream",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ripe bananas",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Layer beans, jelly and banana in glasses.",
+    "Pile on the shaved ice.",
+    "Pour evaporated milk and top with ice cream."
+   ],
+   "kcalPerServing": 380
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Calamansi Juice",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Zesty chilled juice of the little Philippine citrus.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Calamansi",
+     "amount": 20,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Juice the calamansi.",
+    "Stir with water and sugar.",
+    "Serve over ice."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Salabat",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "quick"
+   ],
+   "description": "Ginger tea sweetened with brown sugar, a morning staple.",
+   "prepMin": 3,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ginger, sliced",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer ginger in water for 15 minutes.",
+    "Strain and stir in sugar."
+   ],
+   "kcalPerServing": 60,
+   "isHot": true
+  }
+ ]
+}

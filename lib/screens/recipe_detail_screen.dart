@@ -20,6 +20,7 @@ import '../widgets/recipe_card.dart';
 import '../widgets/sheets.dart';
 import '../widgets/video_player.dart';
 import 'cook_mode_screen.dart';
+import 'login_screen.dart';
 
 const kSwapLocations = [('uk', '🇬🇧'), ('us', '🇺🇸'), ('ng', '🇳🇬'), ('gh', '🇬🇭')];
 const _locCountry = {'ng': 'nigeria', 'gh': 'ghana', 'uk': 'uk'};
@@ -93,7 +94,10 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
     final country = content.country(r.countryId);
     final lang = _readLang ?? context.lang;
     final servings = _servings ?? r.servings;
-    final units = _units ?? country?.measurementDefault ?? MeasurementSystem.grams;
+    final units = _units ??
+        (settings.measurementOverride == null ? null : MeasurementSystem.values.byName(settings.measurementOverride!)) ??
+        country?.measurementDefault ??
+        MeasurementSystem.grams;
     final swapOn = _swapOn ?? settings.autoSwap;
     final swapLoc = _swapLoc ?? settings.swapLocation;
     final perServing = context.read<NutritionCalculator>().perServing(r);
@@ -108,7 +112,7 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
             IconButton(
               tooltip: context.tr('save'),
               icon: Icon(lib.isSaved(r.id) ? Icons.favorite_rounded : Icons.favorite_border_rounded),
-              onPressed: () => lib.toggleSaved(r.id),
+              onPressed: () => _save(context, r.id),
             ),
             IconButton(
               tooltip: context.tr('share'),
@@ -175,7 +179,9 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
                 const SizedBox(width: 10),
                 Expanded(
                   child: OutlinedButton.icon(
-                    onPressed: () => showAddToPlanSheet(context, r),
+                    onPressed: () async {
+                      if (await requireLogin(context, 'login_reason_plan') && context.mounted) showAddToPlanSheet(context, r);
+                    },
                     icon: const Icon(Icons.event_available_rounded),
                     label: Text(context.tr('add_to_plan')),
                   ),
@@ -185,7 +191,7 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
               Align(
                 alignment: Alignment.centerLeft,
                 child: TextButton.icon(
-                  onPressed: () => lib.toggleSaved(r.id),
+                  onPressed: () => _save(context, r.id),
                   icon: Icon(lib.isSaved(r.id) ? Icons.favorite_rounded : Icons.favorite_border_rounded),
                   label: Text(context.tr(lib.isSaved(r.id) ? 'saved' : 'save')),
                 ),
@@ -370,6 +376,11 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
         ),
       ),
     );
+  }
+
+  Future<void> _save(BuildContext context, String id) async {
+    final lib = context.read<LibraryProvider>();
+    if (lib.isSaved(id) || await requireLogin(context, 'login_reason_save')) lib.toggleSaved(id);
   }
 
   Future<void> _suggestVideo(BuildContext context, Recipe r) async {

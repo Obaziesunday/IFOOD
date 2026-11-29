@@ -34,6 +34,9 @@ class Country {
     this.heroImageUrl = '',
     this.nameTranslations = const {},
     this.order = 0,
+    this.iso2 = '',
+    this.region = '',
+    this.signature = false,
   });
 
   final String id;
@@ -52,6 +55,11 @@ class Country {
   final String heroImageUrl;
   final Map<String, String> nameTranslations;
   final int order;
+  final String iso2;
+  final String region;
+
+  /// One of the fully-curated launch countries (Signature recipes, drinks, pantry).
+  final bool signature;
 
   String localizedName(String lang) => nameTranslations[lang] ?? name;
 
@@ -77,5 +85,8 @@ class Country {
         heroImageUrl: j['heroImageUrl'] as String? ?? '',
         nameTranslations: (j['nameTranslations'] as Map?)?.map((k, v) => MapEntry('$k', '$v')) ?? const {},
         order: (j['order'] as num?)?.toInt() ?? 0,
+        iso2: j['iso2'] as String? ?? '',
+        region: j['region'] as String? ?? '',
+        signature: j['signature'] == true,
       );
 }

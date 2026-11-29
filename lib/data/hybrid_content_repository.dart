@@ -55,6 +55,11 @@ class HybridContentRepository extends ContentRepository {
     for (final r in reqs) {
       await remote!.requestDish(dishName: r['dishName'], countryId: r['countryId'], type: r['type']);
     }
+    for (final s in await _requests.pendingSubmissions()) {
+      await remote!.submitRecipe(
+          countryId: s['countryId'], dishName: s['dishName'], ingredients: s['ingredients'], steps: s['steps'], kind: s['kind'],
+          authorName: s['authorName']);
+    }
     for (final v in vids) {
       await remote!.suggestVideo(recipeId: v['recipeId'], youtubeUrl: v['youtubeUrl']);
     }
@@ -63,6 +68,41 @@ class HybridContentRepository extends ContentRepository {
 
   @override
   Future<List<Country>> countries() => _try((r) => r.countries(), isEmpty: (v) => v.isEmpty);
+
+  @override
+  Future<PageResult<Country>> countriesPage({String search = '', String? region, Object? cursor, int limit = kPageSize}) async {
+    if (cursor is _Tagged) {
+      return _wrap(cursor.remote,
+          await (cursor.remote ? remote! : local).countriesPage(search: search, region: region, cursor: cursor.inner, limit: limit));
+    }
+    if (usingRemote) {
+      try {
+        final p = await remote!.countriesPage(search: search, region: region, limit: limit);
+        if (p.items.isNotEmpty || search.isEmpty) return _wrap(true, p);
+      } catch (_) {}
+    }
+    return _wrap(false, await local.countriesPage(search: search, region: region, limit: limit));
+  }
+
+  @override
+  Future<void> submitRecipe({
+    required String countryId,
+    required String dishName,
+    required String ingredients,
+    required String steps,
+    required String kind,
+    String? userId,
+    String? authorName,
+  }) async {
+    if (usingRemote) {
+      try {
+        return await remote!.submitRecipe(
+            countryId: countryId, dishName: dishName, ingredients: ingredients, steps: steps, kind: kind, userId: userId, authorName: authorName);
+      } catch (_) {}
+    }
+    await local.submitRecipe(
+        countryId: countryId, dishName: dishName, ingredients: ingredients, steps: steps, kind: kind, authorName: authorName);
+  }
 
   @override
   Future<PageResult<Recipe>> recipes(RecipeQuery query, {Object? cursor, int limit = kPageSize}) async {

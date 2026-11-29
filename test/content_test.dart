@@ -11,8 +11,8 @@ import 'package:ifood/widgets/video_player.dart';
 void main() {
   final repo = LocalContentRepository(reader: (p) async => File(p).readAsString());
 
-  test('10 countries, each with signatures + community dishes and drinks', () async {
-    final countries = await repo.countries();
+  test('10 signature countries, each with signatures + community dishes and drinks', () async {
+    final countries = (await repo.countries()).where((c) => c.signature).toList();
     expect(countries.length, 10);
     for (final c in countries) {
       final sig = await repo.recipes(RecipeQuery(countryId: c.id, filter: RecipeFilter.signature), limit: 1000);

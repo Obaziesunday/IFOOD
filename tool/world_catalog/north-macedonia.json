@@ -1,0 +1,382 @@
+{
+ "foods": [
+  {
+   "name": "Tavče Gravče",
+   "aliases": [
+    "Tavche gravche"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort",
+    "baked"
+   ],
+   "spiceLevel": 1,
+   "description": "The national dish: baked white beans with peppers and paprika in a clay dish.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried white beans",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Paprika",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Dried mint",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak the beans overnight and boil for 60 minutes until tender.",
+    "Fry onion and pepper in oil for 8 minutes, add paprika and mint.",
+    "Combine with the beans and a little water and bake at 200C for 30 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Ajvar",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 1,
+   "description": "A smoky roasted red pepper and aubergine spread.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Red peppers",
+     "amount": 2,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Aubergine",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Roast the peppers and aubergine at 220C for 45 minutes, then peel.",
+    "Mash or mince the flesh.",
+    "Cook in oil with garlic for 15 minutes, stirring, then add vinegar and salt."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Shopska Salad",
+   "aliases": [
+    "Šopska"
+   ],
+   "category": "salad",
+   "tags": [
+    "vegetarian",
+    "healthy",
+    "dairy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Tomato and cucumber salad blanketed with grated white cheese.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tomatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumbers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sirene white cheese",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Chop tomatoes and cucumbers.",
+    "Dress with oil, vinegar and salt.",
+    "Grate the cheese generously on top."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Burek",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Flaky filo pie filled with minced meat or cheese, a bakery breakfast.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Filo pastry",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Yogurt",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Fry mince and onion for 10 minutes with pepper.",
+    "Layer filo with oil and filling in a tray.",
+    "Bake at 200C for 35 minutes until golden."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Selsko Meso",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Village-style pork with mushrooms and peppers baked in a clay pot.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork shoulder, cubed",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Mushrooms",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown the pork in oil for 10 minutes.",
+    "Add onion, pepper and mushrooms and cook for 5 minutes.",
+    "Add paprika and 200 ml water, cover and bake at 180C for 45 minutes."
+   ],
+   "kcalPerServing": 450
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Ayran",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Salty-tangy yogurt drink, the classic Balkan cooler.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Plain yogurt",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cold water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk yogurt, water and salt together.",
+    "Serve cold."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  },
+  {
+   "name": "Mountain Tea",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "quick"
+   ],
+   "description": "Fragrant herbal infusion of Šar Mountain tea (sideritis) with honey.",
+   "prepMin": 2,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Dried mountain tea",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Bring water to the boil, add the tea and simmer for 5 minutes.",
+    "Strain and sweeten."
+   ],
+   "kcalPerServing": 30,
+   "isHot": true
+  }
+ ]
+}

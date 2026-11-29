@@ -1,0 +1,392 @@
+{
+ "foods": [
+  {
+   "name": "Bacalhau à Brás",
+   "aliases": [
+    "Bacalhau a Bras"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Shredded salt cod scrambled with matchstick potatoes, eggs and olives.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Salt cod, soaked",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black olives",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry potato matchsticks until golden.",
+    "Cook onions in oil for 6 minutes, add flaked cod for 4 minutes.",
+    "Stir in potatoes and beaten eggs for 3 minutes until just set. Top with olives."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Caldo Verde",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Silky potato soup with ribbons of kale and slices of chouriço.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Kale, shredded",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chouriço sausage",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer potatoes, onion and garlic in 1 litre water for 20 minutes and blend.",
+    "Add kale and cook for 8 minutes.",
+    "Serve topped with sliced chouriço."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Frango Piri-Piri",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "grill",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Flame-grilled chicken with a fiery piri-piri marinade.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Whole chicken, spatchcocked",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Piri-piri chillies",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemons",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Blend chillies, garlic, oil, lemon and paprika.",
+    "Marinate chicken for 4 hours.",
+    "Grill or roast at 200C for 45 minutes, basting."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Pastéis de Nata",
+   "aliases": [
+    "Pasteis de nata"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert",
+    "baked",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Flaky custard tarts with caramelised tops, born in Lisbon's Belém.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Puff pastry",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg yolks",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cornflour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Heat milk and cinnamon for 5 minutes.",
+    "Whisk with sugar, yolks and cornflour and cook for 5 minutes until thick.",
+    "Fill pastry-lined tins.",
+    "Bake at 250C for 15 minutes."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Arroz de Marisco",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "seafood",
+    "impressive"
+   ],
+   "spiceLevel": 1,
+   "description": "Soupy tomato rice with clams, prawns and mussels.",
+   "prepMin": 20,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Short grain rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mixed clams and mussels",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Prawns",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion and tomato for 8 minutes.",
+    "Add 1 litre water and rice and simmer for 12 minutes.",
+    "Add shellfish and cook for 8 minutes until open. Stir in coriander."
+   ],
+   "kcalPerServing": 520
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Galão",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy",
+    "quick"
+   ],
+   "description": "Tall milky coffee in a glass, a Lisbon breakfast.",
+   "prepMin": 3,
+   "cookMin": 3,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Espresso",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Hot milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar, to taste",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pull a shot of espresso.",
+    "Add the foamy hot milk."
+   ],
+   "kcalPerServing": 110,
+   "isHot": true
+  },
+  {
+   "name": "Limonada Portuguesa",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Sparkling lemonade of freshly squeezed lemon and sugar.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lemons",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sparkling water",
+     "amount": 700,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Dissolve sugar in lemon juice.",
+    "Add sparkling water and ice."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  }
+ ]
+}

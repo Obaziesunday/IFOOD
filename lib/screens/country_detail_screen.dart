@@ -14,7 +14,10 @@ import '../state/recipe_pager.dart';
 import '../state/settings_provider.dart';
 import '../widgets/recipe_card.dart';
 import '../widgets/search_fallback.dart';
+import '../services/auth_service.dart';
+import '../state/library_provider.dart';
 import '../widgets/sheets.dart';
+import 'login_screen.dart';
 
 /// Signature carousel + search any dish + filters + infinite "Explore all".
 class CountryDetailScreen extends StatefulWidget {
@@ -151,7 +154,9 @@ class _CountryDetailScreenState extends State<CountryDetailScreen> {
             ),
           ),
         ),
+        SliverToBoxAdapter(child: _CommunityActions(country: country)),
         // A. Signature dishes — horizontal, paginated, no fixed length.
+        if (country.signature) ...[
         SliverToBoxAdapter(
           child: SectionHeader(context.tr('signature_dishes_from', {'country': country.localizedName(lang)})),
         ),
@@ -173,6 +178,7 @@ class _CountryDetailScreenState extends State<CountryDetailScreen> {
             ),
           ),
         ),
+        ],
         // B. Explore all / search any dish.
         SliverToBoxAdapter(child: SectionHeader(context.tr('explore_all'))),
         SliverToBoxAdapter(
@@ -304,4 +310,141 @@ class _NoFilterMatch extends StatelessWidget {
           ]),
         ),
       );
+}
+
+/// Request a dish + "Be the first to add a recipe" (every country; prominent for
+/// countries that aren't fully curated yet).
+class _CommunityActions extends StatelessWidget {
+  const _CommunityActions({required this.country});
+  final Country country;
+
+  Future<void> _request(BuildContext context) async {
+    final ctrl = TextEditingController();
+    final name = await showDialog<String>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: Text(ctx.tr('request_a_dish')),
+        content: TextField(
+          controller: ctrl,
+          autofocus: true,
+          textCapitalization: TextCapitalization.words,
+          decoration: InputDecoration(hintText: ctx.tr('request_dish_hint', {'adjective': country.adjective})),
+        ),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(ctx), child: Text(ctx.tr('cancel'))),
+          FilledButton(onPressed: () => Navigator.pop(ctx, ctrl.text.trim()), child: Text(ctx.tr('send'))),
+        ],
+      ),
+    );
+    if (name == null || name.isEmpty || !context.mounted) return;
+    await context.read<ContentProvider>().repo.requestDish(
+        dishName: name, countryId: country.id, type: 'food', userId: context.read<AuthService>().uid);
+    if (!context.mounted) return;
+    context.read<LibraryProvider>().addRequest(dishName: name, countryId: country.id, type: 'food');
+    context.read<AnalyticsService>().dishRequested(name, country.id, 'food');
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(context.tr('request_thanks', {'dish': name}))));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final buttons = Wrap(spacing: 10, runSpacing: 8, children: [
+      FilledButton.icon(
+        onPressed: () => showAddRecipeSheet(context, country),
+        icon: const Icon(Icons.add_rounded),
+        label: Text(context.tr('be_first_to_add')),
+      ),
+      OutlinedButton.icon(
+        onPressed: () => _request(context),
+        icon: const Icon(Icons.how_to_vote_outlined),
+        label: Text(context.tr('request_a_dish')),
+      ),
+    ]);
+    if (country.signature) {
+      return Padding(padding: const EdgeInsets.fromLTRB(20, 16, 20, 0), child: buttons);
+    }
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(20, 16, 20, 0),
+      child: Card(
+        color: country.primaryColor.withValues(alpha: 0.08),
+        child: Padding(
+          padding: const EdgeInsets.all(18),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(context.tr('community_kitchen_title', {'adjective': country.adjective}), style: t.textTheme.titleMedium),
+            const SizedBox(height: 6),
+            Text(context.tr('community_kitchen_body', {'country': country.localizedName(context.lang)}), style: t.textTheme.bodyMedium),
+            const SizedBox(height: 12),
+            buttons,
+          ]),
+        ),
+      ),
+    );
+  }
+}
+
+/// "Be the first to add a recipe" — submitted for review before it appears in the app.
+Future<void> showAddRecipeSheet(BuildContext context, Country country) async {
+  if (!await requireLogin(context, 'login_reason_add_recipe') || !context.mounted) return;
+  final name = TextEditingController();
+  final ings = TextEditingController();
+  final steps = TextEditingController();
+  var drink = false;
+  final sent = await showModalBottomSheet<bool>(
+    context: context,
+    isScrollControlled: true,
+    useSafeArea: true,
+    builder: (ctx) => StatefulBuilder(
+      builder: (ctx, set) => Padding(
+        padding: EdgeInsets.fromLTRB(20, 0, 20, MediaQuery.of(ctx).viewInsets.bottom + 20),
+        child: SingleChildScrollView(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            Text(ctx.tr('add_recipe_title', {'country': country.localizedName(ctx.lang)}), style: Theme.of(ctx).textTheme.titleLarge),
+            const SizedBox(height: 4),
+            Text(ctx.tr('add_recipe_sub'), style: Theme.of(ctx).textTheme.bodySmall),
+            const SizedBox(height: 12),
+            SegmentedButton<bool>(
+              segments: [
+                ButtonSegment(value: false, label: Text(ctx.tr('dish'))),
+                ButtonSegment(value: true, label: Text(ctx.tr('drink'))),
+              ],
+              selected: {drink},
+              onSelectionChanged: (v) => set(() => drink = v.first),
+            ),
+            const SizedBox(height: 12),
+            TextField(controller: name, textCapitalization: TextCapitalization.words, decoration: InputDecoration(labelText: ctx.tr('dish_name'))),
+            const SizedBox(height: 10),
+            TextField(controller: ings, minLines: 3, maxLines: 8, decoration: InputDecoration(labelText: ctx.tr('ingredients_one_per_line'))),
+            const SizedBox(height: 10),
+            TextField(controller: steps, minLines: 3, maxLines: 10, decoration: InputDecoration(labelText: ctx.tr('steps_one_per_line'))),
+            const SizedBox(height: 14),
+            FilledButton(
+              onPressed: () {
+                if (name.text.trim().isEmpty || ings.text.trim().isEmpty || steps.text.trim().isEmpty) {
+                  ScaffoldMessenger.of(ctx).showSnackBar(SnackBar(content: Text(ctx.tr('add_recipe_missing'))));
+                  return;
+                }
+                Navigator.pop(ctx, true);
+              },
+              child: Text(ctx.tr('send_for_review')),
+            ),
+          ]),
+        ),
+      ),
+    ),
+  );
+  if (sent != true || !context.mounted) return;
+  final auth = context.read<AuthService>();
+  await context.read<ContentProvider>().repo.submitRecipe(
+        countryId: country.id,
+        dishName: name.text.trim(),
+        ingredients: ings.text.trim(),
+        steps: steps.text.trim(),
+        kind: drink ? 'drink' : 'food',
+        userId: auth.uid,
+        authorName: auth.displayName,
+      );
+  if (context.mounted) {
+    context.read<LibraryProvider>().addRequest(dishName: name.text.trim(), countryId: country.id, type: drink ? 'submitted_drink' : 'submitted_food');
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(context.tr('add_recipe_thanks'))));
+  }
 }

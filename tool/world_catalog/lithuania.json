@@ -1,0 +1,353 @@
+{
+ "foods": [
+  {
+   "name": "Cepelinai",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Giant potato dumplings stuffed with meat, served with sour cream.",
+   "prepMin": 40,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bacon",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Grate the potatoes and squeeze.",
+    "Shape around seasoned pork.",
+    "Boil for 30 minutes and serve with bacon and cream."
+   ],
+   "kcalPerServing": 780
+  },
+  {
+   "name": "Šaltibarščiai",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "vegetarian",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold pink beet soup.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beetroot",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Kefir",
+     "amount": 750,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil beet for 25 minutes.",
+    "Mix with kefir, cucumber, dill.",
+    "Chill for 1 hour."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Kugelis",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "comfort",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked potato pudding with bacon.",
+   "prepMin": 20,
+   "cookMin": 70,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bacon",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Grate potatoes.",
+    "Mix with other ingredients.",
+    "Bake at 190C for 1 hour."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Kibinai",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "baked",
+    "lamb"
+   ],
+   "spiceLevel": 0,
+   "description": "Crescent pastries with lamb filling, from Trakai.",
+   "prepMin": 50,
+   "cookMin": 30,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Butter",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Minced lamb",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make dough and chill 20 minutes.",
+    "Fill and seal.",
+    "Bake at 200C for 30 minutes."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Šakotis",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Tree cake made on a rotating spit.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 10,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Beat the batter.",
+    "Pour layers onto spit and bake for 1 hour."
+   ],
+   "kcalPerServing": 320
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Gira",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Lithuanian rye bread kvass.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rye bread",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Raisins",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Steep bread for 6 hours.",
+    "Strain and chill."
+   ],
+   "kcalPerServing": 60,
+   "isHot": false,
+   "category": "drink"
+  },
+  {
+   "name": "Herbal Tea",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "comfort",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Linden and mint herbal tea.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Linden flowers",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Steep for 8 minutes.",
+    "Add honey."
+   ],
+   "kcalPerServing": 10,
+   "isHot": true,
+   "category": "drink"
+  }
+ ]
+}

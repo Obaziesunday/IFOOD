@@ -1,0 +1,388 @@
+{
+ "foods": [
+  {
+   "name": "Plov",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "lamb",
+    "rice",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Buttery saffron rice served with fried lamb, apricots and chestnuts.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Basmati rice",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dried apricots",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Saffron",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the rice for 8 minutes and drain.",
+    "Fry the lamb with onion and apricots for 25 minutes.",
+    "Layer rice with melted butter and saffron.",
+    "Steam for 25 minutes."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Dolma",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Grape leaves wrapped around spiced lamb and rice.",
+   "prepMin": 40,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Grape leaves",
+     "amount": 40,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced lamb",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix lamb, rice, onion and herbs.",
+    "Wrap in blanched leaves.",
+    "Simmer in water for 45 minutes.",
+    "Serve with garlic yoghurt."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Dushbara",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Tiny lamb dumplings in a clear broth with dried mint.",
+   "prepMin": 60,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced lamb",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried mint",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lamb stock",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make a dough with flour, egg and water and rest for 20 minutes.",
+    "Fill small squares with lamb and onion.",
+    "Simmer in stock for 15 minutes.",
+    "Add mint."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Qutab",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "vegetarian",
+    "street-food",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin folded flatbread stuffed with herbs or spinach.",
+   "prepMin": 30,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spinach",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix flour and water into a smooth dough and rest for 30 minutes.",
+    "Roll thin, fill half and fold.",
+    "Cook on a dry pan for 2 minutes per side.",
+    "Brush with butter."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Pakhlava",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Layers of pastry, walnuts and cardamom, soaked in syrup.",
+   "prepMin": 40,
+   "cookMin": 40,
+   "servings": 16,
+   "ingredients": [
+    {
+     "name": "Filo pastry",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Honey",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Layer buttered pastry with walnuts and cardamom.",
+    "Cut into diamonds.",
+    "Bake at 180C for 40 minutes.",
+    "Pour over syrup."
+   ],
+   "kcalPerServing": 330
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Ayran",
+   "aliases": [],
+   "category": "drink",
+   "isHot": false,
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "A salted yoghurt drink.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain yoghurt",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cold water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Dried mint",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk yoghurt with water.",
+    "Add salt and mint.",
+    "Chill for 30 minutes."
+   ],
+   "kcalPerServing": 70
+  },
+  {
+   "name": "Black Tea with Jam",
+   "aliases": [],
+   "category": "drink",
+   "isHot": true,
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong black tea in pear-shaped glasses served with fruit jam.",
+   "prepMin": 3,
+   "cookMin": 7,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 3,
+     "unit": "tsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cherry jam",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brew the tea for 5 minutes.",
+    "Pour into glasses.",
+    "Serve with jam and lemon."
+   ],
+   "kcalPerServing": 60
+  }
+ ]
+}

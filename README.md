@@ -2,6 +2,15 @@
 
 **Cook the world, with ingredients near you.** A Flutter app for picking a country, planning a week of meals and cooking step by step with a chef-like assistant. A Diaspora Pantry Engine swaps foreign ingredients for ones from your local supermarket.
 
+## What's new in v3.0
+
+- **All 195 countries.** The original 10 stay fully curated as Signature countries. The other 185 each have a flag, greeting, default measurement, starter Community dishes and drinks, a "Request a dish" button and a "Be the first to add a recipe" button. Countries are listed through a paginated, searchable, region-filtered screen. New countries added in Firestore appear without a code change.
+- **Fridge To Feast:** tick ingredients or photograph your fridge. It shows recipes with a 70%+ match, sorted by match, with missing items, Pantry Swaps and a "Cook Now — No Shopping Needed" badge.
+- **Eat On A Budget:** choose family size, shop (Tesco / Walmart / Local market) and budget. It builds a 7-day Lunch + Dinner plan grouped as "Buy Once, Cook 3 Times", with the total and per-meal cost, a priced shopping list and a zero-waste check. One tap puts it in the Planner.
+- **Rescue My Dish:** a button on Home and a big button in Cook Mode. Covers 8 problems, or you can photograph the pot. Each answer says whether the dish can be saved and gives a 3-step fix with amounts, the time it takes and what the dish should look like. "Back to cooking" keeps your step and timer.
+- **Welcome / Login (Screen 0):** Google, Apple, Email or Guest. Guests can browse but must log in to save, plan, or use Fridge To Feast and Eat On A Budget.
+- **Profile (Screen 20):** an editable photo, name, location and language. Shows your taste profile and stats (dishes cooked, countries cooked, money saved, dishes rescued), Taste Passport stamps, and tabs for Saved, Cooked, My Pantry, My Budget, My Requests and Settings (language, measurement, notifications), plus Log out.
+
 ## Run it
 
 ```bash
@@ -63,5 +72,9 @@ Re-running the seeder computes these fields for you if you add the dish to the J
 - **Photo Check** uses rule-based image statistics plus cooking progress. Implement `PhotoCheckService` to plug in a vision API.
 - **"Yoruba / Pidgin"** ships as Nigerian Pidgin (`pcm`). To add Yoruba, add `localization/yo.json` and a line in `kLanguages`.
 - **Signature images:** most signature items have no `imageUrl` yet. Cards use the YouTube thumbnail, or an illustrated card when there's no video. Add real photos via `imageUrl`.
+- **Login without Firebase:** the web preview has no account service connected. There, Email creates an account stored on that device only, and Google/Apple explain that they switch on once Firebase is connected (`flutterfire configure`, then enable the Google and Apple providers).
+- **Fridge photo:** taking a photo works, but no ingredient recognition is connected yet. Users tick what they see. To add recognition, plug a vision service in where `FridgeScreen._photo` runs.
+- **World content:** the 185 non-Signature countries have 5 starter dishes and 2 drinks each. These were written quickly, and some are thin or padded with generic steps. They are marked as Community recipes, so give them a review pass before promoting any to Signature. Sources are in `tool/world_meta/` and `tool/world_catalog/`; run `python3 tool/build_world.py` after editing.
+- **Prices:** dishes without exact costs are priced from per-kg / per-piece estimates by supermarket aisle.
 - **Platforms:** only web builds were compiled and exercised in a browser in the build environment. Android and iOS have not been built (there was no SDK there). Camera, microphone and speech permissions are declared in `AndroidManifest.xml` and `Info.plist`, but do a device pass before release.
 - **Timers:** they are anchored to the wall clock and persisted, so locking the screen or killing the app never resets them. There are no OS notifications while the app is backgrounded; alerts fire when you return.

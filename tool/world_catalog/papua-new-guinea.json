@@ -1,0 +1,338 @@
+{
+ "foods": [
+  {
+   "name": "Mumu",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "chicken",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "A feast cooked in an earth oven with hot stones, here baked with foil in the oven.",
+   "prepMin": 30,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pork",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chicken thighs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sweet potatoes (kaukau)",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Greens (aibika or spinach)",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Banana leaves or foil",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Wrap pork and chicken in leaves or foil with salt.",
+    "Bake at 180C for 90 minutes.",
+    "Add sweet potatoes in foil for the last 50 minutes and greens in coconut cream for the last 15."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Kaukau",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Roasted sweet potato, the staple of the Highlands.",
+   "prepMin": 5,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sweet potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Scrub the potatoes.",
+    "Roast at 200C for 45 minutes until soft inside.",
+    "Serve with a pinch of salt."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Sago Pancakes",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegan",
+    "breakfast",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Chewy pancakes from sago starch, a staple of the lowlands.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sago starch",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Warm water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Coconut oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix sago with water and salt into a thick batter.",
+    "Heat a pan with coconut oil.",
+    "Cook spoonfuls for 3 minutes per side."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Aibika in Coconut Milk",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Tender island greens simmered in coconut milk with onion.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Aibika or spinach",
+     "amount": 3,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger, grated",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry onion and ginger for 3 minutes.",
+    "Add greens and coconut milk.",
+    "Simmer for 10 minutes and season."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Fish and Coconut Stew",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "fish",
+    "seafood",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Reef fish simmered with tomatoes, coconut milk and ginger.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fish fillets",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger, grated",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion and ginger for 3 minutes.",
+    "Add tomatoes and coconut milk and simmer for 10 minutes.",
+    "Add fish and cook for 10 minutes."
+   ],
+   "kcalPerServing": 340
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Highland Coffee",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "quick"
+   ],
+   "description": "Papua New Guinea's world-renowned Highlands coffee, smooth and fruity.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar, to taste",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pour just-boiled water over the grounds.",
+    "Steep for 4 minutes and strain."
+   ],
+   "kcalPerServing": 10,
+   "isHot": true
+  },
+  {
+   "name": "Coconut Water",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Fresh young coconut water, a daily tropical drink.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Young coconuts",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice cubes",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Open the coconuts.",
+    "Pour over ice and serve."
+   ],
+   "kcalPerServing": 45,
+   "isHot": false
+  }
+ ]
+}

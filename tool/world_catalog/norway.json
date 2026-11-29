@@ -1,0 +1,389 @@
+{
+ "foods": [
+  {
+   "name": "Fårikål",
+   "aliases": [
+    "Farikal"
+   ],
+   "category": "stew",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "The national dish: lamb and cabbage layered with whole peppercorns and simmered slowly.",
+   "prepMin": 15,
+   "cookMin": 150,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb shoulder on the bone",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "White cabbage",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Whole black peppercorns",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Layer lamb and cabbage wedges in a pot, sprinkling flour, peppercorns and salt.",
+    "Add water, bring to the boil.",
+    "Cover and simmer for 2 hours until the lamb is tender. Serve with boiled potatoes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Kjøttkaker",
+   "aliases": [
+    "Kjottkaker"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Norwegian meatballs in brown gravy with peas and potatoes.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef stock",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Mix mince, egg, milk, grated onion and salt; shape patties.",
+    "Fry in butter for 6 minutes per side.",
+    "Stir flour into the pan, add stock and simmer for 8 minutes into gravy."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Lapskaus",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A hearty beef and root-vegetable stew popular in winter.",
+   "prepMin": 20,
+   "cookMin": 75,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef chuck, cubed",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Swede",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef stock",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer beef and onion in stock for 40 minutes.",
+    "Add chopped vegetables and cook for 30 minutes.",
+    "Mash a few pieces to thicken and serve."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Baked Salmon with Dill and Potatoes",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "healthy",
+    "seafood",
+    "baked",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Norwegian salmon baked simply with dill and served with new potatoes.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Salmon fillets",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "New potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil potatoes for 15 minutes.",
+    "Place salmon on a tray with butter, salt, dill and lemon.",
+    "Bake at 200C for 15 minutes and serve."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Lefse",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin soft potato flatbread spread with butter and sugar.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil and mash the potatoes, cool.",
+    "Mix with flour, butter and salt into a dough.",
+    "Roll very thin and cook on a hot dry pan for 2 minutes per side. Spread with butter, sugar and cinnamon."
+   ],
+   "kcalPerServing": 210
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Solbærtoddy",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "quick"
+   ],
+   "description": "Warm blackcurrant cordial drink for cold Norwegian days.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Blackcurrant cordial",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Heat the water until steaming.",
+    "Stir in cordial and add the lemon slices."
+   ],
+   "kcalPerServing": 110,
+   "isHot": true
+  },
+  {
+   "name": "Rabarbrasaft",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Homemade rhubarb cordial, diluted with cold water.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Rhubarb",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer rhubarb in water for 15 minutes and strain.",
+    "Stir sugar into the hot juice until dissolved.",
+    "Chill and dilute to taste."
+   ],
+   "kcalPerServing": 100,
+   "isHot": false
+  }
+ ]
+}

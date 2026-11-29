@@ -1,0 +1,402 @@
+{
+ "foods": [
+  {
+   "name": "Köttbullar",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Swedish meatballs in a creamy gravy with lingonberry jam and mashed potato.",
+   "prepMin": 25,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef and pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Double cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lingonberry jam",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix the mince, grated onion, breadcrumbs and milk and rest for 10 minutes.",
+    "Roll into small balls and fry in butter for 12 minutes.",
+    "Add the cream and 100 ml water and simmer for 8 minutes.",
+    "Serve with lingonberry jam."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Gravad Lax",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Salmon cured with salt, sugar and dill, served with mustard sauce.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Salmon fillet",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Salt",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "White pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix salt, sugar and pepper and rub over the salmon.",
+    "Cover with dill, wrap and chill with a weight for 48 hours.",
+    "Slice thinly and serve."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Ärtsoppa",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Thursday yellow pea soup with ham.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried yellow peas",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Smoked ham hock",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried marjoram",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Soak the peas overnight for 12 hours.",
+    "Simmer peas, ham and onion in water for 80 minutes.",
+    "Season with marjoram and serve with mustard."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Janssons Frestelse",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "baked",
+    "comfort",
+    "fish"
+   ],
+   "spiceLevel": 0,
+   "description": "Potato and sprat gratin with cream.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Anchovy fillets",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Double cream",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Slice potatoes into matchsticks and onions into rings.",
+    "Layer with anchovies in a buttered dish.",
+    "Pour over cream, top with crumbs and bake at 200C for 50 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Kanelbullar",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked",
+    "dessert"
+   ],
+   "spiceLevel": 0,
+   "description": "Cardamom-scented cinnamon buns.",
+   "prepMin": 45,
+   "cookMin": 20,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead the dough with half the sugar and rise for 60 minutes.",
+    "Roll out, spread with butter, cinnamon and sugar and roll up.",
+    "Cut into slices and rise for 30 minutes.",
+    "Bake at 225C for 10 minutes."
+   ],
+   "kcalPerServing": 310
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Glögg (alcohol-free)",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "festive",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Spiced hot grape and blackcurrant drink.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Blackcurrant juice",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cloves",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Orange",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Raisins",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Almonds",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer juice with spices and orange peel for 20 minutes.",
+    "Strain and serve with raisins and almonds."
+   ],
+   "kcalPerServing": 140,
+   "isHot": true
+  },
+  {
+   "name": "Lingonberry Saft",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Lingonberry cordial.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lingonberry cordial",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cold water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Dilute the cordial with water.",
+    "Serve over ice."
+   ],
+   "kcalPerServing": 100,
+   "isHot": false
+  }
+ ]
+}

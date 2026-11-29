@@ -9,6 +9,7 @@ import '../models/recipe.dart';
 import '../services/analytics_service.dart';
 import '../services/auth_service.dart';
 import '../state/content_provider.dart';
+import '../state/library_provider.dart';
 import 'recipe_card.dart';
 
 /// Shown instead of an empty "No results": cross-country hint, request/vote,
@@ -109,6 +110,7 @@ class _SearchFallbackState extends State<SearchFallback> {
         );
     if (!mounted) return;
     context.read<AnalyticsService>().dishRequested(widget.query.trim(), c?.id ?? 'any', type);
+    context.read<LibraryProvider>().addRequest(dishName: titleCase(widget.query.trim()), countryId: c?.id ?? 'any', type: type);
     setState(() => _requested = true);
   }
 

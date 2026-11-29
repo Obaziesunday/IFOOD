@@ -1,0 +1,376 @@
+{
+ "foods": [
+  {
+   "name": "Escudella",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A hearty Catalan-style winter stew of pork, beans, potatoes and pasta shells.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pork ribs",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "White beans",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Large pasta shells",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cover the pork and carrots with 2 litres of water and simmer for 1 hour.",
+    "Add the potatoes, cabbage and beans and cook for 40 minutes.",
+    "Add the pasta and cook for 12 minutes.",
+    "Serve the broth and meats together."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Trinxat",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "fried",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp pan-fried cabbage and potato cake with bacon, a mountain classic.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Savoy cabbage",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Streaky bacon",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the potatoes and cabbage for 20 minutes and drain.",
+    "Mash roughly with garlic and salt.",
+    "Fry the bacon for 5 minutes, then press in the mash and fry for 8 minutes per side until crisp."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Rostit d'Anyell",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "baked",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-roasted mountain lamb with garlic and rosemary.",
+   "prepMin": 15,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb shoulder",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Rosemary",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Rub the lamb with oil, garlic, rosemary and salt.",
+    "Roast at 170C for 2 hours with the potatoes alongside.",
+    "Rest for 15 minutes before carving."
+   ],
+   "kcalPerServing": 540
+  },
+  {
+   "name": "Cargols a la Llauna",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "spicy",
+    "baked"
+   ],
+   "spiceLevel": 1,
+   "description": "Snails baked on a tin tray with garlic, parsley and chilli, a festive Catalan dish.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Snails",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Rinse the snails well.",
+    "Toss with oil, garlic, parsley and chilli.",
+    "Bake at 220C for 20 minutes."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Coca de Recapte",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "A thin Catalan flatbread topped with roasted peppers, aubergine and onion.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Red peppers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Aubergine",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead the flour, yeast, 2 tbsp oil and water and rest for 1 hour.",
+    "Roast the peppers, aubergine and onion at 200C for 25 minutes.",
+    "Roll the dough thin, top with the vegetables and bake at 220C for 15 minutes."
+   ],
+   "kcalPerServing": 360
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Hot Chocolate",
+   "aliases": [],
+   "category": "drink",
+   "isHot": true,
+   "tags": [
+    "hot-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick Catalan-style drinking chocolate, perfect after a day in the Pyrenees.",
+   "prepMin": 5,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Dark chocolate",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Whole milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cornflour",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat the milk until steaming.",
+    "Whisk in the chocolate, sugar and cornflour.",
+    "Simmer for 5 minutes until thick."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Mountain Herbal Tea",
+   "aliases": [],
+   "category": "drink",
+   "isHot": true,
+   "tags": [
+    "hot-drink",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "A warming infusion of wild thyme and chamomile.",
+   "prepMin": 2,
+   "cookMin": 7,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Dried thyme",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Chamomile flowers",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the water.",
+    "Steep the herbs for 5 minutes.",
+    "Strain and stir in the honey."
+   ],
+   "kcalPerServing": 15
+  }
+ ]
+}

@@ -1,0 +1,390 @@
+{
+ "foods": [
+  {
+   "name": "Ropa Vieja",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Slow-cooked shredded beef in tomato and pepper sauce, a national dish.",
+   "prepMin": 20,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flank steak",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato sauce",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green pepper",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olives",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer the beef in water for 90 minutes until tender, then shred.",
+    "Fry onion, pepper and garlic for 8 minutes.",
+    "Add the beef, tomato sauce and cumin and simmer for 30 minutes.",
+    "Stir in olives and serve with rice."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Moros y Cristianos",
+   "aliases": [
+    "Moros"
+   ],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice cooked together with black beans, onion and garlic.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Black beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bay leaf",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the soaked beans for 40 minutes with bay leaf, keeping the water.",
+    "Fry onion, pepper and garlic for 5 minutes.",
+    "Add the rice, beans and 600 ml bean water.",
+    "Cook covered for 20 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Lechón Asado",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "impressive",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Roast pork marinated in garlic and sour orange.",
+   "prepMin": 20,
+   "cookMin": 240,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Pork shoulder",
+     "amount": 2.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Orange juice",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lime juice",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Garlic",
+     "amount": 8,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oregano",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Blend garlic, citrus juices and spices and marinate the pork overnight.",
+    "Roast at 160C for 4 hours, basting every 45 minutes.",
+    "Rest for 15 minutes and serve."
+   ],
+   "kcalPerServing": 610
+  },
+  {
+   "name": "Tostones",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Twice-fried green plantain discs.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green plantains",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Slice the plantains thickly and fry for 4 minutes.",
+    "Flatten the pieces with a plate.",
+    "Fry again for 3 minutes per side and salt generously."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Cuban Sandwich",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "pork",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Pressed sandwich of roast pork, ham, Swiss cheese and pickles.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Cuban bread",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Roast pork",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Ham",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Swiss cheese",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dill pickles",
+     "amount": 6,
+     "unit": "slice",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mustard",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Spread mustard on the bread and layer pork, ham, cheese and pickles.",
+    "Press in a hot pan for 4 minutes per side until crisp and melted.",
+    "Slice diagonally."
+   ],
+   "kcalPerServing": 720
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Guarapo",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Pressed sugar cane juice with lime.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Sugar cane juice",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix cane juice with lime.",
+    "Serve over ice.",
+    "Pour into glasses and serve well chilled."
+   ],
+   "kcalPerServing": 150,
+   "isHot": false
+  },
+  {
+   "name": "Cafecito",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet Cuban espresso.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Espresso coffee",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brew the espresso.",
+    "Whisk with sugar for 1 minute until foamy.",
+    "Pour over remaining coffee."
+   ],
+   "kcalPerServing": 40,
+   "isHot": true
+  }
+ ]
+}

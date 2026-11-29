@@ -1,0 +1,313 @@
+{
+ "foods": [
+  {
+   "name": "Buuz",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Steamed mutton dumplings.",
+   "prepMin": 50,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Minced mutton",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fill.",
+    "Steam 25 minutes."
+   ],
+   "kcalPerServing": 460
+  },
+  {
+   "name": "Khuushuur",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "lamb",
+    "street-food",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried meat pastry.",
+   "prepMin": 40,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Minced mutton",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fill.",
+    "Fry 3 minutes per side."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Tsuivan",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Steamed noodles with meat.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour noodles",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mutton",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry meat.",
+    "Steam noodles 20 minutes."
+   ],
+   "kcalPerServing": 540
+  },
+  {
+   "name": "Boodog Stew",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "lamb"
+   ],
+   "spiceLevel": 0,
+   "description": "Mutton and potato stew.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Mutton",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown the mutton in a pot for 10 minutes.",
+    "Add the onion and 800 ml water and simmer for 1 hour.",
+    "Add the potatoes and cook for 25 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Aaruul",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Dried curds.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain yoghurt",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cheesecloth",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Hang the yoghurt in cheesecloth to drain for 12 hours.",
+    "Cut the curd into pieces and dry in the sun or a low oven at 60C for 6 hours."
+   ],
+   "kcalPerServing": 120
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Suutei Tsai",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Salted milk tea.",
+   "prepMin": 3,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green tea",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the tea in the water for 10 minutes.",
+    "Add the milk and salt and simmer for 5 minutes."
+   ],
+   "kcalPerServing": 110,
+   "isHot": true,
+   "category": "drink"
+  },
+  {
+   "name": "Airag-Style Soured Milk",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Soured milk drink, non-alcoholic.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain yoghurt",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk the yoghurt, water and salt together.",
+    "Chill for 30 minutes and serve."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false,
+   "category": "drink"
+  }
+ ]
+}

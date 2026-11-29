@@ -29,6 +29,12 @@ class LocalContentRepository extends ContentRepository {
   final Map<String, List<Recipe>> _drinks = {};
   List<PantryItem>? _pantry;
   Map<String, dynamic>? _trending;
+  Map<String, dynamic>? _world;
+
+  /// Community catalogs for the non-Signature countries, merged into one file
+  /// (assets/data/world_catalog.json) so the whole world loads in one request.
+  Future<Map<String, dynamic>> _worldCatalog() async =>
+      _world ??= Map<String, dynamic>.from(await _json('assets/data/world_catalog.json', const {}) as Map);
 
   Future<dynamic> _json(String path, Object fallback) async {
     try {
@@ -64,15 +70,19 @@ class LocalContentRepository extends ContentRepository {
       return Recipe.fromJson(m);
     }
 
-    final foods = ((await _json('assets/data/recipes/$cid.json', const [])) as List)
+    // Only the curated Signature countries have per-country files; the rest live in
+    // world_catalog.json (avoids hundreds of missing-file requests on the web).
+    final curated = (await countries()).any((c) => c.id == cid && c.signature);
+    final foods = (!curated ? const [] : (await _json('assets/data/recipes/$cid.json', const [])) as List)
         .whereType<Map>()
         .map((e) => sig(e, RecipeKind.food))
         .toList();
-    final drinks = ((await _json('assets/data/drinks/$cid.json', const [])) as List)
+    final drinks = (!curated ? const [] : (await _json('assets/data/drinks/$cid.json', const [])) as List)
         .whereType<Map>()
         .map((e) => sig(e, RecipeKind.drink))
         .toList();
-    final cat = (await _json('assets/data/catalog/$cid.json', const {})) as Map;
+    var cat = !curated ? const {} : (await _json('assets/data/catalog/$cid.json', const {})) as Map;
+    if (cat.isEmpty) cat = ((await _worldCatalog())[cid] as Map?) ?? const {};
     final sigTitles = {...foods, ...drinks}.map((r) => normalize(r.title)).toSet();
     List<Recipe> community(String key, bool drink) {
       final list = (cat[key] as List? ?? const [])
@@ -94,6 +104,42 @@ class LocalContentRepository extends ContentRepository {
 
   Map<String, dynamic> _findCat(Map cat, String key, String title) => Map<String, dynamic>.from(
       (cat[key] as List).firstWhere((e) => '${(e as Map)['name']}' == title) as Map);
+
+  @override
+  Future<PageResult<Country>> countriesPage({String search = '', String? region, Object? cursor, int limit = kPageSize}) async {
+    var list = (await countries()).where((c) => region == null || c.region == region);
+    if (search.trim().isNotEmpty) {
+      final scored = list
+          .map((c) => (c, matchScore(search, [c.name, c.adjective, c.iso2, ...c.nameTranslations.values])))
+          .where((e) => e.$2 > 0)
+          .toList()
+        ..sort((a, b) => b.$2.compareTo(a.$2));
+      list = scored.map((e) => e.$1);
+    }
+    final all = list.toList();
+    final start = ((cursor as int?) ?? 0).clamp(0, all.length);
+    final end = (start + limit).clamp(0, all.length);
+    return PageResult(items: all.sublist(start, end), cursor: end, hasMore: end < all.length);
+  }
+
+  @override
+  Future<void> submitRecipe({
+    required String countryId,
+    required String dishName,
+    required String ingredients,
+    required String steps,
+    required String kind,
+    String? userId,
+    String? authorName,
+  }) =>
+      _requests.addSubmission({
+        'countryId': countryId,
+        'dishName': dishName,
+        'ingredients': ingredients,
+        'steps': steps,
+        'kind': kind,
+        'authorName': authorName,
+      });
 
   Future<List<Recipe>> _pool(RecipeQuery q) async {
     final drinks = q.kind == RecipeKind.drink || q.filter == RecipeFilter.drinks;

@@ -1,0 +1,397 @@
+{
+ "foods": [
+  {
+   "name": "Sarmale",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Pickled cabbage rolls with pork and rice, simmered long and slow.",
+   "prepMin": 40,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pickled cabbage",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix pork, rice, fried onion and paprika.",
+    "Roll into cabbage leaves.",
+    "Pack in a pot with tomato paste and water and simmer for 2 hours."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Mămăligă cu Brânză și Smântână",
+   "aliases": [
+    "Mamaliga"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort",
+    "dairy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Cornmeal polenta with salty cheese and sour cream, the Carpathian staple.",
+   "prepMin": 5,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Brânză cheese",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil salted water, rain in the cornmeal and stir for 20 minutes.",
+    "Stir in butter.",
+    "Serve with cheese and sour cream."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Mici",
+   "aliases": [
+    "Mititei"
+   ],
+   "category": "street",
+   "tags": [
+    "beef",
+    "grill",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Skinless grilled sausages scented with garlic and spices, eaten with mustard.",
+   "prepMin": 20,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Baking soda",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix meats with crushed garlic, soda, pepper and paprika.",
+    "Chill for 4 hours.",
+    "Shape into rolls and grill for 10 to 12 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Ciorbă de Perișoare",
+   "aliases": [
+    "Ciorba de perisoare"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Sour soup with meatballs and vegetables, finished with lovage.",
+   "prepMin": 25,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Minced pork",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peppers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Borș (sour liquid) or lemon juice",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer vegetables in 1.5 litres water for 15 minutes.",
+    "Mix mince and rice, roll into balls and add.",
+    "Cook 20 minutes, add sour liquid and simmer 5 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Papanași",
+   "aliases": [
+    "Papanasi"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert",
+    "fried",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried cheese doughnuts crowned with sour cream and cherry jam.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fresh curd cheese",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cherry jam",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix cheese, eggs, flour and sugar into a dough.",
+    "Shape into rings and balls.",
+    "Fry for 4 minutes per side. Top with sour cream and jam."
+   ],
+   "kcalPerServing": 540
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Socată",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Homemade elderflower drink, fresh and floral.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Elderflower heads",
+     "amount": 10,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemons",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Steep elderflowers, sliced lemons and sugar in water for 48 hours.",
+    "Strain and chill."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Lapte cu Miere",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "dairy",
+    "quick"
+   ],
+   "description": "Warm milk with honey, a comforting bedtime drink.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Warm the milk for 4 minutes.",
+    "Stir in honey and cinnamon."
+   ],
+   "kcalPerServing": 160,
+   "isHot": true
+  }
+ ]
+}

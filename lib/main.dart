@@ -30,7 +30,7 @@ Future<void> main() async {
   await repo.probe();
   final content = ContentProvider(repo);
   await content.init();
-  final auth = AuthService();
+  final auth = AuthService(prefs);
   auth.ensureSignedIn();
 
   runApp(MultiProvider(

@@ -12,6 +12,7 @@ import '../state/settings_provider.dart';
 import '../widgets/recipe_card.dart';
 import '../widgets/search_fallback.dart';
 import '../widgets/sheets.dart';
+import 'all_countries_screen.dart';
 
 const _drinkFilters = [
   RecipeFilter.all,
@@ -97,7 +98,16 @@ class _DrinksScreenState extends State<DrinksScreen> {
                     },
                   ),
                 ),
-                for (final c in content.countries)
+                if (country != null && !country.signature)
+                  Padding(
+                    padding: const EdgeInsets.only(right: 8),
+                    child: ChoiceChip(
+                      label: Text('${country.flagEmoji} ${country.localizedName(context.lang)}'),
+                      selected: true,
+                      onSelected: (_) {},
+                    ),
+                  ),
+                for (final c in content.signatureCountries)
                   Padding(
                     padding: const EdgeInsets.only(right: 8),
                     child: ChoiceChip(
@@ -109,6 +119,17 @@ class _DrinksScreenState extends State<DrinksScreen> {
                       },
                     ),
                   ),
+                ActionChip(
+                  avatar: const Icon(Icons.public_rounded, size: 18),
+                  label: Text(context.tr('more_countries')),
+                  onPressed: () async {
+                    final c = await pickCountry(context);
+                    if (c != null) {
+                      _country = c.id;
+                      _update();
+                    }
+                  },
+                ),
               ],
             ),
           ),

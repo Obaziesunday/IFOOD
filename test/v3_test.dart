@@ -1,0 +1,145 @@
+import 'dart:io';
+
+import 'package:flutter_test/flutter_test.dart';
+import 'package:ifood/data/local_content_repository.dart';
+import 'package:ifood/models/filters.dart';
+import 'package:ifood/models/recipe.dart';
+import 'package:ifood/screens/rescue_screen.dart';
+import 'package:ifood/services/auth_service.dart';
+import 'package:ifood/services/budget_planner.dart';
+import 'package:ifood/services/fridge_matcher.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+Recipe r(String id, List<String> ings, {String category = 'main', List<String> tags = const []}) => Recipe.fromJson({
+      'id': 'nigeria-$id',
+      'countryId': 'nigeria',
+      'title': id,
+      'servings': 4,
+      'category': category,
+      'tags': tags,
+      'ingredients': [for (final i in ings) {'name': i, 'amount': 1, 'unit': 'piece', 'aisle': 'produce'}],
+    });
+
+void main() {
+  final repo = LocalContentRepository(reader: (p) async => File(p).readAsString());
+  setUp(() => SharedPreferences.setMockInitialValues({}));
+
+  group('All countries', () {
+    test('195 countries, 10 signature first, paginated + searchable', () async {
+      final all = await repo.countries();
+      expect(all.length, 195);
+      expect(all.take(10).every((c) => c.signature), isTrue);
+      final seen = <String>{};
+      Object? cursor;
+      var more = true;
+      while (more) {
+        final p = await repo.countriesPage(cursor: cursor, limit: 40);
+        seen.addAll(p.items.map((c) => c.id));
+        cursor = p.cursor;
+        more = p.hasMore;
+      }
+      expect(seen.length, 195);
+      final fr = await repo.countriesPage(search: 'franc');
+      expect(fr.items.first.id, 'france');
+      final africa = await repo.countriesPage(region: 'Africa', limit: 500);
+      expect(africa.items.length, greaterThan(40));
+    });
+
+    test('a non-signature country has community dishes and drinks', () async {
+      final foods = await repo.recipes(const RecipeQuery(countryId: 'france'), limit: 100);
+      final drinks = await repo.recipes(const RecipeQuery(countryId: 'france', kind: RecipeKind.drink), limit: 100);
+      expect(foods.items.length, greaterThanOrEqualTo(4));
+      expect(drinks.items.length, greaterThanOrEqualTo(2));
+      expect(foods.items.every((x) => x.type == RecipeType.community), isTrue);
+      final c = (await repo.countries()).firstWhere((c) => c.id == 'france');
+      expect(c.flagEmoji, '🇫🇷');
+      expect(c.greeting, isNotEmpty);
+    });
+  });
+
+  group('Fridge To Feast', () {
+    test('covers() distinguishes chicken from chicken stock', () {
+      expect(covers('Chicken', 'Chicken thighs, bone-in'), isTrue);
+      expect(covers('Chicken', 'Chicken stock'), isFalse);
+      expect(covers('Tomato', 'Tomatoes'), isTrue);
+      expect(covers('Tomato paste', 'Tomato paste'), isTrue);
+    });
+
+    test('70%+ matches sorted by %, staples ignored, no-shopping badge', () async {
+      final res = await FridgeMatcher.match(
+        recipes: [
+          r('a', ['Chicken', 'Onion', 'Tomato', 'Salt', 'Vegetable oil']),
+          r('b', ['Chicken', 'Onion', 'Rice', 'Garlic']),
+          r('c', ['Beef', 'Yam', 'Okra']),
+        ],
+        have: {'Chicken', 'Onion', 'Tomato', 'Garlic'},
+        location: 'uk',
+        pantryFor: (_) async => {},
+      );
+      expect(res.map((m) => m.recipe.title), ['a', 'b']);
+      expect(res.first.percent, 100);
+      expect(res.first.noShopping, isTrue);
+      expect(res[1].percent, 75);
+      expect(res[1].missing.single.ingredient.name, 'Rice');
+    });
+
+    test('real data: onion, tomato, rice, chicken finds dishes', () async {
+      final all = (await repo.recipes(const RecipeQuery(countryId: 'nigeria'), limit: 1000)).items;
+      final res = await FridgeMatcher.match(
+        recipes: all,
+        have: {'Onion', 'Tomato', 'Rice', 'Chicken', 'Scotch bonnet', 'Bell pepper', 'Tomato paste', 'Stock cube', 'Thyme', 'Curry powder', 'Garlic', 'Ginger'},
+        location: 'uk',
+        pantryFor: (_) async => {},
+      );
+      expect(res, isNotEmpty);
+      expect(res.every((m) => m.percent >= 70), isTrue);
+    });
+  });
+
+  group('Eat On A Budget', () {
+    test('14 meals, within budget, buy-once groups, cost per meal', () async {
+      final all = <Recipe>[];
+      for (final c in ['nigeria', 'ghana', 'india', 'uk', 'mexico', 'italy']) {
+        all.addAll((await repo.recipes(RecipeQuery(countryId: c), limit: 1000)).items);
+      }
+      final plan = BudgetPlanner.build(recipes: all, family: 4, location: 'uk', budget: 75);
+      expect(plan.slots.length, 14);
+      expect(plan.slots.map((s) => '${s.day}-${s.mealType}').toSet().length, 14);
+      expect(plan.fits, isTrue, reason: 'total ${plan.total}');
+      expect(plan.groups, isNotEmpty);
+      for (final g in plan.groups) {
+        expect(g.recipes.length, 3);
+      }
+      expect(plan.perMeal, greaterThan(0));
+      expect(plan.shopping, isNotEmpty);
+    });
+  });
+
+  group('Rescue My Dish', () {
+    test('variant follows the dish', () {
+      expect(rescueVariant('salty', r('x', ['Rice'], category: 'rice')), 'rice');
+      expect(rescueVariant('salty', r('x', ['Beef'], tags: ['grill'])), 'dry');
+      expect(rescueVariant('thick', r('x', ['Rice'], category: 'rice')), 'sauce');
+      expect(guessProblem({'lightness': .1, 'saturation': .3, 'glare': 0, 'contrast': .1}), 'burnt');
+    });
+  });
+
+  group('Accounts', () {
+    test('guest → device email account → log out', () async {
+      final prefs = await SharedPreferences.getInstance();
+      final a = AuthService(prefs);
+      expect(a.hasChosen, isFalse);
+      a.continueAsGuest();
+      expect(a.isGuest, isTrue);
+      expect(await a.signInWithEmail(email: 'bad', password: '123456', create: true), 'login_bad_email');
+      expect(await a.signInWithEmail(email: 'ada@example.com', password: 'secret1', name: 'Ada', create: true), isNull);
+      expect(a.isSignedIn, isTrue);
+      expect(a.displayName, 'Ada');
+      await a.signOut();
+      expect(a.hasChosen, isFalse);
+      expect(await a.signInWithEmail(email: 'ada@example.com', password: 'wrong12', create: false), 'login_wrong_password');
+      expect(await a.signInWithEmail(email: 'ada@example.com', password: 'secret1', create: false), isNull);
+      expect(await a.signInWithGoogle(), 'login_needs_service');
+    });
+  });
+}
