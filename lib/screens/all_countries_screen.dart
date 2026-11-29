@@ -172,7 +172,7 @@ class _AllCountriesScreenState extends State<AllCountriesScreen> {
                           decoration: BoxDecoration(color: kBrandSecondary.withValues(alpha: 0.25), borderRadius: BorderRadius.circular(8)),
                           child: Text('⭐ ${context.tr('badge_signature')}', style: t.textTheme.labelSmall),
                         )
-                      : const Icon(Icons.chevron_right_rounded),
+                      : Text('⏳ ${context.tr('badge_coming_soon')}', style: t.textTheme.labelSmall),
                   onTap: () => _open(c),
                 ),
               );

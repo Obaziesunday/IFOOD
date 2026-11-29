@@ -13,11 +13,11 @@ import '../widgets/recipe_card.dart';
 import '../widgets/search_fallback.dart';
 import '../widgets/sheets.dart';
 import 'all_countries_screen.dart';
+import 'country_detail_screen.dart' show ComingSoonCard;
 
 const _drinkFilters = [
   RecipeFilter.all,
   RecipeFilter.signature,
-  RecipeFilter.community,
   RecipeFilter.withVideo,
   RecipeFilter.quick,
   RecipeFilter.sweet,
@@ -178,6 +178,12 @@ class _DrinksScreenState extends State<DrinksScreen> {
         ListenableBuilder(
           listenable: _pager,
           builder: (ctx, _) {
+            if (country != null && !country.signature) {
+              return SliverPadding(
+                padding: const EdgeInsets.fromLTRB(20, 8, 20, 30),
+                sliver: SliverToBoxAdapter(child: ComingSoonCard(country: country)),
+              );
+            }
             if (_pager.loadedOnce && !_pager.loading && _pager.items.isEmpty) {
               return SliverPadding(
                 padding: const EdgeInsets.fromLTRB(20, 8, 20, 30),

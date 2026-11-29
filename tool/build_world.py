@@ -2,12 +2,12 @@
 """Merge world-country sources into the app's bundled data.
 
 - tool/world_meta/<id>.json      -> assets/data/countries.json (after the 10 Signature countries)
-- assets/data/catalog/<id>.json  (non-Signature, as written by contributors) is moved to
-  tool/world_catalog/<id>.json, and all of tool/world_catalog/*.json is merged into
-  assets/data/world_catalog.json  ({id: {foods, drinks}})
+- Draft dishes for non-Signature countries live in tool/unverified_catalog/world/<id>.json and are
+  merged into tool/unverified_catalog/world_catalog.json. They are NOT bundled into the app: only
+  verified Signature recipes ship. Countries without them show "Coming Soon".
 Re-run after adding or editing any world country.
 """
-import json, os, shutil, sys
+import json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from world_countries import WORLD, LEGACY, cid as make_id, flag
 
@@ -25,16 +25,13 @@ for c in countries:
     c['region'] = REGIONS[c['id']]
 countries.sort(key=lambda c: c['order'])
 
-os.makedirs(D('tool/world_catalog'), exist_ok=True)
+os.makedirs(D('tool/unverified_catalog/world'), exist_ok=True)
 missing = []
 world = []
 for iso, name in WORLD:
     i = make_id(iso, name)
     if i in SIG:
         continue
-    src = D('assets/data/catalog', f'{i}.json')
-    if os.path.exists(src):
-        shutil.move(src, D('tool/world_catalog', f'{i}.json'))
     mp = D('tool/world_meta', f'{i}.json')
     if not os.path.exists(mp):
         missing.append(i)
@@ -49,8 +46,8 @@ for n, c in enumerate(world):
 json.dump(countries + world, open(D('assets/data/countries.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 merged = {}
-for f in sorted(os.listdir(D('tool/world_catalog'))):
+for f in sorted(os.listdir(D('tool/unverified_catalog/world'))):
     if f.endswith('.json'):
-        merged[f[:-5]] = json.load(open(D('tool/world_catalog', f), encoding='utf-8'))
-json.dump(merged, open(D('assets/data/world_catalog.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+        merged[f[:-5]] = json.load(open(D('tool/unverified_catalog/world', f), encoding='utf-8'))
+json.dump(merged, open(D('tool/unverified_catalog/world_catalog.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print(f'countries: {len(countries)} signature + {len(world)} world; catalogs merged: {len(merged)}; missing meta: {missing[:10]}{"…" if len(missing) > 10 else ""} ({len(missing)})')

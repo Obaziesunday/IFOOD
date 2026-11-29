@@ -91,6 +91,9 @@ class FirestoreContentRepository extends ContentRepository {
 
   Recipe _toRecipe(DocumentSnapshot<Map<String, dynamic>> d) => Recipe.fromJson({...d.data()!, 'id': d.id});
 
+  /// Signature-only rule: anything not marked `type: signature` is never shown.
+  static bool _publishable(Recipe r) => r.isSignature;
+
   @override
   Future<PageResult<Recipe>> recipes(RecipeQuery q, {Object? cursor, int limit = kPageSize}) async {
     final search = q.search.trim();
@@ -99,7 +102,7 @@ class FirestoreContentRepository extends ContentRepository {
       if (cursor is DocumentSnapshot) query = query.startAfterDocument(cursor);
       final snap = await query.get();
       return PageResult(
-          items: snap.docs.map(_toRecipe).toList(),
+          items: snap.docs.map(_toRecipe).where(_publishable).toList(),
           cursor: snap.docs.isEmpty ? cursor : snap.docs.last,
           hasMore: snap.docs.length == limit);
     }
@@ -118,6 +121,7 @@ class FirestoreContentRepository extends ContentRepository {
       if (snap.docs.isNotEmpty) cur = snap.docs.last;
       out.addAll(snap.docs
           .map(_toRecipe)
+          .where(_publishable)
           .where((r) => q.filter == RecipeFilter.drinks || q.filter.matches(r))
           .where((r) => LocalContentRepository.score(r, search) > 0));
     }
@@ -129,7 +133,7 @@ class FirestoreContentRepository extends ContentRepository {
   Future<Recipe?> recipe(String id) async {
     for (final c in ['recipes', 'drinks']) {
       final d = await db.collection(c).doc(id).get();
-      if (d.exists) return _toRecipe(d);
+      if (d.exists && _publishable(_toRecipe(d))) return _toRecipe(d);
     }
     return null;
   }

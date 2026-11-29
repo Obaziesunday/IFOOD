@@ -19,10 +19,10 @@ void main() {
       final all = await repo.recipes(RecipeQuery(countryId: c.id), limit: 5000);
       final drinks = await repo.recipes(RecipeQuery(countryId: c.id, kind: RecipeKind.drink), limit: 5000);
       expect(sig.items.length, greaterThanOrEqualTo(5), reason: c.id);
-      if (File('assets/data/catalog/${c.id}.json').existsSync()) {
-        expect(all.items.length - sig.items.length, greaterThanOrEqualTo(100), reason: c.id);
-        expect(drinks.items.length, greaterThanOrEqualTo(17), reason: c.id);
-      }
+      // Signature-only: every recipe shown is a Signature recipe.
+      expect(all.items.length, sig.items.length, reason: c.id);
+      expect(drinks.items.every((d) => d.isSignature), isTrue, reason: c.id);
+      expect(drinks.items.length, greaterThanOrEqualTo(2), reason: c.id);
       for (final r in sig.items) {
         expect(r.steps.length, greaterThanOrEqualTo(6), reason: r.id);
         expect(r.translations.keys, containsAll(['fr', 'es', 'pt', 'pcm', 'hi']), reason: r.id);

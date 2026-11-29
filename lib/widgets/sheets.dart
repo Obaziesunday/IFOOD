@@ -11,6 +11,7 @@ import '../state/planner_provider.dart';
 import '../state/recipe_pager.dart';
 import '../state/settings_provider.dart';
 import '../screens/all_countries_screen.dart';
+import '../screens/country_detail_screen.dart' show ComingSoonCard;
 import 'recipe_card.dart';
 import 'search_fallback.dart';
 
@@ -211,6 +212,10 @@ class _RecipePickerState extends State<_RecipePicker> {
         child: ListenableBuilder(
           listenable: _pager,
           builder: (context, _) {
+            final sel = content.country(_country);
+            if (sel != null && !sel.signature) {
+              return ListView(padding: const EdgeInsets.all(16), children: [ComingSoonCard(country: sel)]);
+            }
             if (_pager.loadedOnce && _pager.items.isEmpty && _search.text.trim().isNotEmpty) {
               return ListView(padding: const EdgeInsets.all(16), children: [
                 SearchFallback(

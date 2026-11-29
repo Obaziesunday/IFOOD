@@ -91,7 +91,7 @@ async function main() {
   const countries = read('countries.json', []);
   const videos = read('videos.json', {});
   const trending = read('trending.json', {});
-  const world = read('world_catalog.json', {});
+  // Signature-only: unverified community drafts (tool/unverified_catalog) are never uploaded.
   const writes = []; // [collection, id, data]
   for (const c of countries) {
     const ckw = new Set();
@@ -100,9 +100,6 @@ async function main() {
     const sigTitles = new Set();
     for (const r of read(`recipes/${c.id}.json`, [])) { sigTitles.add(normalize(r.title)); writes.push(['recipes', r.id, finalize(r, 'food', videos)]); }
     for (const r of read(`drinks/${c.id}.json`, [])) { sigTitles.add(normalize(r.title)); writes.push(['drinks', r.id, finalize({ ...r, category: 'drink' }, 'drink', videos)]); }
-    const cat = read(`catalog/${c.id}.json`, null) || world[c.id] || { foods: [], drinks: [] };
-    for (const e of cat.foods || []) if (!sigTitles.has(normalize(e.name))) { const r = communityFromCatalog(c.id, e, false); writes.push(['recipes', r.id, finalize(r, 'food', videos)]); }
-    for (const e of cat.drinks || []) if (!sigTitles.has(normalize(e.name))) { const r = communityFromCatalog(c.id, e, true); writes.push(['drinks', r.id, finalize(r, 'drink', videos)]); }
     for (const p of read(`pantry/${c.id}.json`, [])) {
       const kw = new Set();
       [p.name, ...(p.aliases || []), ...Object.values(p.nameTranslations || {})].forEach((t) => normalize(t).split(' ').filter(Boolean).forEach((w) => { for (let i = Math.min(3, w.length); i <= w.length; i++) kw.add(w.slice(0, i)); }));

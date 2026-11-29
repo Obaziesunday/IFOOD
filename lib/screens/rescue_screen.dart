@@ -4,7 +4,9 @@ import 'package:provider/provider.dart';
 
 import '../core/l10n.dart';
 import '../models/recipe.dart';
-import '../services/photo_check_service.dart';
+import 'package:flutter/foundation.dart' show Uint8List;
+
+import '../services/vision_service.dart';
 import '../state/cook_session_provider.dart';
 import '../state/library_provider.dart';
 
@@ -62,18 +64,38 @@ class _RescueScreenState extends State<RescueScreen> {
   bool _guessed = false;
   bool _counted = false;
 
+  // Photo diagnosis: ranked guesses, the one being shown, and whether the user confirmed it.
+  List<PotDiagnosis> _guesses = const [];
+  int _guessIndex = 0;
+  bool _confirmed = false;
+  bool _diagnosing = false;
+  Uint8List? _photoBytes;
+
   Future<void> _photo() async {
+    final vision = context.read<VisionService>();
+    final recipe = widget.recipe ?? context.read<CookSessionProvider>().recipe;
+    final lang = context.lang;
     try {
-      final x = await ImagePicker().pickImage(source: ImageSource.camera, maxWidth: 1024, imageQuality: 80);
+      final x = await ImagePicker().pickImage(source: ImageSource.camera, maxWidth: 1024, imageQuality: 85);
       if (x == null) return;
-      final m = HeuristicPhotoCheckService.imageMetrics(await x.readAsBytes());
+      final bytes = await x.readAsBytes();
       if (!mounted) return;
-      final g = guessProblem(m);
       setState(() {
-        _problem = g;
-        _guessed = g != null;
+        _photoBytes = bytes;
+        _diagnosing = true;
+        _guesses = const [];
       });
-      if (g == null) {
+      final g = await vision.diagnosePot(bytes, recipe: recipe, lang: lang);
+      if (!mounted) return;
+      setState(() {
+        _diagnosing = false;
+        _guesses = g;
+        _guessIndex = 0;
+        _confirmed = false;
+        _problem = g.isEmpty ? null : g.first.problem;
+        _guessed = g.isNotEmpty;
+      });
+      if (g.isEmpty) {
         ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(context.tr('rescue_photo_unsure'))));
       }
     } catch (_) {
@@ -81,6 +103,56 @@ class _RescueScreenState extends State<RescueScreen> {
         ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(context.tr('camera_unavailable'))));
       }
     }
+  }
+
+  Widget _diagnosisCard(BuildContext context, PotDiagnosis d) {
+    final t = Theme.of(context);
+    final pct = (d.confidence * 100).round();
+    final evidence = [
+      ...d.evidence,
+      for (final (k, args) in d.evidenceKeys) context.tr(k, args),
+    ];
+    return Card(
+      margin: const EdgeInsets.only(bottom: 12),
+      color: t.colorScheme.primary.withValues(alpha: 0.08),
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Row(children: [
+            if (_photoBytes != null)
+              ClipRRect(
+                borderRadius: BorderRadius.circular(10),
+                child: Image.memory(_photoBytes!, width: 56, height: 56, fit: BoxFit.cover),
+              ),
+            if (_photoBytes != null) const SizedBox(width: 12),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(
+                  context.tr(_guessIndex == 0 ? 'rescue_best_guess' : 'rescue_next_guess', {'n': _guessIndex + 1}),
+                  style: t.textTheme.labelLarge,
+                ),
+                Text(context.tr('rescue_p_${d.problem}'), style: t.textTheme.titleLarge),
+              ]),
+            ),
+            Column(children: [
+              Text('$pct%', style: t.textTheme.titleLarge?.copyWith(color: t.colorScheme.primary)),
+              Text(context.tr('confidence'), style: t.textTheme.labelSmall),
+            ]),
+          ]),
+          if (evidence.isNotEmpty) ...[
+            const SizedBox(height: 10),
+            Text(context.tr('rescue_evidence'), style: t.textTheme.labelLarge),
+            for (final e in evidence)
+              Padding(padding: const EdgeInsets.only(top: 3), child: Text('• $e', style: t.textTheme.bodyMedium)),
+          ],
+          if (_confirmed)
+            Padding(
+              padding: const EdgeInsets.only(top: 8),
+              child: Text('✅ ${context.tr('rescue_confirmed')}', style: t.textTheme.bodyMedium),
+            ),
+        ]),
+      ),
+    );
   }
 
   void _finish() {
@@ -121,6 +193,7 @@ class _RescueScreenState extends State<RescueScreen> {
                   onTap: () => setState(() {
                     _problem = e.key;
                     _guessed = false;
+                    _guesses = const [];
                   }),
                   child: Padding(
                     padding: const EdgeInsets.symmetric(horizontal: 12),
@@ -145,15 +218,51 @@ class _RescueScreenState extends State<RescueScreen> {
           icon: const Icon(Icons.photo_camera_rounded),
           label: Text(context.tr('rescue_photo')),
         ),
+        if (_diagnosing)
+          Padding(
+            padding: const EdgeInsets.all(20),
+            child: Row(children: [
+              const SizedBox(width: 20, height: 20, child: CircularProgressIndicator(strokeWidth: 2)),
+              const SizedBox(width: 12),
+              Expanded(child: Text(context.tr('rescue_diagnosing'))),
+            ]),
+          ),
         if (p != null) ...[
           const SizedBox(height: 20),
-          if (_guessed)
-            Padding(
-              padding: const EdgeInsets.only(bottom: 8),
-              child: Text(context.tr('rescue_photo_guess', {'problem': context.tr('rescue_p_$p')}),
-                  style: t.textTheme.bodyMedium?.copyWith(fontStyle: FontStyle.italic)),
-            ),
+          if (_guessed && _guesses.isNotEmpty) _diagnosisCard(context, _guesses[_guessIndex]),
           _FixCard(problem: p, variant: rescueVariant(p, widget.recipe ?? session.recipe)),
+          if (_guessed && _guesses.isNotEmpty && !_confirmed) ...[
+            const SizedBox(height: 12),
+            Text(context.tr('rescue_is_this_right'), style: t.textTheme.titleMedium, textAlign: TextAlign.center),
+            const SizedBox(height: 8),
+            Row(children: [
+              Expanded(
+                child: FilledButton.icon(
+                  onPressed: () => setState(() => _confirmed = true),
+                  icon: const Icon(Icons.check_rounded),
+                  label: Text(context.tr('yes')),
+                ),
+              ),
+              const SizedBox(width: 10),
+              Expanded(
+                child: OutlinedButton.icon(
+                  onPressed: () => setState(() {
+                    if (_guessIndex + 1 < _guesses.length) {
+                      _guessIndex++;
+                      _problem = _guesses[_guessIndex].problem;
+                    } else {
+                      _guesses = const [];
+                      _guessed = false;
+                      _problem = null;
+                      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(context.tr('rescue_out_of_guesses'))));
+                    }
+                  }),
+                  icon: const Icon(Icons.close_rounded),
+                  label: Text(context.tr('no_next_fix')),
+                ),
+              ),
+            ]),
+          ],
         ],
         const SizedBox(height: 20),
         if (widget.fromCookMode || session.active)

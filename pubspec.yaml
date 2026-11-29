@@ -52,6 +52,7 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   crypto: ^3.0.8
+  cloud_functions: ^7.1.0
 
 dev_dependencies:
   flutter_test:
@@ -75,7 +76,6 @@ flutter:
     - assets/data/
     - assets/data/recipes/
     - assets/data/drinks/
-    - assets/data/catalog/
     - assets/data/pantry/
     - assets/sounds/
   fonts:

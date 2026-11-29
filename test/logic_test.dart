@@ -154,8 +154,9 @@ void main() {
           cursor = p.cursor;
           more = p.hasMore;
         }
-        expect(all.length, n + 30);
-        expect(all.take(n).every((r) => r.isSignature), isTrue);
+        // Unverified community drafts are never shown (Signature-only rule).
+        expect(all.length, n);
+        expect(all.every((r) => r.isSignature), isTrue);
         expect(all.map((r) => r.id).toSet().length, all.length);
       });
     }
@@ -165,17 +166,15 @@ void main() {
       Future<int> count(RecipeFilter f) async =>
           (await repo.recipes(RecipeQuery(countryId: 'nigeria', filter: f), limit: 1000)).items.length;
       expect(await count(RecipeFilter.signature), 10);
-      expect(await count(RecipeFilter.community), 5);
+      expect(await count(RecipeFilter.community), 0);
       expect(await count(RecipeFilter.withVideo), 1);
-      expect(await count(RecipeFilter.quick), 5 + 5); // even signatures (20 min) + community (25 min)
+      expect(await count(RecipeFilter.quick), 5); // even signatures (20 min)
     });
 
-    test('search finds community dishes and other countries', () async {
+    test('search: unverified dishes stay hidden, other countries are found', () async {
       final repo = repoWith(5, catalogFoods: 3);
       final banga = await repo.recipes(const RecipeQuery(countryId: 'nigeria', search: 'banga'));
-      expect(banga.items.single.title, 'Banga Soup');
-      expect(banga.items.single.type, RecipeType.community);
-      expect(banga.items.single.steps.first.timerSec, 900);
+      expect(banga.items, isEmpty); // → Request / vote card instead
       final tacosHere = await repo.recipes(const RecipeQuery(countryId: 'nigeria', search: 'tacos'));
       expect(tacosHere.items, isEmpty);
       final tacosAnywhere = await repo.recipes(const RecipeQuery(search: 'tacos'));

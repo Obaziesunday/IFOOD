@@ -136,9 +136,19 @@ class BudgetPlanner {
     }
     var meals = [for (final g in groups) ...g.recipes, ...extras];
 
-    // 3. Spread each group across the week: round-robin over groups.
+    // 3. Spread each group across the week: round-robin over groups (repeats allowed).
     List<Recipe> spread(List<Recipe> ms) {
-      final buckets = [for (final g in groups) g.recipes.where(ms.contains).toList(), extras.where(ms.contains).toList()];
+      final pool = [...ms];
+      final buckets = <List<Recipe>>[];
+      for (final g in groups) {
+        final b = <Recipe>[];
+        for (final r in g.recipes) {
+          final i = pool.indexWhere((x) => identical(x, r));
+          if (i >= 0) b.add(pool.removeAt(i));
+        }
+        buckets.add(b);
+      }
+      buckets.add(pool);
       final out = <Recipe>[];
       var i = 0;
       while (buckets.any((b) => b.isNotEmpty)) {
@@ -171,11 +181,20 @@ class BudgetPlanner {
     var (list, total, saving) = shop(meals);
     // 4. Over budget? Swap the priciest meal for the cheapest unused one.
     final unused = cands.where((r) => !used.contains(r.id)).toList();
-    for (var guard = 0; total > budget && guard < 40 && unused.isNotEmpty; guard++) {
+    for (var guard = 0; total > budget && guard < 40; guard++) {
       meals.sort((a, b) => cost(b).compareTo(cost(a)));
       final worst = meals.first;
-      final cheaper = unused.firstWhere((r) => cost(r) < cost(worst), orElse: () => worst);
-      if (identical(cheaper, worst)) break;
+      var cheaper = unused.firstWhere((r) => cost(r) < cost(worst), orElse: () => worst);
+      if (identical(cheaper, worst)) {
+        // Out of new dishes: cook one of the cheapest dishes twice this week.
+        final counts = <Recipe, int>{};
+        for (final m in meals) {
+          counts[m] = (counts[m] ?? 0) + 1;
+        }
+        final repeat = meals.reversed.where((r) => (counts[r] ?? 0) < 2 && cost(r) < cost(worst)).firstOrNull;
+        if (repeat == null) break;
+        cheaper = repeat;
+      }
       unused.remove(cheaper);
       meals = [cheaper, ...meals.skip(1)];
       for (final g in groups) {

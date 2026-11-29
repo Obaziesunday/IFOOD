@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart' show Uint8List;
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:provider/provider.dart';
@@ -5,6 +6,7 @@ import 'package:provider/provider.dart';
 import '../core/l10n.dart';
 import '../core/units.dart';
 import '../services/fridge_matcher.dart';
+import '../services/vision_service.dart';
 import '../services/shopping_service.dart';
 import '../state/content_provider.dart';
 import '../state/library_provider.dart';
@@ -25,7 +27,13 @@ class _FridgeScreenState extends State<FridgeScreen> {
   bool _usePantry = true;
   final _add = TextEditingController();
   Future<List<FridgeMatch>>? _results;
-  bool _photoTaken = false;
+  bool _detecting = false;
+  bool _manualFallback = false;
+  Uint8List? _photo;
+
+  /// AI suggestions from the photo, awaiting the user's confirm / delete.
+  List<DetectedIngredient> _detected = const [];
+  final Set<String> _keep = {};
 
   @override
   void initState() {
@@ -44,13 +52,47 @@ class _FridgeScreenState extends State<FridgeScreen> {
     context.read<LibraryProvider>().setFridge(_have);
   }
 
-  Future<void> _photo() async {
+  Future<void> _takePhoto() async {
+    final vision = context.read<VisionService>();
     try {
-      final x = await ImagePicker().pickImage(source: ImageSource.camera, maxWidth: 1024, imageQuality: 80);
-      if (x != null && mounted) setState(() => _photoTaken = true);
+      final x = await ImagePicker().pickImage(source: ImageSource.camera, maxWidth: 1024, imageQuality: 85);
+      if (x == null || !mounted) return;
+      final bytes = await x.readAsBytes();
+      setState(() {
+        _photo = bytes;
+        _detecting = true;
+        _manualFallback = false;
+        _detected = const [];
+      });
+      final found = await vision.detectIngredients(bytes);
+      if (!mounted) return;
+      setState(() {
+        _detecting = false;
+        if (found == null) {
+          _manualFallback = true;
+        } else {
+          _detected = found.where((d) => !_have.contains(d.name)).toList();
+          _keep
+            ..clear()
+            ..addAll(_detected.where((d) => d.confidence >= 0.5).map((d) => d.name));
+          _manualFallback = _detected.isEmpty;
+        }
+      });
     } catch (_) {
-      if (mounted) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(context.tr('camera_unavailable'))));
+      if (mounted) {
+        setState(() => _detecting = false);
+        ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(context.tr('camera_unavailable'))));
+      }
     }
+  }
+
+  void _confirmDetected() {
+    setState(() {
+      _have.addAll(_keep);
+      _detected = const [];
+      _keep.clear();
+    });
+    context.read<LibraryProvider>().setFridge(_have);
   }
 
   void _find() {
@@ -85,17 +127,72 @@ class _FridgeScreenState extends State<FridgeScreen> {
         Row(children: [
           Expanded(
             child: OutlinedButton.icon(
-              onPressed: _photo,
+              onPressed: _detecting ? null : _takePhoto,
               icon: const Icon(Icons.photo_camera_rounded),
               label: Text(context.tr('fridge_photo')),
             ),
           ),
         ]),
-        if (_photoTaken)
+        if (_photo != null) ...[
+          const SizedBox(height: 10),
+          Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            ClipRRect(
+              borderRadius: BorderRadius.circular(12),
+              child: Image.memory(_photo!, width: 72, height: 72, fit: BoxFit.cover),
+            ),
+            const SizedBox(width: 12),
+            Expanded(
+              child: _detecting
+                  ? Row(children: [
+                      const SizedBox(width: 18, height: 18, child: CircularProgressIndicator(strokeWidth: 2)),
+                      const SizedBox(width: 10),
+                      Expanded(child: Text(context.tr('fridge_detecting'))),
+                    ])
+                  : Text(
+                      context.tr(_manualFallback
+                          ? 'fridge_detect_failed'
+                          : (_detected.isEmpty ? 'fridge_detect_added' : 'fridge_detect_review')),
+                      style: t.textTheme.bodyMedium,
+                    ),
+            ),
+          ]),
+        ],
+        if (_detected.isNotEmpty) ...[
+          const SizedBox(height: 12),
+          Text(context.tr('fridge_detected_title', {'n': _detected.length}), style: t.textTheme.titleSmall),
+          const SizedBox(height: 6),
+          Wrap(spacing: 6, runSpacing: 6, children: [
+            for (final d in _detected)
+              InputChip(
+                avatar: Icon(_keep.contains(d.name) ? Icons.check_circle_rounded : Icons.radio_button_unchecked, size: 18),
+                label: Text('${d.name} · ${(d.confidence * 100).round()}%'),
+                selected: _keep.contains(d.name),
+                onPressed: () => setState(() => _keep.contains(d.name) ? _keep.remove(d.name) : _keep.add(d.name)),
+                onDeleted: () => setState(() {
+                  _detected = _detected.where((x) => x.name != d.name).toList();
+                  _keep.remove(d.name);
+                }),
+                deleteButtonTooltipMessage: context.tr('remove'),
+              ),
+          ]),
+          const SizedBox(height: 8),
+          Row(children: [
+            Expanded(
+              child: FilledButton.tonalIcon(
+                onPressed: _keep.isEmpty ? null : _confirmDetected,
+                icon: const Icon(Icons.done_all_rounded),
+                label: Text(context.tr('fridge_confirm_n', {'n': _keep.length})),
+              ),
+            ),
+          ]),
           Padding(
-            padding: const EdgeInsets.only(top: 8),
-            child: Text(context.tr('fridge_photo_tick'), style: t.textTheme.bodySmall),
+            padding: const EdgeInsets.only(top: 4),
+            child: Text(
+              context.tr(context.read<VisionService>().lastSource == VisionSource.cloud ? 'fridge_ai_cloud' : 'fridge_ai_device'),
+              style: t.textTheme.bodySmall,
+            ),
           ),
+        ],
         const SizedBox(height: 14),
         TextField(
           controller: _add,

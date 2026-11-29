@@ -1,4 +1,5 @@
 import 'dart:io';
+import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ifood/data/local_content_repository.dart';
@@ -8,6 +9,7 @@ import 'package:ifood/screens/rescue_screen.dart';
 import 'package:ifood/services/auth_service.dart';
 import 'package:ifood/services/budget_planner.dart';
 import 'package:ifood/services/fridge_matcher.dart';
+import 'package:ifood/services/vision_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 Recipe r(String id, List<String> ings, {String category = 'main', List<String> tags = const []}) => Recipe.fromJson({
@@ -45,12 +47,13 @@ void main() {
       expect(africa.items.length, greaterThan(40));
     });
 
-    test('a non-signature country has community dishes and drinks', () async {
+    test('a country without verified recipes is Coming Soon: no recipes shown, still openable', () async {
       final foods = await repo.recipes(const RecipeQuery(countryId: 'france'), limit: 100);
       final drinks = await repo.recipes(const RecipeQuery(countryId: 'france', kind: RecipeKind.drink), limit: 100);
-      expect(foods.items.length, greaterThanOrEqualTo(4));
-      expect(drinks.items.length, greaterThanOrEqualTo(2));
-      expect(foods.items.every((x) => x.type == RecipeType.community), isTrue);
+      expect(foods.items, isEmpty);
+      expect(drinks.items, isEmpty);
+      final everything = await repo.recipes(const RecipeQuery(), limit: 10000);
+      expect(everything.items.every((r) => r.isSignature), isTrue);
       final c = (await repo.countries()).firstWhere((c) => c.id == 'france');
       expect(c.flagEmoji, '🇫🇷');
       expect(c.greeting, isNotEmpty);
@@ -98,10 +101,7 @@ void main() {
 
   group('Eat On A Budget', () {
     test('14 meals, within budget, buy-once groups, cost per meal', () async {
-      final all = <Recipe>[];
-      for (final c in ['nigeria', 'ghana', 'india', 'uk', 'mexico', 'italy']) {
-        all.addAll((await repo.recipes(RecipeQuery(countryId: c), limit: 1000)).items);
-      }
+      final all = (await repo.recipes(const RecipeQuery(), limit: 1000)).items;
       final plan = BudgetPlanner.build(recipes: all, family: 4, location: 'uk', budget: 75);
       expect(plan.slots.length, 14);
       expect(plan.slots.map((s) => '${s.day}-${s.mealType}').toSet().length, 14);
@@ -121,6 +121,25 @@ void main() {
       expect(rescueVariant('salty', r('x', ['Beef'], tags: ['grill'])), 'dry');
       expect(rescueVariant('thick', r('x', ['Rice'], category: 'rice')), 'sauce');
       expect(guessProblem({'lightness': .1, 'saturation': .3, 'glare': 0, 'contrast': .1}), 'burnt');
+    });
+  });
+
+  group('Photo AI', () {
+    test('pot diagnosis: ranked guesses with confidence and evidence', () {
+      final dark = diagnoseFromMetrics({'lightness': .12, 'saturation': .3, 'contrast': .32, 'browning': .05, 'glare': 0});
+      expect(dark.first.problem, 'burnt');
+      expect(dark.first.confidence, greaterThan(0.3));
+      expect(dark.first.evidenceKeys.map((e) => e.$1), contains('ev_dark'));
+      final wet = diagnoseFromMetrics({'lightness': .7, 'saturation': .2, 'contrast': .1, 'browning': .02, 'glare': .2});
+      expect(wet.first.problem, 'watery');
+      // Taste problems are offered, but last.
+      expect(wet.last.problem, anyOf('salty', 'spicy'));
+      final conf = wet.map((d) => d.confidence).toList();
+      expect([...conf]..sort((a, b) => b.compareTo(a)), conf);
+    });
+
+    test('no detector available (offline / non-web) → null → manual ticking', () async {
+      expect(await VisionService().detectIngredients(Uint8List.fromList([0xFF, 0xD8, 0xFF])), isNull);
     });
   });
 

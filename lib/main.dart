@@ -12,6 +12,7 @@ import 'services/auth_service.dart';
 import 'services/firebase_bootstrap.dart';
 import 'services/nutrition_service.dart';
 import 'services/photo_check_service.dart';
+import 'services/vision_service.dart';
 import 'state/content_provider.dart';
 import 'state/cook_session_provider.dart';
 import 'state/library_provider.dart';
@@ -51,6 +52,7 @@ Future<void> main() async {
       Provider(create: (_) => AnalyticsService()),
       Provider<PhotoCheckService>(create: (_) => const HeuristicPhotoCheckService()),
       Provider<NutritionCalculator>(create: (_) => const TableNutritionCalculator()),
+      Provider(create: (_) => VisionService()),
     ],
     child: const IfoodApp(),
   ));

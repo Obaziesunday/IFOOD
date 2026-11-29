@@ -8,7 +8,6 @@ import '../models/filters.dart';
 import '../models/page.dart';
 import '../models/pantry.dart';
 import '../models/recipe.dart';
-import 'catalog_mapper.dart';
 import 'content_repository.dart';
 import 'request_store.dart';
 
@@ -29,12 +28,6 @@ class LocalContentRepository extends ContentRepository {
   final Map<String, List<Recipe>> _drinks = {};
   List<PantryItem>? _pantry;
   Map<String, dynamic>? _trending;
-  Map<String, dynamic>? _world;
-
-  /// Community catalogs for the non-Signature countries, merged into one file
-  /// (assets/data/world_catalog.json) so the whole world loads in one request.
-  Future<Map<String, dynamic>> _worldCatalog() async =>
-      _world ??= Map<String, dynamic>.from(await _json('assets/data/world_catalog.json', const {}) as Map);
 
   Future<dynamic> _json(String path, Object fallback) async {
     try {
@@ -70,8 +63,8 @@ class LocalContentRepository extends ContentRepository {
       return Recipe.fromJson(m);
     }
 
-    // Only the curated Signature countries have per-country files; the rest live in
-    // world_catalog.json (avoids hundreds of missing-file requests on the web).
+    // Only Signature countries have recipe files; every other country shows "Coming Soon"
+    // (skipping the fetch avoids hundreds of missing-file requests on the web).
     final curated = (await countries()).any((c) => c.id == cid && c.signature);
     final foods = (!curated ? const [] : (await _json('assets/data/recipes/$cid.json', const [])) as List)
         .whereType<Map>()
@@ -81,29 +74,11 @@ class LocalContentRepository extends ContentRepository {
         .whereType<Map>()
         .map((e) => sig(e, RecipeKind.drink))
         .toList();
-    var cat = !curated ? const {} : (await _json('assets/data/catalog/$cid.json', const {})) as Map;
-    if (cat.isEmpty) cat = ((await _worldCatalog())[cid] as Map?) ?? const {};
-    final sigTitles = {...foods, ...drinks}.map((r) => normalize(r.title)).toSet();
-    List<Recipe> community(String key, bool drink) {
-      final list = (cat[key] as List? ?? const [])
-          .whereType<Map>()
-          .map((e) => communityFromCatalog(cid, Map<String, dynamic>.from(e), drink: drink))
-          .where((r) => !sigTitles.contains(normalize(r.title)))
-          .toList()
-        ..sort((a, b) => a.title.compareTo(b.title));
-      final v = list.map((r) {
-        final vid = videos[r.id];
-        return vid == null ? r : communityFromCatalog(cid, {..._findCat(cat, key, r.title), 'video': vid}, drink: drink);
-      }).toList();
-      return v;
-    }
-
-    _foods[cid] = [...foods, ...community('foods', false)];
-    _drinks[cid] = [...drinks, ...community('drinks', true)];
+    // Signature-only rule: only verified Signature recipes ship. Unverified community
+    // drafts live in tool/unverified_catalog and are never loaded.
+    _foods[cid] = foods.where((r) => r.isSignature).toList();
+    _drinks[cid] = drinks.where((r) => r.isSignature).toList();
   }
-
-  Map<String, dynamic> _findCat(Map cat, String key, String title) => Map<String, dynamic>.from(
-      (cat[key] as List).firstWhere((e) => '${(e as Map)['name']}' == title) as Map);
 
   @override
   Future<PageResult<Country>> countriesPage({String search = '', String? region, Object? cursor, int limit = kPageSize}) async {

@@ -179,7 +179,8 @@ class _CountryDetailScreenState extends State<CountryDetailScreen> {
           ),
         ),
         ],
-        // B. Explore all / search any dish.
+        // B. Explore all / search any dish — only once a country has verified recipes.
+        if (country.signature) ...[
         SliverToBoxAdapter(child: SectionHeader(context.tr('explore_all'))),
         SliverToBoxAdapter(
           child: Padding(
@@ -211,7 +212,7 @@ class _CountryDetailScreenState extends State<CountryDetailScreen> {
               scrollDirection: Axis.horizontal,
               padding: const EdgeInsets.fromLTRB(20, 10, 20, 6),
               children: [
-                for (final f in RecipeFilter.values)
+                for (final f in RecipeFilter.values.where((f) => f != RecipeFilter.community))
                   Padding(
                     padding: const EdgeInsets.only(right: 8),
                     child: ChoiceChip(
@@ -290,6 +291,8 @@ class _CountryDetailScreenState extends State<CountryDetailScreen> {
             );
           },
         ),
+        ],
+        const SliverToBoxAdapter(child: SizedBox(height: 32)),
       ]),
     );
   }
@@ -350,29 +353,35 @@ class _CommunityActions extends StatelessWidget {
     final t = Theme.of(context);
     final buttons = Wrap(spacing: 10, runSpacing: 8, children: [
       FilledButton.icon(
-        onPressed: () => showAddRecipeSheet(context, country),
-        icon: const Icon(Icons.add_rounded),
-        label: Text(context.tr('be_first_to_add')),
-      ),
-      OutlinedButton.icon(
         onPressed: () => _request(context),
         icon: const Icon(Icons.how_to_vote_outlined),
         label: Text(context.tr('request_a_dish')),
+      ),
+      OutlinedButton.icon(
+        onPressed: () => showAddRecipeSheet(context, country),
+        icon: const Icon(Icons.add_rounded),
+        label: Text(context.tr('be_first_to_add')),
       ),
     ]);
     if (country.signature) {
       return Padding(padding: const EdgeInsets.fromLTRB(20, 16, 20, 0), child: buttons);
     }
     return Padding(
-      padding: const EdgeInsets.fromLTRB(20, 16, 20, 0),
+      padding: const EdgeInsets.fromLTRB(0, 16, 0, 0),
       child: Card(
         color: country.primaryColor.withValues(alpha: 0.08),
         child: Padding(
           padding: const EdgeInsets.all(18),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(context.tr('community_kitchen_title', {'adjective': country.adjective}), style: t.textTheme.titleMedium),
+            Row(children: [
+              const Text('⏳', style: TextStyle(fontSize: 26)),
+              const SizedBox(width: 10),
+              Expanded(child: Text(context.tr('coming_soon_title'), style: t.textTheme.titleLarge)),
+            ]),
             const SizedBox(height: 6),
-            Text(context.tr('community_kitchen_body', {'country': country.localizedName(context.lang)}), style: t.textTheme.bodyMedium),
+            Text(context.tr('coming_soon_body', {'country': country.localizedName(context.lang)}), style: t.textTheme.bodyLarge),
+            const SizedBox(height: 4),
+            Text(context.tr('coming_soon_sub'), style: t.textTheme.bodySmall),
             const SizedBox(height: 12),
             buttons,
           ]),
@@ -447,4 +456,12 @@ Future<void> showAddRecipeSheet(BuildContext context, Country country) async {
     context.read<LibraryProvider>().addRequest(dishName: name.text.trim(), countryId: country.id, type: drink ? 'submitted_drink' : 'submitted_food');
     ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(context.tr('add_recipe_thanks'))));
   }
+}
+
+/// "Coming Soon — We're verifying recipes with cooks from [country]" + Request Dish.
+class ComingSoonCard extends StatelessWidget {
+  const ComingSoonCard({super.key, required this.country});
+  final Country country;
+  @override
+  Widget build(BuildContext context) => _CommunityActions(country: country);
 }

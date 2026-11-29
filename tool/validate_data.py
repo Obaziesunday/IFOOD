@@ -169,7 +169,8 @@ def check_country(cid):
                 err(f'drinks/{cid}', f'missing signature drink {s}')
         for r in drinks:
             check_full(r, f"drinks/{cid}/{r.get('slug')}", cid, True, pids)
-    cat = load(os.path.join(ROOT, 'catalog', f'{cid}.json'))
+    # Community catalogs are no longer bundled (Signature-only rule, PRD v3.0 final).
+    cat = None
     if cat is not None:
         for kind, mn in (('foods', 100), ('drinks', 15)):
             lst = cat.get(kind, [])
