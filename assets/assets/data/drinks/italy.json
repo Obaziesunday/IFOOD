@@ -1,0 +1,772 @@
+[
+  {
+    "id": "italy-espresso",
+    "countryId": "italy",
+    "title": "Espresso (Caffè)",
+    "slug": "espresso",
+    "emoji": "☕",
+    "imageUrl": "",
+    "difficulty": "beginner",
+    "prepMin": 2,
+    "cookMin": 5,
+    "servings": 3,
+    "story": "In Italy, 'un caffè' simply means an espresso: short, strong and drunk in a few sips at the bar on the way to work, after lunch, any time a friend says 'prendiamo un caffè?'. The espresso machine was developed in Turin and Milan around the turn of the 20th century, and the stovetop moka pot followed in the 1930s, bringing that ritual into almost every Italian kitchen. This is the moka method, so you can make it at home with no machine at all.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "drink",
+    "tags": [
+      "hot-drink",
+      "caffeinated",
+      "quick",
+      "vegan"
+    ],
+    "spiceLevel": 0,
+    "isHot": true,
+    "isAlcoholFree": true,
+    "ingredients": [
+      {
+        "key": "water",
+        "name": "Freshly boiled water",
+        "amount": 150,
+        "unit": "ml",
+        "aisle": "drinks",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0,
+          "us": 0,
+          "ng": 0,
+          "gh": 0
+        },
+        "nameTranslations": {
+          "fr": "Eau tout juste bouillie",
+          "es": "Agua recién hervida",
+          "pt": "Água recém-fervida",
+          "pcm": "Hot water wey just boil",
+          "hi": "अभी उबाला हुआ पानी"
+        }
+      },
+      {
+        "key": "coffee",
+        "name": "Espresso-grind coffee",
+        "amount": 16,
+        "unit": "g",
+        "aisle": "drinks",
+        "pantryId": "italy-ground-espresso",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 5,
+          "protein": 0.3,
+          "carbs": 0,
+          "fat": 0.5
+        },
+        "cost": {
+          "uk": 0.24,
+          "us": 0.45,
+          "ng": 400,
+          "gh": 6
+        },
+        "nameTranslations": {
+          "fr": "Café moulu pour espresso",
+          "es": "Café molido para espresso",
+          "pt": "Café moído para espresso",
+          "pcm": "Espresso coffee powder",
+          "hi": "एस्प्रेसो के लिए पिसी कॉफ़ी"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "Sugar (optional)",
+        "amount": 3,
+        "unit": "tsp",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": true,
+        "nutrition": {
+          "kcal": 48,
+          "protein": 0,
+          "carbs": 12,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.02,
+          "us": 0.03,
+          "ng": 30,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Sucre (facultatif)",
+          "es": "Azúcar (opcional)",
+          "pt": "Açúcar (opcional)",
+          "pcm": "Sugar (if you like)",
+          "hi": "चीनी (वैकल्पिक)"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Fill the bottom chamber of a 3-cup moka pot with freshly boiled water up to just below the safety valve.",
+        "chefInstruction": "Hot water into base, just under the valve.",
+        "timerSec": 0,
+        "tip": "Starting with hot water shortens the time on the heat, so the coffee doesn't taste burnt or metallic.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Remplissez le réservoir d'une cafetière italienne 3 tasses avec de l'eau tout juste bouillie, jusqu'en dessous de la soupape.",
+            "chefInstruction": "Eau chaude dans la base, sous la soupape.",
+            "tip": "Partir d'eau chaude réduit le temps sur le feu : le café n'a pas de goût brûlé ou métallique.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Llena el depósito inferior de una cafetera moka de 3 tazas con agua recién hervida, justo por debajo de la válvula.",
+            "chefInstruction": "Agua caliente en la base, bajo la válvula.",
+            "tip": "Empezar con agua caliente acorta el tiempo al fuego y el café no sabe a quemado ni a metal.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Encha a base de uma cafeteira italiana de 3 xícaras com água recém-fervida, até logo abaixo da válvula.",
+            "chefInstruction": "Água quente na base, abaixo da válvula.",
+            "tip": "Começar com água quente reduz o tempo no fogo e o café não fica com gosto queimado ou metálico.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Fill di bottom part of 3-cup moka pot with hot water wey just boil, reach just under di small valve.",
+            "chefInstruction": "Hot water for base, under di valve.",
+            "tip": "If you start with hot water, e no go stay long for fire, so di coffee no go taste burnt.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "3 कप वाले मोका पॉट के निचले हिस्से में अभी उबला पानी सेफ़्टी वाल्व से ठीक नीचे तक भरें।",
+            "chefInstruction": "निचले हिस्से में गर्म पानी, वाल्व से नीचे।",
+            "tip": "गर्म पानी से शुरू करने पर आँच पर समय कम लगता है, इसलिए कॉफ़ी जली या धातु जैसी नहीं लगती।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Fill the filter basket with the ground coffee so it's level with the rim. Smooth it with a finger but don't press it down, then fit the basket into the base.",
+        "chefInstruction": "Fill basket level. Don't tamp. Fit it.",
+        "timerSec": 0,
+        "tip": "Pressing the coffee down blocks the flow and makes it bitter. In a moka pot, level is enough.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Remplissez le filtre de café moulu à ras bord. Lissez du doigt sans tasser, puis placez le filtre dans la base.",
+            "chefInstruction": "Filtre à ras, sans tasser. Mettre en place.",
+            "tip": "Tasser le café bloque l'écoulement et le rend amer. Dans une moka, il suffit d'araser.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Llena el filtro con el café molido a ras del borde. Alísalo con un dedo sin presionar y coloca el filtro en la base.",
+            "chefInstruction": "Filtro a ras, sin prensar. Colocar.",
+            "tip": "Prensar el café bloquea el paso del agua y lo amarga. En la moka basta con nivelar.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Encha o filtro com o café moído até a borda. Nivele com o dedo sem apertar e encaixe o filtro na base.",
+            "chefInstruction": "Filtro cheio e nivelado, sem apertar. Encaixar.",
+            "tip": "Apertar o café trava a passagem e deixa amargo. Na moka, basta nivelar.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Fill di filter basket with di coffee powder reach di top. Use finger level am but no press am down, then put di basket inside di base.",
+            "chefInstruction": "Fill basket level. No press. Fix am.",
+            "tip": "If you press di coffee, water no go pass well and e go bitter. Just level am.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "फ़िल्टर बास्केट को पिसी कॉफ़ी से किनारे तक भरें। उँगली से समतल करें पर दबाएँ नहीं, फिर बास्केट को निचले हिस्से में लगाएँ।",
+            "chefInstruction": "बास्केट समतल भरें। दबाएँ नहीं। लगाएँ।",
+            "tip": "कॉफ़ी दबाने से पानी का बहाव रुकता है और स्वाद कड़वा होता है। मोका में समतल करना काफ़ी है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Holding the hot base with a tea towel, screw the top on firmly. Set the pot over medium-low heat with the lid open and wait for the coffee to start rising, about 4 minutes.",
+        "chefInstruction": "Screw tight (use a cloth). Medium-low, lid open, ~4 min.",
+        "timerSec": 240,
+        "tip": "On a gas flame keep the flame smaller than the base of the pot so the handle doesn't scorch.",
+        "alerts": [
+          {
+            "atSec": 180,
+            "message": "Watch the spout now: coffee should start flowing"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "En tenant la base chaude avec un torchon, vissez fermement le haut. Posez la cafetière sur feu moyen-doux, couvercle ouvert, et attendez que le café monte, environ 4 minutes.",
+            "chefInstruction": "Visser fort (torchon). Feu moyen-doux, couvercle ouvert, ~4 min.",
+            "tip": "Au gaz, gardez la flamme plus petite que la base pour ne pas brûler la poignée.",
+            "alerts": [
+              "Surveillez le bec maintenant : le café doit commencer à couler"
+            ]
+          },
+          "es": {
+            "instruction": "Sujetando la base caliente con un paño, enrosca bien la parte superior. Pon la cafetera a fuego medio-bajo con la tapa abierta y espera a que suba el café, unos 4 minutos.",
+            "chefInstruction": "Enroscar fuerte (con paño). Fuego medio-bajo, tapa abierta, ~4 min.",
+            "tip": "Con gas, mantén la llama más pequeña que la base para no quemar el asa.",
+            "alerts": [
+              "Mira la boquilla ahora: el café debería empezar a salir"
+            ]
+          },
+          "pt": {
+            "instruction": "Segurando a base quente com um pano, rosqueie a parte de cima com firmeza. Leve ao fogo médio-baixo com a tampa aberta e espere o café começar a subir, cerca de 4 minutos.",
+            "chefInstruction": "Rosquear firme (com pano). Fogo médio-baixo, tampa aberta, ~4 min.",
+            "tip": "No fogão a gás, mantenha a chama menor que a base para não queimar o cabo.",
+            "alerts": [
+              "Olhe o bico agora: o café deve começar a sair"
+            ]
+          },
+          "pcm": {
+            "instruction": "Hold di hot base with cloth and screw di top part tight. Put di pot for medium-low fire with di cover open and wait make di coffee start to rise, like 4 minutes.",
+            "chefInstruction": "Screw am tight (use cloth). Medium-low fire, cover open, ~4 min.",
+            "tip": "For gas cooker, make di fire small pass di bottom of di pot so di handle no go burn.",
+            "alerts": [
+              "Look di spout now: coffee suppose start to comot"
+            ]
+          },
+          "hi": {
+            "instruction": "गर्म निचले हिस्से को कपड़े से पकड़कर ऊपरी हिस्सा कसकर घुमाएँ। पॉट को मध्यम-धीमी आँच पर ढक्कन खुला रखकर रखें और कॉफ़ी ऊपर आने का इंतज़ार करें, लगभग 4 मिनट।",
+            "chefInstruction": "कसकर घुमाएँ (कपड़े से)। मध्यम-धीमी आँच, ढक्कन खुला, ~4 मिनट।",
+            "tip": "गैस पर लौ पॉट के तले से छोटी रखें ताकि हैंडल न जले।",
+            "alerts": [
+              "अभी टोंटी देखें: कॉफ़ी बहना शुरू होनी चाहिए"
+            ]
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "When the coffee flows out in a thick, honey-coloured stream and then starts to gurgle and sputter, take the pot off the heat immediately and hold the base under cold running water for a few seconds.",
+        "chefInstruction": "At the gurgle: off heat, cool base under cold tap.",
+        "timerSec": 30,
+        "tip": "Stopping at the first gurgle keeps out the last, harsh, over-extracted drops.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Quand le café coule en un filet épais couleur miel puis commence à gargouiller, retirez aussitôt la cafetière du feu et passez la base quelques secondes sous l'eau froide.",
+            "chefInstruction": "Au gargouillis : hors du feu, base sous l'eau froide.",
+            "tip": "S'arrêter au premier gargouillis évite les dernières gouttes, âpres et sur-extraites.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Cuando el café salga en un chorro espeso color miel y empiece a borbotear, retira la cafetera del fuego enseguida y pon la base unos segundos bajo el grifo de agua fría.",
+            "chefInstruction": "Al borbotear: fuera del fuego, base bajo agua fría.",
+            "tip": "Parar al primer borboteo evita las últimas gotas, ásperas y sobreextraídas.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Quando o café sair num fio grosso cor de mel e começar a borbulhar e chiar, tire a cafeteira do fogo na hora e passe a base alguns segundos sob água fria corrente.",
+            "chefInstruction": "Ao borbulhar: fora do fogo, base sob água fria.",
+            "tip": "Parar no primeiro borbulhar evita as últimas gotas, ásperas e superextraídas.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "When di coffee dey comot thick like honey colour, then e start to make 'gurgle' noise, comot di pot from fire sharp sharp and put di base under cold tap water small.",
+            "chefInstruction": "When e start to gurgle: off fire, cool base for cold tap.",
+            "tip": "If you stop for di first gurgle, di last bitter drops no go enter.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "जब कॉफ़ी गाढ़ी, शहद-रंग की धार में निकले और फिर गुड़गुड़ाने लगे, पॉट को तुरंत आँच से हटाएँ और निचले हिस्से को कुछ सेकंड ठंडे बहते पानी के नीचे रखें।",
+            "chefInstruction": "गुड़गुड़ाहट पर: आँच से हटाएँ, नीचे ठंडा पानी।",
+            "tip": "पहली गुड़गुड़ाहट पर रुकने से आख़िरी कड़वी, ज़्यादा निकली बूँदें नहीं आतीं।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Stir the coffee in the top chamber with a teaspoon, since the first coffee out is the strongest. Pour into small warmed cups, add sugar if you like, and drink straight away while the aroma is at its best.",
+        "chefInstruction": "Stir in the pot. Pour into warm cups. Sugar optional.",
+        "timerSec": 0,
+        "tip": "Italians drink espresso standing at the bar in two or three sips. Have a glass of water alongside.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Remuez le café dans le haut de la cafetière avec une cuillère, car le premier café est le plus fort. Versez dans de petites tasses chaudes, sucrez si vous voulez et buvez aussitôt, quand l'arôme est à son maximum.",
+            "chefInstruction": "Remuer dans la cafetière. Verser en tasses chaudes. Sucre au choix.",
+            "tip": "Les Italiens boivent l'espresso debout au comptoir, en deux ou trois gorgées. Prévoyez un verre d'eau à côté.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Remueve el café en la parte superior con una cucharilla, porque el primero que sale es el más fuerte. Sírvelo en tacitas calientes, añade azúcar si quieres y bébelo enseguida, con el aroma en su punto.",
+            "chefInstruction": "Remover en la cafetera. Servir en tazas calientes. Azúcar opcional.",
+            "tip": "En Italia el espresso se toma de pie en la barra, en dos o tres sorbos. Acompáñalo con un vaso de agua.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Mexa o café na parte de cima com uma colherzinha, pois o primeiro que sai é o mais forte. Sirva em xícaras pequenas aquecidas, adoce se quiser e beba logo, com o aroma no auge.",
+            "chefInstruction": "Mexer na cafeteira. Servir em xícaras quentes. Açúcar opcional.",
+            "tip": "Os italianos tomam espresso de pé no balcão, em dois ou três goles. Sirva com um copo d'água ao lado.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Stir di coffee wey dey top with teaspoon, because di first coffee wey comot strong pass. Pour am for small warm cups, add sugar if you like, and drink am sharp sharp while e still dey smell sweet.",
+            "chefInstruction": "Stir for pot. Pour for warm cups. Sugar if you want.",
+            "tip": "Italians dey drink espresso standing for bar, two or three sips finish. Keep glass of water for side.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "ऊपरी हिस्से में कॉफ़ी को चम्मच से चलाएँ, क्योंकि पहले निकलने वाली कॉफ़ी सबसे कड़क होती है। छोटे गर्म कपों में डालें, चाहें तो चीनी मिलाएँ, और ख़ुशबू ताज़ा रहते ही तुरंत पिएँ।",
+            "chefInstruction": "पॉट में चलाएँ। गर्म कपों में डालें। चीनी वैकल्पिक।",
+            "tip": "इटली में लोग बार पर खड़े होकर दो-तीन घूँट में एस्प्रेसो पीते हैं। साथ में एक गिलास पानी रखें।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 18,
+      "protein": 0.1,
+      "carbs": 4.0,
+      "fat": 0.2
+    },
+    "translations": {
+      "fr": {
+        "title": "Espresso (caffè)",
+        "storySummary": "Le café court et intense des bars italiens, préparé ici à la cafetière moka, sans machine."
+      },
+      "es": {
+        "title": "Espresso (caffè)",
+        "storySummary": "El café corto e intenso de los bares italianos, hecho aquí en cafetera moka, sin máquina."
+      },
+      "pt": {
+        "title": "Espresso (cafezinho italiano)",
+        "storySummary": "O café curto e intenso dos bares italianos, feito aqui na cafeteira moka, sem máquina."
+      },
+      "pcm": {
+        "title": "Espresso (strong Italian coffee)",
+        "storySummary": "Di small strong coffee wey Italians dey drink for bar, here you go make am with moka pot, no machine."
+      },
+      "hi": {
+        "title": "एस्प्रेसो (कैफ़े)",
+        "storySummary": "इतालवी बार की छोटी, कड़क कॉफ़ी, जिसे यहाँ बिना मशीन के मोका पॉट में बनाया गया है।"
+      }
+    },
+    "relatedRecipeIds": [
+      "italy-tiramisu",
+      "turkey-turkish-coffee",
+      "india-masala-chai"
+    ]
+  },
+  {
+    "id": "italy-aperol-spritz-zero",
+    "countryId": "italy",
+    "title": "Spritz Zero (Alcohol-free Aperitivo Spritz)",
+    "slug": "aperol-spritz-zero",
+    "emoji": "🍊",
+    "imageUrl": "",
+    "difficulty": "beginner",
+    "prepMin": 3,
+    "cookMin": 0,
+    "servings": 1,
+    "story": "The spritz was born in the Veneto, where splashing water into wine became a habit during the 19th century, and grew into the bright orange glass that now glows on every bar terrace from Venice to Padua at aperitivo hour. This alcohol-free version keeps everything that matters: the bittersweet orange, the bubbles, the clink of ice and a plate of salty snacks shared with friends as the sun goes down.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "drink",
+    "tags": [
+      "cold-drink",
+      "refreshing",
+      "party",
+      "quick",
+      "vegan"
+    ],
+    "spiceLevel": 0,
+    "isHot": false,
+    "isAlcoholFree": true,
+    "ingredients": [
+      {
+        "key": "ice",
+        "name": "Ice cubes",
+        "amount": 6,
+        "unit": "piece",
+        "aisle": "frozen",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.02,
+          "us": 0.02,
+          "ng": 20,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Glaçons",
+          "es": "Cubitos de hielo",
+          "pt": "Cubos de gelo",
+          "pcm": "Ice block",
+          "hi": "बर्फ़ के टुकड़े"
+        }
+      },
+      {
+        "key": "sparkling",
+        "name": "Alcohol-free sparkling wine (or sparkling white grape juice)",
+        "amount": 90,
+        "unit": "ml",
+        "aisle": "drinks",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 20,
+          "protein": 0,
+          "carbs": 5,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 0.8,
+          "ng": 900,
+          "gh": 10
+        },
+        "nameTranslations": {
+          "fr": "Vin mousseux sans alcool (ou jus de raisin blanc pétillant)",
+          "es": "Vino espumoso sin alcohol (o mosto blanco con gas)",
+          "pt": "Espumante sem álcool (ou suco de uva branca com gás)",
+          "pcm": "Sparkling grape drink, no alcohol",
+          "hi": "बिना अल्कोहल वाली स्पार्कलिंग वाइन (या स्पार्कलिंग सफ़ेद अंगूर रस)"
+        }
+      },
+      {
+        "key": "aperitivo",
+        "name": "Non-alcoholic bitter orange aperitivo",
+        "amount": 60,
+        "unit": "ml",
+        "aisle": "drinks",
+        "pantryId": "italy-non-alcoholic-bitter-aperitivo",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 50,
+          "protein": 0,
+          "carbs": 12,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.9,
+          "us": 1.4,
+          "ng": 600,
+          "gh": 8
+        },
+        "nameTranslations": {
+          "fr": "Apéritif amer à l'orange sans alcool",
+          "es": "Aperitivo amargo de naranja sin alcohol",
+          "pt": "Aperitivo amargo de laranja sem álcool",
+          "pcm": "Bitter orange aperitif, no alcohol",
+          "hi": "बिना अल्कोहल वाला कड़वा संतरा एपेरिटिवो"
+        }
+      },
+      {
+        "key": "soda",
+        "name": "Soda water, chilled",
+        "amount": 30,
+        "unit": "ml",
+        "aisle": "drinks",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.08,
+          "ng": 60,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Eau gazeuse bien froide",
+          "es": "Agua con gas fría",
+          "pt": "Água com gás gelada",
+          "pcm": "Cold soda water",
+          "hi": "ठंडा सोडा पानी"
+        }
+      },
+      {
+        "key": "orange",
+        "name": "Orange slice",
+        "amount": 1,
+        "unit": "slice",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 9,
+          "protein": 0.2,
+          "carbs": 2.3,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.15,
+          "ng": 100,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Rondelle d'orange",
+          "es": "Rodaja de naranja",
+          "pt": "Rodela de laranja",
+          "pcm": "Orange slice",
+          "hi": "संतरे का स्लाइस"
+        }
+      },
+      {
+        "key": "olive",
+        "name": "Green olive, on a cocktail stick (optional)",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": true,
+        "nutrition": {
+          "kcal": 5,
+          "protein": 0,
+          "carbs": 0.1,
+          "fat": 0.5
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.15,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Olive verte sur pique (facultatif)",
+          "es": "Aceituna verde en un palillo (opcional)",
+          "pt": "Azeitona verde no palito (opcional)",
+          "pcm": "Green olive for stick (if you want)",
+          "hi": "हरा जैतून, टूथपिक पर (वैकल्पिक)"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Fill a large wine glass to the top with ice cubes and stir them around for 30 seconds to chill the glass. Tip out any water that collects.",
+        "chefInstruction": "Glass full of ice. Stir 30 s to chill. Drain water.",
+        "timerSec": 30,
+        "tip": "A properly cold glass keeps the bubbles lively for much longer.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Remplissez un grand verre à vin de glaçons et remuez-les 30 secondes pour refroidir le verre. Jetez l'eau qui se forme.",
+            "chefInstruction": "Verre rempli de glace. Remuer 30 s. Vider l'eau.",
+            "tip": "Un verre bien froid garde les bulles vives bien plus longtemps.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Llena una copa de vino grande con hielo y remueve 30 segundos para enfriarla. Tira el agua que se forme.",
+            "chefInstruction": "Copa llena de hielo. Remover 30 s. Tirar el agua.",
+            "tip": "Una copa bien fría mantiene las burbujas vivas mucho más tiempo.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Encha uma taça de vinho grande com gelo e mexa por 30 segundos para gelar a taça. Descarte a água que se formar.",
+            "chefInstruction": "Taça cheia de gelo. Mexer 30 s. Descartar a água.",
+            "tip": "Uma taça bem gelada mantém as bolhas vivas por muito mais tempo.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Fill big wine glass with ice block reach di top and stir am 30 seconds make di glass cold. Pour away any water wey gather.",
+            "chefInstruction": "Fill glass with ice. Stir 30 s. Pour away water.",
+            "tip": "When di glass cold well, di bubbles go last long.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "एक बड़े वाइन ग्लास को ऊपर तक बर्फ़ से भरें और 30 सेकंड चलाएँ ताकि ग्लास ठंडा हो जाए। जमा हुआ पानी निकाल दें।",
+            "chefInstruction": "ग्लास में बर्फ़। 30 सेकंड चलाएँ। पानी निकालें।",
+            "tip": "अच्छी तरह ठंडा ग्लास बुलबुलों को ज़्यादा देर तक ताज़ा रखता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Pour in the alcohol-free sparkling wine first, then the bitter aperitivo. Pouring in this order lets the heavier aperitivo sink and mix itself without losing fizz.",
+        "chefInstruction": "Sparkling first (90 ml), then aperitivo (60 ml).",
+        "timerSec": 0,
+        "tip": "The classic Venetian ratio is 3 parts sparkling, 2 parts bitter, 1 part soda.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Versez d'abord le vin mousseux sans alcool, puis l'apéritif amer. Dans cet ordre, l'apéritif plus lourd descend et se mélange seul sans casser les bulles.",
+            "chefInstruction": "Mousseux d'abord (90 ml), puis apéritif (60 ml).",
+            "tip": "Le rapport vénitien classique : 3 parts de pétillant, 2 d'amer, 1 d'eau gazeuse.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Vierte primero el espumoso sin alcohol y después el aperitivo amargo. En este orden, el aperitivo, más pesado, baja y se mezcla solo sin perder gas.",
+            "chefInstruction": "Espumoso primero (90 ml), luego aperitivo (60 ml).",
+            "tip": "La proporción veneciana clásica es 3 partes de espumoso, 2 de amargo y 1 de soda.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Despeje primeiro o espumante sem álcool e depois o aperitivo amargo. Nessa ordem, o aperitivo, mais pesado, desce e se mistura sozinho sem perder o gás.",
+            "chefInstruction": "Espumante primeiro (90 ml), depois aperitivo (60 ml).",
+            "tip": "A proporção clássica de Veneza é 3 partes de espumante, 2 de amargo e 1 de soda.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Pour di sparkling drink first, then di bitter aperitivo. If you pour am like dis, di heavy aperitivo go sink and mix by itself, di gas no go die.",
+            "chefInstruction": "Sparkling first (90 ml), then aperitivo (60 ml).",
+            "tip": "Di Venice way na 3 part sparkling, 2 part bitter, 1 part soda.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "पहले बिना अल्कोहल वाली स्पार्कलिंग वाइन डालें, फिर कड़वा एपेरिटिवो। इस क्रम में भारी एपेरिटिवो नीचे बैठकर बिना गैस खोए अपने-आप मिल जाता है।",
+            "chefInstruction": "पहले स्पार्कलिंग (90 मिली), फिर एपेरिटिवो (60 मिली)।",
+            "tip": "क्लासिक वेनिस अनुपात: 3 भाग स्पार्कलिंग, 2 भाग कड़वा, 1 भाग सोडा।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Top up with the chilled soda water and give one gentle stir from the bottom with a long spoon.",
+        "chefInstruction": "Top with soda (30 ml). One gentle stir.",
+        "timerSec": 0,
+        "tip": "Just one stir: more than that knocks out the bubbles.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Complétez avec l'eau gazeuse bien froide et remuez une seule fois, doucement, depuis le fond avec une longue cuillère.",
+            "chefInstruction": "Allonger d'eau gazeuse (30 ml). Un seul tour de cuillère.",
+            "tip": "Un seul tour : davantage casse les bulles.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Completa con la soda fría y remueve una sola vez, con suavidad, desde el fondo con una cuchara larga.",
+            "chefInstruction": "Completar con soda (30 ml). Remover una vez.",
+            "tip": "Solo una vez: más elimina las burbujas.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Complete com a água com gás gelada e mexa uma vez, devagar, do fundo, com uma colher longa.",
+            "chefInstruction": "Completar com soda (30 ml). Mexer uma vez.",
+            "tip": "Só uma vez: mais do que isso tira as bolhas.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Add di cold soda water on top and stir am once gently from di bottom with long spoon.",
+            "chefInstruction": "Add soda (30 ml). Stir once gently.",
+            "tip": "Stir am once only: if you stir too much, di gas go die.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "ऊपर से ठंडा सोडा पानी डालें और लंबे चम्मच से नीचे से एक बार धीरे से चलाएँ।",
+            "chefInstruction": "ऊपर सोडा (30 मिली)। एक बार धीरे चलाएँ।",
+            "tip": "बस एक बार: ज़्यादा चलाने से बुलबुले निकल जाते हैं।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Tuck the orange slice into the glass and, for the true Venetian touch, add a green olive on a cocktail stick. Serve straight away with crisps, olives or small snacks.",
+        "chefInstruction": "Orange slice. Olive on a stick (optional). Serve now.",
+        "timerSec": 0,
+        "tip": "In Italy a spritz is never drunk alone: aperitivo hour always comes with something salty to nibble.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Glissez la rondelle d'orange dans le verre et, pour la touche vénitienne, ajoutez une olive verte sur une pique. Servez aussitôt avec des chips, des olives ou de petites bouchées.",
+            "chefInstruction": "Rondelle d'orange. Olive sur pique (facultatif). Servir.",
+            "tip": "En Italie, un spritz ne se boit jamais seul : l'apéritif s'accompagne toujours de quelque chose de salé.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Pon la rodaja de naranja en la copa y, para el toque veneciano, añade una aceituna verde en un palillo. Sirve enseguida con patatas fritas, aceitunas o picoteo.",
+            "chefInstruction": "Rodaja de naranja. Aceituna en palillo (opcional). Servir ya.",
+            "tip": "En Italia un spritz nunca se toma solo: el aperitivo siempre va con algo salado para picar.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Coloque a rodela de laranja na taça e, para o toque veneziano, uma azeitona verde no palito. Sirva na hora com batatinhas, azeitonas ou petiscos.",
+            "chefInstruction": "Rodela de laranja. Azeitona no palito (opcional). Servir já.",
+            "tip": "Na Itália, o spritz nunca vem sozinho: a hora do aperitivo sempre tem algo salgado para beliscar.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Put di orange slice inside di glass and, for di real Venice style, add one green olive for stick. Serve am sharp sharp with chips, olives or small chops.",
+            "chefInstruction": "Orange slice. Olive for stick (if you want). Serve now.",
+            "tip": "For Italy, nobody dey drink spritz alone: aperitivo time always get small salty thing to chop.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "संतरे का स्लाइस ग्लास में लगाएँ और असली वेनिस अंदाज़ के लिए टूथपिक पर एक हरा जैतून डालें। चिप्स, जैतून या छोटे स्नैक्स के साथ तुरंत परोसें।",
+            "chefInstruction": "संतरे का स्लाइस। टूथपिक पर जैतून (वैकल्पिक)। तुरंत परोसें।",
+            "tip": "इटली में स्प्रिट्ज़ कभी अकेले नहीं पिया जाता: एपेरिटिवो के साथ हमेशा कुछ नमकीन होता है।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 84,
+      "protein": 0.2,
+      "carbs": 19.4,
+      "fat": 0.5
+    },
+    "translations": {
+      "fr": {
+        "title": "Spritz zéro (sans alcool)",
+        "storySummary": "Le spritz orange amer de Venise en version sans alcool, pour l'heure de l'apéritif entre amis."
+      },
+      "es": {
+        "title": "Spritz cero (sin alcohol)",
+        "storySummary": "El spritz naranja y amargo de Venecia en versión sin alcohol, para la hora del aperitivo con amigos."
+      },
+      "pt": {
+        "title": "Spritz zero (sem álcool)",
+        "storySummary": "O spritz laranja e amargo de Veneza em versão sem álcool, para a hora do aperitivo com os amigos."
+      },
+      "pcm": {
+        "title": "Spritz Zero (no alcohol)",
+        "storySummary": "Venice orange bitter-sweet spritz, but no alcohol, for evening hangout with friends."
+      },
+      "hi": {
+        "title": "स्प्रिट्ज़ ज़ीरो (बिना अल्कोहल)",
+        "storySummary": "वेनिस का कड़वा-मीठा नारंगी स्प्रिट्ज़, बिना अल्कोहल, दोस्तों के साथ शाम के एपेरिटिवो के लिए।"
+      }
+    },
+    "relatedRecipeIds": [
+      "uk-pimms-zero",
+      "nigeria-chapman",
+      "mexico-agua-fresca"
+    ]
+  }
+]

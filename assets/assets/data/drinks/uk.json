@@ -1,0 +1,965 @@
+[
+ {
+  "id": "uk-builders-tea",
+  "countryId": "uk",
+  "title": "Builder's Tea",
+  "slug": "builders-tea",
+  "emoji": "☕",
+  "imageUrl": "",
+  "difficulty": "beginner",
+  "prepMin": 2,
+  "cookMin": 7,
+  "servings": 2,
+  "story": "Builder's tea is the strong, milky, often sugary mug that keeps Britain running, named after the tradespeople who seem to drink it by the gallon on every building site. Tea arrived in the 1600s as a luxury, but by the 1800s cheap Indian and Ceylon leaf had made it everyone's drink. Offering to put the kettle on is still the most British answer to good news, bad news and everything between.",
+  "verifiedBy": null,
+  "type": "signature",
+  "category": "drink",
+  "tags": [
+   "hot-drink",
+   "caffeinated",
+   "dairy",
+   "quick",
+   "vegetarian",
+   "gluten-free"
+  ],
+  "spiceLevel": 0,
+  "isHot": true,
+  "isAlcoholFree": true,
+  "ingredients": [
+   {
+    "key": "tea-bags",
+    "name": "Strong black tea bags",
+    "amount": 2,
+    "unit": "piece",
+    "aisle": "drinks",
+    "pantryId": "uk-black-tea",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 2,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.04,
+     "us": 0.1,
+     "ng": 60,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Sachets de thé noir fort",
+     "es": "Bolsitas de té negro fuerte",
+     "pt": "Saquinhos de chá preto forte",
+     "pcm": "Strong tea bag",
+     "hi": "कड़क काली चाय की थैलियाँ"
+    }
+   },
+   {
+    "key": "water",
+    "name": "Freshly drawn cold water",
+    "amount": 500,
+    "unit": "ml",
+    "aisle": "drinks",
+    "pantryId": null,
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0,
+     "us": 0,
+     "ng": 0,
+     "gh": 0
+    },
+    "nameTranslations": {
+     "fr": "Eau froide fraîche",
+     "es": "Agua fría del grifo",
+     "pt": "Água fria fresca",
+     "pcm": "Fresh cold water",
+     "hi": "ताज़ा ठंडा पानी"
+    }
+   },
+   {
+    "key": "milk",
+    "name": "Whole milk",
+    "amount": 60,
+    "unit": "ml",
+    "aisle": "dairy",
+    "pantryId": null,
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 39,
+     "protein": 2,
+     "carbs": 3,
+     "fat": 2
+    },
+    "cost": {
+     "uk": 0.06,
+     "us": 0.1,
+     "ng": 120,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Lait entier",
+     "es": "Leche entera",
+     "pt": "Leite integral",
+     "pcm": "Milk",
+     "hi": "फुल क्रीम दूध"
+    }
+   },
+   {
+    "key": "sugar",
+    "name": "White sugar",
+    "amount": 2,
+    "unit": "tsp",
+    "aisle": "pantry",
+    "pantryId": null,
+    "gPerCup": null,
+    "optional": true,
+    "nutrition": {
+     "kcal": 32,
+     "protein": 0,
+     "carbs": 8,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.02,
+     "us": 0.03,
+     "ng": 30,
+     "gh": 0.5
+    },
+    "nameTranslations": {
+     "fr": "Sucre blanc",
+     "es": "Azúcar blanco",
+     "pt": "Açúcar branco",
+     "pcm": "Sugar",
+     "hi": "सफ़ेद चीनी"
+    }
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "instruction": "Fill the kettle with fresh cold water and bring it to a full boil. Fresh water has more oxygen, which gives a brighter cup.",
+    "chefInstruction": "Fresh water. Boil.",
+    "timerSec": 180,
+    "tip": "Never reboil old kettle water; it makes tea taste flat.",
+    "alerts": [
+     {
+      "atSec": 150,
+      "message": "Swirl a splash of hot water round the mugs to warm them now"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Remplissez la bouilloire d'eau froide fraîche et portez-la à pleine ébullition. L'eau fraîche contient plus d'oxygène et donne un thé plus vif.",
+      "chefInstruction": "Eau fraîche. Bouillir.",
+      "tip": "Ne refaites jamais bouillir la vieille eau : le thé devient plat.",
+      "alerts": [
+       "Rincez les tasses avec un peu d'eau chaude pour les réchauffer maintenant"
+      ]
+     },
+     "es": {
+      "instruction": "Llena el hervidor con agua fría fresca y llévala a ebullición completa. El agua fresca tiene más oxígeno y da una taza más viva.",
+      "chefInstruction": "Agua fresca. Hervir.",
+      "tip": "No vuelvas a hervir agua vieja; el té sabe plano.",
+      "alerts": [
+       "Calienta las tazas con un chorrito de agua caliente ahora"
+      ]
+     },
+     "pt": {
+      "instruction": "Encha a chaleira com água fria fresca e leve à fervura completa. Água fresca tem mais oxigênio e dá uma xícara mais viva.",
+      "chefInstruction": "Água fresca. Ferver.",
+      "tip": "Nunca ferva de novo água velha; o chá fica sem graça.",
+      "alerts": [
+       "Aqueça as canecas com um pouco de água quente agora"
+      ]
+     },
+     "pcm": {
+      "instruction": "Fill kettle with fresh cold water, boil am well. Fresh water get more air, e dey make the tea bright.",
+      "chefInstruction": "Fresh water. Boil.",
+      "tip": "No reboil old kettle water, the tea go taste flat.",
+      "alerts": [
+       "Pour small hot water for the mug, swirl am to warm am now"
+      ]
+     },
+     "hi": {
+      "instruction": "केतली में ताज़ा ठंडा पानी भरें और पूरा उबाल आने दें। ताज़े पानी में ज़्यादा ऑक्सीजन होती है, जिससे चाय ताज़ा लगती है।",
+      "chefInstruction": "ताज़ा पानी। उबालें।",
+      "tip": "पुराना पानी दोबारा न उबालें; चाय फीकी लगती है।",
+      "alerts": [
+       "अभी मग में थोड़ा गरम पानी घुमाकर उन्हें गरम करें"
+      ]
+     }
+    }
+   },
+   {
+    "order": 2,
+    "instruction": "Tip out the warming water, put one tea bag in each mug and pour over 250 ml of just-boiled water. Leave to brew for 4 minutes for a proper strong builder's brew.",
+    "chefInstruction": "Bag in mug, 250 ml boiling water. Brew 4 min.",
+    "timerSec": 240,
+    "tip": "Water must be at a rolling boil to pull the full flavour from black tea.",
+    "alerts": [
+     {
+      "atSec": 120,
+      "message": "Give the bag a gentle prod and stir now"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Videz l'eau, mettez un sachet par tasse et versez 250 ml d'eau tout juste bouillie. Laissez infuser 4 minutes pour un thé bien corsé.",
+      "chefInstruction": "Sachet, 250 ml d'eau bouillante. Infuser 4 min.",
+      "tip": "L'eau doit bouillir franchement pour extraire tout le goût.",
+      "alerts": [
+       "Remuez doucement le sachet maintenant"
+      ]
+     },
+     "es": {
+      "instruction": "Tira el agua, pon una bolsita en cada taza y vierte 250 ml de agua recién hervida. Deja reposar 4 minutos para un té bien fuerte.",
+      "chefInstruction": "Bolsita, 250 ml agua hirviendo. Reposar 4 min.",
+      "tip": "El agua debe estar hirviendo para sacar todo el sabor.",
+      "alerts": [
+       "Mueve suavemente la bolsita ahora"
+      ]
+     },
+     "pt": {
+      "instruction": "Descarte a água, coloque um saquinho em cada caneca e despeje 250 ml de água recém-fervida. Deixe em infusão por 4 minutos para um chá bem forte.",
+      "chefInstruction": "Saquinho, 250 ml água fervente. Infusão 4 min.",
+      "tip": "A água precisa estar fervendo para extrair todo o sabor.",
+      "alerts": [
+       "Mexa o saquinho de leve agora"
+      ]
+     },
+     "pcm": {
+      "instruction": "Pour the warming water comot, put one tea bag for each mug, pour 250 ml water wey just boil. Leave am brew 4 minutes for correct strong tea.",
+      "chefInstruction": "Bag for mug, 250 ml hot water. Brew 4 min.",
+      "tip": "The water must dey boil well to bring the full taste.",
+      "alerts": [
+       "Press the bag small and stir now"
+      ]
+     },
+     "hi": {
+      "instruction": "गरम करने वाला पानी फेंकें, हर मग में एक टी बैग रखें और 250 मिली अभी उबला पानी डालें। कड़क चाय के लिए 4 मिनट पकने दें।",
+      "chefInstruction": "मग में बैग, 250 मिली उबलता पानी। 4 मिनट।",
+      "tip": "काली चाय का पूरा स्वाद पाने के लिए पानी पूरी तरह उबलता होना चाहिए।",
+      "alerts": [
+       "अभी बैग को हल्के से दबाकर चलाएँ"
+      ]
+     }
+    }
+   },
+   {
+    "order": 3,
+    "instruction": "Squeeze the bag against the side of the mug with a spoon and remove it. Add the milk until the tea turns a deep orange-brown, the colour of a house brick, then stir in sugar if you take it.",
+    "chefInstruction": "Squeeze, remove bag. Milk to brick colour. Sugar optional.",
+    "timerSec": 0,
+    "tip": "Milk goes in after the bag comes out, so the tea brews at full heat.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Pressez le sachet contre la tasse avec une cuillère et retirez-le. Ajoutez le lait jusqu'à obtenir une couleur brun-orangé, celle d'une brique, puis sucrez si vous le souhaitez.",
+      "chefInstruction": "Presser, retirer. Lait jusqu'à couleur brique. Sucre au choix.",
+      "tip": "Le lait s'ajoute après avoir retiré le sachet.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Aprieta la bolsita contra la taza con una cuchara y sácala. Añade leche hasta que el té tenga un color marrón anaranjado, como un ladrillo, y endulza si quieres.",
+      "chefInstruction": "Apretar, sacar bolsita. Leche hasta color ladrillo. Azúcar opcional.",
+      "tip": "La leche va después de sacar la bolsita.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Aperte o saquinho na lateral da caneca com uma colher e retire. Junte o leite até o chá ficar marrom-alaranjado, cor de tijolo, e adoce se quiser.",
+      "chefInstruction": "Apertar, tirar saquinho. Leite até cor de tijolo. Açúcar opcional.",
+      "tip": "O leite entra depois de tirar o saquinho.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Press the bag for the side of the mug with spoon, comot am. Add milk till the tea turn deep orange-brown like block colour, then add sugar if you dey take am.",
+      "chefInstruction": "Press, remove bag. Milk till brick colour. Sugar if you like.",
+      "tip": "Milk dey enter after the bag don comot, so the tea go brew for full heat.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "चम्मच से बैग को मग के किनारे दबाएँ और निकाल दें। दूध तब तक डालें जब तक चाय ईंट जैसी गहरी नारंगी-भूरी न हो जाए, फिर चाहें तो चीनी मिलाएँ।",
+      "chefInstruction": "बैग दबाकर निकालें। ईंट के रंग तक दूध। चीनी इच्छानुसार।",
+      "tip": "बैग निकालने के बाद ही दूध डालें ताकि चाय पूरी गर्मी में पके।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 4,
+    "instruction": "Serve straight away, ideally with a digestive or rich tea biscuit for dunking. In Britain a brew like this is how you say welcome, thank you and well done.",
+    "chefInstruction": "Serve hot with a biscuit.",
+    "timerSec": 0,
+    "tip": "Dunk for two seconds, no more, or the biscuit ends up at the bottom of the mug.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Servez aussitôt, idéalement avec un biscuit digestif à tremper. En Grande-Bretagne, un thé comme celui-ci veut dire bienvenue, merci et bravo.",
+      "chefInstruction": "Servir chaud avec un biscuit.",
+      "tip": "Trempez deux secondes, pas plus, sinon le biscuit tombe.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Sírvelo enseguida, idealmente con una galleta digestive para mojar. En Gran Bretaña, un té así significa bienvenido, gracias y bien hecho.",
+      "chefInstruction": "Servir caliente con una galleta.",
+      "tip": "Moja dos segundos, no más, o la galleta acabará en el fondo.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Sirva na hora, de preferência com um biscoito digestive para molhar. Na Grã-Bretanha, um chá assim diz bem-vindo, obrigado e bom trabalho.",
+      "chefInstruction": "Servir quente com biscoito.",
+      "tip": "Molhe por dois segundos, não mais, ou o biscoito cai no fundo.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Serve am sharp sharp, better with digestive biscuit to dip. For UK, tea like this na how dem dey say welcome, thank you and well done.",
+      "chefInstruction": "Serve hot with biscuit.",
+      "tip": "Dip the biscuit two seconds only, or e go fall enter the mug.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "तुरंत परोसें, अच्छा हो डुबोने के लिए डाइजेस्टिव बिस्कुट के साथ। ब्रिटेन में ऐसी चाय स्वागत, धन्यवाद और शाबाश कहने का तरीका है।",
+      "chefInstruction": "गरम, बिस्कुट के साथ परोसें।",
+      "tip": "बिस्कुट सिर्फ़ दो सेकंड डुबोएँ, वरना मग की तली में पहुँच जाएगा।",
+      "alerts": []
+     }
+    }
+   }
+  ],
+  "nutrition": {
+   "kcal": 37,
+   "protein": 1,
+   "carbs": 5,
+   "fat": 1
+  },
+  "translations": {
+   "fr": {
+    "title": "Thé des ouvriers",
+    "storySummary": "Le thé noir fort au lait, souvent sucré, qui fait tourner la Grande-Bretagne du chantier au salon."
+   },
+   "es": {
+    "title": "Té de obrero",
+    "storySummary": "El té negro fuerte con leche, a menudo con azúcar, que mantiene en marcha a Gran Bretaña."
+   },
+   "pt": {
+    "title": "Chá de operário",
+    "storySummary": "O chá preto forte com leite, muitas vezes com açúcar, que mantém a Grã-Bretanha funcionando."
+   },
+   "pcm": {
+    "title": "Builder's Tea",
+    "storySummary": "Strong black tea with milk and sugar wey UK people dey drink every time, from building site reach house."
+   },
+   "hi": {
+    "title": "बिल्डर्स टी",
+    "storySummary": "दूध और अक्सर चीनी वाली कड़क काली चाय, जो निर्माण स्थल से घर तक ब्रिटेन को चलाए रखती है।"
+   }
+  },
+  "relatedRecipeIds": [
+   "uk-full-english",
+   "india-masala-chai",
+   "turkey-turkish-coffee"
+  ]
+ },
+ {
+  "id": "uk-pimms-zero",
+  "countryId": "uk",
+  "title": "Summer Fruit Cup (Alcohol-Free)",
+  "slug": "pimms-zero",
+  "emoji": "🍓",
+  "imageUrl": "",
+  "difficulty": "beginner",
+  "prepMin": 15,
+  "cookMin": 50,
+  "servings": 6,
+  "story": "The fruit cup is the jug that appears at every British summer occasion, from tennis at Wimbledon to garden parties and village fetes, crammed with cucumber, strawberries, orange and mint. This alcohol-free version keeps everything people love about it, using cold black tea and red grape juice to echo the original's spiced, bittersweet base. It tastes of long evenings and cut grass.",
+  "verifiedBy": null,
+  "type": "signature",
+  "category": "drink",
+  "tags": [
+   "cold-drink",
+   "refreshing",
+   "party",
+   "vegan",
+   "gluten-free",
+   "caffeinated"
+  ],
+  "spiceLevel": 0,
+  "isHot": false,
+  "isAlcoholFree": true,
+  "ingredients": [
+   {
+    "key": "tea",
+    "name": "Strong black tea, brewed and cooled",
+    "amount": 300,
+    "unit": "ml",
+    "aisle": "drinks",
+    "pantryId": "uk-black-tea",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 3,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.05,
+     "us": 0.1,
+     "ng": 60,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Thé noir fort refroidi",
+     "es": "Té negro fuerte frío",
+     "pt": "Chá preto forte frio",
+     "pcm": "Cold strong tea",
+     "hi": "ठंडी कड़क काली चाय"
+    }
+   },
+   {
+    "key": "grape-juice",
+    "name": "Red grape juice",
+    "amount": 200,
+    "unit": "ml",
+    "aisle": "drinks",
+    "pantryId": null,
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 130,
+     "protein": 1,
+     "carbs": 32,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.4,
+     "us": 0.8,
+     "ng": 900,
+     "gh": 12
+    },
+    "nameTranslations": {
+     "fr": "Jus de raisin rouge",
+     "es": "Zumo de uva tinta",
+     "pt": "Suco de uva tinta",
+     "pcm": "Red grape juice",
+     "hi": "लाल अंगूर का रस"
+    }
+   },
+   {
+    "key": "orange-juice",
+    "name": "Orange juice",
+    "amount": 100,
+    "unit": "ml",
+    "aisle": "drinks",
+    "pantryId": null,
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 45,
+     "protein": 1,
+     "carbs": 10,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.2,
+     "us": 0.4,
+     "ng": 400,
+     "gh": 5
+    },
+    "nameTranslations": {
+     "fr": "Jus d'orange",
+     "es": "Zumo de naranja",
+     "pt": "Suco de laranja",
+     "pcm": "Orange juice",
+     "hi": "संतरे का रस"
+    }
+   },
+   {
+    "key": "lemonade",
+    "name": "Sparkling lemonade, chilled",
+    "amount": 1,
+    "unit": "l",
+    "aisle": "drinks",
+    "pantryId": null,
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 200,
+     "protein": 0,
+     "carbs": 50,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.8,
+     "us": 1.5,
+     "ng": 1500,
+     "gh": 20
+    },
+    "nameTranslations": {
+     "fr": "Limonade pétillante",
+     "es": "Gaseosa de limón",
+     "pt": "Soda limonada",
+     "pcm": "Sprite-style lemonade (soft)",
+     "hi": "स्पार्कलिंग लेमोनेड"
+    }
+   },
+   {
+    "key": "ginger-ale",
+    "name": "Ginger ale, chilled",
+    "amount": 200,
+    "unit": "ml",
+    "aisle": "drinks",
+    "pantryId": null,
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 70,
+     "protein": 0,
+     "carbs": 18,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.3,
+     "us": 0.5,
+     "ng": 400,
+     "gh": 6
+    },
+    "nameTranslations": {
+     "fr": "Ginger ale",
+     "es": "Ginger ale",
+     "pt": "Ginger ale",
+     "pcm": "Ginger ale (soft drink)",
+     "hi": "जिंजर एल"
+    }
+   },
+   {
+    "key": "cucumber",
+    "name": "Cucumber, thinly sliced",
+    "amount": 150,
+    "unit": "g",
+    "aisle": "produce",
+    "pantryId": null,
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 18,
+     "protein": 1,
+     "carbs": 4,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.35,
+     "us": 0.8,
+     "ng": 300,
+     "gh": 5
+    },
+    "nameTranslations": {
+     "fr": "Concombre",
+     "es": "Pepino",
+     "pt": "Pepino",
+     "pcm": "Cucumber",
+     "hi": "खीरा"
+    }
+   },
+   {
+    "key": "strawberries",
+    "name": "Strawberries, hulled and halved",
+    "amount": 150,
+    "unit": "g",
+    "aisle": "produce",
+    "pantryId": null,
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 48,
+     "protein": 1,
+     "carbs": 11,
+     "fat": 1
+    },
+    "cost": {
+     "uk": 1.5,
+     "us": 3.0,
+     "ng": 2000,
+     "gh": 30
+    },
+    "nameTranslations": {
+     "fr": "Fraises",
+     "es": "Fresas",
+     "pt": "Morangos",
+     "pcm": "Strawberry",
+     "hi": "स्ट्रॉबेरी"
+    }
+   },
+   {
+    "key": "orange",
+    "name": "Orange, sliced into rounds",
+    "amount": 1,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": null,
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 62,
+     "protein": 1,
+     "carbs": 15,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.3,
+     "us": 0.6,
+     "ng": 300,
+     "gh": 4
+    },
+    "nameTranslations": {
+     "fr": "Orange",
+     "es": "Naranja",
+     "pt": "Laranja",
+     "pcm": "Orange",
+     "hi": "संतरा"
+    }
+   },
+   {
+    "key": "mint",
+    "name": "Fresh mint",
+    "amount": 1,
+    "unit": "handful",
+    "aisle": "produce",
+    "pantryId": null,
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 5,
+     "protein": 0,
+     "carbs": 1,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.6,
+     "us": 1.0,
+     "ng": 200,
+     "gh": 4
+    },
+    "nameTranslations": {
+     "fr": "Menthe fraîche",
+     "es": "Hierbabuena fresca",
+     "pt": "Hortelã fresca",
+     "pcm": "Fresh mint (efinrin)",
+     "hi": "ताज़ा पुदीना"
+    }
+   },
+   {
+    "key": "ice",
+    "name": "Ice cubes",
+    "amount": 300,
+    "unit": "g",
+    "aisle": "frozen",
+    "pantryId": null,
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.1,
+     "us": 0.2,
+     "ng": 100,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Glaçons",
+     "es": "Cubitos de hielo",
+     "pt": "Cubos de gelo",
+     "pcm": "Ice block",
+     "hi": "बर्फ़ के टुकड़े"
+    }
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "instruction": "Pour 300 ml of boiling water over 2 strong tea bags and brew for 5 minutes. The tea gives the drink the gentle bitter, herby backbone of a classic summer fruit cup.",
+    "chefInstruction": "2 tea bags, 300 ml boiling water, 5 min.",
+    "timerSec": 300,
+    "tip": "Brew it strong; the ice and lemonade will dilute it later.",
+    "alerts": [
+     {
+      "atSec": 240,
+      "message": "Squeeze out and remove the tea bags now"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Versez 300 ml d'eau bouillante sur 2 sachets de thé fort et laissez infuser 5 minutes. Le thé apporte l'amertume douce et herbacée d'un fruit cup d'été classique.",
+      "chefInstruction": "2 sachets, 300 ml d'eau bouillante, 5 min.",
+      "tip": "Infusez-le fort : la glace et la limonade le dilueront.",
+      "alerts": [
+       "Pressez et retirez les sachets maintenant"
+      ]
+     },
+     "es": {
+      "instruction": "Vierte 300 ml de agua hirviendo sobre 2 bolsitas de té fuerte y deja reposar 5 minutos. El té da el toque amargo y herbal de un clásico ponche de frutas de verano.",
+      "chefInstruction": "2 bolsitas, 300 ml agua hirviendo, 5 min.",
+      "tip": "Hazlo fuerte; el hielo y la gaseosa lo diluirán.",
+      "alerts": [
+       "Aprieta y retira las bolsitas ahora"
+      ]
+     },
+     "pt": {
+      "instruction": "Despeje 300 ml de água fervente sobre 2 saquinhos de chá forte e deixe 5 minutos. O chá dá o fundo amargo e herbal de um clássico ponche de frutas de verão.",
+      "chefInstruction": "2 saquinhos, 300 ml água fervente, 5 min.",
+      "tip": "Faça forte; o gelo e a soda vão diluir depois.",
+      "alerts": [
+       "Aperte e retire os saquinhos agora"
+      ]
+     },
+     "pcm": {
+      "instruction": "Pour 300 ml boiling water on 2 strong tea bag, leave am brew 5 minutes. The tea go give the drink that small bitter herb taste like the real summer fruit cup.",
+      "chefInstruction": "2 tea bag, 300 ml hot water, 5 min.",
+      "tip": "Make am strong, the ice and lemonade go dilute am later.",
+      "alerts": [
+       "Squeeze and comot the tea bag now"
+      ]
+     },
+     "hi": {
+      "instruction": "2 कड़क टी बैग पर 300 मिली उबलता पानी डालें और 5 मिनट रखें। चाय इस पेय को क्लासिक समर फ्रूट कप जैसी हल्की कड़वी, हर्बल गहराई देती है।",
+      "chefInstruction": "2 टी बैग, 300 मिली उबलता पानी, 5 मिनट।",
+      "tip": "चाय कड़क बनाएँ; बर्फ़ और लेमोनेड बाद में इसे हल्का करेंगे।",
+      "alerts": [
+       "अभी टी बैग निचोड़कर निकाल दें"
+      ]
+     }
+    }
+   },
+   {
+    "order": 2,
+    "instruction": "Let the tea cool, then chill it in the fridge for 30 minutes until completely cold.",
+    "chefInstruction": "Chill tea 30 min.",
+    "timerSec": 1800,
+    "tip": "Make the tea the night before and this step disappears.",
+    "alerts": [
+     {
+      "atSec": 1200,
+      "message": "Slice the cucumber, strawberries and orange now"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Laissez tiédir le thé puis mettez-le au réfrigérateur 30 minutes jusqu'à ce qu'il soit bien froid.",
+      "chefInstruction": "Refroidir le thé 30 min.",
+      "tip": "Préparez le thé la veille pour gagner du temps.",
+      "alerts": [
+       "Tranchez le concombre, les fraises et l'orange maintenant"
+      ]
+     },
+     "es": {
+      "instruction": "Deja que el té se temple y enfríalo en la nevera 30 minutos hasta que esté bien frío.",
+      "chefInstruction": "Enfriar té 30 min.",
+      "tip": "Prepara el té la noche antes y te ahorras este paso.",
+      "alerts": [
+       "Corta el pepino, las fresas y la naranja ahora"
+      ]
+     },
+     "pt": {
+      "instruction": "Deixe o chá amornar e leve à geladeira por 30 minutos até ficar bem gelado.",
+      "chefInstruction": "Gelar o chá 30 min.",
+      "tip": "Faça o chá na noite anterior e pule esta etapa.",
+      "alerts": [
+       "Fatie o pepino, os morangos e a laranja agora"
+      ]
+     },
+     "pcm": {
+      "instruction": "Leave the tea cool, then put am for fridge 30 minutes till e cold well well.",
+      "chefInstruction": "Chill tea 30 min.",
+      "tip": "Make the tea the night before, you no go need this step.",
+      "alerts": [
+       "Slice the cucumber, strawberry and orange now"
+      ]
+     },
+     "hi": {
+      "instruction": "चाय को ठंडा होने दें, फिर 30 मिनट फ़्रिज में पूरी तरह ठंडा करें।",
+      "chefInstruction": "चाय 30 मिनट ठंडी करें।",
+      "tip": "चाय रात पहले बना लें तो यह कदम बच जाएगा।",
+      "alerts": [
+       "अभी खीरा, स्ट्रॉबेरी और संतरा काटें"
+      ]
+     }
+    }
+   },
+   {
+    "order": 3,
+    "instruction": "In a large jug, mix the cold tea, grape juice and orange juice. Add the cucumber, strawberries, orange slices and most of the mint, then chill for 15 minutes so the fruit perfumes the base.",
+    "chefInstruction": "Tea, grape and orange juice in jug. Add fruit, mint. Chill 15 min.",
+    "timerSec": 900,
+    "tip": "Lightly bruise the mint leaves between your fingers first.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Dans une grande carafe, mélangez le thé froid, le jus de raisin et le jus d'orange. Ajoutez le concombre, les fraises, l'orange et presque toute la menthe, puis laissez 15 minutes au frais pour parfumer.",
+      "chefInstruction": "Thé, jus de raisin et d'orange. Fruits, menthe. 15 min au frais.",
+      "tip": "Froissez légèrement la menthe entre vos doigts d'abord.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "En una jarra grande mezcla el té frío, el zumo de uva y el de naranja. Añade el pepino, las fresas, la naranja y casi toda la hierbabuena, y enfría 15 minutos para que la fruta perfume la base.",
+      "chefInstruction": "Té, zumo de uva y naranja. Fruta, menta. Nevera 15 min.",
+      "tip": "Aplasta un poco las hojas de menta con los dedos antes.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Numa jarra grande misture o chá frio, o suco de uva e o de laranja. Junte o pepino, os morangos, a laranja e quase toda a hortelã e gele por 15 minutos para a fruta perfumar.",
+      "chefInstruction": "Chá, suco de uva e laranja. Frutas, hortelã. Gelar 15 min.",
+      "tip": "Amasse levemente as folhas de hortelã com os dedos antes.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "For big jug, mix cold tea, grape juice and orange juice. Put cucumber, strawberry, orange slice and most of the mint, then put am for fridge 15 minutes make the fruit sweet the drink.",
+      "chefInstruction": "Tea, grape, orange juice for jug. Fruit, mint. Chill 15 min.",
+      "tip": "Rub the mint small for your finger first.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "बड़े जग में ठंडी चाय, अंगूर का रस और संतरे का रस मिलाएँ। खीरा, स्ट्रॉबेरी, संतरे के टुकड़े और ज़्यादातर पुदीना डालें, फिर 15 मिनट ठंडा करें ताकि फल ख़ुशबू दें।",
+      "chefInstruction": "जग में चाय, अंगूर और संतरे का रस। फल, पुदीना। 15 मिनट ठंडा करें।",
+      "tip": "पुदीने की पत्तियाँ पहले उँगलियों से हल्का मसल लें।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 4,
+    "instruction": "Just before serving, add the ice and top up with the chilled lemonade and ginger ale. Stir once, gently, to keep the bubbles.",
+    "chefInstruction": "Ice in. Top with lemonade and ginger ale. Stir gently.",
+    "timerSec": 0,
+    "tip": "Add the fizz last so it stays lively.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Juste avant de servir, ajoutez les glaçons et complétez avec la limonade et le ginger ale bien froids. Remuez une fois doucement pour garder les bulles.",
+      "chefInstruction": "Glaçons. Limonade et ginger ale. Remuer doucement.",
+      "tip": "Ajoutez les bulles en dernier.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Justo antes de servir, añade el hielo y completa con la gaseosa y el ginger ale fríos. Remueve una vez con suavidad para no perder burbujas.",
+      "chefInstruction": "Hielo. Gaseosa y ginger ale. Remover suave.",
+      "tip": "Añade el gas al final para que siga vivo.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Logo antes de servir, junte o gelo e complete com a soda limonada e o ginger ale gelados. Mexa uma vez, devagar, para manter as bolhas.",
+      "chefInstruction": "Gelo. Soda e ginger ale. Mexer devagar.",
+      "tip": "Coloque o gás por último.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Just before you serve, put the ice, then pour the cold lemonade and ginger ale on top. Stir am once, gently, so the gas no go finish.",
+      "chefInstruction": "Ice inside. Lemonade and ginger ale on top. Stir small.",
+      "tip": "Put the fizzy drink last so e go still dey bubble.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "परोसने से ठीक पहले बर्फ़ डालें और ऊपर से ठंडा लेमोनेड और जिंजर एल डालें। बुलबुले बचाने के लिए एक बार धीरे से चलाएँ।",
+      "chefInstruction": "बर्फ़। ऊपर से लेमोनेड और जिंजर एल। धीरे चलाएँ।",
+      "tip": "फ़िज़ी पेय आख़िर में डालें ताकि ताज़गी बनी रहे।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 5,
+    "instruction": "Pour into tall glasses, making sure everyone gets some fruit, and garnish with the remaining mint. Serve at once in the sunshine.",
+    "chefInstruction": "Pour with fruit. Mint garnish. Serve.",
+    "timerSec": 0,
+    "tip": "A long spoon lets people fish out the strawberries at the end.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Versez dans de grands verres en veillant à ce que chacun ait des fruits et décorez avec le reste de menthe. Servez aussitôt au soleil.",
+      "chefInstruction": "Verser avec fruits. Menthe. Servir.",
+      "tip": "Une longue cuillère permet de récupérer les fraises à la fin.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Sirve en vasos altos asegurándote de que todos tengan fruta y decora con la menta restante. Sirve enseguida al sol.",
+      "chefInstruction": "Servir con fruta. Menta. Servir.",
+      "tip": "Una cuchara larga ayuda a pescar las fresas al final.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Sirva em copos altos garantindo fruta para todos e decore com o resto da hortelã. Sirva na hora, ao sol.",
+      "chefInstruction": "Servir com fruta. Hortelã. Servir.",
+      "tip": "Uma colher comprida ajuda a pescar os morangos no fim.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Pour am for tall glass, make sure everybody get fruit, put the remaining mint on top. Serve am sharp for sunshine.",
+      "chefInstruction": "Pour with fruit. Mint on top. Serve.",
+      "tip": "Long spoon go help people pick the strawberry for the end.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "लंबे गिलासों में डालें, ध्यान रखें सबको फल मिले, और बचे पुदीने से सजाएँ। धूप में तुरंत परोसें।",
+      "chefInstruction": "फल के साथ डालें। पुदीना। परोसें।",
+      "tip": "लंबा चम्मच आख़िर में स्ट्रॉबेरी निकालने में मदद करता है।",
+      "alerts": []
+     }
+    }
+   }
+  ],
+  "nutrition": {
+   "kcal": 97,
+   "protein": 1,
+   "carbs": 23,
+   "fat": 0
+  },
+  "translations": {
+   "fr": {
+    "title": "Fruit cup d'été sans alcool",
+    "storySummary": "La carafe de fruits, concombre et menthe des fêtes estivales britanniques, ici sans alcool."
+   },
+   "es": {
+    "title": "Ponche de frutas de verano sin alcohol",
+    "storySummary": "La jarra de frutas, pepino y menta de las fiestas de verano británicas, aquí sin alcohol."
+   },
+   "pt": {
+    "title": "Ponche de frutas de verão sem álcool",
+    "storySummary": "A jarra de frutas, pepino e hortelã das festas de verão britânicas, aqui sem álcool."
+   },
+   "pcm": {
+    "title": "Summer Fruit Cup (No Alcohol)",
+    "storySummary": "Jug of fruit, cucumber and mint wey UK people dey drink for summer party, this one no get alcohol at all."
+   },
+   "hi": {
+    "title": "समर फ्रूट कप (बिना अल्कोहल)",
+    "storySummary": "ब्रिटिश गर्मियों की पार्टियों का फल, खीरा और पुदीने वाला जग, यहाँ बिना अल्कोहल के।"
+   }
+  },
+  "relatedRecipeIds": [
+   "uk-builders-tea",
+   "italy-aperol-spritz-zero",
+   "mexico-agua-fresca"
+  ]
+ }
+]

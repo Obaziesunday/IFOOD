@@ -1,0 +1,822 @@
+[
+  {
+    "id": "morocco-mint-tea",
+    "countryId": "morocco",
+    "title": "Moroccan Mint Tea (Atay b'Naanaa)",
+    "slug": "mint-tea",
+    "emoji": "🍵",
+    "imageUrl": "",
+    "difficulty": "beginner",
+    "prepMin": 5,
+    "cookMin": 10,
+    "servings": 6,
+    "story": "Atay is Morocco's handshake: offered to every guest, poured from high above the glass so it crowns with foam, and served three times, each glass tasting different from the last. Green gunpowder tea arrived through trade in the 19th century, and Moroccans made it their own with handfuls of fresh spearmint and plenty of sugar. Pouring is an art, and the person who makes the tea is honoured at the table.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "drink",
+    "tags": [
+      "hot-drink",
+      "caffeinated",
+      "sweet",
+      "vegan",
+      "gluten-free",
+      "quick"
+    ],
+    "spiceLevel": 0,
+    "isHot": true,
+    "isAlcoholFree": true,
+    "ingredients": [
+      {
+        "key": "green-tea",
+        "name": "Gunpowder green tea",
+        "amount": 1,
+        "unit": "tbsp",
+        "aisle": "drinks",
+        "pantryId": "morocco-green-tea",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1,
+          "protein": 0.0,
+          "carbs": 0.2,
+          "fat": 0.0
+        },
+        "cost": {
+          "uk": 0.25,
+          "us": 0.4,
+          "ng": 250,
+          "gh": 3.0
+        },
+        "nameTranslations": {
+          "fr": "Thé vert gunpowder",
+          "es": "Té verde gunpowder",
+          "pt": "Chá verde gunpowder",
+          "pcm": "Green tea leaf",
+          "hi": "गनपाउडर हरी चाय"
+        }
+      },
+      {
+        "key": "mint",
+        "name": "Fresh spearmint",
+        "amount": 1,
+        "unit": "bunch",
+        "aisle": "produce",
+        "pantryId": "morocco-mint-fresh",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 28,
+          "protein": 1.5,
+          "carbs": 6.0,
+          "fat": 0.4
+        },
+        "cost": {
+          "uk": 0.6,
+          "us": 1.0,
+          "ng": 240,
+          "gh": 2.4
+        },
+        "nameTranslations": {
+          "fr": "Menthe verte fraîche",
+          "es": "Hierbabuena fresca",
+          "pt": "Hortelã fresca",
+          "pcm": "Fresh mint",
+          "hi": "ताज़ा पुदीना"
+        }
+      },
+      {
+        "key": "sugar-cubes",
+        "name": "Sugar cubes (or sugar loaf)",
+        "amount": 12,
+        "unit": "piece",
+        "aisle": "pantry",
+        "pantryId": "morocco-sugar-loaf",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 232,
+          "protein": 0.0,
+          "carbs": 60.0,
+          "fat": 0.0
+        },
+        "cost": {
+          "uk": 0.14,
+          "us": 0.24,
+          "ng": 120,
+          "gh": 1.5
+        },
+        "nameTranslations": {
+          "fr": "Sucre en morceaux (ou pain de sucre)",
+          "es": "Azúcar en terrones",
+          "pt": "Açúcar em cubos",
+          "pcm": "Sugar cube",
+          "hi": "चीनी के क्यूब"
+        }
+      },
+      {
+        "key": "water",
+        "name": "Water",
+        "amount": 1000,
+        "unit": "ml",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0.0,
+          "carbs": 0.0,
+          "fat": 0.0
+        },
+        "cost": {
+          "uk": 0.0,
+          "us": 0.0,
+          "ng": 0,
+          "gh": 0.0
+        },
+        "nameTranslations": {
+          "fr": "Eau",
+          "es": "Agua",
+          "pt": "Água",
+          "pcm": "Water",
+          "hi": "पानी"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Bring the water to a rolling boil in a kettle. Wash the mint well under cold water and shake it dry, keeping the stems on.",
+        "chefInstruction": "Boil 1 l water. Wash mint.",
+        "timerSec": 180,
+        "tip": "Spearmint (naanaa) is the right mint; peppermint tastes medicinal in atay.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Portez l'eau à pleine ébullition dans une bouilloire. Lavez bien la menthe à l'eau froide et secouez-la, en gardant les tiges.",
+            "chefInstruction": "Bouillir 1 l d'eau. Laver la menthe.",
+            "tip": "La menthe verte (naânaâ) est la bonne ; la menthe poivrée a un goût médicinal.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Lleva el agua a ebullición fuerte en un hervidor. Lava bien la hierbabuena con agua fría y sacúdela, dejando los tallos.",
+            "chefInstruction": "Hervir 1 l de agua. Lavar la hierbabuena.",
+            "tip": "La hierbabuena (naanaa) es la correcta; la menta piperita sabe a medicina.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Ferva bem a água numa chaleira. Lave a hortelã em água fria e sacuda, mantendo os caules.",
+            "chefInstruction": "Ferver 1 l de água. Lavar a hortelã.",
+            "tip": "A hortelã-verde (naanaa) é a certa; a hortelã-pimenta sabe a remédio.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Boil di water well for kettle. Wash di mint well for cold water, shake am dry, no remove di stem.",
+            "chefInstruction": "Boil 1 l water. Wash mint.",
+            "tip": "Spearmint na di correct one; peppermint go taste like medicine.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "केतली में पानी को तेज़ उबाल पर लाएँ। पुदीने को ठंडे पानी में अच्छी तरह धोकर झटक लें, डंठल रहने दें।",
+            "chefInstruction": "1 लीटर पानी उबालें। पुदीना धोएँ।",
+            "tip": "स्पीयरमिंट (नाना) ही सही है; पेपरमिंट अतै में दवा जैसा लगता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Put the tea in a metal teapot, add 250 ml of the boiling water, swirl for a few seconds and pour this first glass into a tea glass; keep it, Moroccans call it 'the soul' of the tea. Add another 250 ml of boiling water, swirl and pour it away to rinse off the bitter dust.",
+        "chefInstruction": "Tea + 250 ml water: keep the 'soul' glass. Rinse with 250 ml, discard.",
+        "timerSec": 0,
+        "tip": "Rinsing removes bitterness; the 'soul' glass keeps the concentrated flavour.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mettez le thé dans une théière en métal, ajoutez 250 ml d'eau bouillante, faites tourner quelques secondes et versez ce premier verre de côté : c'est « l'âme » du thé. Ajoutez encore 250 ml d'eau bouillante, faites tourner et jetez pour rincer l'amertume.",
+            "chefInstruction": "Thé + 250 ml : garder « l'âme ». Rincer avec 250 ml, jeter.",
+            "tip": "Le rinçage enlève l'amertume ; « l'âme » garde le goût concentré.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Pon el té en una tetera de metal, añade 250 ml de agua hirviendo, gira unos segundos y vierte este primer vaso aparte: es «el alma» del té. Añade otros 250 ml, gira y tíralos para lavar el polvo amargo.",
+            "chefInstruction": "Té + 250 ml: guardar «el alma». Enjuagar con 250 ml, tirar.",
+            "tip": "El enjuague quita el amargor; «el alma» guarda el sabor concentrado.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Coloque o chá num bule de metal, junte 250 ml de água a ferver, rode uns segundos e deite este primeiro copo à parte: é «a alma» do chá. Junte mais 250 ml, rode e deite fora para lavar o pó amargo.",
+            "chefInstruction": "Chá + 250 ml: guardar «a alma». Lavar com 250 ml, deitar fora.",
+            "tip": "Lavar tira o amargor; «a alma» guarda o sabor concentrado.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Put di tea for metal teapot, add 250 ml of di hot water, shake am small and pour dis first glass keep; Moroccans dey call am di 'soul' of di tea. Add another 250 ml hot water, shake am and throw am away to wash di bitter dust.",
+            "chefInstruction": "Tea + 250 ml: keep di 'soul'. Wash wit 250 ml, throw away.",
+            "tip": "Di washing dey comot bitterness; di 'soul' glass keep di strong taste.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "चाय की पत्ती धातु की केतली में डालें, 250 मि.ली. उबलता पानी डालें, कुछ सेकंड घुमाएँ और यह पहला गिलास अलग रख लें; मोरक्को में इसे चाय की 'रूह' कहते हैं। फिर 250 मि.ली. और उबलता पानी डालें, घुमाएँ और कड़वी धूल धोने के लिए फेंक दें।",
+            "chefInstruction": "चाय + 250 मि.ली.: 'रूह' रखें। 250 मि.ली. से धोकर फेंकें।",
+            "tip": "धोने से कड़वाहट जाती है; 'रूह' वाला गिलास गाढ़ा स्वाद रखता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Pour the 'soul' glass back into the teapot. Push the mint in, stems down, add the sugar cubes and fill with the remaining 500 ml of boiling water.",
+        "chefInstruction": "Soul back in. Add mint, sugar, 500 ml water.",
+        "timerSec": 0,
+        "tip": "Start with 8 cubes if you prefer it less sweet; Moroccan tea is traditionally very sweet.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Reversez « l'âme » dans la théière. Enfoncez la menthe, tiges vers le bas, ajoutez le sucre et complétez avec les 500 ml d'eau bouillante restants.",
+            "chefInstruction": "Remettre l'âme. Menthe, sucre, 500 ml d'eau.",
+            "tip": "Commencez avec 8 morceaux si vous l'aimez moins sucré.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Devuelve «el alma» a la tetera. Mete la hierbabuena con los tallos abajo, añade el azúcar y llena con los 500 ml de agua hirviendo restantes.",
+            "chefInstruction": "Devolver el alma. Hierbabuena, azúcar, 500 ml de agua.",
+            "tip": "Empieza con 8 terrones si lo prefieres menos dulce.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Volte a deitar «a alma» no bule. Meta a hortelã com os caules para baixo, junte o açúcar e encha com os 500 ml de água a ferver restantes.",
+            "chefInstruction": "Alma de volta. Hortelã, açúcar, 500 ml de água.",
+            "tip": "Comece com 8 cubos se preferir menos doce.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Pour di 'soul' glass back inside di teapot. Push di mint enter, stem down, add di sugar cubes and fill am wit di remaining 500 ml hot water.",
+            "chefInstruction": "Soul back. Mint, sugar, 500 ml water.",
+            "tip": "Start wit 8 cubes if you no like am too sweet; Moroccan tea sweet well well.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "'रूह' वाला गिलास वापस केतली में डालें। पुदीना डंठल नीचे करके डालें, चीनी के क्यूब डालें और बचा 500 मि.ली. उबलता पानी भरें।",
+            "chefInstruction": "रूह वापस। पुदीना, चीनी, 500 मि.ली. पानी।",
+            "tip": "कम मीठा पसंद हो तो 8 क्यूब से शुरू करें; मोरक्कन चाय पारंपरिक रूप से बहुत मीठी होती है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Set the teapot over low heat for about 4 minutes, until it is just about to come back to the boil.",
+        "chefInstruction": "Low heat 4 min, just to the boil.",
+        "timerSec": 240,
+        "tip": "Never let it boil hard with the mint inside; the mint turns bitter and black.",
+        "alerts": [
+          {
+            "atSec": 180,
+            "message": "Watch closely; take it off as soon as the foam rises to the lid"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Posez la théière sur feu doux environ 4 minutes, jusqu'à ce qu'elle soit sur le point de bouillir.",
+            "chefInstruction": "Feu doux 4 min, juste avant ébullition.",
+            "tip": "Ne laissez jamais bouillir fort avec la menthe : elle devient amère et noire.",
+            "alerts": [
+              "Surveillez : retirez dès que la mousse monte au couvercle"
+            ]
+          },
+          "es": {
+            "instruction": "Pon la tetera a fuego bajo unos 4 minutos, hasta que esté a punto de volver a hervir.",
+            "chefInstruction": "Fuego bajo 4 min, justo antes de hervir.",
+            "tip": "Nunca dejes que hierva fuerte con la hierbabuena; se vuelve amarga.",
+            "alerts": [
+              "Vigila; retírala en cuanto suba la espuma"
+            ]
+          },
+          "pt": {
+            "instruction": "Leve o bule a lume brando cerca de 4 minutos, até estar quase a voltar a ferver.",
+            "chefInstruction": "Lume brando 4 min, quase a ferver.",
+            "tip": "Nunca deixe ferver com força com a hortelã; fica amarga e escura.",
+            "alerts": [
+              "Atenção; retire assim que a espuma subir"
+            ]
+          },
+          "pcm": {
+            "instruction": "Put di teapot for low fire about 4 minutes, till e near to boil again.",
+            "chefInstruction": "Low fire 4 min, near boil.",
+            "tip": "No let am boil hard wit di mint inside; di mint go bitter and black.",
+            "alerts": [
+              "Watch am well; comot am once di foam rise reach di cover"
+            ]
+          },
+          "hi": {
+            "instruction": "केतली को धीमी आँच पर लगभग 4 मिनट रखें, जब तक उबाल आने ही वाला न हो।",
+            "chefInstruction": "धीमी आँच 4 मिनट, उबाल से ठीक पहले।",
+            "tip": "पुदीने के साथ कभी तेज़ उबाल न आने दें; पुदीना कड़वा और काला हो जाता है।",
+            "alerts": [
+              "ध्यान से देखें; झाग ढक्कन तक उठते ही उतार लें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Pour a glass of tea and tip it back into the pot; repeat 2 or 3 times to dissolve the sugar and blend the tea. Let it rest for 2 minutes.",
+        "chefInstruction": "Pour out and back 3 times. Rest 2 min.",
+        "timerSec": 120,
+        "tip": "Taste from a small glass and add a cube more sugar now if you need it.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Versez un verre de thé et reversez-le dans la théière ; répétez 2 ou 3 fois pour dissoudre le sucre et mélanger. Laissez reposer 2 minutes.",
+            "chefInstruction": "Verser et reverser 3 fois. Repos 2 min.",
+            "tip": "Goûtez dans un petit verre et ajoutez un sucre si besoin.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Sirve un vaso de té y devuélvelo a la tetera; repite 2 o 3 veces para disolver el azúcar y mezclar. Deja reposar 2 minutos.",
+            "chefInstruction": "Servir y devolver 3 veces. Reposar 2 min.",
+            "tip": "Prueba en un vasito y añade un terrón más si hace falta.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Deite um copo de chá e volte a pô-lo no bule; repita 2 ou 3 vezes para dissolver o açúcar e misturar. Deixe repousar 2 minutos.",
+            "chefInstruction": "Deitar e devolver 3 vezes. Repousar 2 min.",
+            "tip": "Prove num copinho e junte mais um cubo se precisar.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Pour one glass of tea and pour am back for pot; do am 2 or 3 times make di sugar melt and di tea mix. Make e rest 2 minutes.",
+            "chefInstruction": "Pour out, pour back 3 times. Rest 2 min.",
+            "tip": "Taste am for small glass, add one more cube if e need am.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "एक गिलास चाय निकालें और वापस केतली में डालें; चीनी घुलने और चाय मिलने के लिए 2-3 बार दोहराएँ। 2 मिनट रहने दें।",
+            "chefInstruction": "3 बार निकालकर वापस डालें। 2 मिनट।",
+            "tip": "छोटे गिलास में चखें और ज़रूरत हो तो एक क्यूब और डालें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 6,
+        "instruction": "Pour the tea into small glasses, starting low and lifting the teapot high as you pour, so each glass gets a crown of foam. Fill each glass about two-thirds full and serve straight away.",
+        "chefInstruction": "Pour from height for foam. Serve.",
+        "timerSec": 0,
+        "tip": "Hold the glass by the rim and base; it gets hot. The second and third rounds are stronger and sweeter.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Versez le thé dans de petits verres en partant bas puis en levant la théière, pour que chaque verre ait sa couronne de mousse. Remplissez aux deux tiers et servez aussitôt.",
+            "chefInstruction": "Verser de haut pour la mousse. Servir.",
+            "tip": "Tenez le verre par le bord et la base : il chauffe. Le 2e et le 3e service sont plus forts.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Sirve el té en vasitos empezando bajo y levantando la tetera al verter, para que cada vaso tenga su corona de espuma. Llena dos tercios y sirve enseguida.",
+            "chefInstruction": "Verter desde lo alto para la espuma. Servir.",
+            "tip": "Coge el vaso por el borde y la base; quema. La segunda y tercera ronda son más fuertes.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Sirva o chá em copos pequenos, começando baixo e levantando o bule ao deitar, para cada copo ter a sua coroa de espuma. Encha dois terços e sirva logo.",
+            "chefInstruction": "Deitar do alto para a espuma. Servir.",
+            "tip": "Segure o copo pela borda e pela base; aquece. A segunda e terceira rodada são mais fortes.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Pour di tea for small glasses, start low then raise di teapot high as you dey pour, so every glass get foam on top. Fill am reach two-third, serve am sharp sharp.",
+            "chefInstruction": "Pour from high for foam. Serve.",
+            "tip": "Hold di glass for di edge and bottom; e dey hot. Second and third round go strong pass.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "छोटे गिलासों में चाय डालें, नीचे से शुरू करके केतली ऊपर उठाते हुए, ताकि हर गिलास पर झाग का ताज बने। लगभग दो-तिहाई भरें और तुरंत परोसें।",
+            "chefInstruction": "ऊँचाई से डालें, झाग बनाएँ। परोसें।",
+            "tip": "गिलास किनारे और तले से पकड़ें; गरम होता है। दूसरा और तीसरा दौर ज़्यादा कड़क होता है।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 44,
+      "protein": 0.2,
+      "carbs": 11.0,
+      "fat": 0.1
+    },
+    "translations": {
+      "fr": {
+        "title": "Thé à la menthe marocain (atay)",
+        "storySummary": "Le geste d'accueil marocain : thé vert, menthe fraîche et sucre, versé de haut pour la mousse."
+      },
+      "es": {
+        "title": "Té moruno con hierbabuena (atay)",
+        "storySummary": "El gesto de bienvenida marroquí: té verde, hierbabuena y azúcar, servido desde lo alto."
+      },
+      "pt": {
+        "title": "Chá de hortelã marroquino (atay)",
+        "storySummary": "O gesto de boas-vindas marroquino: chá verde, hortelã e açúcar, servido do alto."
+      },
+      "pcm": {
+        "title": "Moroccan Mint Tea (Atay)",
+        "storySummary": "Na how Moroccans dey welcome visitor: green tea, fresh mint and sugar, pour from high make e foam."
+      },
+      "hi": {
+        "title": "मोरक्कन पुदीना चाय (अतै)",
+        "storySummary": "मोरक्को का स्वागत पेय: हरी चाय, ताज़ा पुदीना और चीनी, ऊँचाई से झाग के साथ डाली गई।"
+      }
+    },
+    "relatedRecipeIds": [
+      "morocco-lamb-pastilla",
+      "morocco-avocado-smoothie",
+      "india-masala-chai",
+      "turkey-turkish-coffee"
+    ]
+  },
+  {
+    "id": "morocco-avocado-smoothie",
+    "countryId": "morocco",
+    "title": "Moroccan Avocado Smoothie (Jus d'Avocat)",
+    "slug": "avocado-smoothie",
+    "emoji": "🥑",
+    "imageUrl": "",
+    "difficulty": "beginner",
+    "prepMin": 10,
+    "cookMin": 3,
+    "servings": 2,
+    "story": "In Moroccan juice bars from Casablanca to Marrakech, the 'jus d'avocat' is a thick, sweet avocado and milk shake, often finished with nuts, dates or a drop of orange blossom water. It is a breakfast, a snack and an energy boost all in one glass, and it surprises visitors who only know avocado as savoury.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "drink",
+    "tags": [
+      "cold-drink",
+      "sweet",
+      "vegetarian",
+      "quick",
+      "gluten-free",
+      "dairy",
+      "refreshing"
+    ],
+    "spiceLevel": 0,
+    "isHot": false,
+    "isAlcoholFree": true,
+    "ingredients": [
+      {
+        "key": "almonds",
+        "name": "Blanched almonds",
+        "amount": 15,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "morocco-almonds",
+        "gPerCup": 145,
+        "optional": true,
+        "nutrition": {
+          "kcal": 87,
+          "protein": 3.1,
+          "carbs": 3.3,
+          "fat": 7.5
+        },
+        "cost": {
+          "uk": 0.15,
+          "us": 0.2,
+          "ng": 180,
+          "gh": 1.8
+        },
+        "nameTranslations": {
+          "fr": "Amandes émondées",
+          "es": "Almendras peladas",
+          "pt": "Amêndoas peladas",
+          "pcm": "Almonds",
+          "hi": "छिले हुए बादाम"
+        }
+      },
+      {
+        "key": "avocado",
+        "name": "Ripe avocado",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "morocco-avocado",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 320,
+          "protein": 4.0,
+          "carbs": 17.0,
+          "fat": 29.4
+        },
+        "cost": {
+          "uk": 1.0,
+          "us": 1.0,
+          "ng": 500,
+          "gh": 5.0
+        },
+        "nameTranslations": {
+          "fr": "Avocat mûr",
+          "es": "Aguacate maduro",
+          "pt": "Abacate maduro",
+          "pcm": "Ripe avocado pear",
+          "hi": "पका एवोकाडो"
+        }
+      },
+      {
+        "key": "milk",
+        "name": "Cold whole milk",
+        "amount": 400,
+        "unit": "ml",
+        "aisle": "dairy",
+        "pantryId": "morocco-milk",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 256,
+          "protein": 13.2,
+          "carbs": 19.2,
+          "fat": 14.4
+        },
+        "cost": {
+          "uk": 0.4,
+          "us": 0.48,
+          "ng": 1000,
+          "gh": 12.0
+        },
+        "nameTranslations": {
+          "fr": "Lait entier froid",
+          "es": "Leche entera fría",
+          "pt": "Leite integral gelado",
+          "pcm": "Cold milk",
+          "hi": "ठंडा फुल क्रीम दूध"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "Sugar",
+        "amount": 2,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": "morocco-sugar",
+        "gPerCup": 200,
+        "optional": false,
+        "nutrition": {
+          "kcal": 97,
+          "protein": 0.0,
+          "carbs": 25.0,
+          "fat": 0.0
+        },
+        "cost": {
+          "uk": 0.03,
+          "us": 0.05,
+          "ng": 30,
+          "gh": 0.4
+        },
+        "nameTranslations": {
+          "fr": "Sucre",
+          "es": "Azúcar",
+          "pt": "Açúcar",
+          "pcm": "Sugar",
+          "hi": "चीनी"
+        }
+      },
+      {
+        "key": "orange-blossom-water",
+        "name": "Orange blossom water",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "pantry",
+        "pantryId": "morocco-orange-blossom-water",
+        "gPerCup": null,
+        "optional": true,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0.0,
+          "carbs": 0.0,
+          "fat": 0.0
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.1,
+          "ng": 80,
+          "gh": 0.8
+        },
+        "nameTranslations": {
+          "fr": "Eau de fleur d'oranger",
+          "es": "Agua de azahar",
+          "pt": "Água de flor de laranjeira",
+          "pcm": "Orange flower water",
+          "hi": "संतरे के फूल का पानी"
+        }
+      },
+      {
+        "key": "ice",
+        "name": "Ice cubes",
+        "amount": 4,
+        "unit": "piece",
+        "aisle": "frozen",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0.0,
+          "carbs": 0.0,
+          "fat": 0.0
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.1,
+          "ng": 30,
+          "gh": 0.4
+        },
+        "nameTranslations": {
+          "fr": "Glaçons",
+          "es": "Cubitos de hielo",
+          "pt": "Cubos de gelo",
+          "pcm": "Ice block",
+          "hi": "बर्फ़ के टुकड़े"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Toast the almonds in a dry pan over medium heat for 3 minutes, shaking the pan, then chop them roughly for the topping.",
+        "chefInstruction": "Toast almonds 3 min. Chop.",
+        "timerSec": 180,
+        "tip": "Toasting brings out a deep nutty flavour that pairs beautifully with avocado.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Faites griller les amandes à sec à feu moyen 3 minutes en secouant la poêle, puis concassez-les pour la garniture.",
+            "chefInstruction": "Griller les amandes 3 min. Concasser.",
+            "tip": "Le grillage révèle un goût de noisette qui s'accorde très bien avec l'avocat.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Tuesta las almendras en una sartén seca a fuego medio 3 minutos, moviéndola, y pícalas en trozos para decorar.",
+            "chefInstruction": "Tostar almendras 3 min. Picar.",
+            "tip": "Tostarlas da un sabor a fruto seco que combina de maravilla con el aguacate.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Toste as amêndoas numa frigideira seca em lume médio 3 minutos, agitando, e pique-as grosseiramente para decorar.",
+            "chefInstruction": "Tostar amêndoas 3 min. Picar.",
+            "tip": "Tostar realça um sabor a fruto seco que combina muito bem com o abacate.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Toast di almonds for dry pan medium fire 3 minutes, dey shake di pan, then chop dem rough for topping.",
+            "chefInstruction": "Toast almonds 3 min. Chop.",
+            "tip": "Toasting dey bring out sweet nutty taste wey go well wit avocado.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "बादाम को सूखे पैन में मध्यम आँच पर 3 मिनट पैन हिलाते हुए भूनें, फिर ऊपर डालने के लिए मोटा काट लें।",
+            "chefInstruction": "बादाम 3 मिनट भूनें। काटें।",
+            "tip": "भूनने से गहरा मेवे जैसा स्वाद आता है जो एवोकाडो के साथ बढ़िया लगता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Halve the avocado, remove the stone and scoop the flesh into a blender. Add the cold milk, sugar, orange blossom water and ice, and blend for 1 minute until completely smooth and thick.",
+        "chefInstruction": "Avocado, milk, sugar, orange blossom, ice. Blend 1 min.",
+        "timerSec": 60,
+        "tip": "The riper the avocado, the creamier and sweeter the drink; it should yield to gentle pressure.",
+        "alerts": [
+          {
+            "atSec": 30,
+            "message": "Stop and taste; add more sugar or a splash of milk now if needed"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Coupez l'avocat en deux, retirez le noyau et mettez la chair dans le blender. Ajoutez le lait froid, le sucre, la fleur d'oranger et les glaçons, et mixez 1 minute jusqu'à ce que ce soit lisse et épais.",
+            "chefInstruction": "Avocat, lait, sucre, fleur d'oranger, glaçons. Mixer 1 min.",
+            "tip": "Plus l'avocat est mûr, plus la boisson est onctueuse.",
+            "alerts": [
+              "Goûtez ; ajoutez du sucre ou un peu de lait si besoin"
+            ]
+          },
+          "es": {
+            "instruction": "Parte el aguacate, quita el hueso y pon la pulpa en la batidora. Añade la leche fría, el azúcar, el agua de azahar y el hielo y bate 1 minuto hasta que quede liso y espeso.",
+            "chefInstruction": "Aguacate, leche, azúcar, azahar, hielo. Batir 1 min.",
+            "tip": "Cuanto más maduro el aguacate, más cremoso el batido.",
+            "alerts": [
+              "Para y prueba; añade azúcar o leche si hace falta"
+            ]
+          },
+          "pt": {
+            "instruction": "Corte o abacate ao meio, tire o caroço e coloque a polpa no liquidificador. Junte o leite gelado, o açúcar, a água de flor de laranjeira e o gelo, e bata 1 minuto até ficar liso e espesso.",
+            "chefInstruction": "Abacate, leite, açúcar, flor de laranjeira, gelo. Bater 1 min.",
+            "tip": "Quanto mais maduro o abacate, mais cremosa a bebida.",
+            "alerts": [
+              "Pare e prove; junte açúcar ou leite se precisar"
+            ]
+          },
+          "pcm": {
+            "instruction": "Cut di avocado into two, comot di seed, scoop di inside put for blender. Add di cold milk, sugar, orange flower water and ice, blend am 1 minute till e smooth and thick.",
+            "chefInstruction": "Avocado, milk, sugar, orange water, ice. Blend 1 min.",
+            "tip": "Di more di avocado ripe, di more creamy and sweet; e suppose soft when you press am.",
+            "alerts": [
+              "Stop and taste; add sugar or small milk now if e need am"
+            ]
+          },
+          "hi": {
+            "instruction": "एवोकाडो आधा काटें, गुठली निकालें और गूदा ब्लेंडर में डालें। ठंडा दूध, चीनी, संतरे के फूल का पानी और बर्फ़ डालें और 1 मिनट चिकना-गाढ़ा होने तक ब्लेंड करें।",
+            "chefInstruction": "एवोकाडो, दूध, चीनी, फूल-जल, बर्फ़। 1 मिनट ब्लेंड।",
+            "tip": "एवोकाडो जितना पका, ड्रिंक उतना मलाईदार; हल्का दबाने पर दबना चाहिए।",
+            "alerts": [
+              "रुककर चखें; ज़रूरत हो तो अब चीनी या थोड़ा दूध डालें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Pour into two tall glasses, scatter the chopped almonds on top and serve immediately, with a spoon for the thick bits.",
+        "chefInstruction": "Pour, top with almonds. Serve now.",
+        "timerSec": 0,
+        "tip": "Drink it straight away; avocado darkens if it sits for long.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Versez dans deux grands verres, parsemez d'amandes concassées et servez aussitôt, avec une cuillère.",
+            "chefInstruction": "Verser, amandes dessus. Servir.",
+            "tip": "Buvez tout de suite : l'avocat noircit s'il attend.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Sirve en dos vasos altos, esparce la almendra picada y sirve enseguida, con una cuchara.",
+            "chefInstruction": "Servir, almendras encima. Tomar ya.",
+            "tip": "Bébelo enseguida; el aguacate se oscurece si espera.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Deite em dois copos altos, espalhe a amêndoa picada e sirva logo, com uma colher.",
+            "chefInstruction": "Servir, amêndoas por cima. Beber já.",
+            "tip": "Beba logo; o abacate escurece se ficar à espera.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Pour am for two tall glasses, scatter di chopped almonds on top and serve am sharp sharp, wit spoon for di thick part.",
+            "chefInstruction": "Pour, almonds on top. Serve now.",
+            "tip": "Drink am quick; avocado dey turn dark if e stay long.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "दो लंबे गिलासों में डालें, ऊपर कटे बादाम बिखेरें और गाढ़े हिस्से के लिए चम्मच के साथ तुरंत परोसें।",
+            "chefInstruction": "गिलास में डालें, ऊपर बादाम। तुरंत परोसें।",
+            "tip": "तुरंत पिएँ; देर रखने पर एवोकाडो काला पड़ जाता है।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 380,
+      "protein": 10.1,
+      "carbs": 32.2,
+      "fat": 25.6
+    },
+    "translations": {
+      "fr": {
+        "title": "Jus d'avocat marocain",
+        "storySummary": "Le milk-shake épais à l'avocat des bars à jus marocains, sucré et parfumé à la fleur d'oranger."
+      },
+      "es": {
+        "title": "Batido marroquí de aguacate",
+        "storySummary": "El batido espeso de aguacate de las juguerías marroquíes, dulce y con azahar."
+      },
+      "pt": {
+        "title": "Batido marroquino de abacate",
+        "storySummary": "O batido espesso de abacate das casas de sumos marroquinas, doce e com flor de laranjeira."
+      },
+      "pcm": {
+        "title": "Moroccan Avocado Smoothie",
+        "storySummary": "Di thick sweet avocado and milk drink wey Moroccan juice bars dey sell."
+      },
+      "hi": {
+        "title": "मोरक्कन एवोकाडो स्मूदी",
+        "storySummary": "मोरक्को के जूस बार का गाढ़ा, मीठा एवोकाडो-दूध शेक, संतरे के फूल की ख़ुशबू के साथ।"
+      }
+    },
+    "relatedRecipeIds": [
+      "morocco-mint-tea",
+      "india-mango-lassi",
+      "mexico-agua-fresca",
+      "morocco-moroccan-salad"
+    ]
+  }
+]

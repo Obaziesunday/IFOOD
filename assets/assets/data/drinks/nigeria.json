@@ -1,0 +1,1051 @@
+[
+ {
+  "id": "nigeria-chapman",
+  "countryId": "nigeria",
+  "title": "Chapman",
+  "slug": "chapman",
+  "emoji": "🍹",
+  "imageUrl": "",
+  "difficulty": "beginner",
+  "prepMin": 10,
+  "cookMin": 0,
+  "servings": 4,
+  "story": "Chapman is Nigeria's favourite mocktail - a ruby-red mix of orange and lemon-lime soda, grenadine, citrus and cucumber, poured at weddings, beach outings and Lagos club lounges since the 1960s. Legend credits a bartender at the Ikoyi Club who made it for a member named Chapman. This version leaves out the bitters, so the whole family can drink it.",
+  "verifiedBy": null,
+  "type": "signature",
+  "category": "drink",
+  "tags": [
+   "cold-drink",
+   "refreshing",
+   "sweet",
+   "party",
+   "quick",
+   "vegan"
+  ],
+  "isHot": false,
+  "isAlcoholFree": true,
+  "ingredients": [
+   {
+    "key": "orange-soda",
+    "name": "Orange Soda (Fanta)",
+    "amount": 660,
+    "unit": "ml",
+    "aisle": "drinks",
+    "pantryId": "nigeria-orange-soda",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 200,
+     "protein": 0,
+     "carbs": 50,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 1.5,
+     "us": 2.0,
+     "ng": 500,
+     "gh": 8
+    },
+    "nameTranslations": {
+     "fr": "Soda à l'orange",
+     "es": "Refresco de naranja",
+     "pt": "Refrigerante de laranja",
+     "pcm": "Fanta",
+     "hi": "ऑरेंज सोडा (फ़ैंटा)"
+    }
+   },
+   {
+    "key": "lemon-lime-soda",
+    "name": "Lemon-lime Soda (Sprite)",
+    "amount": 660,
+    "unit": "ml",
+    "aisle": "drinks",
+    "pantryId": "nigeria-lemon-lime-soda",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 180,
+     "protein": 0,
+     "carbs": 45,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 1.5,
+     "us": 2.0,
+     "ng": 500,
+     "gh": 8
+    },
+    "nameTranslations": {
+     "fr": "Soda citron-citron vert",
+     "es": "Refresco de lima-limón",
+     "pt": "Refrigerante de limão",
+     "pcm": "Sprite",
+     "hi": "नींबू सोडा (स्प्राइट)"
+    }
+   },
+   {
+    "key": "grenadine",
+    "name": "Grenadine Syrup",
+    "amount": 4,
+    "unit": "tbsp",
+    "aisle": "drinks",
+    "pantryId": "nigeria-grenadine",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 160,
+     "protein": 0,
+     "carbs": 40,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.4,
+     "us": 0.5,
+     "ng": 400,
+     "gh": 5
+    },
+    "nameTranslations": {
+     "fr": "Sirop de grenadine",
+     "es": "Jarabe de granadina",
+     "pt": "Xarope de groselha (grenadine)",
+     "pcm": "Grenadine",
+     "hi": "ग्रेनाडीन सिरप"
+    }
+   },
+   {
+    "key": "blackcurrant-cordial",
+    "name": "Blackcurrant Cordial (Ribena)",
+    "amount": 2,
+    "unit": "tbsp",
+    "aisle": "drinks",
+    "pantryId": "nigeria-blackcurrant-cordial",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 40,
+     "protein": 0,
+     "carbs": 10,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.2,
+     "us": 0.4,
+     "ng": 200,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Sirop de cassis",
+     "es": "Concentrado de grosella negra",
+     "pt": "Xarope de groselha-preta",
+     "pcm": "Ribena",
+     "hi": "ब्लैककरंट सिरप (रिबेना)"
+    }
+   },
+   {
+    "key": "lime",
+    "name": "Lime",
+    "amount": 1,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "nigeria-lime",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 20,
+     "protein": 0.5,
+     "carbs": 7,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.3,
+     "us": 0.3,
+     "ng": 100,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Citron vert",
+     "es": "Lima",
+     "pt": "Lima",
+     "pcm": "Lime",
+     "hi": "नींबू"
+    }
+   },
+   {
+    "key": "orange",
+    "name": "Orange",
+    "amount": 1,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "nigeria-orange",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 60,
+     "protein": 1.2,
+     "carbs": 15,
+     "fat": 0.2
+    },
+    "cost": {
+     "uk": 0.35,
+     "us": 0.6,
+     "ng": 100,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Orange",
+     "es": "Naranja",
+     "pt": "Laranja",
+     "pcm": "Orange",
+     "hi": "संतरा"
+    }
+   },
+   {
+    "key": "cucumber",
+    "name": "Cucumber",
+    "amount": 0.5,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "nigeria-cucumber",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 15,
+     "protein": 0.6,
+     "carbs": 3.6,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.3,
+     "us": 0.4,
+     "ng": 150,
+     "gh": 1.5
+    },
+    "nameTranslations": {
+     "fr": "Concombre",
+     "es": "Pepino",
+     "pt": "Pepino",
+     "pcm": "Cucumber",
+     "hi": "खीरा"
+    }
+   },
+   {
+    "key": "mint",
+    "name": "Fresh Mint",
+    "amount": 1,
+    "unit": "sprig",
+    "aisle": "produce",
+    "pantryId": "nigeria-mint",
+    "gPerCup": null,
+    "optional": true,
+    "nutrition": {
+     "kcal": 1,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.1,
+     "us": 0.2,
+     "ng": 30,
+     "gh": 0.3
+    },
+    "nameTranslations": {
+     "fr": "Menthe fraîche",
+     "es": "Hierbabuena",
+     "pt": "Hortelã",
+     "pcm": "Mint",
+     "hi": "पुदीना"
+    }
+   },
+   {
+    "key": "ice",
+    "name": "Ice cubes",
+    "amount": 2,
+    "unit": "cup",
+    "aisle": "frozen",
+    "pantryId": null,
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.2,
+     "us": 0.3,
+     "ng": 100,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Glaçons",
+     "es": "Cubitos de hielo",
+     "pt": "Cubos de gelo",
+     "pcm": "Ice block",
+     "hi": "बर्फ़ के टुकड़े"
+    }
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "instruction": "Slice the orange and half the lime into thin rounds. Juice the other half of the lime. Slice the cucumber into thin rounds.",
+    "chefInstruction": "Slice orange, ½ lime, cucumber. Juice ½ lime.",
+    "timerSec": 0,
+    "tip": "Cucumber is not optional in a real Chapman - it is what makes it taste like a Lagos club.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Coupez l'orange et la moitié du citron vert en fines rondelles. Pressez l'autre moitié du citron vert. Coupez le concombre en fines rondelles.",
+      "chefInstruction": "Trancher orange, ½ citron vert, concombre. Presser ½ citron vert.",
+      "tip": "Le concombre n'est pas facultatif dans un vrai Chapman : c'est lui qui donne le goût des clubs de Lagos.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Corta la naranja y media lima en rodajas finas. Exprime la otra media lima. Corta el pepino en rodajas finas.",
+      "chefInstruction": "Cortar naranja, ½ lima, pepino. Exprimir ½ lima.",
+      "tip": "El pepino no es opcional en un Chapman de verdad: es lo que le da el sabor de un club de Lagos.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Corte a laranja e meia lima em rodelas finas. Esprema a outra metade da lima. Corte o pepino em rodelas finas.",
+      "chefInstruction": "Fatiar laranja, ½ lima, pepino. Espremer ½ lima.",
+      "tip": "O pepino não é opcional num Chapman a sério: é ele que dá o sabor dos clubes de Lagos.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Slice the orange and half of the lime thin-thin. Squeeze the other half of the lime. Slice the cucumber thin.",
+      "chefInstruction": "Slice orange, ½ lime, cucumber. Squeeze ½ lime.",
+      "tip": "Cucumber no be optional for correct Chapman - na im make am taste like Ikoyi club.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "संतरे और आधे नींबू को पतले गोल टुकड़ों में काटें। बाकी आधे नींबू का रस निकालें। खीरे को पतले गोल टुकड़ों में काटें।",
+      "chefInstruction": "संतरा, ½ नींबू, खीरा काटें। ½ नींबू का रस निकालें।",
+      "tip": "असली चैपमैन में खीरा ज़रूरी है - इसी से इसमें लागोस क्लब वाला स्वाद आता है।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 2,
+    "instruction": "Fill a large jug halfway with ice. Pour in the grenadine, the blackcurrant cordial and the lime juice.",
+    "chefInstruction": "Jug of ice + grenadine + Ribena + lime juice.",
+    "timerSec": 0,
+    "tip": "The classic recipe uses Angostura bitters, which contain alcohol - a squeeze of extra lime and the Ribena give the same depth, alcohol-free.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Remplissez à moitié une grande carafe de glaçons. Versez le sirop de grenadine, le sirop de cassis et le jus de citron vert.",
+      "chefInstruction": "Carafe de glaçons + grenadine + cassis + citron vert.",
+      "tip": "La recette classique utilise de l'Angostura, qui contient de l'alcool : un peu plus de citron vert et le cassis donnent la même profondeur sans alcool.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Llena una jarra grande hasta la mitad con hielo. Vierte la granadina, el concentrado de grosella negra y el zumo de lima.",
+      "chefInstruction": "Jarra con hielo + granadina + grosella + lima.",
+      "tip": "La receta clásica lleva amargo de Angostura, que tiene alcohol: un poco más de lima y la grosella dan la misma profundidad sin alcohol.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Encha uma jarra grande até meio com gelo. Deite a grenadine, o xarope de groselha-preta e o sumo de lima.",
+      "chefInstruction": "Jarra com gelo + grenadine + groselha + lima.",
+      "tip": "A receita clássica leva Angostura, que tem álcool: um pouco mais de lima e a groselha dão a mesma profundidade sem álcool.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Fill big jug half with ice block. Pour the grenadine, Ribena and the lime juice inside.",
+      "chefInstruction": "Ice for jug + grenadine + Ribena + lime.",
+      "tip": "The original Chapman get Angostura bitters wey get alcohol - extra lime and Ribena go give you the same taste, no alcohol.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "एक बड़े जग को आधा बर्फ़ से भरें। ग्रेनाडीन सिरप, ब्लैककरंट सिरप और नींबू का रस डालें।",
+      "chefInstruction": "जग में बर्फ़ + ग्रेनाडीन + रिबेना + नींबू रस।",
+      "tip": "पारंपरिक नुस्ख़े में एंगोस्टूरा बिटर्स होता है जिसमें अल्कोहल है - थोड़ा अधिक नींबू और रिबेना बिना अल्कोहल के वही गहराई देते हैं।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 3,
+    "instruction": "Slowly pour in the Fanta and Sprite down the side of the jug to keep the fizz. Stir gently once, add the fruit and cucumber slices, and leave for 5 minutes for the flavours to mingle.",
+    "chefInstruction": "Top with Fanta + Sprite. Stir once, add fruit. Rest 5 min.",
+    "timerSec": 300,
+    "tip": "Pour slowly and stir only once - Chapman should sparkle.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Versez lentement le Fanta et le Sprite le long de la paroi pour garder les bulles. Remuez délicatement une fois, ajoutez les fruits et le concombre, et laissez reposer 5 minutes.",
+      "chefInstruction": "Compléter Fanta + Sprite. Remuer une fois, ajouter les fruits. Repos 5 min.",
+      "tip": "Versez doucement et ne remuez qu'une fois : le Chapman doit pétiller.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Vierte despacio la Fanta y el Sprite por la pared de la jarra para conservar el gas. Remueve suavemente una vez, añade la fruta y el pepino y deja 5 minutos para que se mezclen los sabores.",
+      "chefInstruction": "Completar con Fanta + Sprite. Remover una vez, añadir fruta. Reposar 5 min.",
+      "tip": "Vierte despacio y remueve una sola vez: el Chapman debe burbujear.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Deite devagar a Fanta e o Sprite pela parede da jarra para manter o gás. Mexa suavemente uma vez, junte a fruta e o pepino e deixe 5 minutos para os sabores se misturarem.",
+      "chefInstruction": "Completar com Fanta + Sprite. Mexer uma vez, juntar fruta. Repousar 5 min.",
+      "tip": "Deite devagar e mexa só uma vez: o Chapman deve borbulhar.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Pour the Fanta and Sprite slowly for the side of the jug make the gas no finish. Stir am softly once, add the fruit and cucumber, leave am 5 minutes make everything blend.",
+      "chefInstruction": "Pour Fanta + Sprite. Stir once, add fruit. Wait 5 min.",
+      "tip": "Pour am slow, stir once - Chapman suppose dey sparkle.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "गैस बनाए रखने के लिए फ़ैंटा और स्प्राइट को जग की दीवार के सहारे धीरे-धीरे डालें। एक बार हल्के से चलाएँ, फल और खीरे के टुकड़े डालें और 5 मिनट रहने दें ताकि स्वाद मिल जाएँ।",
+      "chefInstruction": "फ़ैंटा + स्प्राइट डालें। एक बार चलाएँ, फल डालें। 5 मिनट रुकें।",
+      "tip": "धीरे डालें और सिर्फ़ एक बार चलाएँ - चैपमैन में चमक रहनी चाहिए।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 4,
+    "instruction": "Pour into tall glasses over fresh ice, making sure each glass gets a slice of orange and cucumber. Garnish with mint and serve straight away.",
+    "chefInstruction": "Pour over ice, garnish orange, cucumber, mint. Serve.",
+    "timerSec": 0,
+    "tip": "Chill the sodas overnight so the ice doesn't water the drink down.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Versez dans de grands verres sur des glaçons frais, avec une rondelle d'orange et de concombre par verre. Décorez de menthe et servez aussitôt.",
+      "chefInstruction": "Verser sur glace, garnir orange, concombre, menthe. Servir.",
+      "tip": "Mettez les sodas au frais la veille pour que la glace ne dilue pas la boisson.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Sirve en vasos altos con hielo nuevo, procurando que cada vaso lleve una rodaja de naranja y de pepino. Decora con menta y sirve enseguida.",
+      "chefInstruction": "Servir sobre hielo, decorar con naranja, pepino, menta.",
+      "tip": "Enfría los refrescos la noche anterior para que el hielo no agüe la bebida.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Sirva em copos altos com gelo novo, garantindo uma rodela de laranja e de pepino em cada copo. Decore com hortelã e sirva de imediato.",
+      "chefInstruction": "Servir sobre gelo, decorar com laranja, pepino, hortelã.",
+      "tip": "Gele os refrigerantes de véspera para o gelo não aguar a bebida.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Pour am for tall glass with fresh ice, make sure every glass get orange and cucumber. Put mint for top, serve am sharp-sharp.",
+      "chefInstruction": "Pour on ice, add orange, cucumber, mint. Serve.",
+      "tip": "Put the soft drink for fridge overnight so the ice no go water am down.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "लंबे गिलासों में ताज़ी बर्फ़ पर डालें, हर गिलास में संतरे और खीरे का एक टुकड़ा हो। पुदीने से सजाएँ और तुरंत परोसें।",
+      "chefInstruction": "बर्फ़ पर डालें, संतरा, खीरा, पुदीना से सजाएँ। परोसें।",
+      "tip": "सोडा को रात भर ठंडा करें ताकि बर्फ़ ड्रिंक को पतला न करे।",
+      "alerts": []
+     }
+    }
+   }
+  ],
+  "nutrition": {
+   "kcal": 169,
+   "protein": 0.6,
+   "carbs": 42.6,
+   "fat": 0.1
+  },
+  "translations": {
+   "fr": {
+    "title": "Chapman",
+    "storySummary": "Le cocktail sans alcool préféré du Nigeria : soda orange et citron, grenadine, agrumes et concombre."
+   },
+   "es": {
+    "title": "Chapman",
+    "storySummary": "El cóctel sin alcohol favorito de Nigeria: refresco de naranja y lima-limón, granadina, cítricos y pepino."
+   },
+   "pt": {
+    "title": "Chapman",
+    "storySummary": "O cocktail sem álcool preferido da Nigéria: refrigerante de laranja e limão, grenadine, citrinos e pepino."
+   },
+   "pcm": {
+    "title": "Chapman",
+    "storySummary": "Naija favourite party drink - Fanta, Sprite, grenadine, lime and cucumber, sweet and cold."
+   },
+   "hi": {
+    "title": "चैपमैन",
+    "storySummary": "नाइजीरिया का पसंदीदा बिना अल्कोहल वाला मॉकटेल - ऑरेंज और नींबू सोडा, ग्रेनाडीन, खट्टे फल और खीरा।"
+   }
+  },
+  "relatedRecipeIds": [
+   "ghana-sobolo",
+   "uk-pimms-zero",
+   "mexico-agua-fresca"
+  ],
+  "spiceLevel": 0
+ },
+ {
+  "id": "nigeria-zobo",
+  "countryId": "nigeria",
+  "title": "Zobo",
+  "slug": "zobo",
+  "emoji": "🌺",
+  "imageUrl": "",
+  "difficulty": "beginner",
+  "prepMin": 10,
+  "cookMin": 50,
+  "servings": 8,
+  "story": "Zobo is the deep-red hibiscus drink sold chilled in plastic bottles on every Nigerian street, especially in the north where the roselle plant grows. Boiled with pineapple peel, ginger and cloves, it is tart, spicy and refreshing, and many families swear by it for the heat. Cousins of it are poured across West Africa and the Caribbean - sobolo in Ghana, sorrel in Jamaica.",
+  "verifiedBy": null,
+  "type": "signature",
+  "category": "drink",
+  "tags": [
+   "cold-drink",
+   "refreshing",
+   "vegan",
+   "healthy",
+   "party",
+   "gluten-free"
+  ],
+  "isHot": false,
+  "isAlcoholFree": true,
+  "ingredients": [
+   {
+    "key": "zobo-leaves",
+    "name": "Dried Hibiscus (Zobo Leaves)",
+    "amount": 100,
+    "unit": "g",
+    "aisle": "pantry",
+    "pantryId": "nigeria-zobo-leaves",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 50,
+     "protein": 1,
+     "carbs": 11,
+     "fat": 0.6
+    },
+    "cost": {
+     "uk": 1.5,
+     "us": 2.5,
+     "ng": 500,
+     "gh": 5
+    },
+    "nameTranslations": {
+     "fr": "Fleurs d'hibiscus séchées (bissap)",
+     "es": "Flor de jamaica seca",
+     "pt": "Flor de hibisco seca",
+     "pcm": "Zobo leaf",
+     "hi": "सूखे गुड़हल फूल (ज़ोबो)"
+    }
+   },
+   {
+    "key": "pineapple",
+    "name": "Pineapple (peel, core and a few chunks)",
+    "amount": 1,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "nigeria-pineapple",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 200,
+     "protein": 2,
+     "carbs": 50,
+     "fat": 0.5
+    },
+    "cost": {
+     "uk": 1.0,
+     "us": 2.5,
+     "ng": 800,
+     "gh": 8
+    },
+    "nameTranslations": {
+     "fr": "Ananas",
+     "es": "Piña",
+     "pt": "Abacaxi",
+     "pcm": "Pineapple",
+     "hi": "अनानास"
+    }
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh Ginger",
+    "amount": 50,
+    "unit": "g",
+    "aisle": "produce",
+    "pantryId": "nigeria-ginger",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 40,
+     "protein": 0.9,
+     "carbs": 9,
+     "fat": 0.4
+    },
+    "cost": {
+     "uk": 0.3,
+     "us": 0.5,
+     "ng": 150,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Gingembre frais",
+     "es": "Jengibre fresco",
+     "pt": "Gengibre fresco",
+     "pcm": "Ginger",
+     "hi": "अदरक"
+    }
+   },
+   {
+    "key": "cloves",
+    "name": "Cloves",
+    "amount": 1,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "nigeria-cloves",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 6,
+     "protein": 0.1,
+     "carbs": 1.4,
+     "fat": 0.3
+    },
+    "cost": {
+     "uk": 0.1,
+     "us": 0.2,
+     "ng": 50,
+     "gh": 0.5
+    },
+    "nameTranslations": {
+     "fr": "Clous de girofle",
+     "es": "Clavos de olor",
+     "pt": "Cravinho",
+     "pcm": "Clove",
+     "hi": "लौंग"
+    }
+   },
+   {
+    "key": "water",
+    "name": "Water",
+    "amount": 3,
+    "unit": "l",
+    "aisle": "drinks",
+    "pantryId": null,
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0,
+     "us": 0,
+     "ng": 0,
+     "gh": 0
+    },
+    "nameTranslations": {
+     "fr": "Eau",
+     "es": "Agua",
+     "pt": "Água",
+     "pcm": "Water",
+     "hi": "पानी"
+    }
+   },
+   {
+    "key": "sugar",
+    "name": "Sugar",
+    "amount": 150,
+    "unit": "g",
+    "aisle": "pantry",
+    "pantryId": "nigeria-sugar",
+    "gPerCup": 200,
+    "optional": false,
+    "nutrition": {
+     "kcal": 600,
+     "protein": 0,
+     "carbs": 150,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.15,
+     "us": 0.3,
+     "ng": 250,
+     "gh": 3
+    },
+    "nameTranslations": {
+     "fr": "Sucre",
+     "es": "Azúcar",
+     "pt": "Açúcar",
+     "pcm": "Sugar",
+     "hi": "चीनी"
+    }
+   },
+   {
+    "key": "orange",
+    "name": "Orange",
+    "amount": 1,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "nigeria-orange",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 60,
+     "protein": 1.2,
+     "carbs": 15,
+     "fat": 0.2
+    },
+    "cost": {
+     "uk": 0.35,
+     "us": 0.6,
+     "ng": 100,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Orange",
+     "es": "Naranja",
+     "pt": "Laranja",
+     "pcm": "Orange",
+     "hi": "संतरा"
+    }
+   },
+   {
+    "key": "cucumber",
+    "name": "Cucumber",
+    "amount": 0.5,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "nigeria-cucumber",
+    "gPerCup": null,
+    "optional": true,
+    "nutrition": {
+     "kcal": 15,
+     "protein": 0.6,
+     "carbs": 3.6,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.3,
+     "us": 0.4,
+     "ng": 150,
+     "gh": 1.5
+    },
+    "nameTranslations": {
+     "fr": "Concombre",
+     "es": "Pepino",
+     "pt": "Pepino",
+     "pcm": "Cucumber",
+     "hi": "खीरा"
+    }
+   },
+   {
+    "key": "mint",
+    "name": "Fresh Mint",
+    "amount": 1,
+    "unit": "handful",
+    "aisle": "produce",
+    "pantryId": "nigeria-mint",
+    "gPerCup": null,
+    "optional": true,
+    "nutrition": {
+     "kcal": 5,
+     "protein": 0.3,
+     "carbs": 1,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.7,
+     "us": 2.0,
+     "ng": 200,
+     "gh": 3
+    },
+    "nameTranslations": {
+     "fr": "Menthe fraîche",
+     "es": "Hierbabuena",
+     "pt": "Hortelã",
+     "pcm": "Mint",
+     "hi": "पुदीना"
+    }
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "instruction": "Rinse the dried zobo leaves twice in a bowl of cold water to wash off dust and sand, then drain.",
+    "chefInstruction": "Rinse zobo leaves 2x. Drain.",
+    "timerSec": 0,
+    "tip": "Zobo stains everything - use a steel or enamel pot, not your favourite white plastic jug.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Rincez deux fois les fleurs d'hibiscus séchées dans un saladier d'eau froide pour enlever poussière et sable, puis égouttez.",
+      "chefInstruction": "Rincer l'hibiscus 2 fois. Égoutter.",
+      "tip": "Le zobo tache tout : utilisez une casserole en inox ou émaillée, pas votre carafe blanche préférée.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Enjuaga dos veces la flor de jamaica seca en un bol con agua fría para quitar polvo y arena, y escurre.",
+      "chefInstruction": "Enjuagar el hibisco 2 veces. Escurrir.",
+      "tip": "El zobo lo mancha todo: usa una olla de acero o esmaltada, no tu jarra blanca favorita.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Passe duas vezes as flores de hibisco secas por uma tigela de água fria para tirar pó e areia, e escorra.",
+      "chefInstruction": "Passar o hibisco por água 2 vezes. Escorrer.",
+      "tip": "O zobo mancha tudo: use uma panela de inox ou esmaltada, não a sua jarra branca preferida.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Wash the zobo leaf two times for cold water make the dust and sand comot, then drain am.",
+      "chefInstruction": "Wash zobo 2 times. Drain.",
+      "tip": "Zobo dey stain everything - use steel pot, no use your white plastic jug.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "सूखे ज़ोबो (गुड़हल) फूलों को ठंडे पानी के कटोरे में दो बार धोकर धूल और रेत निकालें, फिर पानी निथार दें।",
+      "chefInstruction": "ज़ोबो 2 बार धोएँ। निथारें।",
+      "tip": "ज़ोबो हर चीज़ पर दाग़ छोड़ता है - स्टील या एनामेल का बर्तन लें, अपना पसंदीदा सफ़ेद जग नहीं।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 2,
+    "instruction": "Put the zobo leaves in a large pot with the pineapple peel, core and a few chunks, the sliced ginger and cloves. Add 3 litres of water, bring to the boil and boil for 20 minutes.",
+    "chefInstruction": "Zobo + pineapple peel + ginger + cloves + 3 l water. Boil 20 min.",
+    "timerSec": 1200,
+    "tip": "The pineapple peel is the Nigerian trick - it adds natural sweetness and aroma for free.",
+    "alerts": [
+     {
+      "atSec": 600,
+      "message": "Stir and press the leaves down under the water"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Mettez l'hibiscus dans une grande marmite avec l'écorce, le cœur et quelques morceaux d'ananas, le gingembre tranché et les clous de girofle. Ajoutez 3 litres d'eau, portez à ébullition et faites bouillir 20 minutes.",
+      "chefInstruction": "Hibiscus + écorce d'ananas + gingembre + girofle + 3 l d'eau. Bouillir 20 min.",
+      "tip": "L'écorce d'ananas est l'astuce nigériane : elle apporte gratuitement douceur et parfum.",
+      "alerts": [
+       "Remuez et enfoncez les fleurs sous l'eau"
+      ]
+     },
+     "es": {
+      "instruction": "Pon el hibisco en una olla grande con la cáscara, el corazón y unos trozos de piña, el jengibre en rodajas y los clavos. Añade 3 litros de agua, lleva a ebullición y hierve 20 minutos.",
+      "chefInstruction": "Hibisco + cáscara de piña + jengibre + clavos + 3 l de agua. Hervir 20 min.",
+      "tip": "La cáscara de piña es el truco nigeriano: aporta dulzor y aroma gratis.",
+      "alerts": [
+       "Remueve y hunde las flores bajo el agua"
+      ]
+     },
+     "pt": {
+      "instruction": "Ponha o hibisco numa panela grande com a casca, o miolo e alguns pedaços de ananás, o gengibre fatiado e os cravinhos. Junte 3 litros de água, deixe levantar fervura e ferva 20 minutos.",
+      "chefInstruction": "Hibisco + casca de ananás + gengibre + cravinho + 3 l de água. Ferver 20 min.",
+      "tip": "A casca de ananás é o truque nigeriano: dá doçura e aroma de graça.",
+      "alerts": [
+       "Mexa e afunde as flores na água"
+      ]
+     },
+     "pcm": {
+      "instruction": "Put the zobo for big pot with the pineapple skin, the hard middle and small pineapple pieces, the ginger wey you slice and the cloves. Add 3 litres water, make e boil for 20 minutes.",
+      "chefInstruction": "Zobo + pineapple skin + ginger + cloves + 3 l water. Boil 20 min.",
+      "tip": "Pineapple skin na Naija trick - e dey add sweetness and nice smell free of charge.",
+      "alerts": [
+       "Stir am, press the leaf down inside the water"
+      ]
+     },
+     "hi": {
+      "instruction": "ज़ोबो को अनानास के छिलके, बीच के सख़्त हिस्से और कुछ टुकड़ों, कटी अदरक और लौंग के साथ बड़े बर्तन में डालें। 3 लीटर पानी डालकर उबाल लाएँ और 20 मिनट उबालें।",
+      "chefInstruction": "ज़ोबो + अनानास छिलका + अदरक + लौंग + 3 लीटर पानी। 20 मिनट उबालें।",
+      "tip": "अनानास का छिलका नाइजीरियाई तरकीब है - यह मुफ़्त में मिठास और ख़ुशबू देता है।",
+      "alerts": [
+       "चलाएँ और पत्तियों को पानी के नीचे दबाएँ"
+      ]
+     }
+    }
+   },
+   {
+    "order": 3,
+    "instruction": "Turn off the heat, cover the pot and leave the zobo to steep for 30 minutes so it turns a deep, inky burgundy.",
+    "chefInstruction": "Off heat. Cover, steep 30 min.",
+    "timerSec": 1800,
+    "tip": "Steeping off the heat gives a rounder flavour than boiling longer, which can make zobo bitter.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Éteignez le feu, couvrez et laissez infuser 30 minutes jusqu'à obtenir une couleur bordeaux profond.",
+      "chefInstruction": "Feu coupé. Couvrir, infuser 30 min.",
+      "tip": "Infuser hors du feu donne un goût plus rond que de bouillir plus longtemps, ce qui rend le zobo amer.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Apaga el fuego, tapa la olla y deja reposar el zobo 30 minutos hasta que tome un color burdeos intenso.",
+      "chefInstruction": "Apagar. Tapar, infusionar 30 min.",
+      "tip": "Infusionar fuera del fuego da un sabor más redondo que hervir más tiempo, que lo amarga.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Desligue o lume, tape a panela e deixe o zobo em infusão 30 minutos até ficar cor de bordô profundo.",
+      "chefInstruction": "Desligar. Tapar, infusão 30 min.",
+      "tip": "A infusão fora do lume dá um sabor mais redondo do que ferver mais tempo, que amarga o zobo.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Off the fire, cover the pot, leave the zobo make e soak for 30 minutes till e turn deep dark red.",
+      "chefInstruction": "Off fire. Cover, soak 30 min.",
+      "tip": "To soak am off fire better pass to boil am long - long boiling go make am bitter.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "आँच बंद करें, बर्तन ढकें और ज़ोबो को 30 मिनट भीगने दें ताकि इसका रंग गहरा बरगंडी हो जाए।",
+      "chefInstruction": "आँच बंद। ढककर 30 मिनट भिगोएँ।",
+      "tip": "आँच बंद करके भिगोने से ज़्यादा देर उबालने की तुलना में स्वाद बेहतर आता है - ज़्यादा उबालने से ज़ोबो कड़वा हो सकता है।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 4,
+    "instruction": "Strain through a fine sieve (or a clean muslin cloth), pressing the leaves to get every drop. Stir in the sugar while still warm until dissolved, then add the juice of the orange.",
+    "chefInstruction": "Strain. Stir in sugar while warm. Add orange juice.",
+    "timerSec": 0,
+    "tip": "Prefer it less sweet? Start with 100 g sugar or use honey once it has cooled a little.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Filtrez au tamis fin (ou dans une mousseline propre) en pressant les fleurs pour récupérer chaque goutte. Ajoutez le sucre encore chaud et remuez jusqu'à dissolution, puis le jus d'orange.",
+      "chefInstruction": "Filtrer. Sucrer à chaud. Ajouter le jus d'orange.",
+      "tip": "Moins sucré ? Commencez par 100 g de sucre ou utilisez du miel une fois tiédi.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Cuela con un colador fino (o una tela de muselina limpia), presionando las flores para sacar cada gota. Añade el azúcar aún caliente y remueve hasta disolver; luego el zumo de naranja.",
+      "chefInstruction": "Colar. Añadir azúcar en caliente. Añadir zumo de naranja.",
+      "tip": "¿Menos dulce? Empieza con 100 g de azúcar o usa miel cuando se haya templado.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Coe por um passador fino (ou um pano de musselina limpo), espremendo as flores para tirar cada gota. Junte o açúcar ainda quente e mexa até dissolver; depois o sumo da laranja.",
+      "chefInstruction": "Coar. Adoçar ainda quente. Juntar sumo de laranja.",
+      "tip": "Menos doce? Comece com 100 g de açúcar ou use mel depois de amornar.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Sieve am with fine sieve (or clean cloth), press the leaf make every drop comot. Put the sugar as e still dey warm, stir till e melt, then squeeze the orange inside.",
+      "chefInstruction": "Sieve. Add sugar while e warm. Add orange juice.",
+      "tip": "You no like am too sweet? Start with 100 g sugar or use honey when e don cool small.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "बारीक छलनी (या साफ़ मलमल) से छानें, पत्तियों को दबाकर हर बूँद निकालें। गरम रहते ही चीनी डालकर घुलने तक चलाएँ, फिर संतरे का रस डालें।",
+      "chefInstruction": "छानें। गरम में चीनी मिलाएँ। संतरे का रस डालें।",
+      "tip": "कम मीठा पसंद है? 100 ग्राम चीनी से शुरू करें या थोड़ा ठंडा होने पर शहद डालें।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 5,
+    "instruction": "Cool, then chill in bottles or a jug for at least 2 hours. Serve ice-cold with sliced cucumber and mint leaves.",
+    "chefInstruction": "Chill 2 h. Serve cold with cucumber + mint.",
+    "timerSec": 7200,
+    "tip": "Zobo keeps 4-5 days in the fridge; freeze some in ice-cube trays to add to Chapman.",
+    "alerts": [
+     {
+      "atSec": 3600,
+      "message": "Stir and taste - adjust the sweetness now"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Laissez refroidir puis mettez au frais en bouteilles ou en carafe au moins 2 heures. Servez bien glacé avec du concombre et de la menthe.",
+      "chefInstruction": "Réfrigérer 2 h. Servir glacé avec concombre + menthe.",
+      "tip": "Le zobo se garde 4 à 5 jours au frais ; congelez-en en bac à glaçons pour le Chapman.",
+      "alerts": [
+       "Remuez et goûtez, ajustez le sucre maintenant"
+      ]
+     },
+     "es": {
+      "instruction": "Deja enfriar y refrigera en botellas o jarra al menos 2 horas. Sirve muy frío con pepino y hojas de menta.",
+      "chefInstruction": "Enfriar 2 h. Servir frío con pepino + menta.",
+      "tip": "El zobo aguanta 4-5 días en la nevera; congela un poco en cubiteras para el Chapman.",
+      "alerts": [
+       "Remueve y prueba: ajusta ahora el dulzor"
+      ]
+     },
+     "pt": {
+      "instruction": "Deixe arrefecer e leve ao frigorífico em garrafas ou jarra pelo menos 2 horas. Sirva bem gelado com pepino e folhas de hortelã.",
+      "chefInstruction": "Refrigerar 2 h. Servir gelado com pepino + hortelã.",
+      "tip": "O zobo aguenta 4-5 dias no frigorífico; congele um pouco em cuvetes para o Chapman.",
+      "alerts": [
+       "Mexa e prove: acerte agora a doçura"
+      ]
+     },
+     "pcm": {
+      "instruction": "Make e cool, then put am for bottle or jug inside fridge for at least 2 hours. Serve am cold with cucumber and mint.",
+      "chefInstruction": "Fridge 2 hours. Serve cold with cucumber + mint.",
+      "tip": "Zobo go last 4-5 days for fridge; freeze some for ice tray to put inside Chapman.",
+      "alerts": [
+       "Stir am, taste am - adjust the sugar now"
+      ]
+     },
+     "hi": {
+      "instruction": "ठंडा करें, फिर बोतलों या जग में कम से कम 2 घंटे फ़्रिज में रखें। कटे खीरे और पुदीने की पत्तियों के साथ बर्फ़ जैसा ठंडा परोसें।",
+      "chefInstruction": "2 घंटे ठंडा करें। खीरा + पुदीना के साथ परोसें।",
+      "tip": "ज़ोबो फ़्रिज में 4-5 दिन चलता है; कुछ को आइस-ट्रे में जमाकर चैपमैन में डालें।",
+      "alerts": [
+       "चलाकर चखें - अब मिठास ठीक करें"
+      ]
+     }
+    }
+   }
+  ],
+  "nutrition": {
+   "kcal": 122,
+   "protein": 0.8,
+   "carbs": 30.1,
+   "fat": 0.3
+  },
+  "translations": {
+   "fr": {
+    "title": "Zobo (boisson d'hibiscus)",
+    "storySummary": "La boisson nigériane à l'hibiscus, à l'ananas, au gingembre et au clou de girofle, servie glacée dans toutes les rues."
+   },
+   "es": {
+    "title": "Zobo (bebida de jamaica)",
+    "storySummary": "La bebida nigeriana de flor de jamaica con piña, jengibre y clavo, servida helada en todas las calles."
+   },
+   "pt": {
+    "title": "Zobo (bebida de hibisco)",
+    "storySummary": "A bebida nigeriana de hibisco com ananás, gengibre e cravinho, servida gelada em todas as ruas."
+   },
+   "pcm": {
+    "title": "Zobo",
+    "storySummary": "Zobo na the red drink wey dem dey sell for every street - hibiscus, pineapple, ginger, cold well-well."
+   },
+   "hi": {
+    "title": "ज़ोबो (गुड़हल का शरबत)",
+    "storySummary": "अनानास, अदरक और लौंग के साथ बना नाइजीरिया का गहरा लाल गुड़हल शरबत, जो हर गली में ठंडा बिकता है।"
+   }
+  },
+  "relatedRecipeIds": [
+   "ghana-sobolo",
+   "jamaica-sorrel",
+   "mexico-agua-fresca"
+  ],
+  "spiceLevel": 1
+ }
+]

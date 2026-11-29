@@ -1,0 +1,777 @@
+[
+  {
+    "id": "turkey-turkish-coffee",
+    "countryId": "turkey",
+    "title": "Turkish Coffee",
+    "slug": "turkish-coffee",
+    "emoji": "☕",
+    "imageUrl": "",
+    "difficulty": "beginner",
+    "prepMin": 2,
+    "cookMin": 5,
+    "servings": 2,
+    "story": "Turkish coffee arrived in Istanbul in the 1500s and the city's coffeehouses soon became places to talk, play backgammon and argue politics; UNESCO now lists the tradition as intangible heritage. It is brewed slowly in a small copper cezve so the grounds stay in the cup under a thick foam. A Turkish saying goes that one cup of coffee is remembered for forty years of friendship.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "drink",
+    "tags": [
+      "hot-drink",
+      "caffeinated",
+      "vegan",
+      "quick",
+      "gluten-free"
+    ],
+    "spiceLevel": 0,
+    "isHot": true,
+    "isAlcoholFree": true,
+    "ingredients": [
+      {
+        "key": "coffee",
+        "name": "Turkish coffee, powder-fine",
+        "amount": 14,
+        "unit": "g",
+        "aisle": "drinks",
+        "pantryId": "turkey-turkish-coffee",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 4,
+          "protein": 0.2,
+          "carbs": 0.4,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.25,
+          "us": 0.4,
+          "ng": 350,
+          "gh": 5
+        },
+        "nameTranslations": {
+          "fr": "Café turc moulu très fin",
+          "es": "Café turco molido muy fino",
+          "pt": "Café turco moído bem fino",
+          "pcm": "Turkish coffee powder",
+          "hi": "बारीक पिसी तुर्की कॉफ़ी"
+        }
+      },
+      {
+        "key": "water",
+        "name": "Cold filtered water",
+        "amount": 140,
+        "unit": "ml",
+        "aisle": "drinks",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0,
+          "us": 0,
+          "ng": 0,
+          "gh": 0
+        },
+        "nameTranslations": {
+          "fr": "Eau froide filtrée",
+          "es": "Agua fría filtrada",
+          "pt": "Água fria filtrada",
+          "pcm": "Cold clean water",
+          "hi": "ठंडा छना पानी"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "Sugar (for \"orta\", medium sweet)",
+        "amount": 2,
+        "unit": "tsp",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": 200,
+        "optional": true,
+        "nutrition": {
+          "kcal": 32,
+          "protein": 0,
+          "carbs": 8,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.03,
+          "us": 0.05,
+          "ng": 30,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Sucre (pour « orta », moyennement sucré)",
+          "es": "Azúcar (para «orta», medio dulce)",
+          "pt": "Açúcar (para \"orta\", meio doce)",
+          "pcm": "Sugar (medium sweet)",
+          "hi": "चीनी (मध्यम मीठी \"ओर्ता\" के लिए)"
+        }
+      },
+      {
+        "key": "lokum",
+        "name": "Turkish delight (lokum), to serve",
+        "amount": 2,
+        "unit": "piece",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": true,
+        "nutrition": {
+          "kcal": 150,
+          "protein": 0.1,
+          "carbs": 37,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.6,
+          "us": 1.2,
+          "ng": 800,
+          "gh": 10
+        },
+        "nameTranslations": {
+          "fr": "Loukoum",
+          "es": "Delicia turca (lokum)",
+          "pt": "Manjar turco (lokum)",
+          "pcm": "Turkish delight sweet",
+          "hi": "टर्किश डिलाइट (लोकुम)"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Fill one of your coffee cups with cold water and pour it into the cezve (small long-handled pot); do this once per person, about 70 ml each.",
+        "chefInstruction": "One cup of cold water per person into cezve.",
+        "timerSec": 0,
+        "tip": "Using the serving cup to measure guarantees the foam fits perfectly.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Remplissez une tasse à café d'eau froide et versez-la dans le cezve (petite casserole à long manche), une tasse par personne, environ 70 ml.",
+            "chefInstruction": "Une tasse d'eau froide par personne dans le cezve.",
+            "tip": "Mesurer avec la tasse de service garantit que la mousse tient parfaitement.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Llena una de las tazas de café con agua fría y viértela en el cezve (cacito de mango largo), una por persona, unos 70 ml.",
+            "chefInstruction": "Una taza de agua fría por persona en el cezve.",
+            "tip": "Medir con la misma taza garantiza que la espuma encaje perfecta.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Encha uma das xícaras com água fria e despeje no cezve (bulezinho de cabo longo), uma por pessoa, cerca de 70 ml.",
+            "chefInstruction": "Uma xícara de água fria por pessoa no cezve.",
+            "tip": "Medir com a própria xícara garante que a espuma caiba certinho.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Fill one coffee cup with cold water, pour am inside the cezve (small pot with long handle), one cup for each person, like 70 ml.",
+            "chefInstruction": "One cup cold water per person inside cezve.",
+            "tip": "If you measure with the same cup, the foam go fit well.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "एक कॉफ़ी कप में ठंडा पानी भरकर जज़वे (लंबे हैंडल वाला छोटा बर्तन) में डालें, हर व्यक्ति के लिए एक कप, लगभग 70 मिली।",
+            "chefInstruction": "हर व्यक्ति के लिए एक कप ठंडा पानी जज़वे में।",
+            "tip": "परोसने वाले कप से नापने पर झाग ठीक बैठता है।",
+            "alerts": []
+          }
+        },
+        "order": 1
+      },
+      {
+        "instruction": "Add 2 heaped teaspoons (7 g) of coffee per cup, plus sugar if you like (none = sade, 1 tsp = orta, 2 tsp = şekerli). Stir well now, while the water is cold, until there are no dry lumps.",
+        "chefInstruction": "7 g coffee per cup + sugar. Stir cold. Never stir again.",
+        "timerSec": 0,
+        "tip": "Sugar must go in at the start; you cannot add it later without ruining the foam.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Ajoutez 2 cuillères à café bombées (7 g) de café par tasse, et du sucre si vous voulez (sans = sade, 1 c. = orta, 2 c. = şekerli). Remuez bien maintenant, à froid, sans grumeaux.",
+            "chefInstruction": "7 g de café par tasse + sucre. Remuer à froid, puis plus jamais.",
+            "tip": "Le sucre se met au début : après, on casse la mousse.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Añade 2 cucharaditas colmadas (7 g) de café por taza y azúcar si quieres (sin = sade, 1 cdta = orta, 2 cdtas = şekerli). Remueve bien ahora, en frío, sin grumos.",
+            "chefInstruction": "7 g de café por taza + azúcar. Remover en frío y no más.",
+            "tip": "El azúcar va al principio; después estropea la espuma.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Junte 2 colheres de chá cheias (7 g) de café por xícara, e açúcar se quiser (sem = sade, 1 colher = orta, 2 = şekerli). Mexa bem agora, a frio, sem grumos.",
+            "chefInstruction": "7 g de café por xícara + açúcar. Mexer a frio e nunca mais.",
+            "tip": "O açúcar entra no início; depois estraga a espuma.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Add 2 full teaspoon (7 g) coffee for each cup, plus sugar if you like (no sugar = sade, 1 spoon = orta, 2 spoon = şekerli). Stir am well now while water still cold, no lumps.",
+            "chefInstruction": "7 g coffee per cup + sugar. Stir cold. No stir again.",
+            "tip": "Sugar must enter for beginning; if you add am later, foam go spoil.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "हर कप के लिए 2 भरे छोटे चम्मच (7 ग्राम) कॉफ़ी डालें, चाहें तो चीनी भी (बिना = सादे, 1 चम्मच = ओर्ता, 2 = शेकेर्ली)। अभी ठंडे पानी में अच्छी तरह चलाएँ, गुठलियाँ न रहें।",
+            "chefInstruction": "हर कप 7 ग्राम कॉफ़ी + चीनी। ठंडे में चलाएँ, फिर कभी नहीं।",
+            "tip": "चीनी शुरुआत में डालें; बाद में डालने से झाग ख़राब होता है।",
+            "alerts": []
+          }
+        },
+        "order": 2
+      },
+      {
+        "instruction": "Put the cezve on the lowest possible heat and leave it alone. Do not stir. After a few minutes a dark ring of foam forms at the edges and slowly rises.",
+        "chefInstruction": "Lowest heat, no stirring, about 3 min, until foam rises.",
+        "timerSec": 180,
+        "tip": "Slow heat makes thick foam (köpük); high heat makes it boil over with no foam.",
+        "alerts": [
+          {
+            "atSec": 120,
+            "message": "Watch closely now: the foam is starting to rise"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Posez le cezve sur le feu le plus doux et ne touchez plus. Ne remuez pas. Après quelques minutes, une mousse sombre se forme sur les bords et monte lentement.",
+            "chefInstruction": "Feu très doux, sans remuer, 3 min, jusqu'à la mousse.",
+            "tip": "Feu doux = mousse épaisse ; feu vif = ça déborde sans mousse.",
+            "alerts": [
+              "Surveillez : la mousse commence à monter"
+            ]
+          },
+          "es": {
+            "instruction": "Pon el cezve al fuego más bajo y no lo toques. No remuevas. A los pocos minutos se forma un anillo de espuma oscura que sube despacio.",
+            "chefInstruction": "Fuego mínimo, sin remover, 3 min, hasta que suba la espuma.",
+            "tip": "Fuego lento = espuma espesa; fuego alto = se derrama sin espuma.",
+            "alerts": [
+              "Atento: la espuma empieza a subir"
+            ]
+          },
+          "pt": {
+            "instruction": "Coloque o cezve no fogo mais baixo e não mexa. Depois de alguns minutos forma-se um anel de espuma escura que sobe devagar.",
+            "chefInstruction": "Fogo mínimo, sem mexer, 3 min, até a espuma subir.",
+            "tip": "Fogo baixo = espuma grossa; fogo alto = derrama sem espuma.",
+            "alerts": [
+              "Atenção: a espuma está começando a subir"
+            ]
+          },
+          "pcm": {
+            "instruction": "Put the cezve for the lowest fire and leave am. No stir am. After small time, dark foam go start for the side and rise slowly.",
+            "chefInstruction": "Lowest fire, no stirring, 3 min, until foam rise.",
+            "tip": "Slow fire go give thick foam; high fire go make am pour comot with no foam.",
+            "alerts": [
+              "Watch am well now: foam don dey rise"
+            ]
+          },
+          "hi": {
+            "instruction": "जज़वे को सबसे धीमी आँच पर रखें और छेड़ें नहीं। चलाएँ नहीं। कुछ मिनट बाद किनारों पर गहरे झाग का घेरा बनकर धीरे-धीरे ऊपर उठता है।",
+            "chefInstruction": "सबसे धीमी आँच, बिना चलाए, लगभग 3 मिनट, झाग उठने तक।",
+            "tip": "धीमी आँच से गाढ़ा झाग बनता है; तेज़ आँच से बिना झाग के उफन जाता है।",
+            "alerts": [
+              "अभी ध्यान से देखें: झाग उठना शुरू हो गया है"
+            ]
+          }
+        },
+        "order": 3
+      },
+      {
+        "instruction": "Just before the foam reaches the rim, lift the pot off the heat and spoon a little foam into each cup. Return the cezve to the heat for a few seconds until it rises once more, then pour slowly into the cups.",
+        "chefInstruction": "Spoon foam into cups, rise once more, pour slowly.",
+        "timerSec": 30,
+        "tip": "Never let it boil: boiled Turkish coffee loses its foam and tastes bitter.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Juste avant que la mousse n'atteigne le bord, retirez du feu et déposez un peu de mousse dans chaque tasse. Remettez le cezve quelques secondes jusqu'à ce que ça remonte, puis versez lentement.",
+            "chefInstruction": "Mousse dans les tasses, remonter une fois, verser doucement.",
+            "tip": "Ne jamais faire bouillir : le café perd sa mousse et devient amer.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Justo antes de que la espuma llegue al borde, retira del fuego y pon un poco de espuma en cada taza. Vuelve al fuego unos segundos hasta que suba otra vez y sirve despacio.",
+            "chefInstruction": "Espuma en las tazas, subir otra vez, servir despacio.",
+            "tip": "Nunca dejes que hierva: pierde la espuma y amarga.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Logo antes de a espuma chegar à borda, tire do fogo e coloque um pouco de espuma em cada xícara. Volte ao fogo por alguns segundos até subir de novo e sirva devagar.",
+            "chefInstruction": "Espuma nas xícaras, subir mais uma vez, servir devagar.",
+            "tip": "Nunca deixe ferver: perde a espuma e amarga.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Before the foam reach the top, carry the pot comot fire, spoon small foam put for each cup. Return am to fire few seconds until e rise again, then pour slowly inside the cups.",
+            "chefInstruction": "Spoon foam for cups, rise once more, pour slow.",
+            "tip": "No let am boil: boiled coffee go lose foam and bitter.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "झाग किनारे तक पहुँचने से ठीक पहले बर्तन आँच से उठाएँ और हर कप में थोड़ा झाग डालें। जज़वे को कुछ सेकंड फिर आँच पर रखें जब तक दोबारा उठे, फिर धीरे से कपों में डालें।",
+            "chefInstruction": "झाग कपों में, एक बार फिर उठने दें, धीरे डालें।",
+            "tip": "कभी उबलने न दें: उबली कॉफ़ी का झाग चला जाता है और कड़वी हो जाती है।",
+            "alerts": []
+          }
+        },
+        "order": 4
+      },
+      {
+        "instruction": "Serve each cup on a saucer with a glass of water and a piece of lokum. Let it sit for a minute so the grounds settle, and stop sipping when you reach the thick sludge at the bottom.",
+        "chefInstruction": "Serve with water + lokum. Wait 1 min to settle.",
+        "timerSec": 60,
+        "tip": "Drink the water first to clean your palate. Afterwards, turn the cup over on the saucer and someone may offer to read your fortune.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Servez chaque tasse sur une soucoupe avec un verre d'eau et un loukoum. Laissez reposer une minute pour que le marc se dépose, et arrêtez de boire en arrivant au dépôt.",
+            "chefInstruction": "Servir avec eau + loukoum. Attendre 1 min.",
+            "tip": "Buvez l'eau d'abord. Ensuite, retournez la tasse : quelqu'un lira peut-être votre avenir dans le marc.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Sirve cada taza en su platillo con un vaso de agua y un lokum. Deja reposar un minuto para que se asiente el poso y deja de beber al llegar al fondo espeso.",
+            "chefInstruction": "Servir con agua + lokum. Esperar 1 min.",
+            "tip": "Bebe primero el agua. Después, da la vuelta a la taza y quizá alguien te lea el futuro.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Sirva cada xícara no pires com um copo de água e um lokum. Deixe descansar um minuto para a borra assentar e pare de beber ao chegar ao fundo grosso.",
+            "chefInstruction": "Servir com água + lokum. Esperar 1 min.",
+            "tip": "Beba a água primeiro. Depois vire a xícara no pires e talvez alguém leia sua sorte.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Serve each cup for saucer with glass of water and one lokum. Wait one minute make the coffee powder settle, stop to drink when you reach the thick part for bottom.",
+            "chefInstruction": "Serve with water + lokum. Wait 1 min.",
+            "tip": "Drink the water first. After, turn the cup upside down; somebody fit read your fortune.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "हर कप को तश्तरी पर एक गिलास पानी और लोकुम के साथ परोसें। एक मिनट रुकें ताकि कॉफ़ी नीचे बैठ जाए, और नीचे गाढ़ी तलछट आने पर पीना बंद करें।",
+            "chefInstruction": "पानी + लोकुम के साथ परोसें। 1 मिनट रुकें।",
+            "tip": "पहले पानी पिएँ। बाद में कप तश्तरी पर उलटा रखें, शायद कोई आपका भविष्य पढ़ दे।",
+            "alerts": []
+          }
+        },
+        "order": 5
+      }
+    ],
+    "nutrition": {
+      "kcal": 93,
+      "protein": 0.2,
+      "carbs": 22.7,
+      "fat": 0.1
+    },
+    "translations": {
+      "fr": {
+        "title": "Café turc",
+        "storySummary": "Café infusé lentement dans un cezve avec une mousse épaisse, tradition stambouliote inscrite au patrimoine de l'UNESCO."
+      },
+      "es": {
+        "title": "Café turco",
+        "storySummary": "Café preparado lentamente en cezve con espesa espuma, tradición de Estambul reconocida por la UNESCO."
+      },
+      "pt": {
+        "title": "Café turco",
+        "storySummary": "Café preparado lentamente no cezve com espuma grossa, tradição de Istambul reconhecida pela UNESCO."
+      },
+      "pcm": {
+        "title": "Turkish Coffee",
+        "storySummary": "Strong coffee wey dem brew slow for small cezve pot with thick foam, Istanbul tradition wey UNESCO recognise."
+      },
+      "hi": {
+        "title": "तुर्की कॉफ़ी",
+        "storySummary": "छोटे जज़वे में धीरे-धीरे बनी गाढ़े झाग वाली कॉफ़ी, इस्तांबुल की परंपरा जिसे यूनेस्को ने मान्यता दी है।"
+      }
+    },
+    "relatedRecipeIds": [
+      "turkey-baklava",
+      "turkey-menemen",
+      "italy-espresso",
+      "morocco-mint-tea"
+    ]
+  },
+  {
+    "id": "turkey-ayran",
+    "countryId": "turkey",
+    "title": "Ayran",
+    "slug": "ayran",
+    "emoji": "🥛",
+    "imageUrl": "",
+    "difficulty": "beginner",
+    "prepMin": 3,
+    "cookMin": 0,
+    "servings": 2,
+    "story": "Ayran is Türkiye's everyday drink: just yogurt, water and salt whisked until frothy, poured alongside kebabs, pide and lahmacun all over the country. Nomadic Turkic herders were diluting yogurt this way centuries ago, and in 2013 it was publicly championed as Türkiye's national drink. In villages it is still churned by hand and served in copper bowls with a thick crown of foam.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "drink",
+    "tags": [
+      "cold-drink",
+      "refreshing",
+      "dairy",
+      "quick",
+      "vegetarian",
+      "gluten-free",
+      "healthy"
+    ],
+    "spiceLevel": 0,
+    "isHot": false,
+    "isAlcoholFree": true,
+    "ingredients": [
+      {
+        "key": "yogurt",
+        "name": "Full-fat plain Turkish yogurt",
+        "amount": 300,
+        "unit": "g",
+        "aisle": "dairy",
+        "pantryId": "turkey-yogurt",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 183,
+          "protein": 10.5,
+          "carbs": 14,
+          "fat": 9.6
+        },
+        "cost": {
+          "uk": 1.0,
+          "us": 2.0,
+          "ng": 1400,
+          "gh": 20
+        },
+        "nameTranslations": {
+          "fr": "Yaourt turc nature entier",
+          "es": "Yogur turco natural entero",
+          "pt": "Iogurte turco natural integral",
+          "pcm": "Plain full-cream yogurt",
+          "hi": "फ़ुल-क्रीम सादा तुर्की दही"
+        }
+      },
+      {
+        "key": "water",
+        "name": "Very cold water",
+        "amount": 300,
+        "unit": "ml",
+        "aisle": "drinks",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0,
+          "us": 0,
+          "ng": 0,
+          "gh": 0
+        },
+        "nameTranslations": {
+          "fr": "Eau très froide",
+          "es": "Agua muy fría",
+          "pt": "Água bem gelada",
+          "pcm": "Very cold water",
+          "hi": "बहुत ठंडा पानी"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "Salt",
+        "amount": 0.5,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.01,
+          "us": 0.01,
+          "ng": 10,
+          "gh": 0.1
+        },
+        "nameTranslations": {
+          "fr": "Sel",
+          "es": "Sal",
+          "pt": "Sal",
+          "pcm": "Salt",
+          "hi": "नमक"
+        }
+      },
+      {
+        "key": "ice",
+        "name": "Ice cubes",
+        "amount": 4,
+        "unit": "piece",
+        "aisle": "frozen",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": true,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.05,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Glaçons",
+          "es": "Cubitos de hielo",
+          "pt": "Cubos de gelo",
+          "pcm": "Ice block",
+          "hi": "बर्फ़ के टुकड़े"
+        }
+      },
+      {
+        "key": "mint",
+        "name": "Fresh mint leaves (or a pinch of dried mint)",
+        "amount": 1,
+        "unit": "sprig",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": true,
+        "nutrition": {
+          "kcal": 1,
+          "protein": 0.1,
+          "carbs": 0.1,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.3,
+          "ng": 50,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Feuilles de menthe fraîche",
+          "es": "Hojas de menta fresca",
+          "pt": "Folhas de hortelã",
+          "pcm": "Fresh mint leaf",
+          "hi": "ताज़ा पुदीना"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Put the yogurt in a jug or blender and whisk it on its own until completely smooth and creamy.",
+        "chefInstruction": "Whisk yogurt smooth, 30 sec.",
+        "timerSec": 30,
+        "tip": "Smoothing the yogurt first stops lumps forming when the water goes in.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mettez le yaourt dans un pichet ou un blender et fouettez-le seul jusqu'à ce qu'il soit parfaitement lisse.",
+            "chefInstruction": "Fouetter le yaourt, 30 s.",
+            "tip": "Lisser le yaourt d'abord évite les grumeaux.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Pon el yogur en una jarra o batidora y bátelo solo hasta que quede totalmente liso.",
+            "chefInstruction": "Batir el yogur, 30 s.",
+            "tip": "Alisar el yogur primero evita grumos.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Coloque o iogurte numa jarra ou liquidificador e bata sozinho até ficar bem liso.",
+            "chefInstruction": "Bater o iogurte, 30 s.",
+            "tip": "Alisar o iogurte antes evita grumos.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Put the yogurt for jug or blender, whisk am alone until e smooth well well.",
+            "chefInstruction": "Whisk yogurt smooth, 30 sec.",
+            "tip": "If you smooth the yogurt first, e no go get lumps.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "दही को जग या ब्लेंडर में डालें और अकेले ही पूरी तरह चिकना होने तक फेंटें।",
+            "chefInstruction": "दही 30 सेकंड चिकना फेंटें।",
+            "tip": "पहले दही चिकना करने से पानी डालने पर गुठलियाँ नहीं बनतीं।",
+            "alerts": []
+          }
+        },
+        "order": 1
+      },
+      {
+        "instruction": "Pour in the cold water a little at a time, whisking constantly, then add the salt. Whisk hard (or blend on high) until thick, white foam covers the top.",
+        "chefInstruction": "Add water gradually + salt. Whisk/blend 1 min till frothy.",
+        "timerSec": 60,
+        "tip": "Ratio is roughly 1:1; use less water for a thicker, village-style ayran.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Versez l'eau froide petit à petit en fouettant sans arrêt, puis ajoutez le sel. Fouettez fort (ou mixez) jusqu'à ce qu'une épaisse mousse blanche recouvre le dessus.",
+            "chefInstruction": "Eau peu à peu + sel. Fouetter 1 min.",
+            "tip": "Environ 1:1 ; moins d'eau pour un ayran plus épais.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Añade el agua fría poco a poco sin dejar de batir y luego la sal. Bate fuerte (o licúa) hasta que una espuma blanca espesa cubra la superficie.",
+            "chefInstruction": "Agua poco a poco + sal. Batir 1 min.",
+            "tip": "Proporción 1:1; menos agua para un ayran más espeso.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Junte a água fria aos poucos, batendo sempre, e depois o sal. Bata forte (ou no liquidificador) até uma espuma branca grossa cobrir o topo.",
+            "chefInstruction": "Água aos poucos + sal. Bater 1 min.",
+            "tip": "Proporção 1:1; menos água para um ayran mais grosso.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Pour the cold water small small as you dey whisk, then add salt. Whisk am hard (or blend am high) until thick white foam cover top.",
+            "chefInstruction": "Add water small small + salt. Whisk 1 min.",
+            "tip": "Na like 1 to 1; use less water if you want am thick.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "लगातार फेंटते हुए ठंडा पानी थोड़ा-थोड़ा डालें, फिर नमक डालें। ज़ोर से फेंटें (या ब्लेंडर चलाएँ) जब तक ऊपर गाढ़ा सफ़ेद झाग न आ जाए।",
+            "chefInstruction": "धीरे-धीरे पानी + नमक। 1 मिनट फेंटें।",
+            "tip": "अनुपात लगभग 1:1; गाढ़ा आयरान चाहिए तो कम पानी।",
+            "alerts": []
+          }
+        },
+        "order": 2
+      },
+      {
+        "instruction": "Chill the ayran in the fridge so it is properly cold, or skip this and pour it over ice if you are in a hurry.",
+        "chefInstruction": "Chill 10 min (or use ice).",
+        "timerSec": 600,
+        "tip": "Ayran must be icy cold; warm ayran is nobody's friend.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mettez l'ayran au réfrigérateur pour qu'il soit bien froid, ou servez sur glaçons si vous êtes pressé.",
+            "chefInstruction": "Réfrigérer 10 min (ou glaçons).",
+            "tip": "L'ayran doit être glacé.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Enfría el ayran en la nevera, o sírvelo con hielo si tienes prisa.",
+            "chefInstruction": "Enfriar 10 min (o hielo).",
+            "tip": "El ayran tiene que estar helado.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Gele o ayran na geladeira, ou sirva com gelo se estiver com pressa.",
+            "chefInstruction": "Gelar 10 min (ou gelo).",
+            "tip": "O ayran tem que estar gelado.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Put the ayran for fridge make e cold well, or pour am on ice if you dey hurry.",
+            "chefInstruction": "Chill 10 min (or use ice).",
+            "tip": "Ayran must cold well; warm ayran no sweet.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "आयरान को फ्रिज में अच्छी तरह ठंडा करें, या जल्दी हो तो बर्फ़ पर डालें।",
+            "chefInstruction": "10 मिनट ठंडा करें (या बर्फ़)।",
+            "tip": "आयरान बर्फ़ जैसा ठंडा होना चाहिए।",
+            "alerts": []
+          }
+        },
+        "order": 3
+      },
+      {
+        "instruction": "Give it one last whisk to bring the foam back, pour into glasses from a little height and top with mint. Serve with kebabs, lahmacun or anything spicy.",
+        "chefInstruction": "Re-whisk, pour from height, mint. Serve.",
+        "timerSec": 0,
+        "tip": "Pouring from a height keeps the famous foamy head (köpük).",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Fouettez une dernière fois pour la mousse, versez dans les verres d'un peu haut et ajoutez la menthe. Servez avec kebabs, lahmacun ou tout plat épicé.",
+            "chefInstruction": "Refouetter, verser de haut, menthe. Servir.",
+            "tip": "Verser de haut garde la mousse.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Bate una última vez para recuperar la espuma, sirve en vasos desde un poco de altura y añade menta. Acompaña kebabs, lahmacun o algo picante.",
+            "chefInstruction": "Batir otra vez, servir desde arriba, menta.",
+            "tip": "Servir desde arriba mantiene la espuma.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Bata uma última vez para voltar a espuma, sirva nos copos de um pouco de altura e coloque hortelã. Sirva com kebabs, lahmacun ou algo picante.",
+            "chefInstruction": "Bater de novo, servir do alto, hortelã.",
+            "tip": "Servir do alto mantém a espuma.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Whisk am one last time make foam come back, pour am inside glass from small height, put mint for top. Drink am with kebab, lahmacun or anything wey hot.",
+            "chefInstruction": "Whisk again, pour from up, mint. Serve.",
+            "tip": "Pour from up go keep the foam.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "झाग वापस लाने के लिए आख़िरी बार फेंटें, थोड़ी ऊँचाई से गिलासों में डालें और ऊपर पुदीना रखें। कबाब, लहमाजुन या किसी तीखी चीज़ के साथ परोसें।",
+            "chefInstruction": "फिर फेंटें, ऊँचाई से डालें, पुदीना। परोसें।",
+            "tip": "ऊँचाई से डालने पर मशहूर झाग बना रहता है।",
+            "alerts": []
+          }
+        },
+        "order": 4
+      }
+    ],
+    "nutrition": {
+      "kcal": 92,
+      "protein": 5.3,
+      "carbs": 7.0,
+      "fat": 4.8
+    },
+    "translations": {
+      "fr": {
+        "title": "Ayran",
+        "storySummary": "Boisson mousseuse de yaourt, d'eau et de sel, compagne de tous les kebabs en Turquie."
+      },
+      "es": {
+        "title": "Ayran",
+        "storySummary": "Bebida espumosa de yogur, agua y sal, compañera de todos los kebabs en Turquía."
+      },
+      "pt": {
+        "title": "Ayran",
+        "storySummary": "Bebida espumosa de iogurte, água e sal, companheira de todos os kebabs na Turquia."
+      },
+      "pcm": {
+        "title": "Ayran (salty yogurt drink)",
+        "storySummary": "Foamy drink of yogurt, water and salt wey Turkish people dey drink with every kebab."
+      },
+      "hi": {
+        "title": "आयरान (नमकीन दही पेय)",
+        "storySummary": "दही, पानी और नमक का झागदार पेय, तुर्की में हर कबाब का साथी।"
+      }
+    },
+    "relatedRecipeIds": [
+      "turkey-adana-kebab",
+      "turkey-lahmacun",
+      "india-mango-lassi",
+      "nigeria-zobo"
+    ]
+  }
+]

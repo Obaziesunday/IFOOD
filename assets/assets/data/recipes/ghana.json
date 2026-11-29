@@ -1,0 +1,4383 @@
+[
+ {
+  "id": "ghana-jollof-rice-ghana-style",
+  "countryId": "ghana",
+  "title": "Ghana Jollof Rice",
+  "slug": "jollof-rice-ghana-style",
+  "emoji": "🍛",
+  "imageUrl": "",
+  "difficulty": "intermediate",
+  "prepMin": 30,
+  "cookMin": 75,
+  "servings": 6,
+  "story": "In Ghana, jollof is made with fragrant jasmine rice and steamed under foil until every grain is separate and smoky-sweet, never mushy. It is the dish of weddings, outdoorings and Sunday lunch, and the friendly 'jollof wars' with Nigeria are argued over plates of it from Accra to London. Served with fried chicken, shito and a little salad, it tastes like a party at home.",
+  "verifiedBy": null,
+  "type": "signature",
+  "category": "rice",
+  "tags": [
+   "spicy",
+   "rice",
+   "party",
+   "chicken",
+   "gluten-free",
+   "festive"
+  ],
+  "spiceLevel": 3,
+  "ingredients": [
+   {
+    "key": "rice",
+    "name": "Jasmine Rice",
+    "amount": 600,
+    "unit": "g",
+    "aisle": "pantry",
+    "pantryId": "ghana-rice",
+    "gPerCup": 185,
+    "optional": false,
+    "nutrition": {
+     "kcal": 2160,
+     "protein": 42,
+     "carbs": 474,
+     "fat": 4
+    },
+    "cost": {
+     "uk": 1.3,
+     "us": 2.4,
+     "ng": 1500,
+     "gh": 21
+    },
+    "nameTranslations": {
+     "fr": "Riz jasmin",
+     "es": "Arroz jazmín",
+     "pt": "Arroz jasmim",
+     "pcm": "Rice (perfume rice)",
+     "hi": "जैस्मिन चावल"
+    }
+   },
+   {
+    "key": "chicken",
+    "name": "Chicken Thighs",
+    "amount": 1,
+    "unit": "kg",
+    "aisle": "meat",
+    "pantryId": "ghana-chicken",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 1650,
+     "protein": 150,
+     "carbs": 0,
+     "fat": 115
+    },
+    "cost": {
+     "uk": 4.5,
+     "us": 5.5,
+     "ng": 6000,
+     "gh": 90
+    },
+    "nameTranslations": {
+     "fr": "Hauts de cuisse de poulet",
+     "es": "Muslos de pollo",
+     "pt": "Sobrecoxas de frango",
+     "pcm": "Chicken",
+     "hi": "चिकन जांघ"
+    }
+   },
+   {
+    "key": "onion",
+    "name": "Onion",
+    "amount": 3,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "ghana-onion",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 180,
+     "protein": 5,
+     "carbs": 42,
+     "fat": 0.4
+    },
+    "cost": {
+     "uk": 0.45,
+     "us": 0.6,
+     "ng": 300,
+     "gh": 5
+    },
+    "nameTranslations": {
+     "fr": "Oignon",
+     "es": "Cebolla",
+     "pt": "Cebola",
+     "pcm": "Onion (alubosa)",
+     "hi": "प्याज़"
+    }
+   },
+   {
+    "key": "tomatoes",
+    "name": "Fresh Tomatoes",
+    "amount": 5,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "ghana-tomatoes",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 108,
+     "protein": 5,
+     "carbs": 23,
+     "fat": 1
+    },
+    "cost": {
+     "uk": 0.9,
+     "us": 1.8,
+     "ng": 800,
+     "gh": 15
+    },
+    "nameTranslations": {
+     "fr": "Tomates fraîches",
+     "es": "Tomates frescos",
+     "pt": "Tomates frescos",
+     "pcm": "Fresh tomato",
+     "hi": "ताज़े टमाटर"
+    }
+   },
+   {
+    "key": "tomato-paste",
+    "name": "Tomato Paste",
+    "amount": 140,
+    "unit": "g",
+    "aisle": "pantry",
+    "pantryId": "ghana-tomato-paste",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 115,
+     "protein": 6,
+     "carbs": 26,
+     "fat": 0.7
+    },
+    "cost": {
+     "uk": 0.65,
+     "us": 0.88,
+     "ng": 600,
+     "gh": 8
+    },
+    "nameTranslations": {
+     "fr": "Concentré de tomate",
+     "es": "Concentrado de tomate",
+     "pt": "Extrato de tomate",
+     "pcm": "Tin tomato",
+     "hi": "टमाटर पेस्ट"
+    }
+   },
+   {
+    "key": "scotch-bonnet",
+    "name": "Scotch Bonnet Pepper",
+    "amount": 2,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "ghana-scotch-bonnet",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 8,
+     "protein": 0.4,
+     "carbs": 1.8,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.4,
+     "us": 0.3,
+     "ng": 100,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Piment antillais (scotch bonnet)",
+     "es": "Chile scotch bonnet",
+     "pt": "Pimenta scotch bonnet",
+     "pcm": "Ata rodo",
+     "hi": "स्कॉच बोनट मिर्च"
+    }
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh Ginger",
+    "amount": 30,
+    "unit": "g",
+    "aisle": "produce",
+    "pantryId": "ghana-ginger",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 24,
+     "protein": 0.5,
+     "carbs": 5.3,
+     "fat": 0.2
+    },
+    "cost": {
+     "uk": 0.2,
+     "us": 0.3,
+     "ng": 100,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Gingembre frais",
+     "es": "Jengibre fresco",
+     "pt": "Gengibre fresco",
+     "pcm": "Ginger (citta)",
+     "hi": "अदरक"
+    }
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "amount": 6,
+    "unit": "clove",
+    "aisle": "produce",
+    "pantryId": "ghana-garlic",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 27,
+     "protein": 1.2,
+     "carbs": 6,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.2,
+     "us": 0.2,
+     "ng": 100,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Ail",
+     "es": "Ajo",
+     "pt": "Alho",
+     "pcm": "Garlic (ayu)",
+     "hi": "लहसुन"
+    }
+   },
+   {
+    "key": "vegetable-oil",
+    "name": "Vegetable Oil",
+    "amount": 100,
+    "unit": "ml",
+    "aisle": "pantry",
+    "pantryId": "ghana-vegetable-oil",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 810,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 92
+    },
+    "cost": {
+     "uk": 0.2,
+     "us": 0.3,
+     "ng": 500,
+     "gh": 5
+    },
+    "nameTranslations": {
+     "fr": "Huile végétale",
+     "es": "Aceite vegetal",
+     "pt": "Óleo vegetal",
+     "pcm": "Groundnut oil / vegetable oil",
+     "hi": "वनस्पति तेल"
+    }
+   },
+   {
+    "key": "stock-cube",
+    "name": "Stock Cubes",
+    "amount": 2,
+    "unit": "piece",
+    "aisle": "spices",
+    "pantryId": "ghana-stock-cube",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 20,
+     "protein": 1,
+     "carbs": 2,
+     "fat": 1
+    },
+    "cost": {
+     "uk": 0.2,
+     "us": 0.3,
+     "ng": 100,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Cubes de bouillon",
+     "es": "Cubitos de caldo",
+     "pt": "Caldo em cubo",
+     "pcm": "Maggi",
+     "hi": "स्टॉक क्यूब्स"
+    }
+   },
+   {
+    "key": "curry-powder",
+    "name": "Curry Powder",
+    "amount": 1,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "ghana-curry-powder",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 7,
+     "protein": 0.3,
+     "carbs": 1.2,
+     "fat": 0.3
+    },
+    "cost": {
+     "uk": 0.05,
+     "us": 0.05,
+     "ng": 20,
+     "gh": 0.5
+    },
+    "nameTranslations": {
+     "fr": "Poudre de curry",
+     "es": "Curry en polvo",
+     "pt": "Caril em pó",
+     "pcm": "Curry",
+     "hi": "करी पाउडर"
+    }
+   },
+   {
+    "key": "thyme",
+    "name": "Dried Thyme",
+    "amount": 1,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "ghana-thyme",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 3,
+     "protein": 0.1,
+     "carbs": 0.6,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.05,
+     "us": 0.05,
+     "ng": 20,
+     "gh": 0.5
+    },
+    "nameTranslations": {
+     "fr": "Thym séché",
+     "es": "Tomillo seco",
+     "pt": "Tomilho seco",
+     "pcm": "Thyme",
+     "hi": "सूखा अजवायन के फूल (थाइम)"
+    }
+   },
+   {
+    "key": "bay-leaves",
+    "name": "Bay Leaves",
+    "amount": 3,
+    "unit": "piece",
+    "aisle": "spices",
+    "pantryId": "ghana-bay-leaves",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 2,
+     "protein": 0,
+     "carbs": 0.5,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.05,
+     "us": 0.1,
+     "ng": 20,
+     "gh": 0.5
+    },
+    "nameTranslations": {
+     "fr": "Feuilles de laurier",
+     "es": "Hojas de laurel",
+     "pt": "Folhas de louro",
+     "pcm": "Bay leaf",
+     "hi": "तेज पत्ता"
+    }
+   },
+   {
+    "key": "carrots",
+    "name": "Carrots",
+    "amount": 2,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "ghana-carrots",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 50,
+     "protein": 1,
+     "carbs": 12,
+     "fat": 0.3
+    },
+    "cost": {
+     "uk": 0.1,
+     "us": 0.25,
+     "ng": 150,
+     "gh": 4
+    },
+    "nameTranslations": {
+     "fr": "Carottes",
+     "es": "Zanahorias",
+     "pt": "Cenouras",
+     "pcm": "Carrot",
+     "hi": "गाजर"
+    }
+   },
+   {
+    "key": "green-pepper",
+    "name": "Green Bell Pepper",
+    "amount": 1,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "ghana-green-pepper",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 24,
+     "protein": 1,
+     "carbs": 5.5,
+     "fat": 0.2
+    },
+    "cost": {
+     "uk": 0.55,
+     "us": 0.78,
+     "ng": 300,
+     "gh": 6
+    },
+    "nameTranslations": {
+     "fr": "Poivron vert",
+     "es": "Pimiento verde",
+     "pt": "Pimentão verde",
+     "pcm": "Green tatashe",
+     "hi": "हरी शिमला मिर्च"
+    }
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "amount": 1,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "ghana-salt",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.02,
+     "us": 0.02,
+     "ng": 10,
+     "gh": 0.2
+    },
+    "nameTranslations": {
+     "fr": "Sel",
+     "es": "Sal",
+     "pt": "Sal",
+     "pcm": "Salt",
+     "hi": "नमक"
+    }
+   },
+   {
+    "key": "shito",
+    "name": "Shito",
+    "amount": 4,
+    "unit": "tbsp",
+    "aisle": "pantry",
+    "pantryId": "ghana-shito",
+    "gPerCup": null,
+    "optional": true,
+    "nutrition": {
+     "kcal": 280,
+     "protein": 4,
+     "carbs": 4,
+     "fat": 28
+    },
+    "cost": {
+     "uk": 0.8,
+     "us": 1.2,
+     "ng": 800,
+     "gh": 8
+    },
+    "nameTranslations": {
+     "fr": "Shito (sauce noire pimentée)",
+     "es": "Shito (salsa negra picante)",
+     "pt": "Shito (molho preto apimentado)",
+     "pcm": "Shito (black pepper sauce)",
+     "hi": "शितो (काली मिर्च की चटनी)"
+    }
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "instruction": "Blend half an onion with the ginger and 3 garlic cloves. Rub this paste over the chicken with 1 crumbled stock cube, the thyme, half the curry powder and a pinch of salt. Leave to marinate for 20 minutes.",
+    "chefInstruction": "Blend onion, ginger, garlic. Season chicken. Marinate 20 min.",
+    "timerSec": 1200,
+    "tip": "Marinate overnight in the fridge if you can; the flavour goes right to the bone.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Mixez un demi-oignon avec le gingembre et 3 gousses d'ail. Frottez le poulet avec cette pâte, 1 cube de bouillon émietté, le thym, la moitié du curry et une pincée de sel. Laissez mariner 20 minutes.",
+      "chefInstruction": "Mixer oignon, gingembre, ail. Assaisonner le poulet. Mariner 20 min.",
+      "tip": "Si possible, faites mariner toute la nuit au frigo : le goût pénètre jusqu'à l'os.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Tritura media cebolla con el jengibre y 3 dientes de ajo. Unta el pollo con esta pasta, 1 cubito de caldo desmenuzado, el tomillo, la mitad del curry y una pizca de sal. Deja marinar 20 minutos.",
+      "chefInstruction": "Triturar cebolla, jengibre, ajo. Sazonar pollo. Marinar 20 min.",
+      "tip": "Si puedes, marina toda la noche en la nevera; el sabor llega hasta el hueso.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Bata meia cebola com o gengibre e 3 dentes de alho. Esfregue a pasta no frango com 1 caldo em cubo esfarelado, o tomilho, metade do caril e uma pitada de sal. Deixe marinar 20 minutos.",
+      "chefInstruction": "Bater cebola, gengibre, alho. Temperar frango. Marinar 20 min.",
+      "tip": "Se puder, deixe marinar a noite toda no frigorífico; o sabor chega ao osso.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Blend half onion with di ginger and 3 garlic. Rub am for di chicken with 1 Maggi wey you crush, thyme, half of di curry and small salt. Leave am make e marinate for 20 minutes.",
+      "chefInstruction": "Blend onion, ginger, garlic. Season chicken. Marinate 20 min.",
+      "tip": "If you fit, leave am for fridge overnight; di taste go enter reach bone.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "आधा प्याज़, अदरक और लहसुन की 3 कलियाँ पीस लें। यह पेस्ट, 1 चूरा किया हुआ स्टॉक क्यूब, थाइम, आधा करी पाउडर और चुटकी भर नमक चिकन पर मलें। 20 मिनट मैरिनेट होने दें।",
+      "chefInstruction": "प्याज़, अदरक, लहसुन पीसें। चिकन में मसाला लगाएँ। 20 मिनट मैरिनेट करें।",
+      "tip": "हो सके तो रात भर फ्रिज में रखें; स्वाद हड्डी तक पहुँचता है।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 2,
+    "instruction": "Put the chicken in a pot with 250 ml water, cover and simmer for 20 minutes until just cooked. Lift out the chicken and keep every drop of the stock for the rice.",
+    "chefInstruction": "Simmer chicken in 250 ml water, covered, 20 min. Keep the stock.",
+    "timerSec": 1200,
+    "tip": "This stock is the secret to deep-tasting jollof; top it up with water to 600 ml later.",
+    "alerts": [
+     {
+      "atSec": 600,
+      "message": "Turn the chicken pieces over now"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Mettez le poulet dans une casserole avec 250 ml d'eau, couvrez et laissez mijoter 20 minutes. Retirez le poulet et gardez tout le bouillon pour le riz.",
+      "chefInstruction": "Mijoter le poulet dans 250 ml d'eau, couvert, 20 min. Garder le bouillon.",
+      "tip": "Ce bouillon est le secret d'un jollof savoureux ; complétez-le avec de l'eau jusqu'à 600 ml.",
+      "alerts": [
+       "Retournez les morceaux de poulet maintenant"
+      ]
+     },
+     "es": {
+      "instruction": "Pon el pollo en una olla con 250 ml de agua, tapa y cuece a fuego suave 20 minutos. Saca el pollo y guarda todo el caldo para el arroz.",
+      "chefInstruction": "Cocer pollo en 250 ml de agua, tapado, 20 min. Guardar caldo.",
+      "tip": "Este caldo es el secreto de un jollof sabroso; complétalo con agua hasta 600 ml.",
+      "alerts": [
+       "Da la vuelta a las piezas de pollo ahora"
+      ]
+     },
+     "pt": {
+      "instruction": "Coloque o frango numa panela com 250 ml de água, tape e cozinhe em lume brando 20 minutos. Retire o frango e guarde todo o caldo para o arroz.",
+      "chefInstruction": "Cozer frango em 250 ml de água, tapado, 20 min. Guardar caldo.",
+      "tip": "Este caldo é o segredo de um jollof saboroso; complete com água até 600 ml.",
+      "alerts": [
+       "Vire os pedaços de frango agora"
+      ]
+     },
+     "pcm": {
+      "instruction": "Put di chicken for pot with 250 ml water, cover am, make e boil small-small for 20 minutes. Comot di chicken, keep all di stock for di rice.",
+      "chefInstruction": "Boil chicken for 250 ml water, cover, 20 min. Keep stock.",
+      "tip": "Dis stock na di secret for sweet jollof; add water make e reach 600 ml later.",
+      "alerts": [
+       "Turn di chicken now"
+      ]
+     },
+     "hi": {
+      "instruction": "चिकन को 250 ml पानी के साथ बर्तन में डालें, ढककर 20 मिनट धीमी आँच पर पकाएँ। चिकन निकाल लें और सारा स्टॉक चावल के लिए बचा लें।",
+      "chefInstruction": "चिकन को 250 ml पानी में ढककर 20 मिनट उबालें। स्टॉक बचाएँ।",
+      "tip": "यही स्टॉक स्वादिष्ट जोलोफ़ का राज़ है; बाद में पानी मिलाकर 600 ml कर लें।",
+      "alerts": [
+       "अब चिकन के टुकड़े पलटें"
+      ]
+     }
+    }
+   },
+   {
+    "order": 3,
+    "instruction": "Pat the chicken dry. Heat 3 tbsp of the oil in a frying pan and fry the chicken for about 4 minutes on each side until golden brown. Set aside and keep warm.",
+    "chefInstruction": "Fry chicken 4 min per side till golden. Set aside.",
+    "timerSec": 480,
+    "tip": "You can also grill it at 220°C (200°C fan) for 15 minutes for less mess.",
+    "alerts": [
+     {
+      "atSec": 240,
+      "message": "Flip the chicken now"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Séchez le poulet. Chauffez 3 c. à soupe d'huile et faites-le dorer environ 4 minutes de chaque côté. Réservez au chaud.",
+      "chefInstruction": "Dorer le poulet 4 min par face. Réserver.",
+      "tip": "Vous pouvez aussi le griller au four à 220 °C pendant 15 minutes.",
+      "alerts": [
+       "Retournez le poulet maintenant"
+      ]
+     },
+     "es": {
+      "instruction": "Seca el pollo. Calienta 3 cdas de aceite y fríelo unos 4 minutos por cada lado hasta dorar. Reserva caliente.",
+      "chefInstruction": "Freír pollo 4 min por lado hasta dorar. Reservar.",
+      "tip": "También puedes asarlo en el horno a 220 °C durante 15 minutos.",
+      "alerts": [
+       "Da la vuelta al pollo ahora"
+      ]
+     },
+     "pt": {
+      "instruction": "Seque o frango. Aqueça 3 colheres de sopa de óleo e frite cerca de 4 minutos de cada lado até dourar. Reserve quente.",
+      "chefInstruction": "Fritar frango 4 min de cada lado. Reservar.",
+      "tip": "Também pode grelhar no forno a 220 °C durante 15 minutos.",
+      "alerts": [
+       "Vire o frango agora"
+      ]
+     },
+     "pcm": {
+      "instruction": "Clean di chicken make e dry. Heat 3 tbsp oil, fry di chicken like 4 minutes each side until e brown. Keep am aside.",
+      "chefInstruction": "Fry chicken 4 min each side. Keep aside.",
+      "tip": "You fit grill am for oven 220°C for 15 minutes if you no want oil wahala.",
+      "alerts": [
+       "Turn di chicken now"
+      ]
+     },
+     "hi": {
+      "instruction": "चिकन को सुखा लें। 3 बड़े चम्मच तेल गरम करें और हर तरफ़ लगभग 4 मिनट सुनहरा होने तक तलें। अलग रख दें।",
+      "chefInstruction": "चिकन हर तरफ़ 4 मिनट तलें। अलग रखें।",
+      "tip": "कम झंझट के लिए 220°C ओवन में 15 मिनट ग्रिल भी कर सकते हैं।",
+      "alerts": [
+       "अब चिकन पलटें"
+      ]
+     }
+    }
+   },
+   {
+    "order": 4,
+    "instruction": "Blend the tomatoes, 1 onion and the scotch bonnets into a smooth purée. Thinly slice the remaining onion. Dice the carrots and green pepper.",
+    "chefInstruction": "Blend tomatoes, 1 onion, scotch bonnets. Slice onion, dice veg.",
+    "timerSec": 0,
+    "tip": "Remove the scotch bonnet seeds if you want gentle heat for children.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Mixez les tomates, 1 oignon et les piments en une purée lisse. Émincez l'oignon restant. Coupez les carottes et le poivron en dés.",
+      "chefInstruction": "Mixer tomates, oignon, piments. Émincer, couper les légumes.",
+      "tip": "Retirez les graines du piment pour une chaleur douce, adaptée aux enfants.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Tritura los tomates, 1 cebolla y los chiles hasta obtener un puré fino. Corta en juliana la cebolla restante. Corta en dados las zanahorias y el pimiento.",
+      "chefInstruction": "Triturar tomates, cebolla, chiles. Cortar verduras.",
+      "tip": "Quita las semillas del chile si quieres un picante suave para los niños.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Bata os tomates, 1 cebola e as pimentas até obter um puré liso. Corte em fatias finas a cebola restante. Corte as cenouras e o pimentão em cubos.",
+      "chefInstruction": "Bater tomates, cebola, pimentas. Cortar legumes.",
+      "tip": "Tire as sementes da pimenta se quiser um picante suave para as crianças.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Blend di tomatoes, 1 onion and di pepper make e smooth. Slice di remaining onion thin. Cut di carrot and green pepper small-small.",
+      "chefInstruction": "Blend tomato, onion, pepper. Cut veg.",
+      "tip": "Remove pepper seed if you wan make am mild for pikin.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "टमाटर, 1 प्याज़ और स्कॉच बोनट मिर्च को चिकना पीस लें। बचा प्याज़ पतला काटें। गाजर और शिमला मिर्च के छोटे टुकड़े करें।",
+      "chefInstruction": "टमाटर, प्याज़, मिर्च पीसें। सब्ज़ियाँ काटें।",
+      "tip": "बच्चों के लिए हल्का तीखा चाहिए तो मिर्च के बीज निकाल दें।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 5,
+    "instruction": "Heat the remaining oil in a heavy pot. Fry the sliced onion for 5 minutes until soft and golden, then stir in the tomato paste and fry for another 5 minutes until it darkens to a deep brick red.",
+    "chefInstruction": "Fry onion 5 min, add tomato paste, fry 5 min more.",
+    "timerSec": 600,
+    "tip": "Frying the paste properly removes the sour, tinny taste.",
+    "alerts": [
+     {
+      "atSec": 300,
+      "message": "Stir in the tomato paste now"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Chauffez le reste d'huile dans une cocotte. Faites revenir l'oignon émincé 5 minutes, puis ajoutez le concentré de tomate et faites-le frire encore 5 minutes jusqu'à ce qu'il fonce.",
+      "chefInstruction": "Revenir oignon 5 min, ajouter concentré, frire 5 min.",
+      "tip": "Bien frire le concentré enlève son goût acide de conserve.",
+      "alerts": [
+       "Ajoutez le concentré de tomate maintenant"
+      ]
+     },
+     "es": {
+      "instruction": "Calienta el resto del aceite en una olla pesada. Sofríe la cebolla 5 minutos, luego añade el concentrado de tomate y fríelo 5 minutos más hasta que se oscurezca.",
+      "chefInstruction": "Sofreír cebolla 5 min, añadir concentrado, freír 5 min.",
+      "tip": "Freír bien el concentrado elimina el sabor ácido de lata.",
+      "alerts": [
+       "Añade el concentrado de tomate ahora"
+      ]
+     },
+     "pt": {
+      "instruction": "Aqueça o resto do óleo numa panela pesada. Refogue a cebola 5 minutos, junte o extrato de tomate e frite mais 5 minutos até escurecer.",
+      "chefInstruction": "Refogar cebola 5 min, juntar extrato, fritar 5 min.",
+      "tip": "Fritar bem o extrato tira o sabor ácido de lata.",
+      "alerts": [
+       "Junte o extrato de tomate agora"
+      ]
+     },
+     "pcm": {
+      "instruction": "Heat di remaining oil for heavy pot. Fry di sliced onion for 5 minutes, then add di tin tomato, fry am another 5 minutes until e turn deep red.",
+      "chefInstruction": "Fry onion 5 min, add tin tomato, fry 5 min.",
+      "tip": "If you fry di tin tomato well, di sour taste go comot.",
+      "alerts": [
+       "Add di tin tomato now"
+      ]
+     },
+     "hi": {
+      "instruction": "भारी बर्तन में बचा तेल गरम करें। कटा प्याज़ 5 मिनट भूनें, फिर टमाटर पेस्ट डालकर 5 मिनट और भूनें जब तक रंग गहरा लाल न हो जाए।",
+      "chefInstruction": "प्याज़ 5 मिनट भूनें, पेस्ट डालें, 5 मिनट और।",
+      "tip": "पेस्ट को अच्छे से भूनने से डिब्बे वाला खट्टापन चला जाता है।",
+      "alerts": [
+       "अब टमाटर पेस्ट डालें"
+      ]
+     }
+    }
+   },
+   {
+    "order": 6,
+    "instruction": "Pour in the blended tomato mix, add the bay leaves, the rest of the curry powder and the second stock cube. Cook uncovered on medium heat for 20 minutes, stirring often, until thick and the oil rises to the top.",
+    "chefInstruction": "Add purée, bay, curry, stock cube. Reduce 20 min till oil floats.",
+    "timerSec": 1200,
+    "tip": "Half-cover with a lid: the stew spits as it thickens.",
+    "alerts": [
+     {
+      "atSec": 600,
+      "message": "Stir from the bottom so it doesn't catch"
+     },
+     {
+      "atSec": 1080,
+      "message": "Taste and adjust the salt now"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Versez la purée de tomates, ajoutez le laurier, le reste du curry et le second cube. Cuisez à découvert sur feu moyen 20 minutes en remuant souvent, jusqu'à ce que la sauce épaississe et que l'huile remonte.",
+      "chefInstruction": "Ajouter purée, laurier, curry, cube. Réduire 20 min.",
+      "tip": "Couvrez à moitié : la sauce éclabousse en épaississant.",
+      "alerts": [
+       "Remuez bien le fond pour que ça n'attache pas",
+       "Goûtez et rectifiez le sel maintenant"
+      ]
+     },
+     "es": {
+      "instruction": "Vierte el puré de tomate, añade el laurel, el resto del curry y el segundo cubito. Cocina destapado a fuego medio 20 minutos removiendo a menudo, hasta que espese y el aceite suba.",
+      "chefInstruction": "Añadir puré, laurel, curry, cubito. Reducir 20 min.",
+      "tip": "Tapa a medias: la salsa salpica al espesar.",
+      "alerts": [
+       "Remueve desde el fondo para que no se pegue",
+       "Prueba y ajusta la sal ahora"
+      ]
+     },
+     "pt": {
+      "instruction": "Junte o puré de tomate, o louro, o resto do caril e o segundo caldo. Cozinhe destapado em lume médio 20 minutos, mexendo muitas vezes, até engrossar e o óleo subir.",
+      "chefInstruction": "Juntar puré, louro, caril, caldo. Reduzir 20 min.",
+      "tip": "Tape a meio: o molho salpica ao engrossar.",
+      "alerts": [
+       "Mexa bem o fundo para não pegar",
+       "Prove e acerte o sal agora"
+      ]
+     },
+     "pcm": {
+      "instruction": "Pour di blended tomato inside, add bay leaf, di remaining curry and di second Maggi. Cook am open for medium fire for 20 minutes, dey stir am, until e thick and oil come up top.",
+      "chefInstruction": "Add blend, bay leaf, curry, Maggi. Cook 20 min till oil float.",
+      "tip": "Half-cover am; di stew dey splash as e dey thick.",
+      "alerts": [
+       "Stir from bottom make e no burn",
+       "Taste am, check salt now"
+      ]
+     },
+     "hi": {
+      "instruction": "पिसा टमाटर मिश्रण डालें, तेज पत्ते, बचा करी पाउडर और दूसरा स्टॉक क्यूब डालें। मध्यम आँच पर बिना ढके 20 मिनट पकाएँ, बार-बार चलाते रहें, जब तक गाढ़ा न हो जाए और तेल ऊपर न आ जाए।",
+      "chefInstruction": "प्यूरी, तेज पत्ता, करी, क्यूब डालें। 20 मिनट गाढ़ा करें।",
+      "tip": "ढक्कन आधा रखें: गाढ़ा होते समय मसाला छींटे मारता है।",
+      "alerts": [
+       "नीचे से चलाएँ ताकि चिपके नहीं",
+       "अब नमक चखकर ठीक करें"
+      ]
+     }
+    }
+   },
+   {
+    "order": 7,
+    "instruction": "Wash the rice in 3 changes of water until it runs almost clear. Top up the chicken stock with water to 600 ml, pour it into the stew and bring to the boil. Stir in the rice so every grain is coated and boil for 5 minutes.",
+    "chefInstruction": "Wash rice. Add 600 ml stock, boil, stir in rice. Boil 5 min.",
+    "timerSec": 300,
+    "tip": "Measure the liquid exactly; too much water is the main cause of soggy jollof.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Lavez le riz dans 3 eaux jusqu'à ce qu'elle soit presque claire. Complétez le bouillon avec de l'eau jusqu'à 600 ml, versez-le dans la sauce et portez à ébullition. Ajoutez le riz en l'enrobant bien et faites bouillir 5 minutes.",
+      "chefInstruction": "Laver le riz. 600 ml de bouillon, bouillir, ajouter le riz. 5 min.",
+      "tip": "Mesurez le liquide exactement : trop d'eau, c'est un jollof pâteux.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Lava el arroz en 3 aguas hasta que salga casi clara. Completa el caldo con agua hasta 600 ml, viértelo en la salsa y lleva a ebullición. Añade el arroz, mezcla bien y hierve 5 minutos.",
+      "chefInstruction": "Lavar arroz. 600 ml de caldo, hervir, añadir arroz. 5 min.",
+      "tip": "Mide el líquido con exactitud; el exceso de agua es la causa principal de un jollof empastado.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Lave o arroz em 3 águas até sair quase limpa. Complete o caldo com água até 600 ml, junte ao molho e leve a ferver. Junte o arroz, envolva bem e ferva 5 minutos.",
+      "chefInstruction": "Lavar arroz. 600 ml de caldo, ferver, juntar arroz. 5 min.",
+      "tip": "Meça o líquido com exatidão; água a mais é a principal causa de jollof empapado.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Wash di rice 3 times until di water almost clear. Add water to di chicken stock make e reach 600 ml, pour am inside di stew, make e boil. Pour di rice, stir am well, boil for 5 minutes.",
+      "chefInstruction": "Wash rice. Add 600 ml stock, boil, add rice. 5 min.",
+      "tip": "Measure di water well; too much water na wetin dey make jollof soft like pap.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "चावल को 3 बार धोएँ जब तक पानी लगभग साफ़ न हो जाए। चिकन स्टॉक में पानी मिलाकर 600 ml करें, मसाले में डालें और उबाल आने दें। चावल डालकर अच्छी तरह मिलाएँ और 5 मिनट उबालें।",
+      "chefInstruction": "चावल धोएँ। 600 ml स्टॉक, उबाल, चावल डालें। 5 मिनट।",
+      "tip": "पानी ठीक नापें; ज़्यादा पानी से जोलोफ़ गीला हो जाता है।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 8,
+    "instruction": "Turn the heat to the lowest setting. Cover the pot tightly with foil, then the lid, and let the rice steam for 25 minutes without stirring.",
+    "chefInstruction": "Foil + lid, lowest heat, steam 25 min. No stirring.",
+    "timerSec": 1500,
+    "tip": "A little crust at the bottom ('kanzo') is prized; just don't let it burn black.",
+    "alerts": [
+     {
+      "atSec": 900,
+      "message": "Fold in the carrots and green pepper now, then re-cover"
+     },
+     {
+      "atSec": 1200,
+      "message": "Check a grain: if still hard and dry, sprinkle 50 ml hot stock"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Baissez le feu au minimum. Couvrez hermétiquement avec du papier alu puis le couvercle, et laissez cuire à la vapeur 25 minutes sans remuer.",
+      "chefInstruction": "Alu + couvercle, feu minimum, 25 min. Sans remuer.",
+      "tip": "Un peu de croûte au fond (« kanzo ») est très appréciée ; évitez juste qu'elle brûle.",
+      "alerts": [
+       "Incorporez les carottes et le poivron maintenant, puis recouvrez",
+       "Goûtez un grain : s'il est encore dur, ajoutez 50 ml de bouillon chaud"
+      ]
+     },
+     "es": {
+      "instruction": "Baja el fuego al mínimo. Cubre bien la olla con papel de aluminio y luego la tapa, y deja que el arroz se cueza al vapor 25 minutos sin remover.",
+      "chefInstruction": "Aluminio + tapa, fuego mínimo, 25 min. Sin remover.",
+      "tip": "Un poco de costra en el fondo ('kanzo') es muy apreciada; solo evita que se queme.",
+      "alerts": [
+       "Incorpora la zanahoria y el pimiento ahora y vuelve a tapar",
+       "Prueba un grano: si sigue duro, rocía 50 ml de caldo caliente"
+      ]
+     },
+     "pt": {
+      "instruction": "Baixe o lume ao mínimo. Cubra bem a panela com papel-alumínio e depois a tampa, e deixe o arroz cozer a vapor 25 minutos sem mexer.",
+      "chefInstruction": "Alumínio + tampa, lume mínimo, 25 min. Sem mexer.",
+      "tip": "Uma crosta no fundo ('kanzo') é muito apreciada; só não a deixe queimar.",
+      "alerts": [
+       "Envolva a cenoura e o pimentão agora e volte a tapar",
+       "Prove um grão: se ainda estiver duro, regue com 50 ml de caldo quente"
+      ]
+     },
+     "pcm": {
+      "instruction": "Reduce di fire to di lowest. Cover di pot well with foil, then di lid, make di rice steam for 25 minutes. No stir am.",
+      "chefInstruction": "Foil + lid, low fire, steam 25 min. No stir.",
+      "tip": "Small bottom-pot ('kanzo') dey sweet; just no let am burn black.",
+      "alerts": [
+       "Mix di carrot and green pepper inside now, cover am back",
+       "Check one rice: if e still hard, sprinkle 50 ml hot stock"
+      ]
+     },
+     "hi": {
+      "instruction": "आँच सबसे धीमी करें। बर्तन को फ़ॉइल से कसकर ढकें, फिर ढक्कन लगाएँ और चावल को 25 मिनट भाप में पकने दें, चलाएँ नहीं।",
+      "chefInstruction": "फ़ॉइल + ढक्कन, धीमी आँच, 25 मिनट। चलाएँ नहीं।",
+      "tip": "तले पर थोड़ी परत ('कांज़ो') पसंद की जाती है; बस जलने न दें।",
+      "alerts": [
+       "अब गाजर और शिमला मिर्च मिलाएँ और फिर ढक दें",
+       "एक दाना चखें: अगर सख़्त है तो 50 ml गरम स्टॉक छिड़कें"
+      ]
+     }
+    }
+   },
+   {
+    "order": 9,
+    "instruction": "Take the pot off the heat and leave it covered for 10 minutes. Remove the bay leaves, fluff the rice gently with a fork and serve with the fried chicken, shito and a simple salad.",
+    "chefInstruction": "Rest 10 min off heat. Fluff, serve with chicken and shito.",
+    "timerSec": 600,
+    "tip": "Resting lets the steam finish the top layer so every grain is cooked evenly.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Retirez du feu et laissez reposer couvert 10 minutes. Ôtez le laurier, égrainez délicatement à la fourchette et servez avec le poulet, le shito et une salade simple.",
+      "chefInstruction": "Reposer 10 min hors du feu. Égrainer, servir.",
+      "tip": "Le repos laisse la vapeur finir la couche du dessus.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Retira del fuego y deja reposar tapado 10 minutos. Quita el laurel, suelta el arroz con un tenedor y sirve con el pollo, shito y una ensalada sencilla.",
+      "chefInstruction": "Reposar 10 min fuera del fuego. Soltar y servir.",
+      "tip": "El reposo deja que el vapor termine la capa de arriba.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Retire do lume e deixe repousar tapado 10 minutos. Tire o louro, solte o arroz com um garfo e sirva com o frango, shito e uma salada simples.",
+      "chefInstruction": "Repousar 10 min fora do lume. Soltar e servir.",
+      "tip": "O repouso deixa o vapor terminar a camada de cima.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Comot di pot from fire, leave am covered for 10 minutes. Remove di bay leaf, loosen di rice with fork and serve am with di chicken, shito and small salad.",
+      "chefInstruction": "Rest 10 min. Loosen rice, serve with chicken and shito.",
+      "tip": "If you rest am, di steam go finish di top rice well.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "बर्तन आँच से उतारें और 10 मिनट ढका रहने दें। तेज पत्ते निकालें, काँटे से चावल हल्के से अलग करें और तले चिकन, शितो और सलाद के साथ परोसें।",
+      "chefInstruction": "10 मिनट आराम दें। चावल अलग करें, चिकन और शितो के साथ परोसें।",
+      "tip": "आराम देने से भाप ऊपर की परत को भी अच्छी तरह पका देती है।",
+      "alerts": []
+     }
+    }
+   }
+  ],
+  "nutrition": {
+   "kcal": 911,
+   "protein": 36.2,
+   "carbs": 100.6,
+   "fat": 40.6
+  },
+  "translations": {
+   "fr": {
+    "title": "Riz jollof à la ghanéenne",
+    "storySummary": "Le jollof ghanéen, cuit au riz jasmin sous papier alu, est le plat des fêtes et des dimanches, et l'objet d'une rivalité amicale avec le Nigeria."
+   },
+   "es": {
+    "title": "Arroz jollof al estilo de Ghana",
+    "storySummary": "El jollof ghanés, con arroz jazmín cocido al vapor bajo papel de aluminio, es el plato de fiestas y domingos, y motivo de una rivalidad amistosa con Nigeria."
+   },
+   "pt": {
+    "title": "Arroz jollof ao estilo do Gana",
+    "storySummary": "O jollof ganês, com arroz jasmim cozido sob papel-alumínio, é o prato das festas e dos domingos e motivo de uma rivalidade amigável com a Nigéria."
+   },
+   "pcm": {
+    "title": "Ghana Jollof Rice",
+    "storySummary": "Ghana jollof na perfume rice wey dem steam under foil; e be party and Sunday food, and na di main gist for di jollof war with Naija."
+   },
+   "hi": {
+    "title": "घाना स्टाइल जोलोफ़ चावल",
+    "storySummary": "घाना का जोलोफ़ खुशबूदार जैस्मिन चावल से बनता है और फ़ॉइल के नीचे भाप में पकता है; यह शादियों और रविवार की दावत का खाना है और नाइजीरिया के साथ मज़ेदार 'जोलोफ़ जंग' का विषय भी।"
+   }
+  },
+  "relatedRecipeIds": [
+   "nigeria-jollof-rice",
+   "ghana-waakye",
+   "ghana-kelewele"
+  ]
+ },
+ {
+  "id": "ghana-waakye",
+  "countryId": "ghana",
+  "title": "Waakye",
+  "slug": "waakye",
+  "emoji": "🫘",
+  "imageUrl": "",
+  "difficulty": "intermediate",
+  "prepMin": 75,
+  "cookMin": 80,
+  "servings": 6,
+  "story": "Waakye (say 'waa-chay') began in the Hausa-speaking north of Ghana and is now the country's favourite breakfast, sold from huge pots wrapped in leaves at every junction. Rice and black-eyed beans are cooked with dried sorghum leaf sheaths, which turn them a deep wine-red. A proper plate comes loaded: shito, stew, gari, talia spaghetti, boiled egg and sometimes wele, all for the price of a bus ride.",
+  "verifiedBy": null,
+  "type": "signature",
+  "category": "rice",
+  "tags": [
+   "rice",
+   "comfort",
+   "street-food",
+   "breakfast",
+   "spicy"
+  ],
+  "spiceLevel": 3,
+  "ingredients": [
+   {
+    "key": "black-eyed-beans",
+    "name": "Black-Eyed Beans",
+    "amount": 300,
+    "unit": "g",
+    "aisle": "pantry",
+    "pantryId": "ghana-black-eyed-beans",
+    "gPerCup": 170,
+    "optional": false,
+    "nutrition": {
+     "kcal": 1008,
+     "protein": 71,
+     "carbs": 180,
+     "fat": 4
+    },
+    "cost": {
+     "uk": 0.8,
+     "us": 0.9,
+     "ng": 800,
+     "gh": 15
+    },
+    "nameTranslations": {
+     "fr": "Haricots à œil noir (niébé)",
+     "es": "Frijoles carita",
+     "pt": "Feijão-fradinho",
+     "pcm": "Beans (oloyin / black-eye)",
+     "hi": "लोबिया (काली आंख वाली फलियाँ)"
+    }
+   },
+   {
+    "key": "rice",
+    "name": "Jasmine Rice",
+    "amount": 450,
+    "unit": "g",
+    "aisle": "pantry",
+    "pantryId": "ghana-rice",
+    "gPerCup": 185,
+    "optional": false,
+    "nutrition": {
+     "kcal": 1620,
+     "protein": 32,
+     "carbs": 356,
+     "fat": 3
+    },
+    "cost": {
+     "uk": 1.0,
+     "us": 1.8,
+     "ng": 1100,
+     "gh": 16
+    },
+    "nameTranslations": {
+     "fr": "Riz jasmin",
+     "es": "Arroz jazmín",
+     "pt": "Arroz jasmim",
+     "pcm": "Rice (perfume rice)",
+     "hi": "जैस्मिन चावल"
+    }
+   },
+   {
+    "key": "waakye-leaves",
+    "name": "Waakye Leaves",
+    "amount": 8,
+    "unit": "piece",
+    "aisle": "spices",
+    "pantryId": "ghana-waakye-leaves",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 1.0,
+     "us": 2.0,
+     "ng": 500,
+     "gh": 5
+    },
+    "nameTranslations": {
+     "fr": "Feuilles de sorgho (waakye)",
+     "es": "Hojas de sorgo (waakye)",
+     "pt": "Folhas de sorgo (waakye)",
+     "pcm": "Waakye leaf",
+     "hi": "वाक्ये पत्ते (ज्वार के डंठल)"
+    }
+   },
+   {
+    "key": "kanwa",
+    "name": "Kanwa",
+    "amount": 0.25,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "ghana-kanwa",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.02,
+     "us": 0.02,
+     "ng": 10,
+     "gh": 0.5
+    },
+    "nameTranslations": {
+     "fr": "Natron (kanwa)",
+     "es": "Potasa (kanwa)",
+     "pt": "Potassa (kanwa)",
+     "pcm": "Kaun (potash)",
+     "hi": "कानवा (पोटाश)"
+    }
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "amount": 2,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "ghana-salt",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.03,
+     "us": 0.03,
+     "ng": 10,
+     "gh": 0.3
+    },
+    "nameTranslations": {
+     "fr": "Sel",
+     "es": "Sal",
+     "pt": "Sal",
+     "pcm": "Salt",
+     "hi": "नमक"
+    }
+   },
+   {
+    "key": "tomatoes",
+    "name": "Fresh Tomatoes",
+    "amount": 4,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "ghana-tomatoes",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 86,
+     "protein": 4,
+     "carbs": 18,
+     "fat": 1
+    },
+    "cost": {
+     "uk": 0.7,
+     "us": 1.4,
+     "ng": 600,
+     "gh": 12
+    },
+    "nameTranslations": {
+     "fr": "Tomates fraîches",
+     "es": "Tomates frescos",
+     "pt": "Tomates frescos",
+     "pcm": "Fresh tomato",
+     "hi": "ताज़े टमाटर"
+    }
+   },
+   {
+    "key": "tomato-paste",
+    "name": "Tomato Paste",
+    "amount": 70,
+    "unit": "g",
+    "aisle": "pantry",
+    "pantryId": "ghana-tomato-paste",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 58,
+     "protein": 3,
+     "carbs": 13,
+     "fat": 0.4
+    },
+    "cost": {
+     "uk": 0.35,
+     "us": 0.45,
+     "ng": 300,
+     "gh": 4
+    },
+    "nameTranslations": {
+     "fr": "Concentré de tomate",
+     "es": "Concentrado de tomate",
+     "pt": "Extrato de tomate",
+     "pcm": "Tin tomato",
+     "hi": "टमाटर पेस्ट"
+    }
+   },
+   {
+    "key": "onion",
+    "name": "Onion",
+    "amount": 2,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "ghana-onion",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 120,
+     "protein": 3.4,
+     "carbs": 28,
+     "fat": 0.3
+    },
+    "cost": {
+     "uk": 0.3,
+     "us": 0.4,
+     "ng": 200,
+     "gh": 4
+    },
+    "nameTranslations": {
+     "fr": "Oignon",
+     "es": "Cebolla",
+     "pt": "Cebola",
+     "pcm": "Onion (alubosa)",
+     "hi": "प्याज़"
+    }
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh Ginger",
+    "amount": 20,
+    "unit": "g",
+    "aisle": "produce",
+    "pantryId": "ghana-ginger",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 16,
+     "protein": 0.4,
+     "carbs": 3.6,
+     "fat": 0.2
+    },
+    "cost": {
+     "uk": 0.15,
+     "us": 0.2,
+     "ng": 80,
+     "gh": 1.5
+    },
+    "nameTranslations": {
+     "fr": "Gingembre frais",
+     "es": "Jengibre fresco",
+     "pt": "Gengibre fresco",
+     "pcm": "Ginger (citta)",
+     "hi": "अदरक"
+    }
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "amount": 4,
+    "unit": "clove",
+    "aisle": "produce",
+    "pantryId": "ghana-garlic",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 18,
+     "protein": 0.8,
+     "carbs": 4,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.15,
+     "us": 0.15,
+     "ng": 60,
+     "gh": 1.5
+    },
+    "nameTranslations": {
+     "fr": "Ail",
+     "es": "Ajo",
+     "pt": "Alho",
+     "pcm": "Garlic (ayu)",
+     "hi": "लहसुन"
+    }
+   },
+   {
+    "key": "scotch-bonnet",
+    "name": "Scotch Bonnet Pepper",
+    "amount": 1,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "ghana-scotch-bonnet",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 4,
+     "protein": 0.2,
+     "carbs": 0.9,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.2,
+     "us": 0.15,
+     "ng": 50,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Piment antillais (scotch bonnet)",
+     "es": "Chile scotch bonnet",
+     "pt": "Pimenta scotch bonnet",
+     "pcm": "Ata rodo",
+     "hi": "स्कॉच बोनट मिर्च"
+    }
+   },
+   {
+    "key": "stock-cube",
+    "name": "Stock Cubes",
+    "amount": 1,
+    "unit": "piece",
+    "aisle": "spices",
+    "pantryId": "ghana-stock-cube",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 10,
+     "protein": 0.5,
+     "carbs": 1,
+     "fat": 0.5
+    },
+    "cost": {
+     "uk": 0.1,
+     "us": 0.15,
+     "ng": 50,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Cubes de bouillon",
+     "es": "Cubitos de caldo",
+     "pt": "Caldo em cubo",
+     "pcm": "Maggi",
+     "hi": "स्टॉक क्यूब्स"
+    }
+   },
+   {
+    "key": "vegetable-oil",
+    "name": "Vegetable Oil",
+    "amount": 100,
+    "unit": "ml",
+    "aisle": "pantry",
+    "pantryId": "ghana-vegetable-oil",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 810,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 92
+    },
+    "cost": {
+     "uk": 0.2,
+     "us": 0.3,
+     "ng": 500,
+     "gh": 5
+    },
+    "nameTranslations": {
+     "fr": "Huile végétale",
+     "es": "Aceite vegetal",
+     "pt": "Óleo vegetal",
+     "pcm": "Groundnut oil / vegetable oil",
+     "hi": "वनस्पति तेल"
+    }
+   },
+   {
+    "key": "talia",
+    "name": "Spaghetti (talia)",
+    "amount": 150,
+    "unit": "g",
+    "aisle": "pantry",
+    "pantryId": "ghana-spaghetti",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 555,
+     "protein": 20,
+     "carbs": 112,
+     "fat": 2.3
+    },
+    "cost": {
+     "uk": 0.2,
+     "us": 0.35,
+     "ng": 300,
+     "gh": 3
+    },
+    "nameTranslations": {
+     "fr": "Spaghettis",
+     "es": "Espaguetis",
+     "pt": "Espaguete",
+     "pcm": "Spaghetti",
+     "hi": "स्पेगेटी"
+    }
+   },
+   {
+    "key": "eggs",
+    "name": "Eggs",
+    "amount": 6,
+    "unit": "piece",
+    "aisle": "dairy",
+    "pantryId": "ghana-eggs",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 430,
+     "protein": 37,
+     "carbs": 2,
+     "fat": 30
+    },
+    "cost": {
+     "uk": 1.9,
+     "us": 1.6,
+     "ng": 1200,
+     "gh": 15
+    },
+    "nameTranslations": {
+     "fr": "Œufs",
+     "es": "Huevos",
+     "pt": "Ovos",
+     "pcm": "Egg",
+     "hi": "अंडे"
+    }
+   },
+   {
+    "key": "gari",
+    "name": "Gari",
+    "amount": 120,
+    "unit": "g",
+    "aisle": "pantry",
+    "pantryId": "ghana-gari",
+    "gPerCup": 150,
+    "optional": false,
+    "nutrition": {
+     "kcal": 430,
+     "protein": 1.5,
+     "carbs": 104,
+     "fat": 0.6
+    },
+    "cost": {
+     "uk": 0.6,
+     "us": 1.2,
+     "ng": 300,
+     "gh": 4
+    },
+    "nameTranslations": {
+     "fr": "Gari (semoule de manioc)",
+     "es": "Gari (sémola de yuca)",
+     "pt": "Gari (farinha de mandioca)",
+     "pcm": "Garri",
+     "hi": "गारी (कसावा के दाने)"
+    }
+   },
+   {
+    "key": "shito",
+    "name": "Shito",
+    "amount": 6,
+    "unit": "tbsp",
+    "aisle": "pantry",
+    "pantryId": "ghana-shito",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 420,
+     "protein": 6,
+     "carbs": 6,
+     "fat": 42
+    },
+    "cost": {
+     "uk": 1.2,
+     "us": 1.8,
+     "ng": 1200,
+     "gh": 12
+    },
+    "nameTranslations": {
+     "fr": "Shito (sauce noire pimentée)",
+     "es": "Shito (salsa negra picante)",
+     "pt": "Shito (molho preto apimentado)",
+     "pcm": "Shito (black pepper sauce)",
+     "hi": "शितो (काली मिर्च की चटनी)"
+    }
+   },
+   {
+    "key": "cow-skin",
+    "name": "Wele",
+    "amount": 300,
+    "unit": "g",
+    "aisle": "meat",
+    "pantryId": "ghana-cow-skin",
+    "gPerCup": null,
+    "optional": true,
+    "nutrition": {
+     "kcal": 670,
+     "protein": 140,
+     "carbs": 0,
+     "fat": 12
+    },
+    "cost": {
+     "uk": 3.0,
+     "us": 4.0,
+     "ng": 1500,
+     "gh": 25
+    },
+    "nameTranslations": {
+     "fr": "Peau de bœuf (wele)",
+     "es": "Piel de res (wele)",
+     "pt": "Pele de boi (wele)",
+     "pcm": "Kpomo (cow skin)",
+     "hi": "गाय की खाल (वेले)"
+    }
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "instruction": "Pick over the beans for stones, rinse, then put them in a pot with 1 litre of water. Boil hard for 2 minutes, turn off the heat, cover and leave to soak for 1 hour.",
+    "chefInstruction": "Rinse beans. Boil 2 min, then soak covered 1 hr.",
+    "timerSec": 3600,
+    "tip": "If you remember the night before, just soak them overnight in cold water instead.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Triez les haricots, rincez-les et mettez-les dans une casserole avec 1 litre d'eau. Faites bouillir 2 minutes, éteignez, couvrez et laissez tremper 1 heure.",
+      "chefInstruction": "Rincer. Bouillir 2 min, tremper couvert 1 h.",
+      "tip": "Si vous y pensez la veille, faites-les simplement tremper toute la nuit à l'eau froide.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Revisa los frijoles por si hay piedras, enjuágalos y ponlos en una olla con 1 litro de agua. Hierve fuerte 2 minutos, apaga, tapa y deja en remojo 1 hora.",
+      "chefInstruction": "Enjuagar. Hervir 2 min, remojar tapado 1 h.",
+      "tip": "Si te acuerdas la noche anterior, déjalos en remojo toda la noche en agua fría.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Escolha o feijão, lave e coloque numa panela com 1 litro de água. Ferva 2 minutos, desligue, tape e deixe de molho 1 hora.",
+      "chefInstruction": "Lavar. Ferver 2 min, demolhar tapado 1 h.",
+      "tip": "Se se lembrar na véspera, deixe simplesmente de molho durante a noite em água fria.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Pick di stone comot for di beans, wash am, put am for pot with 1 litre water. Boil am strong for 2 minutes, off di fire, cover am, make e soak for 1 hour.",
+      "chefInstruction": "Wash beans. Boil 2 min, soak 1 hr.",
+      "tip": "If you remember for night, just soak am overnight for cold water.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "लोबिया से कंकड़ चुनें, धोएँ और 1 लीटर पानी के साथ बर्तन में डालें। 2 मिनट तेज़ उबालें, आँच बंद करें, ढककर 1 घंटा भीगने दें।",
+      "chefInstruction": "लोबिया धोएँ। 2 मिनट उबालें, 1 घंटा ढककर भिगोएँ।",
+      "tip": "रात को याद आ जाए तो बस ठंडे पानी में रात भर भिगो दें।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 2,
+    "instruction": "Drain the beans and return them to the pot with 1.5 litres of fresh water, the rinsed waakye leaves and the kanwa (or bicarbonate of soda). Boil for 40 minutes until the beans are just tender and the water is a deep wine-red.",
+    "chefInstruction": "Beans + 1.5 l water + waakye leaves + kanwa. Boil 40 min.",
+    "timerSec": 2400,
+    "tip": "Don't add salt yet: it keeps the bean skins tough.",
+    "alerts": [
+     {
+      "atSec": 1200,
+      "message": "Top up with hot water if the level drops below the beans"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Égouttez les haricots et remettez-les dans la casserole avec 1,5 litre d'eau, les feuilles de waakye rincées et le kanwa (ou le bicarbonate). Faites bouillir 40 minutes jusqu'à ce que les haricots soient tendres et l'eau rouge foncé.",
+      "chefInstruction": "Haricots + 1,5 l d'eau + feuilles + kanwa. Bouillir 40 min.",
+      "tip": "Ne salez pas encore : le sel durcit la peau des haricots.",
+      "alerts": [
+       "Rajoutez de l'eau chaude si le niveau passe sous les haricots"
+      ]
+     },
+     "es": {
+      "instruction": "Escurre los frijoles y vuelve a ponerlos en la olla con 1,5 litros de agua, las hojas de waakye enjuagadas y el kanwa (o bicarbonato). Hierve 40 minutos hasta que estén tiernos y el agua tenga un rojo vino intenso.",
+      "chefInstruction": "Frijoles + 1,5 l de agua + hojas + kanwa. Hervir 40 min.",
+      "tip": "No pongas sal todavía: endurece la piel de los frijoles.",
+      "alerts": [
+       "Añade agua caliente si el nivel baja de los frijoles"
+      ]
+     },
+     "pt": {
+      "instruction": "Escorra o feijão e volte a pô-lo na panela com 1,5 litros de água, as folhas de waakye lavadas e o kanwa (ou bicarbonato). Ferva 40 minutos até o feijão ficar tenro e a água cor de vinho.",
+      "chefInstruction": "Feijão + 1,5 l de água + folhas + kanwa. Ferver 40 min.",
+      "tip": "Não junte sal ainda: endurece a casca do feijão.",
+      "alerts": [
+       "Junte água quente se o nível descer abaixo do feijão"
+      ]
+     },
+     "pcm": {
+      "instruction": "Drain di beans, put am back for pot with 1.5 litres fresh water, di waakye leaf wey you wash and di kanwa (or baking soda). Boil am 40 minutes until beans soft small and di water turn deep red.",
+      "chefInstruction": "Beans + 1.5 l water + leaf + kanwa. Boil 40 min.",
+      "tip": "No put salt now; e go make di beans skin strong.",
+      "alerts": [
+       "Add hot water if di water don go down pass di beans"
+      ]
+     },
+     "hi": {
+      "instruction": "लोबिया का पानी निकालें और 1.5 लीटर ताज़े पानी, धुले वाक्ये पत्तों और कानवा (या बेकिंग सोडा) के साथ वापस बर्तन में डालें। 40 मिनट उबालें जब तक लोबिया नरम न हो और पानी गहरा लाल न हो जाए।",
+      "chefInstruction": "लोबिया + 1.5 ली पानी + पत्ते + कानवा। 40 मिनट उबालें।",
+      "tip": "अभी नमक न डालें: इससे लोबिया का छिलका सख़्त रहता है।",
+      "alerts": [
+       "अगर पानी लोबिया से नीचे चला जाए तो गरम पानी डालें"
+      ]
+     }
+    }
+   },
+   {
+    "order": 3,
+    "instruction": "While the beans cook, make the stew. Blend the tomatoes, 1 onion, ginger, garlic and scotch bonnet. Heat the oil, fry the other onion (sliced) for 5 minutes, add the tomato paste for 5 minutes, then the blended mix and stock cube and cook for 15 minutes until thick and glossy.",
+    "chefInstruction": "Stew: fry onion 5 min, paste 5 min, blend + cube 15 min.",
+    "timerSec": 1500,
+    "tip": "Waakye stew should be oily and deep red; the oil is what you spoon over the rice.",
+    "alerts": [
+     {
+      "atSec": 300,
+      "message": "Add the tomato paste now"
+     },
+     {
+      "atSec": 600,
+      "message": "Pour in the blended tomatoes and stock cube now"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Pendant la cuisson, préparez la sauce. Mixez les tomates, 1 oignon, le gingembre, l'ail et le piment. Chauffez l'huile, faites revenir l'autre oignon émincé 5 minutes, ajoutez le concentré 5 minutes, puis le mélange mixé et le cube, et cuisez 15 minutes jusqu'à ce que ce soit épais et brillant.",
+      "chefInstruction": "Sauce : oignon 5 min, concentré 5 min, purée + cube 15 min.",
+      "tip": "La sauce du waakye doit être huileuse et rouge foncé ; c'est cette huile qu'on verse sur le riz.",
+      "alerts": [
+       "Ajoutez le concentré de tomate maintenant",
+       "Versez la purée de tomates et le cube maintenant"
+      ]
+     },
+     "es": {
+      "instruction": "Mientras se cuecen los frijoles, prepara la salsa. Tritura los tomates, 1 cebolla, el jengibre, el ajo y el chile. Calienta el aceite, sofríe la otra cebolla en juliana 5 minutos, añade el concentrado 5 minutos y luego el triturado y el cubito; cocina 15 minutos hasta que espese y brille.",
+      "chefInstruction": "Salsa: cebolla 5 min, concentrado 5 min, triturado + cubito 15 min.",
+      "tip": "La salsa del waakye debe ser aceitosa y roja; ese aceite es el que se echa sobre el arroz.",
+      "alerts": [
+       "Añade el concentrado de tomate ahora",
+       "Vierte el tomate triturado y el cubito ahora"
+      ]
+     },
+     "pt": {
+      "instruction": "Enquanto o feijão coze, faça o molho. Bata os tomates, 1 cebola, o gengibre, o alho e a pimenta. Aqueça o óleo, refogue a outra cebola às fatias 5 minutos, junte o extrato 5 minutos e depois a mistura batida e o caldo; cozinhe 15 minutos até engrossar e brilhar.",
+      "chefInstruction": "Molho: cebola 5 min, extrato 5 min, batido + caldo 15 min.",
+      "tip": "O molho do waakye deve ser oleoso e vermelho-escuro; é esse óleo que se deita sobre o arroz.",
+      "alerts": [
+       "Junte o extrato de tomate agora",
+       "Junte o tomate batido e o caldo agora"
+      ]
+     },
+     "pcm": {
+      "instruction": "As di beans dey cook, make di stew. Blend tomatoes, 1 onion, ginger, garlic and pepper. Heat di oil, fry di other onion (slice am) for 5 minutes, add tin tomato for 5 minutes, then di blended one and Maggi, cook am 15 minutes until e thick and shine.",
+      "chefInstruction": "Stew: onion 5 min, tin tomato 5 min, blend + Maggi 15 min.",
+      "tip": "Waakye stew suppose get plenty red oil; na dat oil you go pour for di rice.",
+      "alerts": [
+       "Add di tin tomato now",
+       "Pour di blended tomato and Maggi now"
+      ]
+     },
+     "hi": {
+      "instruction": "लोबिया पकने तक स्ट्यू बनाएँ। टमाटर, 1 प्याज़, अदरक, लहसुन और मिर्च पीसें। तेल गरम करें, दूसरा कटा प्याज़ 5 मिनट भूनें, टमाटर पेस्ट डालकर 5 मिनट, फिर पिसा मिश्रण और स्टॉक क्यूब डालकर 15 मिनट गाढ़ा और चमकदार होने तक पकाएँ।",
+      "chefInstruction": "स्ट्यू: प्याज़ 5 मिनट, पेस्ट 5 मिनट, प्यूरी + क्यूब 15 मिनट।",
+      "tip": "वाक्ये स्ट्यू तेलदार और गहरा लाल होना चाहिए; यही तेल चावल पर डाला जाता है।",
+      "alerts": [
+       "अब टमाटर पेस्ट डालें",
+       "अब पिसे टमाटर और स्टॉक क्यूब डालें"
+      ]
+     }
+    }
+   },
+   {
+    "order": 4,
+    "instruction": "Wash the rice until the water runs clear and stir it into the beans with the salt. The liquid should sit about 2 cm above the rice; add hot water if needed. Bring back to the boil for 5 minutes.",
+    "chefInstruction": "Add washed rice + salt. Liquid 2 cm above. Boil 5 min.",
+    "timerSec": 300,
+    "tip": "Leave the leaves in: the rice takes on the colour in the next step.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Lavez le riz jusqu'à ce que l'eau soit claire et ajoutez-le aux haricots avec le sel. Le liquide doit dépasser le riz d'environ 2 cm ; ajoutez de l'eau chaude si besoin. Refaites bouillir 5 minutes.",
+      "chefInstruction": "Ajouter riz lavé + sel. Liquide 2 cm au-dessus. Bouillir 5 min.",
+      "tip": "Laissez les feuilles : le riz prend la couleur à l'étape suivante.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Lava el arroz hasta que el agua salga clara y mézclalo con los frijoles y la sal. El líquido debe quedar unos 2 cm por encima del arroz; añade agua caliente si hace falta. Vuelve a hervir 5 minutos.",
+      "chefInstruction": "Añadir arroz lavado + sal. Líquido 2 cm encima. Hervir 5 min.",
+      "tip": "Deja las hojas: el arroz toma el color en el siguiente paso.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Lave o arroz até a água sair limpa e junte-o ao feijão com o sal. O líquido deve ficar uns 2 cm acima do arroz; junte água quente se precisar. Volte a ferver 5 minutos.",
+      "chefInstruction": "Juntar arroz lavado + sal. Líquido 2 cm acima. Ferver 5 min.",
+      "tip": "Deixe as folhas: o arroz ganha a cor no passo seguinte.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Wash di rice until di water clear, pour am inside di beans with salt. Di water suppose pass di rice like 2 cm; add hot water if e no reach. Make e boil again for 5 minutes.",
+      "chefInstruction": "Add rice + salt. Water 2 cm above. Boil 5 min.",
+      "tip": "Leave di leaf inside; di rice go collect di colour for next step.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "चावल को साफ़ पानी आने तक धोएँ और नमक के साथ लोबिया में मिलाएँ। पानी चावल से लगभग 2 सेमी ऊपर होना चाहिए; ज़रूरत हो तो गरम पानी डालें। 5 मिनट फिर से उबालें।",
+      "chefInstruction": "धुले चावल + नमक डालें। पानी 2 सेमी ऊपर। 5 मिनट उबालें।",
+      "tip": "पत्ते अंदर ही रहने दें: अगले चरण में चावल रंग लेगा।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 5,
+    "instruction": "Turn the heat to low, cover tightly and cook for 25 minutes until the rice is soft and has absorbed all the liquid.",
+    "chefInstruction": "Cover, low heat, 25 min.",
+    "timerSec": 1500,
+    "tip": "Resist lifting the lid in the first 15 minutes; you lose the steam that cooks the top layer.",
+    "alerts": [
+     {
+      "atSec": 1200,
+      "message": "Check the rice: if still firm and dry, sprinkle 100 ml hot water and re-cover"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Baissez le feu, couvrez hermétiquement et cuisez 25 minutes jusqu'à ce que le riz soit tendre et ait absorbé tout le liquide.",
+      "chefInstruction": "Couvrir, feu doux, 25 min.",
+      "tip": "Ne soulevez pas le couvercle les 15 premières minutes : vous perdriez la vapeur.",
+      "alerts": [
+       "Vérifiez le riz : s'il est encore ferme et sec, ajoutez 100 ml d'eau chaude et recouvrez"
+      ]
+     },
+     "es": {
+      "instruction": "Baja el fuego, tapa bien y cocina 25 minutos hasta que el arroz esté tierno y haya absorbido todo el líquido.",
+      "chefInstruction": "Tapar, fuego bajo, 25 min.",
+      "tip": "No levantes la tapa los primeros 15 minutos; perderías el vapor.",
+      "alerts": [
+       "Revisa el arroz: si sigue firme y seco, rocía 100 ml de agua caliente y tapa"
+      ]
+     },
+     "pt": {
+      "instruction": "Baixe o lume, tape bem e cozinhe 25 minutos até o arroz estar macio e ter absorvido todo o líquido.",
+      "chefInstruction": "Tapar, lume brando, 25 min.",
+      "tip": "Não levante a tampa nos primeiros 15 minutos; perde o vapor.",
+      "alerts": [
+       "Verifique o arroz: se ainda estiver firme e seco, regue com 100 ml de água quente e tape"
+      ]
+     },
+     "pcm": {
+      "instruction": "Reduce di fire, cover am well, cook for 25 minutes until di rice soft and e don drink all di water.",
+      "chefInstruction": "Cover, low fire, 25 min.",
+      "tip": "No open di pot for di first 15 minutes; di steam go waste.",
+      "alerts": [
+       "Check di rice: if e still hard and dry, sprinkle 100 ml hot water, cover am back"
+      ]
+     },
+     "hi": {
+      "instruction": "आँच धीमी करें, कसकर ढकें और 25 मिनट पकाएँ जब तक चावल नरम न हो जाए और सारा पानी सोख न ले।",
+      "chefInstruction": "ढकें, धीमी आँच, 25 मिनट।",
+      "tip": "पहले 15 मिनट ढक्कन न उठाएँ; भाप निकल जाएगी।",
+      "alerts": [
+       "चावल जाँचें: अगर अभी भी सख़्त और सूखा है तो 100 ml गरम पानी छिड़कें और ढक दें"
+      ]
+     }
+    }
+   },
+   {
+    "order": 6,
+    "instruction": "Meanwhile, boil the eggs for 10 minutes, then cool them in cold water and peel. If using wele, simmer it in salted water with a slice of onion for the same time and cut into strips.",
+    "chefInstruction": "Boil eggs 10 min, cool, peel. Simmer wele 10 min.",
+    "timerSec": 600,
+    "tip": "Add a spoon of waakye stew to the wele at the end so it soaks up the flavour.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Pendant ce temps, faites cuire les œufs 10 minutes, refroidissez-les à l'eau froide et écalez-les. Si vous utilisez du wele, faites-le mijoter le même temps dans de l'eau salée avec un peu d'oignon et coupez-le en lanières.",
+      "chefInstruction": "Œufs 10 min, refroidir, écaler. Wele 10 min.",
+      "tip": "Ajoutez une cuillère de sauce au wele à la fin pour qu'il prenne le goût.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Mientras tanto, cuece los huevos 10 minutos, enfríalos en agua fría y pélalos. Si usas wele, cuécelo el mismo tiempo en agua con sal y un trozo de cebolla y córtalo en tiras.",
+      "chefInstruction": "Huevos 10 min, enfriar, pelar. Wele 10 min.",
+      "tip": "Añade una cucharada de salsa al wele al final para que coja sabor.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Entretanto, coza os ovos 10 minutos, arrefeça-os em água fria e descasque. Se usar wele, coza-o o mesmo tempo em água com sal e um pedaço de cebola e corte em tiras.",
+      "chefInstruction": "Ovos 10 min, arrefecer, descascar. Wele 10 min.",
+      "tip": "Junte uma colher de molho ao wele no fim para ganhar sabor.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "For dat time, boil di eggs for 10 minutes, put dem for cold water, peel dem. If you get wele, boil am for salt water with small onion for di same time, cut am long-long.",
+      "chefInstruction": "Boil egg 10 min, cool, peel. Boil wele 10 min.",
+      "tip": "Put one spoon of stew for di wele for end make e collect taste.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "इस बीच अंडे 10 मिनट उबालें, ठंडे पानी में ठंडा करके छीलें। अगर वेले इस्तेमाल कर रहे हैं तो उसे नमक वाले पानी में प्याज़ के टुकड़े के साथ उतनी ही देर उबालें और पट्टियों में काटें।",
+      "chefInstruction": "अंडे 10 मिनट उबालें, छीलें। वेले 10 मिनट उबालें।",
+      "tip": "आख़िर में वेले में एक चम्मच स्ट्यू मिलाएँ ताकि स्वाद सोख ले।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 7,
+    "instruction": "Cook the spaghetti in well-salted boiling water for 10 minutes, drain and toss with 2 tablespoons of the stew. This is 'talia', a must on any waakye plate.",
+    "chefInstruction": "Boil spaghetti 10 min, drain, toss with 2 tbsp stew.",
+    "timerSec": 600,
+    "tip": "Break the spaghetti in half before boiling, just like the waakye sellers do.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Faites cuire les spaghettis 10 minutes dans de l'eau bien salée, égouttez et mélangez avec 2 cuillères à soupe de sauce. C'est le « talia », indispensable sur une assiette de waakye.",
+      "chefInstruction": "Spaghettis 10 min, égoutter, + 2 c. à soupe de sauce.",
+      "tip": "Cassez les spaghettis en deux avant cuisson, comme les vendeuses de waakye.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Cuece los espaguetis en agua bien salada 10 minutos, escúrrelos y mézclalos con 2 cucharadas de salsa. Es el 'talia', imprescindible en un plato de waakye.",
+      "chefInstruction": "Espaguetis 10 min, escurrir, + 2 cdas de salsa.",
+      "tip": "Parte los espaguetis por la mitad antes de cocerlos, como hacen las vendedoras.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Coza o esparguete em água bem salgada 10 minutos, escorra e envolva com 2 colheres de sopa de molho. É o 'talia', obrigatório num prato de waakye.",
+      "chefInstruction": "Esparguete 10 min, escorrer, + 2 colheres de molho.",
+      "tip": "Parta o esparguete ao meio antes de cozer, como fazem as vendedoras.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Boil di spaghetti for salt water 10 minutes, drain am, mix am with 2 tbsp stew. Dis one na 'talia', you must get am for waakye plate.",
+      "chefInstruction": "Boil spaghetti 10 min, drain, mix 2 tbsp stew.",
+      "tip": "Break di spaghetti for two before you boil am, like how waakye sellers dey do.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "स्पेगेटी को अच्छे नमकीन उबलते पानी में 10 मिनट पकाएँ, पानी निकालें और 2 बड़े चम्मच स्ट्यू के साथ मिलाएँ। इसे 'तालिया' कहते हैं, वाक्ये की प्लेट में ज़रूरी।",
+      "chefInstruction": "स्पेगेटी 10 मिनट उबालें, 2 चम्मच स्ट्यू मिलाएँ।",
+      "tip": "उबालने से पहले स्पेगेटी आधी तोड़ लें, जैसे वाक्ये बेचने वाले करते हैं।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 8,
+    "instruction": "Turn off the heat, pull out and discard the waakye leaves and let the pot rest covered for 5 minutes. Fluff gently and serve each plate with stew, a spoon of shito, a sprinkle of gari, talia, a boiled egg and wele if you made it.",
+    "chefInstruction": "Remove leaves, rest 5 min. Plate with stew, shito, gari, talia, egg.",
+    "timerSec": 300,
+    "tip": "Avocado slices or fried ripe plantain on the side make it a true Accra Saturday plate.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Éteignez le feu, retirez les feuilles et laissez reposer couvert 5 minutes. Égrainez et servez chaque assiette avec sauce, une cuillère de shito, du gari, du talia, un œuf dur et le wele si vous en avez.",
+      "chefInstruction": "Retirer les feuilles, reposer 5 min. Servir avec garnitures.",
+      "tip": "Avocat ou banane plantain frite en accompagnement : une vraie assiette du samedi à Accra.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Apaga el fuego, retira y desecha las hojas y deja reposar tapado 5 minutos. Suelta el arroz y sirve cada plato con salsa, una cucharada de shito, gari, talia, un huevo duro y wele si lo preparaste.",
+      "chefInstruction": "Quitar hojas, reposar 5 min. Servir con acompañamientos.",
+      "tip": "Con aguacate o plátano maduro frito al lado es un auténtico plato de sábado en Acra.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Desligue o lume, retire as folhas e deixe repousar tapado 5 minutos. Solte o arroz e sirva cada prato com molho, uma colher de shito, gari, talia, um ovo cozido e wele se fez.",
+      "chefInstruction": "Tirar folhas, repousar 5 min. Servir com acompanhamentos.",
+      "tip": "Abacate ou banana-da-terra frita ao lado fazem um verdadeiro prato de sábado em Acra.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Off di fire, remove di waakye leaf throw am, leave di pot covered for 5 minutes. Loosen di rice and serve am with stew, shito, small garri, talia, boiled egg and wele if you get.",
+      "chefInstruction": "Remove leaf, rest 5 min. Serve with stew, shito, garri, talia, egg.",
+      "tip": "Add avocado or fried plantain for side; e go be correct Accra Saturday plate.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "आँच बंद करें, वाक्ये पत्ते निकालकर फेंक दें और बर्तन को 5 मिनट ढका रहने दें। हल्के से चावल अलग करें और हर प्लेट में स्ट्यू, एक चम्मच शितो, थोड़ा गारी, तालिया, उबला अंडा और वेले (अगर बनाया है) के साथ परोसें।",
+      "chefInstruction": "पत्ते निकालें, 5 मिनट आराम। स्ट्यू, शितो, गारी, तालिया, अंडे के साथ परोसें।",
+      "tip": "साथ में एवोकाडो या तला पका केला हो तो यह असली अक्रा की शनिवार वाली प्लेट बन जाती है।",
+      "alerts": []
+     }
+    }
+   }
+  ],
+  "nutrition": {
+   "kcal": 1042,
+   "protein": 53.3,
+   "carbs": 138.1,
+   "fat": 31.4
+  },
+  "translations": {
+   "fr": {
+    "title": "Waakye",
+    "storySummary": "Plat du nord du Ghana devenu le petit-déjeuner national : riz et niébé cuits avec des feuilles de sorgho qui les teignent en rouge, servis avec shito, sauce, gari et œuf."
+   },
+   "es": {
+    "title": "Waakye",
+    "storySummary": "Plato del norte de Ghana convertido en desayuno nacional: arroz y frijoles carita cocidos con hojas de sorgo que los tiñen de rojo, servidos con shito, salsa, gari y huevo."
+   },
+   "pt": {
+    "title": "Waakye",
+    "storySummary": "Prato do norte do Gana que virou o pequeno-almoço nacional: arroz e feijão-fradinho cozidos com folhas de sorgo que os tingem de vermelho, servidos com shito, molho, gari e ovo."
+   },
+   "pcm": {
+    "title": "Waakye",
+    "storySummary": "Waakye come from Ghana north, now e be di whole country morning food: rice and beans wey sorghum leaf make red, with shito, stew, garri and egg."
+   },
+   "hi": {
+    "title": "वाक्ये",
+    "storySummary": "घाना के उत्तर से आया वाक्ये अब पूरे देश का पसंदीदा नाश्ता है: ज्वार के पत्तों से लाल रंग के चावल और लोबिया, शितो, स्ट्यू, गारी और अंडे के साथ।"
+   }
+  },
+  "relatedRecipeIds": [
+   "ghana-jollof-rice-ghana-style",
+   "jamaica-rice-and-peas",
+   "nigeria-ofada-rice-ayamase"
+  ]
+ },
+ {
+  "id": "ghana-groundnut-stew",
+  "countryId": "ghana",
+  "title": "Groundnut Stew (Nkatenkwan)",
+  "slug": "groundnut-stew",
+  "emoji": "🥜",
+  "imageUrl": "",
+  "difficulty": "beginner",
+  "prepMin": 20,
+  "cookMin": 80,
+  "servings": 6,
+  "story": "Nkatenkwan, literally 'groundnut soup' in Twi, is the rich, peppery Sunday pot that Ghanaian families gather around with omo tuo (rice balls) or fufu. Every region has its own version, from goat and smoked fish in the Ashanti heartland to guinea fowl in the north. The trick is patience: the groundnut paste is cooked slowly until its red oil rises to the top.",
+  "verifiedBy": null,
+  "type": "signature",
+  "category": "stew",
+  "tags": [
+   "chicken",
+   "comfort",
+   "spicy",
+   "gluten-free",
+   "soup"
+  ],
+  "spiceLevel": 2,
+  "ingredients": [
+   {
+    "key": "chicken",
+    "name": "Chicken Thighs",
+    "amount": 1,
+    "unit": "kg",
+    "aisle": "meat",
+    "pantryId": "ghana-chicken",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 1650,
+     "protein": 150,
+     "carbs": 0,
+     "fat": 115
+    },
+    "cost": {
+     "uk": 4.5,
+     "us": 5.5,
+     "ng": 6000,
+     "gh": 90
+    },
+    "nameTranslations": {
+     "fr": "Hauts de cuisse de poulet",
+     "es": "Muslos de pollo",
+     "pt": "Sobrecoxas de frango",
+     "pcm": "Chicken",
+     "hi": "चिकन जांघ"
+    }
+   },
+   {
+    "key": "groundnut-paste",
+    "name": "Groundnut Paste",
+    "amount": 250,
+    "unit": "g",
+    "aisle": "pantry",
+    "pantryId": "ghana-groundnut-paste",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 1475,
+     "protein": 63,
+     "carbs": 50,
+     "fat": 125
+    },
+    "cost": {
+     "uk": 1.7,
+     "us": 2.6,
+     "ng": 2000,
+     "gh": 25
+    },
+    "nameTranslations": {
+     "fr": "Pâte d'arachide",
+     "es": "Pasta de cacahuete",
+     "pt": "Pasta de amendoim",
+     "pcm": "Groundnut paste",
+     "hi": "मूंगफली का पेस्ट"
+    }
+   },
+   {
+    "key": "onion",
+    "name": "Onion",
+    "amount": 2,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "ghana-onion",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 120,
+     "protein": 3.4,
+     "carbs": 28,
+     "fat": 0.3
+    },
+    "cost": {
+     "uk": 0.3,
+     "us": 0.4,
+     "ng": 200,
+     "gh": 4
+    },
+    "nameTranslations": {
+     "fr": "Oignon",
+     "es": "Cebolla",
+     "pt": "Cebola",
+     "pcm": "Onion (alubosa)",
+     "hi": "प्याज़"
+    }
+   },
+   {
+    "key": "tomatoes",
+    "name": "Fresh Tomatoes",
+    "amount": 4,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "ghana-tomatoes",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 86,
+     "protein": 4,
+     "carbs": 18,
+     "fat": 1
+    },
+    "cost": {
+     "uk": 0.7,
+     "us": 1.4,
+     "ng": 600,
+     "gh": 12
+    },
+    "nameTranslations": {
+     "fr": "Tomates fraîches",
+     "es": "Tomates frescos",
+     "pt": "Tomates frescos",
+     "pcm": "Fresh tomato",
+     "hi": "ताज़े टमाटर"
+    }
+   },
+   {
+    "key": "tomato-paste",
+    "name": "Tomato Paste",
+    "amount": 70,
+    "unit": "g",
+    "aisle": "pantry",
+    "pantryId": "ghana-tomato-paste",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 58,
+     "protein": 3,
+     "carbs": 13,
+     "fat": 0.4
+    },
+    "cost": {
+     "uk": 0.35,
+     "us": 0.45,
+     "ng": 300,
+     "gh": 4
+    },
+    "nameTranslations": {
+     "fr": "Concentré de tomate",
+     "es": "Concentrado de tomate",
+     "pt": "Extrato de tomate",
+     "pcm": "Tin tomato",
+     "hi": "टमाटर पेस्ट"
+    }
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh Ginger",
+    "amount": 30,
+    "unit": "g",
+    "aisle": "produce",
+    "pantryId": "ghana-ginger",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 24,
+     "protein": 0.5,
+     "carbs": 5.3,
+     "fat": 0.2
+    },
+    "cost": {
+     "uk": 0.2,
+     "us": 0.3,
+     "ng": 100,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Gingembre frais",
+     "es": "Jengibre fresco",
+     "pt": "Gengibre fresco",
+     "pcm": "Ginger (citta)",
+     "hi": "अदरक"
+    }
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "amount": 4,
+    "unit": "clove",
+    "aisle": "produce",
+    "pantryId": "ghana-garlic",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 18,
+     "protein": 0.8,
+     "carbs": 4,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.15,
+     "us": 0.15,
+     "ng": 60,
+     "gh": 1.5
+    },
+    "nameTranslations": {
+     "fr": "Ail",
+     "es": "Ajo",
+     "pt": "Alho",
+     "pcm": "Garlic (ayu)",
+     "hi": "लहसुन"
+    }
+   },
+   {
+    "key": "scotch-bonnet",
+    "name": "Scotch Bonnet Pepper",
+    "amount": 2,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "ghana-scotch-bonnet",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 8,
+     "protein": 0.4,
+     "carbs": 1.8,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.4,
+     "us": 0.3,
+     "ng": 100,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Piment antillais (scotch bonnet)",
+     "es": "Chile scotch bonnet",
+     "pt": "Pimenta scotch bonnet",
+     "pcm": "Ata rodo",
+     "hi": "स्कॉच बोनट मिर्च"
+    }
+   },
+   {
+    "key": "stock-cube",
+    "name": "Stock Cubes",
+    "amount": 2,
+    "unit": "piece",
+    "aisle": "spices",
+    "pantryId": "ghana-stock-cube",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 20,
+     "protein": 1,
+     "carbs": 2,
+     "fat": 1
+    },
+    "cost": {
+     "uk": 0.2,
+     "us": 0.3,
+     "ng": 100,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Cubes de bouillon",
+     "es": "Cubitos de caldo",
+     "pt": "Caldo em cubo",
+     "pcm": "Maggi",
+     "hi": "स्टॉक क्यूब्स"
+    }
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "amount": 1,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "ghana-salt",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.02,
+     "us": 0.02,
+     "ng": 10,
+     "gh": 0.2
+    },
+    "nameTranslations": {
+     "fr": "Sel",
+     "es": "Sal",
+     "pt": "Sal",
+     "pcm": "Salt",
+     "hi": "नमक"
+    }
+   },
+   {
+    "key": "smoked-mackerel",
+    "name": "Smoked Fish",
+    "amount": 150,
+    "unit": "g",
+    "aisle": "fish",
+    "pantryId": "ghana-smoked-mackerel",
+    "gPerCup": null,
+    "optional": true,
+    "nutrition": {
+     "kcal": 458,
+     "protein": 28,
+     "carbs": 0,
+     "fat": 38
+    },
+    "cost": {
+     "uk": 1.5,
+     "us": 3.0,
+     "ng": 1500,
+     "gh": 20
+    },
+    "nameTranslations": {
+     "fr": "Poisson fumé",
+     "es": "Pescado ahumado",
+     "pt": "Peixe defumado",
+     "pcm": "Smoked fish (dry fish)",
+     "hi": "स्मोक्ड मछली"
+    }
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "instruction": "Cut the chicken into pieces. Blend half an onion with the ginger and garlic, then rub it over the chicken with 1 crumbled stock cube and the salt. Leave for 15 minutes.",
+    "chefInstruction": "Season chicken with blended onion, ginger, garlic, cube, salt. 15 min.",
+    "timerSec": 900,
+    "tip": "Bone-in pieces give a much richer soup than boneless breast.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Coupez le poulet en morceaux. Mixez un demi-oignon avec le gingembre et l'ail, puis frottez le poulet avec ce mélange, 1 cube émietté et le sel. Laissez 15 minutes.",
+      "chefInstruction": "Assaisonner le poulet. Reposer 15 min.",
+      "tip": "Les morceaux avec os donnent une soupe bien plus riche que le blanc.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Corta el pollo en trozos. Tritura media cebolla con el jengibre y el ajo y úntalo en el pollo con 1 cubito desmenuzado y la sal. Deja 15 minutos.",
+      "chefInstruction": "Sazonar pollo. Reposar 15 min.",
+      "tip": "Los trozos con hueso dan una sopa mucho más rica que la pechuga.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Corte o frango em pedaços. Bata meia cebola com o gengibre e o alho e esfregue no frango com 1 caldo esfarelado e o sal. Deixe 15 minutos.",
+      "chefInstruction": "Temperar frango. Repousar 15 min.",
+      "tip": "Pedaços com osso dão uma sopa muito mais rica do que o peito.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Cut di chicken. Blend half onion with ginger and garlic, rub am for di chicken with 1 Maggi and salt. Leave am 15 minutes.",
+      "chefInstruction": "Season chicken. Leave 15 min.",
+      "tip": "Chicken wey get bone go make di soup sweet pass breast.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "चिकन के टुकड़े करें। आधा प्याज़, अदरक और लहसुन पीसें, फिर 1 चूरा स्टॉक क्यूब और नमक के साथ चिकन पर मलें। 15 मिनट छोड़ दें।",
+      "chefInstruction": "चिकन में मसाला लगाएँ। 15 मिनट।",
+      "tip": "हड्डी वाले टुकड़ों से सूप कहीं ज़्यादा स्वादिष्ट बनता है।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 2,
+    "instruction": "Put the chicken in a large pot with no water, cover and let it steam in its own juices on medium-low heat for 10 minutes.",
+    "chefInstruction": "Steam chicken dry, covered, medium-low, 10 min.",
+    "timerSec": 600,
+    "tip": "This Ghanaian 'steaming' step builds flavour before any water goes in.",
+    "alerts": [
+     {
+      "atSec": 300,
+      "message": "Stir the chicken so it doesn't stick"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Mettez le poulet dans une grande marmite sans eau, couvrez et laissez-le cuire dans son jus à feu moyen-doux 10 minutes.",
+      "chefInstruction": "Étuver le poulet sans eau, couvert, 10 min.",
+      "tip": "Cette étape d'« étuvage » à la ghanéenne développe le goût avant d'ajouter l'eau.",
+      "alerts": [
+       "Remuez le poulet pour qu'il n'attache pas"
+      ]
+     },
+     "es": {
+      "instruction": "Pon el pollo en una olla grande sin agua, tapa y deja que se cueza en su jugo a fuego medio-bajo 10 minutos.",
+      "chefInstruction": "Cocer pollo en su jugo, tapado, 10 min.",
+      "tip": "Este paso ghanés de 'vapor' crea sabor antes de añadir agua.",
+      "alerts": [
+       "Remueve el pollo para que no se pegue"
+      ]
+     },
+     "pt": {
+      "instruction": "Coloque o frango numa panela grande sem água, tape e deixe cozinhar no próprio suco em lume médio-brando 10 minutos.",
+      "chefInstruction": "Estufar frango sem água, tapado, 10 min.",
+      "tip": "Este passo ganês de 'estufar' cria sabor antes de juntar água.",
+      "alerts": [
+       "Mexa o frango para não pegar"
+      ]
+     },
+     "pcm": {
+      "instruction": "Put di chicken for big pot without water, cover am, make e steam for im own water for medium-low fire for 10 minutes.",
+      "chefInstruction": "Steam chicken, no water, 10 min.",
+      "tip": "Dis Ghana 'steaming' dey build taste before water enter.",
+      "alerts": [
+       "Stir di chicken make e no stick"
+      ]
+     },
+     "hi": {
+      "instruction": "चिकन को बिना पानी के बड़े बर्तन में डालें, ढकें और मध्यम-धीमी आँच पर 10 मिनट अपने ही रस में पकने दें।",
+      "chefInstruction": "चिकन को बिना पानी ढककर 10 मिनट भाप दें।",
+      "tip": "घाना का यह 'स्टीमिंग' तरीका पानी डालने से पहले स्वाद बनाता है।",
+      "alerts": [
+       "चिकन चलाएँ ताकि चिपके नहीं"
+      ]
+     }
+    }
+   },
+   {
+    "order": 3,
+    "instruction": "Add 1.2 litres of water, the whole tomatoes, the remaining onion (halved) and the scotch bonnets. Bring to the boil and simmer for 15 minutes until the tomatoes are soft.",
+    "chefInstruction": "Add 1.2 l water, whole tomatoes, onion, peppers. Simmer 15 min.",
+    "timerSec": 900,
+    "tip": "Keep the peppers whole if you want flavour without too much heat.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Ajoutez 1,2 litre d'eau, les tomates entières, l'oignon restant coupé en deux et les piments. Portez à ébullition et laissez frémir 15 minutes jusqu'à ce que les tomates soient tendres.",
+      "chefInstruction": "Ajouter 1,2 l d'eau, tomates, oignon, piments. 15 min.",
+      "tip": "Gardez les piments entiers pour le goût sans trop de piquant.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Añade 1,2 litros de agua, los tomates enteros, la cebolla restante partida y los chiles. Lleva a ebullición y cuece 15 minutos hasta que los tomates estén blandos.",
+      "chefInstruction": "Añadir 1,2 l de agua, tomates, cebolla, chiles. 15 min.",
+      "tip": "Deja los chiles enteros si quieres sabor sin demasiado picante.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Junte 1,2 litros de água, os tomates inteiros, a cebola restante cortada ao meio e as pimentas. Leve a ferver e cozinhe 15 minutos até os tomates amolecerem.",
+      "chefInstruction": "Juntar 1,2 l de água, tomates, cebola, pimentas. 15 min.",
+      "tip": "Deixe as pimentas inteiras para ter sabor sem demasiado picante.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Add 1.2 litres water, di whole tomatoes, di remaining onion (cut am two) and di pepper. Make e boil, cook am small-small 15 minutes until tomatoes soft.",
+      "chefInstruction": "Add 1.2 l water, tomato, onion, pepper. 15 min.",
+      "tip": "Leave di pepper whole if you want di taste but no too much hot.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "1.2 लीटर पानी, साबुत टमाटर, बचा प्याज़ (आधा कटा) और स्कॉच बोनट डालें। उबाल आने दें और 15 मिनट धीमी आँच पर पकाएँ जब तक टमाटर नरम न हों।",
+      "chefInstruction": "1.2 ली पानी, टमाटर, प्याज़, मिर्च डालें। 15 मिनट।",
+      "tip": "कम तीखा चाहिए तो मिर्च साबुत ही रखें।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 4,
+    "instruction": "Scoop out the tomatoes, onion and peppers, blend them smooth with a ladle of the broth, and pour back into the pot through a sieve.",
+    "chefInstruction": "Remove veg, blend, sieve back into the pot.",
+    "timerSec": 0,
+    "tip": "Sieving gives the silky, seed-free soup that Ghanaian grandmothers insist on.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Retirez les tomates, l'oignon et les piments, mixez-les avec une louche de bouillon et reversez dans la marmite à travers une passoire.",
+      "chefInstruction": "Retirer les légumes, mixer, passer dans la marmite.",
+      "tip": "Passer au tamis donne la soupe soyeuse et sans pépins qu'exigent les grands-mères ghanéennes.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Saca los tomates, la cebolla y los chiles, tritúralos con un cucharón de caldo y vuelve a echarlos a la olla pasándolos por un colador.",
+      "chefInstruction": "Sacar verduras, triturar, colar a la olla.",
+      "tip": "Colar da la sopa sedosa y sin semillas que exigen las abuelas ghanesas.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Retire os tomates, a cebola e as pimentas, bata com uma concha de caldo e volte a deitar na panela através de um passador.",
+      "chefInstruction": "Retirar legumes, bater, passar para a panela.",
+      "tip": "Passar pelo passador dá a sopa sedosa e sem sementes que as avós ganesas exigem.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Comot di tomatoes, onion and pepper, blend dem with one ladle of di soup, then pour am back through sieve.",
+      "chefInstruction": "Comot veg, blend, sieve back.",
+      "tip": "Sieve am make di soup smooth like how grandma dey like am.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "टमाटर, प्याज़ और मिर्च निकालें, एक कलछी शोरबे के साथ चिकना पीसें और छलनी से छानकर वापस बर्तन में डालें।",
+      "chefInstruction": "सब्ज़ियाँ निकालें, पीसें, छानकर वापस डालें।",
+      "tip": "छानने से वह मुलायम, बिना बीज वाला सूप बनता है जो घाना की दादियाँ पसंद करती हैं।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 5,
+    "instruction": "In a small saucepan, mix the groundnut paste with 300 ml of the hot broth until smooth, then cook on medium heat for 10 minutes, stirring, until it thickens and a little oil appears at the edges.",
+    "chefInstruction": "Paste + 300 ml broth. Cook 10 min, stirring, till oily.",
+    "timerSec": 600,
+    "tip": "Cooking the paste separately stops the soup from tasting raw and 'peanut-buttery'.",
+    "alerts": [
+     {
+      "atSec": 300,
+      "message": "Add another 100 ml broth if it gets too thick to stir"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Dans une petite casserole, délayez la pâte d'arachide avec 300 ml de bouillon chaud, puis cuisez à feu moyen 10 minutes en remuant, jusqu'à ce qu'elle épaississe et qu'un peu d'huile apparaisse.",
+      "chefInstruction": "Pâte + 300 ml de bouillon. Cuire 10 min en remuant.",
+      "tip": "Cuire la pâte à part évite le goût cru de « beurre de cacahuète ».",
+      "alerts": [
+       "Ajoutez 100 ml de bouillon si c'est trop épais"
+      ]
+     },
+     "es": {
+      "instruction": "En un cazo pequeño, mezcla la pasta de cacahuete con 300 ml de caldo caliente hasta que quede lisa y cocina a fuego medio 10 minutos removiendo, hasta que espese y aparezca algo de aceite.",
+      "chefInstruction": "Pasta + 300 ml de caldo. Cocinar 10 min removiendo.",
+      "tip": "Cocinar la pasta aparte evita que la sopa sepa a mantequilla de cacahuete cruda.",
+      "alerts": [
+       "Añade otros 100 ml de caldo si está demasiado espesa"
+      ]
+     },
+     "pt": {
+      "instruction": "Num tacho pequeno, misture a pasta de amendoim com 300 ml de caldo quente até ficar lisa e cozinhe em lume médio 10 minutos, mexendo, até engrossar e aparecer algum óleo.",
+      "chefInstruction": "Pasta + 300 ml de caldo. Cozinhar 10 min mexendo.",
+      "tip": "Cozinhar a pasta à parte evita o sabor a manteiga de amendoim crua.",
+      "alerts": [
+       "Junte mais 100 ml de caldo se ficar demasiado grossa"
+      ]
+     },
+     "pcm": {
+      "instruction": "For small pot, mix di groundnut paste with 300 ml hot soup until e smooth, cook am for medium fire 10 minutes, dey stir, until e thick and small oil show for side.",
+      "chefInstruction": "Paste + 300 ml soup. Cook 10 min, stir.",
+      "tip": "If you cook di paste separate, di soup no go taste like raw peanut butter.",
+      "alerts": [
+       "Add another 100 ml soup if e too thick"
+      ]
+     },
+     "hi": {
+      "instruction": "एक छोटे पैन में मूंगफली पेस्ट को 300 ml गरम शोरबे के साथ चिकना होने तक मिलाएँ, फिर मध्यम आँच पर 10 मिनट चलाते हुए पकाएँ जब तक गाढ़ा न हो और किनारों पर थोड़ा तेल न दिखे।",
+      "chefInstruction": "पेस्ट + 300 ml शोरबा। 10 मिनट चलाते हुए पकाएँ।",
+      "tip": "पेस्ट को अलग पकाने से सूप में कच्चे पीनट बटर का स्वाद नहीं आता।",
+      "alerts": [
+       "बहुत गाढ़ा हो तो 100 ml और शोरबा डालें"
+      ]
+     }
+    }
+   },
+   {
+    "order": 6,
+    "instruction": "Stir the cooked groundnut paste and the tomato paste into the pot. Simmer, partly covered, for 30 minutes, stirring now and then, until the soup turns orange-red and droplets of oil float on top.",
+    "chefInstruction": "Add paste + tomato paste. Simmer 30 min till oil floats.",
+    "timerSec": 1800,
+    "tip": "Skim some of the oil off if you like it lighter; Ghanaians often save it for frying eggs.",
+    "alerts": [
+     {
+      "atSec": 900,
+      "message": "Stir well from the bottom and skim any foam"
+     },
+     {
+      "atSec": 1500,
+      "message": "Add the smoked fish now"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Incorporez la pâte d'arachide cuite et le concentré de tomate. Laissez mijoter à demi couvert 30 minutes en remuant de temps en temps, jusqu'à ce que la soupe devienne rouge orangé et que l'huile flotte.",
+      "chefInstruction": "Ajouter pâte + concentré. Mijoter 30 min.",
+      "tip": "Retirez un peu d'huile si vous préférez plus léger.",
+      "alerts": [
+       "Remuez bien le fond et écumez",
+       "Ajoutez le poisson fumé maintenant"
+      ]
+     },
+     "es": {
+      "instruction": "Incorpora la pasta de cacahuete cocinada y el concentrado de tomate. Cuece a fuego suave, medio tapado, 30 minutos removiendo de vez en cuando, hasta que la sopa sea rojo anaranjada y flote aceite.",
+      "chefInstruction": "Añadir pasta + concentrado. Cocer 30 min.",
+      "tip": "Retira algo de aceite si la prefieres más ligera.",
+      "alerts": [
+       "Remueve bien desde el fondo y espuma",
+       "Añade el pescado ahumado ahora"
+      ]
+     },
+     "pt": {
+      "instruction": "Junte a pasta de amendoim cozinhada e o extrato de tomate. Deixe cozinhar meio tapado 30 minutos, mexendo de vez em quando, até a sopa ficar vermelho-alaranjada e o óleo flutuar.",
+      "chefInstruction": "Juntar pasta + extrato. Cozinhar 30 min.",
+      "tip": "Retire algum óleo se gostar mais leve.",
+      "alerts": [
+       "Mexa bem o fundo e tire a espuma",
+       "Junte o peixe defumado agora"
+      ]
+     },
+     "pcm": {
+      "instruction": "Pour di cooked groundnut paste and tin tomato inside di pot. Cook am small-small, half-cover, 30 minutes, dey stir am, until di soup turn orange-red and oil float for top.",
+      "chefInstruction": "Add paste + tin tomato. Cook 30 min.",
+      "tip": "Remove some oil if you want am light; Ghana people dey use am fry egg.",
+      "alerts": [
+       "Stir from bottom, remove di foam",
+       "Add di smoked fish now"
+      ]
+     },
+     "hi": {
+      "instruction": "पकाया हुआ मूंगफली पेस्ट और टमाटर पेस्ट बर्तन में मिलाएँ। आधा ढककर 30 मिनट धीमी आँच पर पकाएँ, बीच-बीच में चलाएँ, जब तक सूप नारंगी-लाल न हो जाए और ऊपर तेल की बूँदें न तैरें।",
+      "chefInstruction": "पेस्ट + टमाटर पेस्ट डालें। 30 मिनट पकाएँ।",
+      "tip": "हल्का चाहिए तो ऊपर से थोड़ा तेल निकाल लें।",
+      "alerts": [
+       "नीचे से अच्छी तरह चलाएँ और झाग हटाएँ",
+       "अब स्मोक्ड मछली डालें"
+      ]
+     }
+    }
+   },
+   {
+    "order": 7,
+    "instruction": "Check the thickness: it should coat a spoon but still pour. Add a splash of hot water if too thick. Crumble in the second stock cube, taste for salt and simmer for a final 10 minutes.",
+    "chefInstruction": "Adjust thickness, add cube, salt. Simmer 10 min.",
+    "timerSec": 600,
+    "tip": "For omo tuo keep it slightly thinner; for rice, a little thicker.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Vérifiez la consistance : elle doit napper une cuillère tout en restant fluide. Ajoutez un peu d'eau chaude si nécessaire. Émiettez le second cube, salez et laissez mijoter encore 10 minutes.",
+      "chefInstruction": "Ajuster, cube, sel. Mijoter 10 min.",
+      "tip": "Pour l'omo tuo, gardez-la un peu plus fluide ; pour le riz, un peu plus épaisse.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Comprueba la textura: debe cubrir una cuchara pero seguir fluida. Añade un chorrito de agua caliente si está espesa. Desmenuza el segundo cubito, prueba de sal y cuece 10 minutos más.",
+      "chefInstruction": "Ajustar textura, cubito, sal. 10 min.",
+      "tip": "Para omo tuo déjala algo más ligera; para arroz, más espesa.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Verifique a consistência: deve cobrir uma colher mas ainda escorrer. Junte um pouco de água quente se estiver grossa. Esfarele o segundo caldo, prove o sal e cozinhe mais 10 minutos.",
+      "chefInstruction": "Ajustar, caldo, sal. 10 min.",
+      "tip": "Para omo tuo deixe mais fina; para arroz, mais grossa.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Check how e thick: e suppose cover spoon but still dey pour. Add small hot water if e too thick. Put di second Maggi, check salt, cook am last 10 minutes.",
+      "chefInstruction": "Check thickness, Maggi, salt. 10 min.",
+      "tip": "For omo tuo make am light small; for rice make am thick small.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "गाढ़ापन जाँचें: चम्मच पर परत चढ़नी चाहिए पर बहना भी चाहिए। बहुत गाढ़ा हो तो थोड़ा गरम पानी डालें। दूसरा स्टॉक क्यूब डालें, नमक चखें और आख़िरी 10 मिनट पकाएँ।",
+      "chefInstruction": "गाढ़ापन ठीक करें, क्यूब, नमक। 10 मिनट।",
+      "tip": "ओमो तुओ के लिए थोड़ा पतला, चावल के लिए थोड़ा गाढ़ा रखें।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 8,
+    "instruction": "Turn off the heat and let the stew rest for 5 minutes. Serve hot with omo tuo (soft rice balls), fufu or plain jasmine rice.",
+    "chefInstruction": "Rest 5 min. Serve with omo tuo, fufu or rice.",
+    "timerSec": 300,
+    "tip": "Like most Ghanaian soups it tastes even better the next day.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Éteignez et laissez reposer 5 minutes. Servez chaud avec de l'omo tuo (boulettes de riz), du fufu ou du riz jasmin.",
+      "chefInstruction": "Reposer 5 min. Servir avec omo tuo, fufu ou riz.",
+      "tip": "Comme la plupart des soupes ghanéennes, elle est encore meilleure le lendemain.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Apaga el fuego y deja reposar 5 minutos. Sirve caliente con omo tuo (bolas de arroz), fufu o arroz jazmín.",
+      "chefInstruction": "Reposar 5 min. Servir con omo tuo, fufu o arroz.",
+      "tip": "Como casi todas las sopas ghanesas, está aún mejor al día siguiente.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Desligue e deixe repousar 5 minutos. Sirva quente com omo tuo (bolas de arroz), fufu ou arroz jasmim.",
+      "chefInstruction": "Repousar 5 min. Servir com omo tuo, fufu ou arroz.",
+      "tip": "Como quase todas as sopas ganesas, fica ainda melhor no dia seguinte.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Off di fire, leave di stew rest 5 minutes. Serve am hot with omo tuo (rice ball), fufu or white rice.",
+      "chefInstruction": "Rest 5 min. Serve with omo tuo, fufu or rice.",
+      "tip": "Like most Ghana soup, e sweet pass for next day.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "आँच बंद करें और स्ट्यू को 5 मिनट आराम दें। ओमो तुओ (चावल के गोले), फूफू या सादे जैस्मिन चावल के साथ गरम परोसें।",
+      "chefInstruction": "5 मिनट आराम। ओमो तुओ, फूफू या चावल के साथ परोसें।",
+      "tip": "ज़्यादातर घाना के सूप की तरह यह अगले दिन और भी स्वादिष्ट लगता है।",
+      "alerts": []
+     }
+    }
+   }
+  ],
+  "nutrition": {
+   "kcal": 653,
+   "protein": 42.4,
+   "carbs": 20.3,
+   "fat": 46.9
+  },
+  "translations": {
+   "fr": {
+    "title": "Ragoût d'arachide (nkatenkwan)",
+    "storySummary": "Le nkatenkwan, « soupe d'arachide » en twi, est le plat du dimanche servi avec boulettes de riz ou fufu, mijoté jusqu'à ce que son huile rouge remonte."
+   },
+   "es": {
+    "title": "Guiso de cacahuete (nkatenkwan)",
+    "storySummary": "El nkatenkwan, 'sopa de cacahuete' en twi, es el guiso de domingo que se sirve con bolas de arroz o fufu, cocido despacio hasta que su aceite rojo sube."
+   },
+   "pt": {
+    "title": "Guisado de amendoim (nkatenkwan)",
+    "storySummary": "O nkatenkwan, 'sopa de amendoim' em twi, é o prato de domingo servido com bolas de arroz ou fufu, cozido devagar até o óleo vermelho subir."
+   },
+   "pcm": {
+    "title": "Groundnut Soup (Nkatenkwan)",
+    "storySummary": "Nkatenkwan na 'groundnut soup' for Twi; na Sunday pot wey family dey chop with rice ball or fufu, cook am slow until di red oil come up."
+   },
+   "hi": {
+    "title": "मूंगफली स्ट्यू (न्काटेनक्वान)",
+    "storySummary": "ट्वी भाषा में 'मूंगफली का सूप' यानी न्काटेनक्वान रविवार का पारिवारिक खाना है, जिसे चावल के गोलों या फूफू के साथ खाया जाता है और तब तक पकाया जाता है जब तक लाल तेल ऊपर न आ जाए।"
+   }
+  },
+  "relatedRecipeIds": [
+   "ghana-banku-tilapia",
+   "nigeria-egusi-soup",
+   "ghana-jollof-rice-ghana-style"
+  ]
+ },
+ {
+  "id": "ghana-kelewele",
+  "countryId": "ghana",
+  "title": "Kelewele",
+  "slug": "kelewele",
+  "emoji": "🍌",
+  "imageUrl": "",
+  "difficulty": "beginner",
+  "prepMin": 35,
+  "cookMin": 20,
+  "servings": 4,
+  "story": "As night falls in Accra, kelewele sellers light their coal pots and the smell of ginger and hot pepper frying with ripe plantain fills the street. These caramel-edged cubes are Ghana's favourite evening snack, scooped into newspaper cones and eaten with a handful of roasted groundnuts. Ripe, black-spotted plantain and fresh ginger are everything here.",
+  "verifiedBy": null,
+  "type": "signature",
+  "category": "street",
+  "tags": [
+   "spicy",
+   "street-food",
+   "vegan",
+   "vegetarian",
+   "fried",
+   "gluten-free"
+  ],
+  "spiceLevel": 3,
+  "ingredients": [
+   {
+    "key": "ripe-plantain",
+    "name": "Ripe Plantain",
+    "amount": 4,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "ghana-ripe-plantain",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 880,
+     "protein": 9,
+     "carbs": 230,
+     "fat": 2.6
+    },
+    "cost": {
+     "uk": 3.2,
+     "us": 2.72,
+     "ng": 1600,
+     "gh": 20
+    },
+    "nameTranslations": {
+     "fr": "Banane plantain mûre",
+     "es": "Plátano maduro",
+     "pt": "Banana-da-terra madura",
+     "pcm": "Ripe plantain (dodo plantain)",
+     "hi": "पका हुआ केला (प्लांटेन)"
+    }
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh Ginger",
+    "amount": 40,
+    "unit": "g",
+    "aisle": "produce",
+    "pantryId": "ghana-ginger",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 32,
+     "protein": 0.7,
+     "carbs": 7,
+     "fat": 0.3
+    },
+    "cost": {
+     "uk": 0.25,
+     "us": 0.4,
+     "ng": 150,
+     "gh": 3
+    },
+    "nameTranslations": {
+     "fr": "Gingembre frais",
+     "es": "Jengibre fresco",
+     "pt": "Gengibre fresco",
+     "pcm": "Ginger (citta)",
+     "hi": "अदरक"
+    }
+   },
+   {
+    "key": "onion",
+    "name": "Onion",
+    "amount": 0.5,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "ghana-onion",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 20,
+     "protein": 0.6,
+     "carbs": 5,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.08,
+     "us": 0.1,
+     "ng": 50,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Oignon",
+     "es": "Cebolla",
+     "pt": "Cebola",
+     "pcm": "Onion (alubosa)",
+     "hi": "प्याज़"
+    }
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "amount": 2,
+    "unit": "clove",
+    "aisle": "produce",
+    "pantryId": "ghana-garlic",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 9,
+     "protein": 0.4,
+     "carbs": 2,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.07,
+     "us": 0.07,
+     "ng": 30,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Ail",
+     "es": "Ajo",
+     "pt": "Alho",
+     "pcm": "Garlic (ayu)",
+     "hi": "लहसुन"
+    }
+   },
+   {
+    "key": "scotch-bonnet",
+    "name": "Scotch Bonnet Pepper",
+    "amount": 1,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "ghana-scotch-bonnet",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 4,
+     "protein": 0.2,
+     "carbs": 0.9,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.2,
+     "us": 0.15,
+     "ng": 50,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Piment antillais (scotch bonnet)",
+     "es": "Chile scotch bonnet",
+     "pt": "Pimenta scotch bonnet",
+     "pcm": "Ata rodo",
+     "hi": "स्कॉच बोनट मिर्च"
+    }
+   },
+   {
+    "key": "grains-of-selim",
+    "name": "Grains of Selim",
+    "amount": 3,
+    "unit": "piece",
+    "aisle": "spices",
+    "pantryId": "ghana-grains-of-selim",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 3,
+     "protein": 0,
+     "carbs": 0.5,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.2,
+     "us": 0.3,
+     "ng": 100,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Poivre de Selim (hwentia)",
+     "es": "Pimienta de Selim (hwentia)",
+     "pt": "Pimenta-de-Selim (hwentia)",
+     "pcm": "Uda (hwentia)",
+     "hi": "सेलिम दाने (ह्वेन्तिया)"
+    }
+   },
+   {
+    "key": "cloves",
+    "name": "Cloves",
+    "amount": 3,
+    "unit": "piece",
+    "aisle": "spices",
+    "pantryId": "ghana-cloves",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 2,
+     "protein": 0,
+     "carbs": 0.5,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.05,
+     "us": 0.05,
+     "ng": 20,
+     "gh": 0.3
+    },
+    "nameTranslations": {
+     "fr": "Clous de girofle",
+     "es": "Clavos de olor",
+     "pt": "Cravinho",
+     "pcm": "Clove (kanafuru)",
+     "hi": "लौंग"
+    }
+   },
+   {
+    "key": "anise",
+    "name": "Aniseed",
+    "amount": 0.5,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "ghana-anise",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 4,
+     "protein": 0.2,
+     "carbs": 0.5,
+     "fat": 0.2
+    },
+    "cost": {
+     "uk": 0.05,
+     "us": 0.05,
+     "ng": 20,
+     "gh": 0.3
+    },
+    "nameTranslations": {
+     "fr": "Graines d'anis",
+     "es": "Semillas de anís",
+     "pt": "Erva-doce (anis)",
+     "pcm": "Anise seed",
+     "hi": "सौंफ़"
+    }
+   },
+   {
+    "key": "nutmeg",
+    "name": "Nutmeg",
+    "amount": 0.25,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "ghana-nutmeg",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 3,
+     "protein": 0,
+     "carbs": 0.3,
+     "fat": 0.2
+    },
+    "cost": {
+     "uk": 0.05,
+     "us": 0.05,
+     "ng": 20,
+     "gh": 0.3
+    },
+    "nameTranslations": {
+     "fr": "Muscade",
+     "es": "Nuez moscada",
+     "pt": "Noz-moscada",
+     "pcm": "Nutmeg",
+     "hi": "जायफल"
+    }
+   },
+   {
+    "key": "chilli-powder",
+    "name": "Ground Dried Pepper",
+    "amount": 1,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "ghana-chilli-powder",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 6,
+     "protein": 0.2,
+     "carbs": 1,
+     "fat": 0.3
+    },
+    "cost": {
+     "uk": 0.05,
+     "us": 0.05,
+     "ng": 20,
+     "gh": 0.5
+    },
+    "nameTranslations": {
+     "fr": "Piment en poudre",
+     "es": "Chile en polvo",
+     "pt": "Pimenta em pó",
+     "pcm": "Dry pepper",
+     "hi": "लाल मिर्च पाउडर"
+    }
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "amount": 0.5,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "ghana-salt",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.01,
+     "us": 0.01,
+     "ng": 5,
+     "gh": 0.1
+    },
+    "nameTranslations": {
+     "fr": "Sel",
+     "es": "Sal",
+     "pt": "Sal",
+     "pcm": "Salt",
+     "hi": "नमक"
+    }
+   },
+   {
+    "key": "vegetable-oil",
+    "name": "Vegetable Oil",
+    "amount": 500,
+    "unit": "ml",
+    "aisle": "pantry",
+    "pantryId": "ghana-vegetable-oil",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 442,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 50
+    },
+    "cost": {
+     "uk": 0.9,
+     "us": 1.6,
+     "ng": 2000,
+     "gh": 22
+    },
+    "nameTranslations": {
+     "fr": "Huile végétale",
+     "es": "Aceite vegetal",
+     "pt": "Óleo vegetal",
+     "pcm": "Groundnut oil / vegetable oil",
+     "hi": "वनस्पति तेल"
+    }
+   },
+   {
+    "key": "groundnuts",
+    "name": "Roasted groundnuts, to serve",
+    "amount": 80,
+    "unit": "g",
+    "aisle": "pantry",
+    "pantryId": "ghana-groundnuts",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 470,
+     "protein": 20,
+     "carbs": 13,
+     "fat": 40
+    },
+    "cost": {
+     "uk": 0.4,
+     "us": 0.8,
+     "ng": 300,
+     "gh": 5
+    },
+    "nameTranslations": {
+     "fr": "Arachides",
+     "es": "Cacahuetes",
+     "pt": "Amendoins",
+     "pcm": "Groundnut",
+     "hi": "मूंगफली"
+    }
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "instruction": "Peel the plantains: cut off both ends, slit the skin lengthways and peel it away. Cut into 2 cm cubes or thick diagonal slices.",
+    "chefInstruction": "Peel plantains, cut 2 cm cubes.",
+    "timerSec": 0,
+    "tip": "Use plantains that are yellow with lots of black spots: sweet, but still firm when pressed.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Épluchez les bananes plantains : coupez les deux bouts, fendez la peau dans la longueur et retirez-la. Coupez en cubes de 2 cm ou en tranches épaisses en biais.",
+      "chefInstruction": "Éplucher, couper en cubes de 2 cm.",
+      "tip": "Choisissez des plantains jaunes très tachetés de noir : sucrés mais encore fermes.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Pela los plátanos: corta ambos extremos, haz un corte a lo largo de la piel y retírala. Corta en dados de 2 cm o en rodajas gruesas en diagonal.",
+      "chefInstruction": "Pelar, cortar en dados de 2 cm.",
+      "tip": "Usa plátanos amarillos con muchas manchas negras: dulces pero aún firmes.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Descasque as bananas-da-terra: corte as pontas, faça um corte na casca ao comprido e retire-a. Corte em cubos de 2 cm ou fatias grossas na diagonal.",
+      "chefInstruction": "Descascar, cortar em cubos de 2 cm.",
+      "tip": "Use bananas amarelas com muitas manchas pretas: doces mas ainda firmes.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Peel di plantain: cut di two ends, slit di skin long, pull am comot. Cut am like 2 cm cube or thick slant slice.",
+      "chefInstruction": "Peel plantain, cut 2 cm cube.",
+      "tip": "Use plantain wey yellow with plenty black spot: e sweet but still strong.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "केले छीलें: दोनों सिरे काटें, छिलके पर लंबाई में चीरा लगाएँ और छिलका उतार दें। 2 सेमी के टुकड़े या मोटे तिरछे स्लाइस काटें।",
+      "chefInstruction": "केले छीलें, 2 सेमी टुकड़े काटें।",
+      "tip": "पीले, बहुत काले धब्बों वाले केले लें: मीठे पर अभी भी सख़्त।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 2,
+    "instruction": "Crack the grains of selim pods and take out the seeds. Blend or pound the ginger, onion, garlic, scotch bonnet, selim seeds, cloves and aniseed with 2 tablespoons of water to a rough paste.",
+    "chefInstruction": "Blend ginger, onion, garlic, pepper, selim, cloves, anise to paste.",
+    "timerSec": 0,
+    "tip": "Be generous with ginger; it is the signature flavour of kelewele.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Cassez les gousses de poivre de Selim et récupérez les graines. Mixez ou pilez le gingembre, l'oignon, l'ail, le piment, les graines, les clous de girofle et l'anis avec 2 c. à soupe d'eau en une pâte grossière.",
+      "chefInstruction": "Mixer gingembre, oignon, ail, piment, épices en pâte.",
+      "tip": "Ne lésinez pas sur le gingembre : c'est la signature du kelewele.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Rompe las vainas de pimienta de Selim y saca las semillas. Tritura o machaca el jengibre, la cebolla, el ajo, el chile, las semillas, los clavos y el anís con 2 cucharadas de agua hasta obtener una pasta gruesa.",
+      "chefInstruction": "Triturar jengibre, cebolla, ajo, chile, especias.",
+      "tip": "Sé generoso con el jengibre; es el sabor estrella del kelewele.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Parta as vagens de pimenta-de-Selim e retire as sementes. Bata ou pile o gengibre, a cebola, o alho, a pimenta, as sementes, o cravinho e o anis com 2 colheres de sopa de água até uma pasta grossa.",
+      "chefInstruction": "Bater gengibre, cebola, alho, pimenta, especiarias.",
+      "tip": "Seja generoso com o gengibre; é o sabor de marca do kelewele.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Break di hwentia pod, comot di seed. Blend or pound di ginger, onion, garlic, pepper, hwentia seed, clove and anise with 2 tbsp water make e be rough paste.",
+      "chefInstruction": "Blend ginger, onion, garlic, pepper, spice.",
+      "tip": "Put plenty ginger; na di main taste for kelewele.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "सेलिम दानों की फलियाँ तोड़कर बीज निकालें। अदरक, प्याज़, लहसुन, मिर्च, सेलिम के बीज, लौंग और सौंफ़ को 2 बड़े चम्मच पानी के साथ दरदरा पीस लें।",
+      "chefInstruction": "अदरक, प्याज़, लहसुन, मिर्च, मसाले पीसें।",
+      "tip": "अदरक खुलकर डालें; यही केलेवेले की पहचान है।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 3,
+    "instruction": "Toss the plantain with the spice paste, chilli powder, nutmeg and salt until every piece is coated. Leave to marinate for 20 minutes.",
+    "chefInstruction": "Toss plantain with paste, chilli, nutmeg, salt. Marinate 20 min.",
+    "timerSec": 1200,
+    "tip": "Use your hands (wear gloves because of the pepper) to coat gently without breaking the pieces.",
+    "alerts": [
+     {
+      "atSec": 600,
+      "message": "Toss the plantain again so it coats evenly"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Enrobez la banane de pâte d'épices, de piment en poudre, de muscade et de sel. Laissez mariner 20 minutes.",
+      "chefInstruction": "Enrober, mariner 20 min.",
+      "tip": "Mélangez à la main (avec des gants à cause du piment) sans casser les morceaux.",
+      "alerts": [
+       "Remuez à nouveau pour bien enrober"
+      ]
+     },
+     "es": {
+      "instruction": "Mezcla el plátano con la pasta de especias, el chile en polvo, la nuez moscada y la sal hasta cubrir cada trozo. Deja marinar 20 minutos.",
+      "chefInstruction": "Cubrir, marinar 20 min.",
+      "tip": "Usa las manos (con guantes por el chile) para no romper los trozos.",
+      "alerts": [
+       "Vuelve a mezclar para que se cubra bien"
+      ]
+     },
+     "pt": {
+      "instruction": "Envolva a banana na pasta de especiarias, pimenta em pó, noz-moscada e sal até cobrir cada pedaço. Deixe marinar 20 minutos.",
+      "chefInstruction": "Envolver, marinar 20 min.",
+      "tip": "Use as mãos (com luvas por causa da pimenta) para não partir os pedaços.",
+      "alerts": [
+       "Volte a envolver para cobrir por igual"
+      ]
+     },
+     "pcm": {
+      "instruction": "Mix di plantain with di spice paste, dry pepper, nutmeg and salt until all of dem cover. Leave am marinate 20 minutes.",
+      "chefInstruction": "Mix plantain with spice. 20 min.",
+      "tip": "Use hand (wear glove because of pepper) mix am gently make e no break.",
+      "alerts": [
+       "Mix di plantain again make e cover well"
+      ]
+     },
+     "hi": {
+      "instruction": "केले के टुकड़ों को मसाला पेस्ट, लाल मिर्च पाउडर, जायफल और नमक के साथ अच्छी तरह लपेटें। 20 मिनट मैरिनेट होने दें।",
+      "chefInstruction": "केले में मसाला लपेटें। 20 मिनट।",
+      "tip": "हाथों से (मिर्च के कारण दस्ताने पहनकर) धीरे मिलाएँ ताकि टुकड़े न टूटें।",
+      "alerts": [
+       "केले को फिर से मिलाएँ ताकि मसाला बराबर लगे"
+      ]
+     }
+    }
+   },
+   {
+    "order": 4,
+    "instruction": "Pour the oil into a deep pan to about 4 cm deep and heat on medium-high for about 5 minutes, until a cube dropped in sizzles immediately (about 170°C).",
+    "chefInstruction": "Heat 4 cm oil to 170°C, about 5 min.",
+    "timerSec": 300,
+    "tip": "Too hot and the sugars burn before the inside softens; too cool and it soaks up oil.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Versez l'huile dans une casserole profonde (environ 4 cm) et chauffez à feu moyen-vif environ 5 minutes, jusqu'à ce qu'un cube grésille aussitôt (environ 170 °C).",
+      "chefInstruction": "Chauffer 4 cm d'huile à 170 °C, 5 min.",
+      "tip": "Trop chaud, le sucre brûle avant que l'intérieur ne cuise ; pas assez, ça absorbe l'huile.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Vierte el aceite en una sartén honda (unos 4 cm) y calienta a fuego medio-alto unos 5 minutos, hasta que un dado chisporrotee al momento (unos 170 °C).",
+      "chefInstruction": "Calentar 4 cm de aceite a 170 °C, 5 min.",
+      "tip": "Demasiado caliente y el azúcar se quema antes de que se ablande el interior; demasiado frío y absorbe aceite.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Deite o óleo numa panela funda (cerca de 4 cm) e aqueça em lume médio-alto cerca de 5 minutos, até um cubo chiar logo (cerca de 170 °C).",
+      "chefInstruction": "Aquecer 4 cm de óleo a 170 °C, 5 min.",
+      "tip": "Muito quente e o açúcar queima antes de o interior amolecer; frio demais e absorve óleo.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Pour di oil for deep pan like 4 cm, heat am for medium-high fire like 5 minutes, until one plantain wey you drop dey sizzle sharp (about 170°C).",
+      "chefInstruction": "Heat 4 cm oil, 170°C, 5 min.",
+      "tip": "If oil too hot, outside go burn before inside soft; if e no hot reach, e go drink oil.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "गहरे पैन में लगभग 4 सेमी तेल डालें और मध्यम-तेज़ आँच पर लगभग 5 मिनट गरम करें, जब तक डाला गया टुकड़ा तुरंत छनछनाए (लगभग 170°C)।",
+      "chefInstruction": "4 सेमी तेल 170°C तक, लगभग 5 मिनट।",
+      "tip": "बहुत गरम तेल में चीनी अंदर पकने से पहले जल जाती है; ठंडे तेल में केला तेल सोख लेता है।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 5,
+    "instruction": "Fry the plantain in small batches for 4 to 5 minutes, turning once, until deep golden with dark caramelised edges.",
+    "chefInstruction": "Fry in batches 4–5 min, turn once.",
+    "timerSec": 300,
+    "tip": "Don't crowd the pan, or the oil cools and the kelewele turns soggy.",
+    "alerts": [
+     {
+      "atSec": 150,
+      "message": "Turn the pieces now"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Faites frire la banane par petites quantités 4 à 5 minutes en retournant une fois, jusqu'à ce qu'elle soit bien dorée aux bords caramélisés.",
+      "chefInstruction": "Frire par fournées 4–5 min.",
+      "tip": "Ne surchargez pas la poêle, sinon l'huile refroidit et le kelewele ramollit.",
+      "alerts": [
+       "Retournez les morceaux maintenant"
+      ]
+     },
+     "es": {
+      "instruction": "Fríe el plátano en tandas pequeñas 4 a 5 minutos, dándole la vuelta una vez, hasta que esté dorado con bordes caramelizados.",
+      "chefInstruction": "Freír en tandas 4–5 min.",
+      "tip": "No llenes demasiado la sartén o el aceite se enfría y queda blando.",
+      "alerts": [
+       "Da la vuelta a los trozos ahora"
+      ]
+     },
+     "pt": {
+      "instruction": "Frite a banana em pequenas porções 4 a 5 minutos, virando uma vez, até ficar bem dourada com bordas caramelizadas.",
+      "chefInstruction": "Fritar em porções 4–5 min.",
+      "tip": "Não encha demasiado a panela, senão o óleo arrefece e fica mole.",
+      "alerts": [
+       "Vire os pedaços agora"
+      ]
+     },
+     "pcm": {
+      "instruction": "Fry di plantain small-small batch for 4 to 5 minutes, turn am once, until e brown well with dark sweet edge.",
+      "chefInstruction": "Fry batch 4–5 min, turn once.",
+      "tip": "No pack di pan full; oil go cool and kelewele go soft.",
+      "alerts": [
+       "Turn di plantain now"
+      ]
+     },
+     "hi": {
+      "instruction": "केले को छोटे-छोटे बैच में 4 से 5 मिनट तलें, एक बार पलटें, जब तक गहरे सुनहरे और किनारे कैरामेल जैसे न हो जाएँ।",
+      "chefInstruction": "बैच में 4–5 मिनट तलें, एक बार पलटें।",
+      "tip": "पैन में ज़्यादा न भरें, वरना तेल ठंडा होकर केलेवेले नरम हो जाएगा।",
+      "alerts": [
+       "अब टुकड़े पलटें"
+      ]
+     }
+    }
+   },
+   {
+    "order": 6,
+    "instruction": "Lift out with a slotted spoon and drain on kitchen paper for 2 minutes while you fry the next batch.",
+    "chefInstruction": "Drain on paper 2 min. Repeat batches.",
+    "timerSec": 120,
+    "tip": "Keep finished batches in a low oven (100°C) so everything stays hot.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Retirez avec une écumoire et égouttez sur du papier absorbant 2 minutes pendant que vous faites frire la fournée suivante.",
+      "chefInstruction": "Égoutter 2 min. Répéter.",
+      "tip": "Gardez les fournées au four doux (100 °C) pour que tout reste chaud.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Saca con una espumadera y escurre sobre papel de cocina 2 minutos mientras fríes la siguiente tanda.",
+      "chefInstruction": "Escurrir 2 min. Repetir.",
+      "tip": "Mantén las tandas en el horno a 100 °C para que todo siga caliente.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Retire com uma escumadeira e escorra em papel absorvente 2 minutos enquanto frita a porção seguinte.",
+      "chefInstruction": "Escorrer 2 min. Repetir.",
+      "tip": "Mantenha as porções no forno a 100 °C para ficar tudo quente.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Pack am with slotted spoon, put am for paper make oil drain for 2 minutes as you dey fry di next batch.",
+      "chefInstruction": "Drain 2 min. Repeat.",
+      "tip": "Keep di ones wey don done for low oven (100°C) make dem dey hot.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "छेद वाले चम्मच से निकालें और अगला बैच तलते समय 2 मिनट किचन पेपर पर तेल निकलने दें।",
+      "chefInstruction": "2 मिनट पेपर पर रखें। बाकी बैच तलें।",
+      "tip": "तैयार बैच को धीमे ओवन (100°C) में रखें ताकि सब गरम रहे।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 7,
+    "instruction": "Serve hot in paper cones or bowls with roasted groundnuts on the side. Eat with a toothpick, a piece of kelewele and a few groundnuts together.",
+    "chefInstruction": "Serve hot with roasted groundnuts.",
+    "timerSec": 0,
+    "tip": "Leftover kelewele is lovely the next morning alongside red red.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Servez chaud dans des cornets de papier ou des bols, avec des arachides grillées. Mangez au cure-dent, un morceau de kelewele avec quelques arachides.",
+      "chefInstruction": "Servir chaud avec arachides grillées.",
+      "tip": "Le kelewele restant est délicieux le lendemain avec du red red.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Sirve caliente en cucuruchos de papel o cuencos con cacahuetes tostados al lado. Cómelo con un palillo: un trozo de kelewele y unos cacahuetes a la vez.",
+      "chefInstruction": "Servir caliente con cacahuetes.",
+      "tip": "El kelewele que sobre está buenísimo al día siguiente con red red.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Sirva quente em cones de papel ou taças com amendoim torrado ao lado. Coma com um palito: um pedaço de kelewele e alguns amendoins juntos.",
+      "chefInstruction": "Servir quente com amendoim.",
+      "tip": "O kelewele que sobrar é ótimo no dia seguinte com red red.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Serve am hot for paper cone or bowl with roasted groundnut for side. Use toothpick chop one kelewele with small groundnut together.",
+      "chefInstruction": "Serve hot with groundnut.",
+      "tip": "Kelewele wey remain sweet for morning with red red.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "कागज़ के कोन या कटोरों में भुनी मूंगफली के साथ गरम परोसें। टूथपिक से एक टुकड़ा केलेवेले और कुछ मूंगफली साथ खाएँ।",
+      "chefInstruction": "भुनी मूंगफली के साथ गरम परोसें।",
+      "tip": "बचा केलेवेले अगली सुबह रेड रेड के साथ बढ़िया लगता है।",
+      "alerts": []
+     }
+    }
+   }
+  ],
+  "nutrition": {
+   "kcal": 469,
+   "protein": 7.8,
+   "carbs": 65.2,
+   "fat": 23.4
+  },
+  "translations": {
+   "fr": {
+    "title": "Kelewele",
+    "storySummary": "Les cubes de banane plantain mûre, épicés au gingembre et au piment puis frits, sont le snack du soir préféré d'Accra, servis avec des arachides grillées."
+   },
+   "es": {
+    "title": "Kelewele",
+    "storySummary": "Dados de plátano maduro especiados con jengibre y chile y fritos: el tentempié nocturno favorito de Acra, servido con cacahuetes tostados."
+   },
+   "pt": {
+    "title": "Kelewele",
+    "storySummary": "Cubos de banana-da-terra madura temperados com gengibre e pimenta e fritos: o petisco noturno preferido de Acra, servido com amendoim torrado."
+   },
+   "pcm": {
+    "title": "Kelewele",
+    "storySummary": "Ripe plantain wey dem spice with ginger and pepper, fry am; na Accra favourite night snack, chop am with roasted groundnut."
+   },
+   "hi": {
+    "title": "केलेवेले",
+    "storySummary": "अदरक और मिर्च से मसालेदार तले हुए पके केले के टुकड़े अक्रा का पसंदीदा शाम का नाश्ता हैं, जिन्हें भुनी मूंगफली के साथ खाया जाता है।"
+   }
+  },
+  "relatedRecipeIds": [
+   "ghana-waakye",
+   "ghana-groundnut-stew",
+   "nigeria-suya"
+  ]
+ },
+ {
+  "id": "ghana-banku-tilapia",
+  "countryId": "ghana",
+  "title": "Banku and Grilled Tilapia",
+  "slug": "banku-tilapia",
+  "emoji": "🐟",
+  "imageUrl": "",
+  "difficulty": "chef",
+  "prepMin": 45,
+  "cookMin": 50,
+  "servings": 4,
+  "story": "Banku is a smooth, gently sour swallow made from fermented corn and cassava dough, stirred hard with a wooden spatula until it stretches. Paired with whole tilapia grilled over charcoal and a bowl of fiery fresh pepper, it is the classic Friday-night meal of Accra's chop bars and beachside spots in Labadi and Osu. You eat it with your right hand, pinching banku to scoop the pepper and flaking the fish as you go.",
+  "verifiedBy": null,
+  "type": "signature",
+  "category": "main",
+  "tags": [
+   "fish",
+   "grill",
+   "spicy",
+   "gluten-free",
+   "comfort"
+  ],
+  "spiceLevel": 4,
+  "ingredients": [
+   {
+    "key": "corn-dough",
+    "name": "Fermented Corn Dough",
+    "amount": 600,
+    "unit": "g",
+    "aisle": "pantry",
+    "pantryId": "ghana-corn-dough",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 1320,
+     "protein": 30,
+     "carbs": 270,
+     "fat": 12
+    },
+    "cost": {
+     "uk": 2.4,
+     "us": 3.75,
+     "ng": 1500,
+     "gh": 18
+    },
+    "nameTranslations": {
+     "fr": "Pâte de maïs fermentée",
+     "es": "Masa de maíz fermentada",
+     "pt": "Massa de milho fermentada",
+     "pcm": "Corn dough wey ferment",
+     "hi": "किण्वित मक्का का आटा"
+    }
+   },
+   {
+    "key": "cassava-dough",
+    "name": "Cassava Dough",
+    "amount": 300,
+    "unit": "g",
+    "aisle": "pantry",
+    "pantryId": "ghana-cassava-dough",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 480,
+     "protein": 2,
+     "carbs": 114,
+     "fat": 1
+    },
+    "cost": {
+     "uk": 1.65,
+     "us": 1.9,
+     "ng": 750,
+     "gh": 7.5
+    },
+    "nameTranslations": {
+     "fr": "Pâte de manioc",
+     "es": "Masa de yuca",
+     "pt": "Massa de mandioca",
+     "pcm": "Cassava dough",
+     "hi": "कसावा का आटा गूंथा हुआ"
+    }
+   },
+   {
+    "key": "tilapia",
+    "name": "Whole tilapia (about 400 g each)",
+    "amount": 4,
+    "unit": "piece",
+    "aisle": "fish",
+    "pantryId": "ghana-tilapia",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 770,
+     "protein": 160,
+     "carbs": 0,
+     "fat": 14
+    },
+    "cost": {
+     "uk": 8.0,
+     "us": 11.0,
+     "ng": 12000,
+     "gh": 240
+    },
+    "nameTranslations": {
+     "fr": "Tilapia",
+     "es": "Tilapia",
+     "pt": "Tilápia",
+     "pcm": "Tilapia fish",
+     "hi": "तिलापिया मछली"
+    }
+   },
+   {
+    "key": "lime",
+    "name": "Lime",
+    "amount": 1,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "ghana-lime",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 11,
+     "protein": 0.2,
+     "carbs": 3.7,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.25,
+     "us": 0.35,
+     "ng": 100,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Citron vert",
+     "es": "Lima",
+     "pt": "Limão",
+     "pcm": "Lime (osan wewe)",
+     "hi": "नींबू"
+    }
+   },
+   {
+    "key": "onion",
+    "name": "Onion",
+    "amount": 2,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "ghana-onion",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 120,
+     "protein": 3.4,
+     "carbs": 28,
+     "fat": 0.3
+    },
+    "cost": {
+     "uk": 0.3,
+     "us": 0.4,
+     "ng": 200,
+     "gh": 4
+    },
+    "nameTranslations": {
+     "fr": "Oignon",
+     "es": "Cebolla",
+     "pt": "Cebola",
+     "pcm": "Onion (alubosa)",
+     "hi": "प्याज़"
+    }
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh Ginger",
+    "amount": 40,
+    "unit": "g",
+    "aisle": "produce",
+    "pantryId": "ghana-ginger",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 32,
+     "protein": 0.7,
+     "carbs": 7,
+     "fat": 0.3
+    },
+    "cost": {
+     "uk": 0.25,
+     "us": 0.4,
+     "ng": 150,
+     "gh": 3
+    },
+    "nameTranslations": {
+     "fr": "Gingembre frais",
+     "es": "Jengibre fresco",
+     "pt": "Gengibre fresco",
+     "pcm": "Ginger (citta)",
+     "hi": "अदरक"
+    }
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic",
+    "amount": 6,
+    "unit": "clove",
+    "aisle": "produce",
+    "pantryId": "ghana-garlic",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 27,
+     "protein": 1.2,
+     "carbs": 6,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.2,
+     "us": 0.2,
+     "ng": 100,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Ail",
+     "es": "Ajo",
+     "pt": "Alho",
+     "pcm": "Garlic (ayu)",
+     "hi": "लहसुन"
+    }
+   },
+   {
+    "key": "scotch-bonnet",
+    "name": "Scotch Bonnet Pepper",
+    "amount": 2,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "ghana-scotch-bonnet",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 8,
+     "protein": 0.4,
+     "carbs": 1.8,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.4,
+     "us": 0.3,
+     "ng": 100,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Piment antillais (scotch bonnet)",
+     "es": "Chile scotch bonnet",
+     "pt": "Pimenta scotch bonnet",
+     "pcm": "Ata rodo",
+     "hi": "स्कॉच बोनट मिर्च"
+    }
+   },
+   {
+    "key": "stock-cube",
+    "name": "Stock Cubes",
+    "amount": 1,
+    "unit": "piece",
+    "aisle": "spices",
+    "pantryId": "ghana-stock-cube",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 10,
+     "protein": 0.5,
+     "carbs": 1,
+     "fat": 0.5
+    },
+    "cost": {
+     "uk": 0.1,
+     "us": 0.15,
+     "ng": 50,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Cubes de bouillon",
+     "es": "Cubitos de caldo",
+     "pt": "Caldo em cubo",
+     "pcm": "Maggi",
+     "hi": "स्टॉक क्यूब्स"
+    }
+   },
+   {
+    "key": "chilli-powder",
+    "name": "Ground Dried Pepper",
+    "amount": 1,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "ghana-chilli-powder",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 6,
+     "protein": 0.2,
+     "carbs": 1,
+     "fat": 0.3
+    },
+    "cost": {
+     "uk": 0.05,
+     "us": 0.05,
+     "ng": 20,
+     "gh": 0.5
+    },
+    "nameTranslations": {
+     "fr": "Piment en poudre",
+     "es": "Chile en polvo",
+     "pt": "Pimenta em pó",
+     "pcm": "Dry pepper",
+     "hi": "लाल मिर्च पाउडर"
+    }
+   },
+   {
+    "key": "vegetable-oil",
+    "name": "Vegetable Oil",
+    "amount": 45,
+    "unit": "ml",
+    "aisle": "pantry",
+    "pantryId": "ghana-vegetable-oil",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 365,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 41
+    },
+    "cost": {
+     "uk": 0.1,
+     "us": 0.15,
+     "ng": 200,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Huile végétale",
+     "es": "Aceite vegetal",
+     "pt": "Óleo vegetal",
+     "pcm": "Groundnut oil / vegetable oil",
+     "hi": "वनस्पति तेल"
+    }
+   },
+   {
+    "key": "kpakpo-shito-pepper",
+    "name": "Kpakpo Shito Pepper",
+    "amount": 8,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "ghana-kpakpo-shito-pepper",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 16,
+     "protein": 0.8,
+     "carbs": 3.5,
+     "fat": 0.2
+    },
+    "cost": {
+     "uk": 1.0,
+     "us": 1.2,
+     "ng": 300,
+     "gh": 5
+    },
+    "nameTranslations": {
+     "fr": "Piment kpakpo shito",
+     "es": "Ají kpakpo shito",
+     "pt": "Pimenta kpakpo shito",
+     "pcm": "Kpakpo shito pepper",
+     "hi": "क्पाक्पो शितो मिर्च"
+    }
+   },
+   {
+    "key": "tomatoes",
+    "name": "Fresh Tomatoes",
+    "amount": 3,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "ghana-tomatoes",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 65,
+     "protein": 3,
+     "carbs": 14,
+     "fat": 0.7
+    },
+    "cost": {
+     "uk": 0.45,
+     "us": 0.9,
+     "ng": 400,
+     "gh": 9
+    },
+    "nameTranslations": {
+     "fr": "Tomates fraîches",
+     "es": "Tomates frescos",
+     "pt": "Tomates frescos",
+     "pcm": "Fresh tomato",
+     "hi": "ताज़े टमाटर"
+    }
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "amount": 2,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "ghana-salt",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.03,
+     "us": 0.03,
+     "ng": 10,
+     "gh": 0.3
+    },
+    "nameTranslations": {
+     "fr": "Sel",
+     "es": "Sal",
+     "pt": "Sal",
+     "pcm": "Salt",
+     "hi": "नमक"
+    }
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "instruction": "Scale and gut the tilapia (or ask the fishmonger to), rinse inside and out and rub with the juice of the lime. Pat dry and cut 3 deep slashes on each side, down to the bone.",
+    "chefInstruction": "Clean fish, rub with lime, slash 3 cuts per side.",
+    "timerSec": 0,
+    "tip": "The slashes let the marinade in and help the thick part cook as fast as the tail.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Écaillez et videz les tilapias (ou demandez au poissonnier), rincez et frottez avec le jus du citron vert. Séchez et faites 3 entailles profondes de chaque côté jusqu'à l'arête.",
+      "chefInstruction": "Nettoyer, citronner, entailler 3 fois par côté.",
+      "tip": "Les entailles font pénétrer la marinade et égalisent la cuisson.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Descama y limpia las tilapias (o pídelo en la pescadería), enjuágalas y frótalas con el zumo de la lima. Sécalas y haz 3 cortes profundos por cada lado hasta la espina.",
+      "chefInstruction": "Limpiar, frotar con lima, 3 cortes por lado.",
+      "tip": "Los cortes dejan entrar el adobo y hacen que la parte gruesa se cocine igual que la cola.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Escame e limpe as tilápias (ou peça ao peixeiro), lave e esfregue com o sumo da lima. Seque e faça 3 cortes fundos de cada lado até à espinha.",
+      "chefInstruction": "Limpar, esfregar com lima, 3 cortes de cada lado.",
+      "tip": "Os cortes deixam entrar a marinada e igualam a cozedura.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Remove di scale and belle of di tilapia (or tell fish seller), wash am, rub am with lime. Dry am, cut 3 deep line for each side reach bone.",
+      "chefInstruction": "Clean fish, lime, cut 3 lines each side.",
+      "tip": "Di cut dey make marinade enter and di thick part cook fast like di tail.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "तिलापिया के छिलके और अंदरूनी हिस्से साफ़ करें (या मछली वाले से करवाएँ), धोकर नींबू का रस मलें। सुखाकर हर तरफ़ हड्डी तक 3 गहरे चीरे लगाएँ।",
+      "chefInstruction": "मछली साफ़ करें, नींबू मलें, हर तरफ़ 3 चीरे।",
+      "tip": "चीरों से मसाला अंदर जाता है और मोटा हिस्सा भी पूँछ जितनी जल्दी पकता है।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 2,
+    "instruction": "Blend 1 onion, the ginger, garlic, 1 scotch bonnet, the stock cube, chilli powder, 1 tsp salt and 2 tbsp of the oil to a paste. Rub it all over the fish and deep into the slashes. Marinate for 30 minutes.",
+    "chefInstruction": "Blend marinade, rub into fish. Marinate 30 min.",
+    "timerSec": 1800,
+    "tip": "Stuff a little paste inside the belly too; that's where the best flavour hides.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Mixez 1 oignon, le gingembre, l'ail, 1 piment, le cube, le piment en poudre, 1 c. à café de sel et 2 c. à soupe d'huile. Frottez les poissons partout et dans les entailles. Laissez mariner 30 minutes.",
+      "chefInstruction": "Mixer la marinade, frotter. Mariner 30 min.",
+      "tip": "Mettez aussi un peu de pâte dans le ventre : c'est là que se cache le meilleur goût.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Tritura 1 cebolla, el jengibre, el ajo, 1 chile, el cubito, el chile en polvo, 1 cdta de sal y 2 cdas de aceite. Unta bien el pescado y los cortes. Marina 30 minutos.",
+      "chefInstruction": "Triturar adobo, untar. Marinar 30 min.",
+      "tip": "Pon un poco de pasta dentro de la barriga; ahí está el mejor sabor.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Bata 1 cebola, o gengibre, o alho, 1 pimenta, o caldo, a pimenta em pó, 1 colher de chá de sal e 2 colheres de sopa de óleo. Esfregue bem o peixe e os cortes. Marine 30 minutos.",
+      "chefInstruction": "Bater marinada, esfregar. Marinar 30 min.",
+      "tip": "Coloque também um pouco de pasta na barriga; é aí que está o melhor sabor.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Blend 1 onion, ginger, garlic, 1 pepper, Maggi, dry pepper, 1 tsp salt and 2 tbsp oil. Rub am all over di fish and inside di cut. Leave am 30 minutes.",
+      "chefInstruction": "Blend marinade, rub fish. 30 min.",
+      "tip": "Put small paste inside di belle too; na there di best taste dey.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "1 प्याज़, अदरक, लहसुन, 1 स्कॉच बोनट, स्टॉक क्यूब, मिर्च पाउडर, 1 छोटा चम्मच नमक और 2 बड़े चम्मच तेल पीसें। मछली पर और चीरों में अच्छी तरह मलें। 30 मिनट मैरिनेट करें।",
+      "chefInstruction": "मसाला पीसें, मछली पर मलें। 30 मिनट।",
+      "tip": "थोड़ा मसाला पेट के अंदर भी भरें; असली स्वाद वहीं होता है।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 3,
+    "instruction": "For the banku, put the corn dough and cassava dough in a heavy pot with 500 ml cold water and the remaining salt. Mix with your hands or a whisk until completely smooth with no lumps.",
+    "chefInstruction": "Corn + cassava dough + 500 ml water + salt. Mix smooth.",
+    "timerSec": 0,
+    "tip": "Lumps now mean lumps later; take your time breaking up the dough.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Pour le banku, mettez la pâte de maïs et la pâte de manioc dans une casserole épaisse avec 500 ml d'eau froide et le reste du sel. Mélangez à la main ou au fouet jusqu'à ce que ce soit parfaitement lisse.",
+      "chefInstruction": "Pâtes + 500 ml d'eau + sel. Lisser.",
+      "tip": "Des grumeaux maintenant, ce sont des grumeaux à la fin ; prenez votre temps.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Para el banku, pon la masa de maíz y la de yuca en una olla pesada con 500 ml de agua fría y el resto de la sal. Mezcla con las manos o una varilla hasta que quede totalmente lisa.",
+      "chefInstruction": "Masas + 500 ml de agua + sal. Alisar.",
+      "tip": "Grumos ahora son grumos después; tómate tu tiempo.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Para o banku, coloque a massa de milho e a de mandioca numa panela pesada com 500 ml de água fria e o resto do sal. Misture com as mãos ou uma vara até ficar totalmente liso.",
+      "chefInstruction": "Massas + 500 ml de água + sal. Alisar.",
+      "tip": "Grumos agora são grumos no fim; tenha paciência.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "For di banku, put di corn dough and cassava dough for heavy pot with 500 ml cold water and di remaining salt. Mix am with hand or whisk until e smooth, no lump.",
+      "chefInstruction": "Corn + cassava dough + 500 ml water + salt. Mix smooth.",
+      "tip": "Lump now na lump later; take time break di dough.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "बांकू के लिए मक्का और कसावा का आटा भारी बर्तन में 500 ml ठंडे पानी और बचे नमक के साथ डालें। हाथों या व्हिस्क से पूरी तरह चिकना, बिना गाँठ के मिलाएँ।",
+      "chefInstruction": "दोनों आटे + 500 ml पानी + नमक। चिकना मिलाएँ।",
+      "tip": "अभी की गाँठें बाद में भी रहेंगी; आराम से आटा घोलें।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 4,
+    "instruction": "Put the pot on medium heat and stir constantly with a sturdy wooden spatula for about 10 minutes as it goes from a thin batter to a thick, heavy paste.",
+    "chefInstruction": "Medium heat, stir constantly 10 min till thick.",
+    "timerSec": 600,
+    "tip": "Hold the pot steady with a cloth; the dough gets heavy fast.",
+    "alerts": [
+     {
+      "atSec": 300,
+      "message": "It's thickening: switch to firm folding strokes from the bottom"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Mettez sur feu moyen et remuez sans arrêt avec une spatule en bois solide pendant environ 10 minutes, jusqu'à obtenir une pâte épaisse et lourde.",
+      "chefInstruction": "Feu moyen, remuer 10 min jusqu'à épaississement.",
+      "tip": "Tenez la casserole avec un torchon : la pâte devient vite lourde.",
+      "alerts": [
+       "Ça épaissit : passez à de grands mouvements depuis le fond"
+      ]
+     },
+     "es": {
+      "instruction": "Pon la olla a fuego medio y remueve sin parar con una espátula de madera fuerte unos 10 minutos, hasta que pase de una crema fina a una pasta espesa y pesada.",
+      "chefInstruction": "Fuego medio, remover 10 min hasta espesar.",
+      "tip": "Sujeta la olla con un paño; la masa pesa enseguida.",
+      "alerts": [
+       "Está espesando: cambia a movimientos firmes desde el fondo"
+      ]
+     },
+     "pt": {
+      "instruction": "Leve ao lume médio e mexa sem parar com uma espátula de madeira forte cerca de 10 minutos, até passar de um polme fino a uma pasta grossa e pesada.",
+      "chefInstruction": "Lume médio, mexer 10 min até engrossar.",
+      "tip": "Segure a panela com um pano; a massa fica pesada depressa.",
+      "alerts": [
+       "Está a engrossar: passe a movimentos firmes a partir do fundo"
+      ]
+     },
+     "pcm": {
+      "instruction": "Put di pot for medium fire, dey stir am non-stop with strong wooden spoon for like 10 minutes until e change from light to thick heavy paste.",
+      "chefInstruction": "Medium fire, stir 10 min till thick.",
+      "tip": "Hold di pot with cloth; di dough go heavy quick.",
+      "alerts": [
+       "E don dey thick: start to turn am strong from bottom"
+      ]
+     },
+     "hi": {
+      "instruction": "बर्तन को मध्यम आँच पर रखें और मज़बूत लकड़ी के चम्मच से लगातार लगभग 10 मिनट चलाएँ, जब तक पतला घोल गाढ़ा भारी पेस्ट न बन जाए।",
+      "chefInstruction": "मध्यम आँच, 10 मिनट लगातार चलाएँ।",
+      "tip": "कपड़े से बर्तन पकड़ें; आटा जल्दी भारी हो जाता है।",
+      "alerts": [
+       "गाढ़ा हो रहा है: अब नीचे से ज़ोर से पलटें"
+      ]
+     }
+    }
+   },
+   {
+    "order": 5,
+    "instruction": "Pour 100 ml water around the edges, cover and lower the heat for 5 minutes. Then uncover and 'turn' the banku hard for 10 minutes, pressing and folding it against the side of the pot until it is smooth, stretchy and slightly glossy.",
+    "chefInstruction": "Add 100 ml water, cover 5 min. Turn hard 10 min till smooth.",
+    "timerSec": 900,
+    "tip": "This is the workout: real banku is turned, not just stirred.",
+    "alerts": [
+     {
+      "atSec": 300,
+      "message": "Uncover and start turning hard against the side of the pot"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Versez 100 ml d'eau sur les bords, couvrez et baissez le feu 5 minutes. Découvrez et « tournez » le banku énergiquement 10 minutes en l'écrasant et le repliant contre la paroi jusqu'à ce qu'il soit lisse, élastique et légèrement brillant.",
+      "chefInstruction": "100 ml d'eau, couvrir 5 min. Tourner fort 10 min.",
+      "tip": "C'est l'effort : le vrai banku se tourne, il ne se remue pas.",
+      "alerts": [
+       "Découvrez et tournez fort contre la paroi"
+      ]
+     },
+     "es": {
+      "instruction": "Vierte 100 ml de agua por los bordes, tapa y baja el fuego 5 minutos. Destapa y 'trabaja' el banku con fuerza 10 minutos, aplastándolo y doblándolo contra la pared hasta que esté liso, elástico y algo brillante.",
+      "chefInstruction": "100 ml de agua, tapar 5 min. Trabajar 10 min.",
+      "tip": "Este es el ejercicio: el banku de verdad se trabaja, no solo se remueve.",
+      "alerts": [
+       "Destapa y empieza a trabajar fuerte contra la pared"
+      ]
+     },
+     "pt": {
+      "instruction": "Deite 100 ml de água pelas bordas, tape e baixe o lume 5 minutos. Destape e 'vire' o banku com força 10 minutos, pressionando e dobrando contra a parede até ficar liso, elástico e ligeiramente brilhante.",
+      "chefInstruction": "100 ml de água, tapar 5 min. Virar 10 min.",
+      "tip": "É o exercício: o verdadeiro banku vira-se, não só se mexe.",
+      "alerts": [
+       "Destape e comece a virar com força contra a parede"
+      ]
+     },
+     "pcm": {
+      "instruction": "Pour 100 ml water round di side, cover am, reduce fire for 5 minutes. Then open am, turn di banku with power for 10 minutes, press and fold am for di pot side until e smooth, stretch and shine small.",
+      "chefInstruction": "100 ml water, cover 5 min. Turn strong 10 min.",
+      "tip": "Na here di gym dey: real banku, you go turn am, no be only stir.",
+      "alerts": [
+       "Open am, start to turn am strong for di side"
+      ]
+     },
+     "hi": {
+      "instruction": "किनारों पर 100 ml पानी डालें, ढककर 5 मिनट धीमी आँच पर रखें। फिर खोलकर बांकू को 10 मिनट ज़ोर से 'पलटें', बर्तन की दीवार पर दबाते और मोड़ते हुए, जब तक चिकना, लचीला और हल्का चमकदार न हो जाए।",
+      "chefInstruction": "100 ml पानी, 5 मिनट ढकें। 10 मिनट ज़ोर से पलटें।",
+      "tip": "यही असली मेहनत है: सही बांकू पलटा जाता है, सिर्फ़ चलाया नहीं।",
+      "alerts": [
+       "ढक्कन हटाएँ और दीवार पर ज़ोर से पलटना शुरू करें"
+      ]
+     }
+    }
+   },
+   {
+    "order": 6,
+    "instruction": "Wet a small bowl with water, scoop in a quarter of the banku and swirl it around to form a smooth ball. Wrap each ball in cling film or foil to keep warm.",
+    "chefInstruction": "Shape 4 smooth balls in a wet bowl. Wrap.",
+    "timerSec": 0,
+    "tip": "Keep a bowl of cold water nearby to cool your hands; banku is very hot.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Mouillez un petit bol, mettez-y un quart du banku et faites-le tourner pour former une boule lisse. Enveloppez chaque boule de film ou d'alu pour la garder au chaud.",
+      "chefInstruction": "Façonner 4 boules dans un bol mouillé. Envelopper.",
+      "tip": "Gardez un bol d'eau froide à côté pour vos mains : le banku est brûlant.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Moja un cuenco pequeño, pon un cuarto del banku y gíralo para formar una bola lisa. Envuelve cada bola en film o papel de aluminio para mantenerla caliente.",
+      "chefInstruction": "Formar 4 bolas en un cuenco mojado. Envolver.",
+      "tip": "Ten agua fría cerca para las manos; el banku quema.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Molhe uma taça pequena, coloque um quarto do banku e rode para formar uma bola lisa. Embrulhe cada bola em película ou alumínio para manter quente.",
+      "chefInstruction": "Formar 4 bolas numa taça molhada. Embrulhar.",
+      "tip": "Tenha água fria por perto para as mãos; o banku está muito quente.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Wet one small bowl, put quarter of di banku inside, swing am round make e form smooth ball. Wrap each ball with nylon or foil make e dey hot.",
+      "chefInstruction": "Make 4 balls for wet bowl. Wrap.",
+      "tip": "Keep cold water near you for hand; banku hot well-well.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "एक छोटी कटोरी गीली करें, उसमें बांकू का चौथाई हिस्सा डालें और घुमाकर चिकना गोला बनाएँ। गरम रखने के लिए हर गोले को क्लिंग फ़िल्म या फ़ॉइल में लपेटें।",
+      "chefInstruction": "गीली कटोरी में 4 चिकने गोले बनाएँ। लपेटें।",
+      "tip": "हाथ ठंडे करने के लिए पास में ठंडा पानी रखें; बांकू बहुत गरम होता है।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 7,
+    "instruction": "Grill the fish on a hot charcoal grill or under a very hot oven grill (about 240°C) for about 10 minutes per side, brushing with the remaining oil, until the skin is blistered and the flesh flakes from the bone.",
+    "chefInstruction": "Grill fish 10 min per side, brush with oil.",
+    "timerSec": 1200,
+    "tip": "Oil the grill rack well and only turn the fish once, so the skin doesn't tear.",
+    "alerts": [
+     {
+      "atSec": 600,
+      "message": "Turn the fish now and brush with oil"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Grillez les poissons sur un barbecue au charbon bien chaud ou sous le gril du four très chaud (environ 240 °C) environ 10 minutes par face, en badigeonnant du reste d'huile, jusqu'à ce que la peau cloque et que la chair se détache.",
+      "chefInstruction": "Griller 10 min par face, badigeonner.",
+      "tip": "Huilez bien la grille et ne retournez le poisson qu'une fois.",
+      "alerts": [
+       "Retournez le poisson et badigeonnez d'huile"
+      ]
+     },
+     "es": {
+      "instruction": "Asa el pescado en una parrilla de carbón bien caliente o bajo el grill del horno muy caliente (unos 240 °C) unos 10 minutos por lado, pincelando con el resto del aceite, hasta que la piel se ampolle y la carne se separe de la espina.",
+      "chefInstruction": "Asar 10 min por lado, pincelar.",
+      "tip": "Engrasa bien la rejilla y da la vuelta al pescado solo una vez.",
+      "alerts": [
+       "Da la vuelta al pescado y píntalo con aceite"
+      ]
+     },
+     "pt": {
+      "instruction": "Grelhe o peixe numa grelha a carvão bem quente ou sob o grelhador do forno muito quente (cerca de 240 °C) cerca de 10 minutos de cada lado, pincelando com o resto do óleo, até a pele empolar e a carne soltar da espinha.",
+      "chefInstruction": "Grelhar 10 min de cada lado, pincelar.",
+      "tip": "Unte bem a grelha e vire o peixe só uma vez.",
+      "alerts": [
+       "Vire o peixe e pincele com óleo"
+      ]
+     },
+     "pcm": {
+      "instruction": "Grill di fish for hot charcoal or under hot oven grill (like 240°C) for about 10 minutes each side, dey rub di remaining oil, until di skin bubble and di flesh dey comot from bone.",
+      "chefInstruction": "Grill 10 min each side, rub oil.",
+      "tip": "Rub oil for di grill well and turn di fish only once make di skin no tear.",
+      "alerts": [
+       "Turn di fish now, rub oil"
+      ]
+     },
+     "hi": {
+      "instruction": "मछली को तेज़ कोयले की ग्रिल पर या बहुत गरम ओवन ग्रिल (लगभग 240°C) के नीचे हर तरफ़ लगभग 10 मिनट ग्रिल करें, बचा तेल लगाते रहें, जब तक छिलके पर फफोले न आ जाएँ और मांस हड्डी से अलग न होने लगे।",
+      "chefInstruction": "हर तरफ़ 10 मिनट ग्रिल करें, तेल लगाएँ।",
+      "tip": "ग्रिल पर अच्छी तरह तेल लगाएँ और मछली केवल एक बार पलटें।",
+      "alerts": [
+       "अब मछली पलटें और तेल लगाएँ"
+      ]
+     }
+    }
+   },
+   {
+    "order": 8,
+    "instruction": "While the fish grills, make the fresh pepper: grind the kpakpo shito peppers, the remaining scotch bonnet and half of the remaining onion with a pinch of salt in an asanka (earthenware grinding bowl), or pulse briefly in a blender. Add the tomatoes and grind until coarse and juicy.",
+    "chefInstruction": "Grind peppers, onion, salt; add tomatoes, grind coarse.",
+    "timerSec": 0,
+    "tip": "Keep it coarse, not puréed; texture is the point of fresh pepper.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Pendant la cuisson du poisson, préparez le piment frais : écrasez les piments kpakpo shito, le piment restant et la moitié de l'oignon restant avec une pincée de sel dans un asanka (bol en terre), ou mixez brièvement. Ajoutez les tomates et écrasez grossièrement.",
+      "chefInstruction": "Écraser piments, oignon, sel ; ajouter tomates.",
+      "tip": "Gardez une texture grossière : c'est tout l'intérêt du piment frais.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Mientras se asa el pescado, prepara la salsa de chile fresco: machaca los chiles kpakpo shito, el chile restante y media cebolla con una pizca de sal en un asanka (cuenco de barro) o tritura brevemente. Añade los tomates y machaca hasta que quede grueso y jugoso.",
+      "chefInstruction": "Machacar chiles, cebolla, sal; añadir tomates.",
+      "tip": "Déjalo grueso, no en puré; la textura es la gracia.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Enquanto o peixe grelha, faça a pimenta fresca: esmague as pimentas kpakpo shito, a pimenta restante e metade da cebola restante com uma pitada de sal num asanka (taça de barro), ou pulse brevemente. Junte os tomates e esmague até ficar grosso e suculento.",
+      "chefInstruction": "Esmagar pimentas, cebola, sal; juntar tomates.",
+      "tip": "Deixe grosso, não em puré; a textura é o essencial.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "As di fish dey grill, make di fresh pepper: grind kpakpo shito, di remaining pepper and half of di remaining onion with small salt for asanka (clay bowl) or blend am small. Add di tomatoes, grind am rough and juicy.",
+      "chefInstruction": "Grind pepper, onion, salt; add tomato, grind rough.",
+      "tip": "Make am rough, no blend am smooth; na di texture be di thing.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "मछली ग्रिल होने तक ताज़ी मिर्च बनाएँ: क्पाक्पो शितो मिर्च, बची स्कॉच बोनट और बचे प्याज़ का आधा हिस्सा चुटकी भर नमक के साथ असांका (मिट्टी का कटोरा) में कूटें, या ब्लेंडर में हल्का चलाएँ। टमाटर डालकर दरदरा और रसीला कूटें।",
+      "chefInstruction": "मिर्च, प्याज़, नमक कूटें; टमाटर डालकर दरदरा करें।",
+      "tip": "दरदरा रखें, प्यूरी न बनाएँ; ताज़ी मिर्च की ख़ूबी उसकी बनावट है।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 9,
+    "instruction": "Serve each person a ball of banku with a whole grilled tilapia, a generous bowl of fresh pepper and thin rings of the last bit of onion on top.",
+    "chefInstruction": "Plate banku, tilapia, fresh pepper, onion rings.",
+    "timerSec": 0,
+    "tip": "Wash your hands and eat with the right hand: pinch off banku, dip it in the pepper and pick up some fish.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Servez à chacun une boule de banku, un tilapia grillé entier, un bol généreux de piment frais et quelques rondelles d'oignon par-dessus.",
+      "chefInstruction": "Servir banku, tilapia, piment, oignon.",
+      "tip": "Lavez-vous les mains et mangez de la main droite : pincez le banku, trempez-le dans le piment et prenez un peu de poisson.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Sirve a cada persona una bola de banku con una tilapia entera, un buen cuenco de salsa de chile fresco y aros finos de cebolla por encima.",
+      "chefInstruction": "Servir banku, tilapia, chile, cebolla.",
+      "tip": "Lávate las manos y come con la derecha: pellizca el banku, mójalo en la salsa y coge pescado.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Sirva a cada pessoa uma bola de banku com uma tilápia inteira, uma boa taça de pimenta fresca e rodelas finas de cebola por cima.",
+      "chefInstruction": "Servir banku, tilápia, pimenta, cebola.",
+      "tip": "Lave as mãos e coma com a direita: belisque o banku, molhe na pimenta e apanhe peixe.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Give each person one ball banku with one whole tilapia, big bowl of fresh pepper and thin onion ring for top.",
+      "chefInstruction": "Serve banku, tilapia, pepper, onion.",
+      "tip": "Wash hand and chop with right hand: pinch banku, dip am for pepper, carry small fish.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "हर व्यक्ति को एक बांकू का गोला, पूरी ग्रिल्ड तिलापिया, ताज़ी मिर्च की भरपूर कटोरी और ऊपर प्याज़ के पतले छल्ले परोसें।",
+      "chefInstruction": "बांकू, तिलापिया, मिर्च, प्याज़ परोसें।",
+      "tip": "हाथ धोकर दाएँ हाथ से खाएँ: बांकू का टुकड़ा तोड़ें, मिर्च में डुबोएँ और थोड़ी मछली उठाएँ।",
+      "alerts": []
+     }
+    }
+   }
+  ],
+  "nutrition": {
+   "kcal": 808,
+   "protein": 50.6,
+   "carbs": 112.5,
+   "fat": 17.6
+  },
+  "translations": {
+   "fr": {
+    "title": "Banku et tilapia grillé",
+    "storySummary": "Le banku, pâte légèrement acidulée de maïs et manioc fermentés, servi avec un tilapia grillé au charbon et un piment frais : le grand classique du vendredi soir à Accra."
+   },
+   "es": {
+    "title": "Banku con tilapia a la parrilla",
+    "storySummary": "El banku, una masa ligeramente ácida de maíz y yuca fermentados, con tilapia a la brasa y salsa de chile fresco: el clásico del viernes por la noche en Acra."
+   },
+   "pt": {
+    "title": "Banku com tilápia grelhada",
+    "storySummary": "O banku, massa ligeiramente ácida de milho e mandioca fermentados, com tilápia grelhada no carvão e molho de pimenta fresca: o clássico de sexta à noite em Acra."
+   },
+   "pcm": {
+    "title": "Banku and Tilapia",
+    "storySummary": "Banku na smooth sour swallow wey dem make from corn and cassava dough; with grilled tilapia and fresh pepper, e be Accra Friday night correct chop."
+   },
+   "hi": {
+    "title": "बांकू और ग्रिल्ड तिलापिया",
+    "storySummary": "बांकू किण्वित मक्का और कसावा के आटे से बना हल्का खट्टा गोला है; कोयले पर ग्रिल की तिलापिया और ताज़ी मिर्च की चटनी के साथ यह अक्रा का शुक्रवार रात का क्लासिक खाना है।"
+   }
+  },
+  "relatedRecipeIds": [
+   "ghana-groundnut-stew",
+   "ghana-kelewele",
+   "nigeria-pepper-soup"
+  ]
+ }
+]

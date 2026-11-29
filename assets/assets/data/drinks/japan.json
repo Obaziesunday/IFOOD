@@ -1,0 +1,791 @@
+[
+  {
+    "id": "japan-matcha-latte",
+    "countryId": "japan",
+    "title": "Matcha Latte",
+    "slug": "matcha-latte",
+    "emoji": "🍵",
+    "imageUrl": "",
+    "difficulty": "beginner",
+    "prepMin": 5,
+    "cookMin": 5,
+    "servings": 2,
+    "story": "Matcha - stone-ground green tea - has been whisked in Japanese tea ceremonies since the 12th century, when Zen monks valued it for calm focus during meditation. The milky matcha latte is a modern café twist that took off in Japan and then around the world. It's gentle caffeine with a grassy, sweet, almost savoury depth.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "drink",
+    "tags": [
+      "hot-drink",
+      "caffeinated",
+      "dairy",
+      "quick",
+      "vegetarian",
+      "gluten-free"
+    ],
+    "spiceLevel": 0,
+    "isHot": true,
+    "isAlcoholFree": true,
+    "ingredients": [
+      {
+        "key": "matcha",
+        "name": "Matcha powder",
+        "amount": 4,
+        "unit": "g",
+        "aisle": "drinks",
+        "pantryId": "japan-matcha",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 12,
+          "protein": 1.2,
+          "carbs": 1.6,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.4,
+          "us": 0.5,
+          "ng": 600,
+          "gh": 5
+        },
+        "nameTranslations": {
+          "fr": "Matcha en poudre",
+          "es": "Matcha en polvo",
+          "pt": "Matcha em pó",
+          "pcm": "Matcha (green tea powder)",
+          "hi": "माचा पाउडर"
+        }
+      },
+      {
+        "key": "water",
+        "name": "Hot water (about 80°C)",
+        "amount": 60,
+        "unit": "ml",
+        "aisle": "drinks",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0,
+          "us": 0,
+          "ng": 0,
+          "gh": 0
+        },
+        "nameTranslations": {
+          "fr": "Eau chaude (80 °C)",
+          "es": "Agua caliente (80 °C)",
+          "pt": "Água quente (80 °C)",
+          "pcm": "Hot water",
+          "hi": "गरम पानी (80°C)"
+        }
+      },
+      {
+        "key": "milk",
+        "name": "Whole milk (or oat milk)",
+        "amount": 400,
+        "unit": "ml",
+        "aisle": "dairy",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 260,
+          "protein": 13,
+          "carbs": 19,
+          "fat": 14.8
+        },
+        "cost": {
+          "uk": 0.45,
+          "us": 0.5,
+          "ng": 1000,
+          "gh": 12
+        },
+        "nameTranslations": {
+          "fr": "Lait entier (ou lait d'avoine)",
+          "es": "Leche entera (o de avena)",
+          "pt": "Leite integral (ou de aveia)",
+          "pcm": "Full-cream milk",
+          "hi": "फुल-क्रीम दूध (या ओट दूध)"
+        }
+      },
+      {
+        "key": "honey",
+        "name": "Honey or sugar",
+        "amount": 2,
+        "unit": "tsp",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": true,
+        "nutrition": {
+          "kcal": 43,
+          "protein": 0,
+          "carbs": 11.6,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.15,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Miel ou sucre",
+          "es": "Miel o azúcar",
+          "pt": "Mel ou açúcar",
+          "pcm": "Honey or sugar",
+          "hi": "शहद या चीनी"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Sift the matcha through a small tea strainer into a wide bowl or mug - this is the secret to a smooth, lump-free latte.",
+        "chefInstruction": "Sift 4 g matcha into a bowl.",
+        "timerSec": 0,
+        "tip": "Matcha clumps from static; sifting takes 20 seconds and saves you gritty sips.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Tamisez le matcha avec une petite passoire à thé dans un bol large ou une tasse : c'est le secret d'un latte lisse, sans grumeaux.",
+            "chefInstruction": "Tamiser 4 g de matcha.",
+            "tip": "Le matcha s'agglomère ; tamiser prend 20 secondes.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Tamiza el matcha con un colador de té pequeño en un bol ancho o taza: es el secreto de un latte suave y sin grumos.",
+            "chefInstruction": "Tamizar 4 g de matcha.",
+            "tip": "El matcha se apelmaza; tamizar lleva 20 segundos.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Peneire o matcha num coador de chá pequeno sobre uma tigela larga ou caneca: é o segredo de um latte liso, sem grumos.",
+            "chefInstruction": "Peneirar 4 g de matcha.",
+            "tip": "O matcha empelota; peneirar leva 20 segundos.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Sieve the matcha with small tea sieve inside wide bowl or cup - na the secret make the latte smooth, no lump.",
+            "chefInstruction": "Sieve 4 g matcha.",
+            "tip": "Matcha dey form lump; to sieve am na just 20 seconds.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "माचा को छोटी चाय की छलनी से चौड़े कटोरे या मग में छानें - यही बिना गुठलियों वाले चिकने लाटे का राज़ है।",
+            "chefInstruction": "4 ग्राम माचा छानें।",
+            "tip": "माचा गुठलियाँ बनाता है; छानने में बस 20 सेकंड लगते हैं।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Pour in the 60 ml of hot water (not boiling - about 80°C, or boiled water left to stand 3 minutes). Whisk briskly in a zigzag 'M' motion for 30 seconds until smooth and frothy.",
+        "chefInstruction": "60 ml water at 80°C. Whisk zigzag 30 sec till frothy.",
+        "timerSec": 30,
+        "tip": "No bamboo whisk? A small milk frother or a jam jar with a lid, shaken hard, works well.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Versez les 60 ml d'eau chaude (pas bouillante : environ 80 °C, ou de l'eau bouillie reposée 3 minutes). Fouettez vivement en zigzag 30 secondes jusqu'à ce que ce soit lisse et mousseux.",
+            "chefInstruction": "60 ml d'eau à 80 °C. Fouetter en zigzag 30 s.",
+            "tip": "Pas de fouet en bambou ? Un mousseur à lait ou un bocal secoué fonctionne.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Vierte los 60 ml de agua caliente (no hirviendo: unos 80 °C, o agua hervida reposada 3 minutos). Bate enérgicamente en zigzag 30 segundos hasta que esté suave y espumoso.",
+            "chefInstruction": "60 ml agua a 80 °C. Batir en zigzag 30 s.",
+            "tip": "¿Sin batidor de bambú? Un espumador de leche o un frasco agitado sirve.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Despeje os 60 ml de água quente (não fervendo: uns 80 °C, ou água fervida descansada 3 minutos). Bata vigorosamente em zigue-zague por 30 segundos até ficar liso e espumoso.",
+            "chefInstruction": "60 ml água a 80 °C. Bater em zigue-zague 30 s.",
+            "tip": "Sem batedor de bambu? Um mixer de leite ou um pote com tampa sacudido funciona.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Pour the 60 ml hot water (no be boiling - about 80°C, or boiled water wey rest 3 minutes). Whisk am fast fast zigzag for 30 seconds till e smooth and get foam.",
+            "chefInstruction": "60 ml hot water. Whisk zigzag 30 sec.",
+            "tip": "No get bamboo whisk? Use milk frother or shake am for bottle wey get cover.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "60 मिली गरम पानी डालें (उबलता नहीं - लगभग 80°C, या उबला पानी 3 मिनट ठंडा किया हुआ)। ज़िगज़ैग 'M' तरीके से 30 सेकंड तेज़ी से फेंटें जब तक चिकना और झागदार न हो।",
+            "chefInstruction": "80°C का 60 मिली पानी। 30 सेकंड ज़िगज़ैग फेंटें।",
+            "tip": "बाँस की व्हिस्क नहीं? मिल्क फ्रॉदर या ढक्कन वाला जार ज़ोर से हिलाएँ।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Heat the milk in a small pan over medium heat for about 3 minutes until steaming but not boiling (around 65°C). Froth it with a frother or whisk until foamy.",
+        "chefInstruction": "Heat milk to ~65°C, 3 min. Froth.",
+        "timerSec": 180,
+        "tip": "Boiled milk tastes flat and won't foam - take it off as soon as it steams.",
+        "alerts": [
+          {
+            "atSec": 150,
+            "message": "Watch the milk - take it off as soon as it steams"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Chauffez le lait à feu moyen environ 3 minutes, jusqu'à ce qu'il fume sans bouillir (vers 65 °C). Faites-le mousser au mousseur ou au fouet.",
+            "chefInstruction": "Lait à ~65 °C, 3 min. Faire mousser.",
+            "tip": "Le lait bouilli a un goût plat et ne mousse pas.",
+            "alerts": [
+              "Surveillez le lait : retirez-le dès qu'il fume"
+            ]
+          },
+          "es": {
+            "instruction": "Calienta la leche a fuego medio unos 3 minutos hasta que humee sin hervir (unos 65 °C). Espúmala con un espumador o varillas.",
+            "chefInstruction": "Leche a ~65 °C, 3 min. Espumar.",
+            "tip": "La leche hervida sabe plana y no hace espuma.",
+            "alerts": [
+              "Vigila la leche: retírala en cuanto humee"
+            ]
+          },
+          "pt": {
+            "instruction": "Aqueça o leite em fogo médio por uns 3 minutos até soltar vapor sem ferver (uns 65 °C). Faça espuma com um mixer ou batedor.",
+            "chefInstruction": "Leite a ~65 °C, 3 min. Espumar.",
+            "tip": "Leite fervido fica sem graça e não faz espuma.",
+            "alerts": [
+              "Olhe o leite: tire assim que soltar vapor"
+            ]
+          },
+          "pcm": {
+            "instruction": "Heat the milk for small pot, medium fire, about 3 minutes till e dey steam but no boil (around 65°C). Froth am with frother or whisk till e foam.",
+            "chefInstruction": "Heat milk 3 min, no boil. Froth.",
+            "tip": "If milk boil, e go taste flat and e no go foam.",
+            "alerts": [
+              "Watch the milk - comot am once e start to steam"
+            ]
+          },
+          "hi": {
+            "instruction": "दूध को छोटे बर्तन में मध्यम आँच पर लगभग 3 मिनट गरम करें जब तक भाप निकले पर उबले नहीं (लगभग 65°C)। फ्रॉदर या व्हिस्क से झागदार करें।",
+            "chefInstruction": "दूध ~65°C, 3 मिनट। झाग बनाएँ।",
+            "tip": "उबला दूध फीका लगता है और झाग नहीं बनाता।",
+            "alerts": [
+              "दूध देखें - भाप निकलते ही उतार लें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Stir the honey into the matcha if using. Pour the frothed milk over the matcha, holding back the foam with a spoon, then spoon the foam on top. Divide between two cups and drink while hot.",
+        "chefInstruction": "Sweeten matcha. Pour milk over, foam on top. Serve 2 cups.",
+        "timerSec": 0,
+        "tip": "For an iced latte: shake the whisked matcha with ice, then pour over 400 ml cold milk.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Ajoutez le miel au matcha si vous le souhaitez. Versez le lait moussé sur le matcha en retenant la mousse avec une cuillère, puis déposez la mousse dessus. Répartissez dans deux tasses et buvez chaud.",
+            "chefInstruction": "Sucrer. Verser le lait, mousse dessus. 2 tasses.",
+            "tip": "Version glacée : secouez le matcha avec des glaçons et versez sur 400 ml de lait froid.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Añade la miel al matcha si quieres. Vierte la leche espumada sobre el matcha sujetando la espuma con una cuchara y luego ponla encima. Reparte en dos tazas y bebe caliente.",
+            "chefInstruction": "Endulzar. Verter la leche, espuma encima. 2 tazas.",
+            "tip": "Versión fría: agita el matcha con hielo y viértelo sobre 400 ml de leche fría.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Misture o mel ao matcha, se quiser. Despeje o leite espumado sobre o matcha segurando a espuma com uma colher e depois coloque a espuma por cima. Divida em duas xícaras e beba quente.",
+            "chefInstruction": "Adoçar. Despejar leite, espuma por cima. 2 xícaras.",
+            "tip": "Versão gelada: agite o matcha com gelo e despeje sobre 400 ml de leite frio.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Mix the honey inside the matcha if you want. Pour the foamy milk on top the matcha, use spoon hold the foam, then put the foam for top. Share am for two cups, drink am hot.",
+            "chefInstruction": "Sweeten. Pour milk, foam on top. 2 cups.",
+            "tip": "For cold one: shake the matcha with ice, pour am on top 400 ml cold milk.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "चाहें तो माचा में शहद मिलाएँ। चम्मच से झाग रोकते हुए झागदार दूध माचा पर डालें, फिर ऊपर झाग रखें। दो कपों में बाँटें और गरम पिएँ।",
+            "chefInstruction": "मीठा करें। दूध डालें, ऊपर झाग। 2 कप।",
+            "tip": "आइस्ड लाटे: फेंटा माचा बर्फ़ के साथ हिलाएँ और 400 मिली ठंडे दूध पर डालें।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 158,
+      "protein": 7.1,
+      "carbs": 16.1,
+      "fat": 7.5
+    },
+    "translations": {
+      "fr": {
+        "title": "Latte au matcha",
+        "storySummary": "Thé vert moulu des cérémonies zen depuis le XIIe siècle, réinventé en latte crémeux dans les cafés modernes."
+      },
+      "es": {
+        "title": "Matcha latte",
+        "storySummary": "Té verde molido de las ceremonias zen desde el siglo XII, reinventado como latte cremoso en los cafés modernos."
+      },
+      "pt": {
+        "title": "Matcha latte",
+        "storySummary": "Chá verde moído das cerimônias zen desde o século XII, reinventado como latte cremoso nos cafés modernos."
+      },
+      "pcm": {
+        "title": "Matcha Latte",
+        "storySummary": "Green tea powder wey Japanese monks don dey drink since 1100s, now dem mix am with milk - e sweet and calm body."
+      },
+      "hi": {
+        "title": "माचा लाटे",
+        "storySummary": "12वीं सदी से ज़ेन चाय समारोहों की पिसी हरी चाय, आज के कैफ़े में मलाईदार लाटे के रूप में।"
+      }
+    },
+    "relatedRecipeIds": [
+      "india-masala-chai",
+      "uk-builders-tea",
+      "japan-ramune"
+    ]
+  },
+  {
+    "id": "japan-ramune",
+    "countryId": "japan",
+    "title": "Homemade Ramune-style Lemon Soda",
+    "slug": "ramune",
+    "emoji": "🫧",
+    "imageUrl": "",
+    "difficulty": "beginner",
+    "prepMin": 10,
+    "cookMin": 5,
+    "servings": 4,
+    "story": "Ramune is the fizzy lemon-lime soda sold in Codd-neck bottles sealed with a glass marble, which you pop down with a little plunger. It is the sound of Japanese summer festivals, sold from tubs of ice next to yakisoba and shaved ice. This homemade version captures that bright, sweet citrus fizz without the special bottle.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "drink",
+    "tags": [
+      "cold-drink",
+      "refreshing",
+      "sweet",
+      "vegan",
+      "gluten-free"
+    ],
+    "spiceLevel": 0,
+    "isHot": false,
+    "isAlcoholFree": true,
+    "ingredients": [
+      {
+        "key": "sugar",
+        "name": "Caster sugar",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": 200,
+        "optional": false,
+        "nutrition": {
+          "kcal": 387,
+          "protein": 0,
+          "carbs": 100,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.12,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Sucre en poudre",
+          "es": "Azúcar blanquilla",
+          "pt": "Açúcar refinado",
+          "pcm": "Fine sugar",
+          "hi": "बारीक चीनी"
+        }
+      },
+      {
+        "key": "water",
+        "name": "Water (for syrup)",
+        "amount": 200,
+        "unit": "ml",
+        "aisle": "drinks",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0,
+          "us": 0,
+          "ng": 0,
+          "gh": 0
+        },
+        "nameTranslations": {
+          "fr": "Eau",
+          "es": "Agua",
+          "pt": "Água",
+          "pcm": "Water",
+          "hi": "पानी"
+        }
+      },
+      {
+        "key": "lemon-zest",
+        "name": "Lemon zest (strips, no white pith)",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 3,
+          "protein": 0.1,
+          "carbs": 1,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.6,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Zeste de citron",
+          "es": "Piel de limón",
+          "pt": "Raspas de limão-siciliano",
+          "pcm": "Lemon skin (yellow part)",
+          "hi": "नींबू का छिलका"
+        }
+      },
+      {
+        "key": "lemon-juice",
+        "name": "Fresh lemon juice (about 2 lemons)",
+        "amount": 60,
+        "unit": "ml",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 13,
+          "protein": 0.2,
+          "carbs": 4,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.6,
+          "us": 1.2,
+          "ng": 400,
+          "gh": 4
+        },
+        "nameTranslations": {
+          "fr": "Jus de citron frais",
+          "es": "Zumo de limón fresco",
+          "pt": "Suco de limão-siciliano",
+          "pcm": "Lemon juice",
+          "hi": "ताज़ा नींबू का रस"
+        }
+      },
+      {
+        "key": "lime-juice",
+        "name": "Fresh lime juice (about 1 lime)",
+        "amount": 30,
+        "unit": "ml",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 8,
+          "protein": 0.1,
+          "carbs": 2.5,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.5,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Jus de citron vert",
+          "es": "Zumo de lima",
+          "pt": "Suco de limão-taiti",
+          "pcm": "Lime juice",
+          "hi": "हरे नींबू का रस"
+        }
+      },
+      {
+        "key": "sparkling-water",
+        "name": "Chilled sparkling water (or soda water)",
+        "amount": 800,
+        "unit": "ml",
+        "aisle": "drinks",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.6,
+          "us": 1,
+          "ng": 800,
+          "gh": 10
+        },
+        "nameTranslations": {
+          "fr": "Eau gazeuse bien froide",
+          "es": "Agua con gas fría",
+          "pt": "Água com gás gelada",
+          "pcm": "Cold soda water",
+          "hi": "ठंडा सोडा पानी"
+        }
+      },
+      {
+        "key": "ice",
+        "name": "Ice cubes",
+        "amount": 2,
+        "unit": "cup",
+        "aisle": "frozen",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.3,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Glaçons",
+          "es": "Cubitos de hielo",
+          "pt": "Cubos de gelo",
+          "pcm": "Ice block",
+          "hi": "बर्फ़ के टुकड़े"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Put the sugar, 200 ml water and lemon zest strips in a small pan. Heat gently, stirring until the sugar dissolves, then simmer for 5 minutes to draw the lemon oil into the syrup.",
+        "chefInstruction": "Sugar + 200 ml water + zest. Dissolve, simmer 5 min.",
+        "timerSec": 300,
+        "tip": "Peel the zest with a vegetable peeler; white pith makes the syrup bitter.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mettez le sucre, 200 ml d'eau et les zestes de citron dans une petite casserole. Chauffez doucement en remuant jusqu'à dissolution, puis laissez frémir 5 minutes pour parfumer le sirop.",
+            "chefInstruction": "Sucre + 200 ml d'eau + zestes. Frémir 5 min.",
+            "tip": "Prélevez le zeste à l'économe : la peau blanche rend amer.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Pon el azúcar, 200 ml de agua y la piel de limón en un cazo. Calienta suave removiendo hasta disolver y cuece a fuego lento 5 minutos para aromatizar el almíbar.",
+            "chefInstruction": "Azúcar + 200 ml agua + piel. Cocer 5 min.",
+            "tip": "Pela con pelador de verduras; la parte blanca amarga.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Coloque o açúcar, 200 ml de água e as raspas de limão numa panela pequena. Aqueça devagar mexendo até dissolver e ferva baixinho por 5 minutos para perfumar a calda.",
+            "chefInstruction": "Açúcar + 200 ml água + raspas. Ferver 5 min.",
+            "tip": "Tire a casca com descascador; a parte branca amarga.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Put sugar, 200 ml water and the lemon skin for small pot. Warm am soft, stir till sugar melt, then cook am small 5 minutes make the lemon smell enter the syrup.",
+            "chefInstruction": "Sugar + water + lemon skin. Cook 5 min.",
+            "tip": "Use peeler comot only the yellow skin; the white part dey bitter.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "चीनी, 200 मिली पानी और नींबू के छिलके छोटे बर्तन में डालें। चीनी घुलने तक हल्का गरम करें, फिर 5 मिनट धीमे उबालें ताकि नींबू की खुशबू सिरप में आ जाए।",
+            "chefInstruction": "चीनी + 200 मिली पानी + छिलका। 5 मिनट उबालें।",
+            "tip": "छिलका पीलर से उतारें; सफ़ेद हिस्सा कड़वाहट देता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Take the pan off the heat and let the syrup cool for 20 minutes, then remove the zest. Chill it in the fridge if you have time - colder syrup keeps more fizz.",
+        "chefInstruction": "Cool syrup 20 min, remove zest. Chill.",
+        "timerSec": 1200,
+        "tip": "The syrup keeps 2 weeks in a clean bottle in the fridge.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Retirez du feu et laissez refroidir le sirop 20 minutes, puis enlevez les zestes. Mettez-le au frigo si possible : un sirop froid garde plus de bulles.",
+            "chefInstruction": "Refroidir 20 min, retirer les zestes. Réfrigérer.",
+            "tip": "Le sirop se garde 2 semaines au frigo en bouteille propre.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Retira del fuego y deja enfriar el almíbar 20 minutos; luego saca la piel. Enfríalo en la nevera si puedes: más frío, más burbujas.",
+            "chefInstruction": "Enfriar 20 min, sacar la piel. Nevera.",
+            "tip": "El almíbar dura 2 semanas en la nevera en botella limpia.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Tire do fogo e deixe a calda esfriar 20 minutos; depois retire as raspas. Leve à geladeira se der: calda gelada segura mais gás.",
+            "chefInstruction": "Esfriar 20 min, tirar raspas. Gelar.",
+            "tip": "A calda dura 2 semanas na geladeira em garrafa limpa.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Comot the pot from fire, make the syrup cool 20 minutes, then remove the lemon skin. Put am for fridge if you get time - cold syrup go hold the gas well.",
+            "chefInstruction": "Cool 20 min, remove skin. Fridge.",
+            "tip": "The syrup fit stay 2 weeks for clean bottle inside fridge.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "बर्तन आँच से हटाएँ और सिरप को 20 मिनट ठंडा होने दें, फिर छिलके निकालें। समय हो तो फ्रिज में रखें - ठंडा सिरप ज़्यादा बुलबुले बनाए रखता है।",
+            "chefInstruction": "सिरप 20 मिनट ठंडा करें, छिलका निकालें। फ्रिज।",
+            "tip": "साफ़ बोतल में फ्रिज में सिरप 2 हफ़्ते चलता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Stir the lemon and lime juice into the cooled syrup. This is your ramune base - bright, sweet and sharp.",
+        "chefInstruction": "Add lemon + lime juice to syrup.",
+        "timerSec": 0,
+        "tip": "A tiny drop of vanilla is a common trick to mimic bottled ramune's candy-like flavour.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Incorporez les jus de citron et de citron vert au sirop refroidi. Voici votre base de ramune : vive, sucrée et acidulée.",
+            "chefInstruction": "Ajouter jus de citron et de citron vert.",
+            "tip": "Une goutte de vanille imite la saveur bonbon du ramune en bouteille.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Mezcla el zumo de limón y de lima con el almíbar frío. Esta es tu base de ramune: brillante, dulce y ácida.",
+            "chefInstruction": "Añadir zumo de limón y lima.",
+            "tip": "Una gota de vainilla imita el sabor a caramelo del ramune embotellado.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Misture o suco de limão-siciliano e de limão-taiti à calda fria. Essa é a sua base de ramune: viva, doce e ácida.",
+            "chefInstruction": "Juntar sucos de limão.",
+            "tip": "Uma gota de baunilha imita o sabor de bala do ramune de garrafa.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Mix the lemon and lime juice inside the cold syrup. Na your ramune base be dat - sweet and sharp.",
+            "chefInstruction": "Add lemon + lime juice.",
+            "tip": "One small drop of vanilla go make am taste like the bottle ramune sweet.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "ठंडे सिरप में नींबू और हरे नींबू का रस मिलाएँ। यही आपका रामुने बेस है - चटक, मीठा और खट्टा।",
+            "chefInstruction": "सिरप में नींबू का रस मिलाएँ।",
+            "tip": "बोतल वाले रामुने जैसा टॉफ़ी स्वाद पाने के लिए वनीला की एक बूँद डालें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Fill four tall glasses (or swing-top bottles) with ice. Add about 75 ml of the ramune base to each, then slowly top up with 200 ml chilled sparkling water. Stir once, gently, and serve straight away.",
+        "chefInstruction": "Ice, 75 ml base, top with 200 ml sparkling water. Stir once. Serve.",
+        "timerSec": 0,
+        "tip": "Pour the sparkling water down the side of a tilted glass to keep the bubbles.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Remplissez quatre grands verres (ou bouteilles à bouchon mécanique) de glaçons. Versez environ 75 ml de base dans chacun, puis complétez doucement avec 200 ml d'eau gazeuse froide. Remuez une fois et servez tout de suite.",
+            "chefInstruction": "Glaçons, 75 ml de base, 200 ml d'eau gazeuse. Servir.",
+            "tip": "Versez l'eau gazeuse le long du verre incliné pour garder les bulles.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Llena cuatro vasos altos (o botellas con cierre) de hielo. Pon unos 75 ml de base en cada uno y completa despacio con 200 ml de agua con gas fría. Remueve una vez y sirve enseguida.",
+            "chefInstruction": "Hielo, 75 ml base, 200 ml agua con gas. Servir.",
+            "tip": "Vierte el agua con gas por el borde del vaso inclinado para no perder burbujas.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Encha quatro copos altos (ou garrafas com tampa) de gelo. Coloque uns 75 ml da base em cada e complete devagar com 200 ml de água com gás gelada. Mexa uma vez e sirva já.",
+            "chefInstruction": "Gelo, 75 ml base, 200 ml água com gás. Servir.",
+            "tip": "Despeje a água com gás pela lateral do copo inclinado para manter as bolhas.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Full four long glass (or bottle) with ice. Pour about 75 ml of the base for each, then add 200 ml cold soda water slowly. Stir am once, soft, serve am now now.",
+            "chefInstruction": "Ice, 75 ml base, 200 ml soda water. Serve.",
+            "tip": "Pour the soda water for the side of the glass make the gas no run comot.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "चार लंबे गिलास (या ढक्कन वाली बोतलें) बर्फ़ से भरें। हर एक में लगभग 75 मिली बेस डालें, फिर धीरे से 200 मिली ठंडा सोडा पानी डालें। एक बार हल्का चलाएँ और तुरंत परोसें।",
+            "chefInstruction": "बर्फ़, 75 मिली बेस, 200 मिली सोडा। परोसें।",
+            "tip": "बुलबुले बचाने के लिए सोडा झुके गिलास के किनारे से डालें।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 103,
+      "protein": 0.1,
+      "carbs": 26.9,
+      "fat": 0.0
+    },
+    "translations": {
+      "fr": {
+        "title": "Soda citronné façon ramune",
+        "storySummary": "La limonade à bille des fêtes d'été japonaises, en version maison au citron et citron vert."
+      },
+      "es": {
+        "title": "Refresco de limón estilo ramune",
+        "storySummary": "El refresco con canica de las fiestas de verano japonesas, en versión casera de limón y lima."
+      },
+      "pt": {
+        "title": "Refrigerante de limão estilo ramune",
+        "storySummary": "O refrigerante com bolinha de vidro das festas de verão japonesas, em versão caseira de limão."
+      },
+      "pcm": {
+        "title": "Homemade Ramune Lemon Soda",
+        "storySummary": "Japanese summer festival soda wey get glass marble for bottle - we make am for house with lemon and lime."
+      },
+      "hi": {
+        "title": "घर का रामुने-स्टाइल नींबू सोडा",
+        "storySummary": "जापानी गर्मियों के मेलों का कंचे वाली बोतल का सोडा, नींबू से घर पर बना।"
+      }
+    },
+    "relatedRecipeIds": [
+      "nigeria-chapman",
+      "mexico-agua-fresca",
+      "japan-matcha-latte"
+    ]
+  }
+]

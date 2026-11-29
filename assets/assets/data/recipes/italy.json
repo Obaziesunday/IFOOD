@@ -1,0 +1,3791 @@
+[
+  {
+    "id": "italy-spaghetti-carbonara",
+    "countryId": "italy",
+    "title": "Spaghetti Carbonara",
+    "slug": "spaghetti-carbonara",
+    "emoji": "🍝",
+    "imageUrl": "",
+    "difficulty": "intermediate",
+    "prepMin": 10,
+    "cookMin": 20,
+    "servings": 4,
+    "story": "Carbonara is Rome's great late-night pasta: just guanciale, eggs, pecorino and a storm of black pepper, no cream anywhere. Nobody agrees on exactly where it began, though many Romans link it to the hungry years after the Second World War, when eggs and cured pork met dried pasta in trattorias across Lazio. Get the timing right and four humble ingredients turn into something that feels like a hug.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "main",
+    "tags": [
+      "pork",
+      "comfort",
+      "quick",
+      "dairy"
+    ],
+    "spiceLevel": 0,
+    "ingredients": [
+      {
+        "key": "spaghetti",
+        "name": "Spaghetti",
+        "amount": 400,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "italy-spaghetti",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1424,
+          "protein": 52,
+          "carbs": 288,
+          "fat": 6
+        },
+        "cost": {
+          "uk": 0.76,
+          "us": 1.6,
+          "ng": 1100,
+          "gh": 15
+        },
+        "nameTranslations": {
+          "fr": "Spaghetti",
+          "es": "Espaguetis",
+          "pt": "Espaguete",
+          "pcm": "Spaghetti",
+          "hi": "स्पेगेटी"
+        }
+      },
+      {
+        "key": "guanciale",
+        "name": "Guanciale",
+        "amount": 150,
+        "unit": "g",
+        "aisle": "meat",
+        "pantryId": "italy-guanciale",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 975,
+          "protein": 15,
+          "carbs": 0,
+          "fat": 105
+        },
+        "cost": {
+          "uk": 4.5,
+          "us": 9.0,
+          "ng": 4500,
+          "gh": 60
+        },
+        "nameTranslations": {
+          "fr": "Guanciale",
+          "es": "Guanciale",
+          "pt": "Guanciale",
+          "pcm": "Guanciale (dried pork cheek)",
+          "hi": "गुआनचाले"
+        }
+      },
+      {
+        "key": "egg-yolks",
+        "name": "Egg yolks (large eggs)",
+        "amount": 5,
+        "unit": "piece",
+        "aisle": "dairy",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 275,
+          "protein": 13.5,
+          "carbs": 3,
+          "fat": 23
+        },
+        "cost": {
+          "uk": 1.0,
+          "us": 1.5,
+          "ng": 1250,
+          "gh": 12.5
+        },
+        "nameTranslations": {
+          "fr": "Jaunes d'œufs",
+          "es": "Yemas de huevo",
+          "pt": "Gemas de ovo",
+          "pcm": "Egg yolk",
+          "hi": "अंडे की ज़र्दी"
+        }
+      },
+      {
+        "key": "whole-egg",
+        "name": "Whole egg (large)",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "dairy",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 72,
+          "protein": 6.3,
+          "carbs": 0.4,
+          "fat": 4.8
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.3,
+          "ng": 250,
+          "gh": 2.5
+        },
+        "nameTranslations": {
+          "fr": "Œuf entier",
+          "es": "Huevo entero",
+          "pt": "Ovo inteiro",
+          "pcm": "Whole egg",
+          "hi": "पूरा अंडा"
+        }
+      },
+      {
+        "key": "pecorino",
+        "name": "Pecorino Romano, finely grated",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "dairy",
+        "pantryId": "italy-pecorino-romano",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 387,
+          "protein": 32,
+          "carbs": 3.6,
+          "fat": 27
+        },
+        "cost": {
+          "uk": 2.8,
+          "us": 3.5,
+          "ng": 6500,
+          "gh": 80
+        },
+        "nameTranslations": {
+          "fr": "Pecorino romano râpé",
+          "es": "Pecorino romano rallado",
+          "pt": "Pecorino romano ralado",
+          "pcm": "Pecorino cheese, grated fine",
+          "hi": "बारीक कद्दूकस पेकोरिनो"
+        }
+      },
+      {
+        "key": "black-pepper",
+        "name": "Black peppercorns, freshly cracked",
+        "amount": 2,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 10,
+          "protein": 0.4,
+          "carbs": 2.6,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.15,
+          "us": 0.25,
+          "ng": 300,
+          "gh": 5
+        },
+        "nameTranslations": {
+          "fr": "Poivre noir concassé",
+          "es": "Pimienta negra recién molida",
+          "pt": "Pimenta-do-reino moída na hora",
+          "pcm": "Black pepper, freshly crushed",
+          "hi": "ताज़ी कुटी काली मिर्च"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "Coarse salt (for the pasta water)",
+        "amount": 1,
+        "unit": "tbsp",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.02,
+          "us": 0.05,
+          "ng": 20,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Gros sel (pour l'eau)",
+          "es": "Sal gruesa (para el agua)",
+          "pt": "Sal grosso (para a água)",
+          "pcm": "Salt for the pasta water",
+          "hi": "पास्ता के पानी के लिए नमक"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Cut the guanciale into strips about 1 cm wide and 5 mm thick, trimming off the hard outer rind and most of the pepper crust. Leave some fat on: it becomes your sauce.",
+        "chefInstruction": "Rind off. Guanciale into 1 cm lardons.",
+        "timerSec": 0,
+        "tip": "Partly freezing the guanciale for 15 minutes makes it much easier to slice neatly.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Coupez le guanciale en bâtonnets d'environ 1 cm de large et 5 mm d'épaisseur, en retirant la couenne dure et l'essentiel de la croûte de poivre. Gardez du gras : c'est lui qui fera la sauce.",
+            "chefInstruction": "Retirer la couenne. Guanciale en lardons de 1 cm.",
+            "tip": "Mettre le guanciale 15 minutes au congélateur facilite une découpe nette.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Corta el guanciale en tiras de 1 cm de ancho y 5 mm de grosor, quitando la corteza dura y casi toda la costra de pimienta. Deja algo de grasa: será tu salsa.",
+            "chefInstruction": "Sin corteza. Guanciale en tiras de 1 cm.",
+            "tip": "Congelar el guanciale 15 minutos facilita cortarlo limpio.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Corte o guanciale em tiras de cerca de 1 cm de largura e 5 mm de espessura, retirando a casca dura e quase toda a crosta de pimenta. Deixe alguma gordura: ela vira o molho.",
+            "chefInstruction": "Tirar a casca. Guanciale em tiras de 1 cm.",
+            "tip": "Deixar o guanciale 15 minutos no congelador facilita o corte.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Cut di guanciale into small strip wey reach 1 cm wide and 5 mm thick. Remove di hard skin and most of di pepper wey dey outside. No remove all di fat o, na di fat go make di sauce.",
+            "chefInstruction": "Comot skin. Cut guanciale 1 cm strips.",
+            "tip": "Put di guanciale for freezer 15 minutes before, e go dey easy to cut.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "गुआनचाले को लगभग 1 सेमी चौड़ी और 5 मिमी मोटी पट्टियों में काटें, सख़्त छिलका और ज़्यादातर काली मिर्च की परत हटा दें। थोड़ी चर्बी रहने दें: वही आपकी सॉस बनेगी।",
+            "chefInstruction": "छिलका हटाएँ। गुआनचाले 1 सेमी पट्टियों में।",
+            "tip": "गुआनचाले को 15 मिनट फ़्रीज़र में रखने से वह साफ़ कटता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Pour 4 litres of water into your largest pot, cover and bring to a rolling boil over high heat. Once boiling, add the coarse salt: it should taste pleasantly salty, like a mild soup.",
+        "chefInstruction": "4 l water to a rolling boil. Salt it.",
+        "timerSec": 600,
+        "tip": "Carbonara has no added salt in the sauce, so seasoning the water properly is what makes the dish taste right.",
+        "alerts": [
+          {
+            "atSec": 480,
+            "message": "Check the pot: once it's at a rolling boil, add the salt now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Versez 4 litres d'eau dans votre plus grande casserole, couvrez et portez à ébullition à feu vif. Dès que ça bout, ajoutez le gros sel : l'eau doit être agréablement salée, comme un bouillon léger.",
+            "chefInstruction": "4 l d'eau à gros bouillons. Saler.",
+            "tip": "La sauce n'est pas salée à part, c'est donc l'eau bien salée qui donne le bon goût.",
+            "alerts": [
+              "Vérifiez la casserole : dès que ça bout fort, salez maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Pon 4 litros de agua en tu olla más grande, tapa y lleva a ebullición fuerte a fuego alto. Cuando hierva, añade la sal gruesa: debe saber agradablemente salada, como una sopa suave.",
+            "chefInstruction": "4 l de agua a hervor fuerte. Salar.",
+            "tip": "La salsa no lleva sal añadida, así que salar bien el agua es lo que da el sabor correcto.",
+            "alerts": [
+              "Mira la olla: si ya hierve fuerte, añade la sal ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Coloque 4 litros de água na sua maior panela, tampe e leve a ferver bem em fogo alto. Quando ferver, junte o sal grosso: a água deve ficar agradavelmente salgada, como uma sopa suave.",
+            "chefInstruction": "4 l de água em fervura forte. Salgar.",
+            "tip": "O molho não leva sal, então salgar bem a água é o que deixa o prato no ponto.",
+            "alerts": [
+              "Confira a panela: se já está fervendo forte, coloque o sal agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Pour 4 litres of water inside your biggest pot, cover am and boil am well well for high fire. When e don boil, put di salt: di water suppose taste small salty like light soup.",
+            "chefInstruction": "Boil 4 l water well. Put salt.",
+            "tip": "Dem no dey put salt for carbonara sauce, so na di salty water go make di food sweet.",
+            "alerts": [
+              "Check di pot: if e don dey boil well, put di salt now"
+            ]
+          },
+          "hi": {
+            "instruction": "अपने सबसे बड़े पतीले में 4 लीटर पानी डालें, ढककर तेज़ आँच पर अच्छी तरह उबालें। उबाल आते ही मोटा नमक डालें: पानी हल्के सूप जितना नमकीन लगना चाहिए।",
+            "chefInstruction": "4 लीटर पानी तेज़ उबालें। नमक डालें।",
+            "tip": "कार्बोनारा की सॉस में अलग से नमक नहीं डलता, इसलिए पानी में सही नमक ही स्वाद बनाता है।",
+            "alerts": [
+              "पतीला देखें: तेज़ उबाल आ गया हो तो अभी नमक डालें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "While the water heats, whisk the egg yolks, the whole egg, three-quarters of the pecorino and 1½ tsp of the cracked pepper in a large bowl until you have a thick, creamy paste.",
+        "chefInstruction": "Whisk yolks, egg, ¾ pecorino, pepper to a paste.",
+        "timerSec": 0,
+        "tip": "Take the eggs out of the fridge early: room-temperature eggs blend into a silkier sauce and are less likely to scramble.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Pendant que l'eau chauffe, fouettez les jaunes, l'œuf entier, les trois quarts du pecorino et 1½ c. à café de poivre dans un grand bol jusqu'à obtenir une pâte épaisse et crémeuse.",
+            "chefInstruction": "Fouetter jaunes, œuf, ¾ du pecorino, poivre en pâte.",
+            "tip": "Sortez les œufs du frigo à l'avance : à température ambiante, ils donnent une sauce plus lisse et coagulent moins.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Mientras se calienta el agua, bate las yemas, el huevo entero, tres cuartos del pecorino y 1½ cdta de pimienta en un bol grande hasta obtener una pasta espesa y cremosa.",
+            "chefInstruction": "Batir yemas, huevo, ¾ de pecorino y pimienta.",
+            "tip": "Saca los huevos de la nevera antes: a temperatura ambiente dan una salsa más sedosa y cuajan menos.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Enquanto a água aquece, bata as gemas, o ovo inteiro, três quartos do pecorino e 1½ col. de chá de pimenta numa tigela grande até virar uma pasta grossa e cremosa.",
+            "chefInstruction": "Bater gemas, ovo, ¾ do pecorino e pimenta.",
+            "tip": "Tire os ovos da geladeira antes: em temperatura ambiente, o molho fica mais sedoso e não talha tão fácil.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "As di water dey heat, mix di egg yolk, di whole egg, three-quarter of di pecorino and 1½ tsp pepper for big bowl. Whisk am until e thick like cream.",
+            "chefInstruction": "Mix yolk, egg, ¾ cheese, pepper till e thick.",
+            "tip": "Bring di eggs comot from fridge early. Egg wey no cold go make di sauce smooth and e no go scatter.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "पानी गर्म होते समय एक बड़े कटोरे में अंडे की ज़र्दी, पूरा अंडा, तीन-चौथाई पेकोरिनो और 1½ छोटा चम्मच काली मिर्च को गाढ़ा, मलाईदार पेस्ट बनने तक फेंटें।",
+            "chefInstruction": "ज़र्दी, अंडा, ¾ पेकोरिनो, मिर्च फेंटें।",
+            "tip": "अंडे पहले से फ़्रिज से निकाल लें: कमरे के तापमान वाले अंडों से सॉस ज़्यादा चिकनी बनती है और फटती नहीं।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Put the guanciale in a large cold frying pan with no oil and set it over medium-low heat. Let it render slowly for about 9 minutes, stirring now and then, until the fat turns translucent and the edges are golden and crisp. Turn off the heat.",
+        "chefInstruction": "Render guanciale from cold, medium-low, 9 min. Heat off.",
+        "timerSec": 540,
+        "tip": "Starting from a cold pan melts the fat gently so the meat crisps without burning.",
+        "alerts": [
+          {
+            "atSec": 300,
+            "message": "Stir the guanciale and turn the heat down if it's spitting"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mettez le guanciale dans une grande poêle froide, sans huile, sur feu moyen-doux. Laissez-le fondre doucement environ 9 minutes en remuant de temps en temps, jusqu'à ce que le gras soit translucide et les bords dorés et croustillants. Éteignez le feu.",
+            "chefInstruction": "Guanciale à froid, feu moyen-doux, 9 min. Couper le feu.",
+            "tip": "Partir d'une poêle froide fait fondre le gras doucement : la viande croustille sans brûler.",
+            "alerts": [
+              "Remuez le guanciale et baissez le feu s'il crépite trop"
+            ]
+          },
+          "es": {
+            "instruction": "Pon el guanciale en una sartén grande fría, sin aceite, a fuego medio-bajo. Deja que suelte la grasa despacio unos 9 minutos, removiendo de vez en cuando, hasta que la grasa esté translúcida y los bordes dorados y crujientes. Apaga el fuego.",
+            "chefInstruction": "Guanciale en frío, fuego medio-bajo, 9 min. Apagar.",
+            "tip": "Empezar con la sartén fría funde la grasa suavemente y la carne se dora sin quemarse.",
+            "alerts": [
+              "Remueve el guanciale y baja el fuego si salpica"
+            ]
+          },
+          "pt": {
+            "instruction": "Coloque o guanciale numa frigideira grande fria, sem óleo, em fogo médio-baixo. Deixe derreter devagar por cerca de 9 minutos, mexendo de vez em quando, até a gordura ficar translúcida e as bordas douradas e crocantes. Desligue o fogo.",
+            "chefInstruction": "Guanciale a frio, fogo médio-baixo, 9 min. Desligar.",
+            "tip": "Começar com a frigideira fria derrete a gordura devagar e a carne fica crocante sem queimar.",
+            "alerts": [
+              "Mexa o guanciale e abaixe o fogo se estiver espirrando"
+            ]
+          },
+          "pcm": {
+            "instruction": "Put di guanciale for big frying pan wey never hot, no oil. Put am for medium-low fire make e fry slowly like 9 minutes, dey stir am small small, until di fat clear and di side don brown and crispy. Off di fire.",
+            "chefInstruction": "Fry guanciale slow, medium-low, 9 min. Off fire.",
+            "tip": "If you start with cold pan, di fat go melt gently and di meat go crispy without burning.",
+            "alerts": [
+              "Stir di guanciale and reduce di fire if e dey splash"
+            ]
+          },
+          "hi": {
+            "instruction": "गुआनचाले को बिना तेल के एक बड़े ठंडे फ़्राइंग पैन में रखें और मध्यम-धीमी आँच पर रखें। लगभग 9 मिनट धीरे-धीरे चर्बी निकलने दें, बीच-बीच में चलाते रहें, जब तक चर्बी पारदर्शी और किनारे सुनहरे-कुरकुरे न हो जाएँ। आँच बंद कर दें।",
+            "chefInstruction": "ठंडे पैन से गुआनचाले, मध्यम-धीमी आँच, 9 मिनट। आँच बंद।",
+            "tip": "ठंडे पैन से शुरू करने पर चर्बी धीरे पिघलती है और मांस बिना जले कुरकुरा होता है।",
+            "alerts": [
+              "गुआनचाले चलाएँ और छींटे पड़ें तो आँच धीमी करें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Drop the spaghetti into the boiling water, stir well for the first minute, and cook for 1 minute less than the packet says (usually about 9 minutes) so it stays firm to the bite. Before draining, scoop out a mugful of the starchy pasta water.",
+        "chefInstruction": "Spaghetti in. Cook 1 min under packet time (~9 min). Save 1 mug water.",
+        "timerSec": 540,
+        "tip": "The cloudy, starchy pasta water is the secret ingredient: it turns egg and cheese into a glossy sauce.",
+        "alerts": [
+          {
+            "atSec": 60,
+            "message": "Give the spaghetti a good stir so it doesn't stick"
+          },
+          {
+            "atSec": 480,
+            "message": "Scoop out a mugful of pasta water now, before you drain"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Plongez les spaghetti dans l'eau bouillante, remuez bien la première minute et faites cuire 1 minute de moins que l'indique le paquet (environ 9 minutes) pour qu'ils restent al dente. Avant d'égoutter, prélevez une tasse d'eau de cuisson.",
+            "chefInstruction": "Spaghetti dedans. 1 min de moins que le paquet (~9 min). Garder 1 tasse d'eau.",
+            "tip": "L'eau de cuisson trouble et amidonnée est l'ingrédient secret : elle transforme œufs et fromage en sauce brillante.",
+            "alerts": [
+              "Remuez bien les spaghetti pour qu'ils ne collent pas",
+              "Prélevez maintenant une tasse d'eau de cuisson, avant d'égoutter"
+            ]
+          },
+          "es": {
+            "instruction": "Echa los espaguetis al agua hirviendo, remueve bien el primer minuto y cuécelos 1 minuto menos de lo que indica el paquete (unos 9 minutos) para que queden al dente. Antes de escurrir, reserva una taza del agua de cocción.",
+            "chefInstruction": "Espaguetis dentro. 1 min menos que el paquete (~9 min). Reservar 1 taza de agua.",
+            "tip": "El agua turbia y con almidón es el ingrediente secreto: convierte huevo y queso en una salsa brillante.",
+            "alerts": [
+              "Remueve bien los espaguetis para que no se peguen",
+              "Reserva ahora una taza de agua de cocción, antes de escurrir"
+            ]
+          },
+          "pt": {
+            "instruction": "Coloque o espaguete na água fervendo, mexa bem no primeiro minuto e cozinhe 1 minuto a menos do que diz o pacote (cerca de 9 minutos) para ficar al dente. Antes de escorrer, reserve uma caneca da água do cozimento.",
+            "chefInstruction": "Espaguete na água. 1 min a menos que o pacote (~9 min). Reservar 1 caneca de água.",
+            "tip": "A água turva e cheia de amido é o ingrediente secreto: transforma ovo e queijo num molho brilhante.",
+            "alerts": [
+              "Mexa bem o espaguete para não grudar",
+              "Reserve agora uma caneca da água do cozimento, antes de escorrer"
+            ]
+          },
+          "pcm": {
+            "instruction": "Put di spaghetti inside di boiling water, stir am well for di first one minute, then cook am 1 minute less than wetin dem write for di pack (like 9 minutes) so e still get small strength. Before you drain am, fetch one cup of di pasta water keep.",
+            "chefInstruction": "Spaghetti inside. Cook 1 min less than pack (~9 min). Keep 1 cup water.",
+            "tip": "Di cloudy pasta water na di secret: na im go turn egg and cheese to fine shiny sauce.",
+            "alerts": [
+              "Stir di spaghetti well make e no stick together",
+              "Fetch one cup of pasta water now, before you drain"
+            ]
+          },
+          "hi": {
+            "instruction": "स्पेगेटी को उबलते पानी में डालें, पहले मिनट अच्छी तरह चलाएँ और पैकेट पर लिखे समय से 1 मिनट कम (लगभग 9 मिनट) पकाएँ ताकि वह हल्की सख़्त रहे। छानने से पहले एक मग स्टार्च वाला पास्ता पानी निकाल लें।",
+            "chefInstruction": "स्पेगेटी डालें। पैकेट से 1 मिनट कम (~9 मिनट)। 1 मग पानी बचाएँ।",
+            "tip": "धुंधला, स्टार्च वाला पास्ता पानी ही राज़ है: यह अंडे और चीज़ को चमकदार सॉस बनाता है।",
+            "alerts": [
+              "स्पेगेटी को अच्छी तरह चलाएँ ताकि चिपके नहीं",
+              "छानने से पहले अभी एक मग पास्ता पानी निकाल लें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 6,
+        "instruction": "Lift the spaghetti straight into the guanciale pan (heat still off) with tongs, bringing a little water with it. Add 3 tbsp of the reserved pasta water and toss for about 1 minute so every strand is coated in the fat and the pan cools slightly.",
+        "chefInstruction": "Pasta into guanciale pan, heat off. 3 tbsp water. Toss 1 min.",
+        "timerSec": 60,
+        "tip": "The pan must be warm, not sizzling, or the eggs will scramble in the next step.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Transférez les spaghetti directement dans la poêle du guanciale (feu toujours éteint) avec une pince, avec un peu d'eau. Ajoutez 3 c. à soupe d'eau de cuisson et mélangez environ 1 minute pour enrober chaque brin de gras et laisser la poêle tiédir.",
+            "chefInstruction": "Pâtes dans la poêle, feu éteint. 3 c. à s. d'eau. Mélanger 1 min.",
+            "tip": "La poêle doit être chaude mais pas grésillante, sinon les œufs vont cuire en omelette.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Pasa los espaguetis con unas pinzas directamente a la sartén del guanciale (fuego apagado), con un poco de agua. Añade 3 cdas del agua reservada y mezcla 1 minuto para que cada hebra se cubra de grasa y la sartén se temple.",
+            "chefInstruction": "Pasta a la sartén, fuego apagado. 3 cdas de agua. Mezclar 1 min.",
+            "tip": "La sartén debe estar caliente, no chisporroteando, o el huevo se cuajará en el siguiente paso.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Passe o espaguete com uma pinça direto para a frigideira do guanciale (fogo desligado), levando um pouco de água. Junte 3 col. de sopa da água reservada e misture por cerca de 1 minuto para envolver cada fio na gordura e amornar a frigideira.",
+            "chefInstruction": "Massa na frigideira, fogo desligado. 3 col. de água. Misturar 1 min.",
+            "tip": "A frigideira deve estar quente, não chiando, ou o ovo vai talhar no próximo passo.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Use tong carry di spaghetti enter di guanciale pan (fire still off), make small water follow am. Add 3 tbsp of di pasta water wey you keep and toss am like 1 minute so di oil cover every strand and di pan cool small.",
+            "chefInstruction": "Pasta enter guanciale pan, fire off. 3 tbsp water. Toss 1 min.",
+            "tip": "Di pan suppose warm, no be hot hot, or di egg go scatter like fried egg for next step.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "चिमटे से स्पेगेटी सीधे गुआनचाले वाले पैन में डालें (आँच बंद ही रहे), थोड़ा पानी साथ आने दें। बचाए पानी में से 3 बड़े चम्मच डालें और लगभग 1 मिनट उछालें ताकि हर धागे पर चर्बी लग जाए और पैन थोड़ा ठंडा हो।",
+            "chefInstruction": "पास्ता पैन में, आँच बंद। 3 बड़े चम्मच पानी। 1 मिनट मिलाएँ।",
+            "tip": "पैन गर्म हो पर छनछना न रहा हो, वरना अगले चरण में अंडा भुर्जी बन जाएगा।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 7,
+        "instruction": "Pour the egg and cheese mixture over the pasta and toss quickly and constantly for about 90 seconds, adding pasta water a tablespoon at a time, until the sauce is glossy, creamy and clings to the spaghetti without looking wet or curdled.",
+        "chefInstruction": "Egg mix in. Toss hard 90 s, loosen with pasta water till glossy.",
+        "timerSec": 90,
+        "tip": "If it looks grainy, the pan was too hot: add a splash of cool pasta water and keep tossing.",
+        "alerts": [
+          {
+            "atSec": 45,
+            "message": "Add another splash of pasta water now if the sauce looks thick"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Versez le mélange œufs-fromage sur les pâtes et mélangez vite et sans arrêt environ 90 secondes, en ajoutant l'eau de cuisson cuillère par cuillère, jusqu'à ce que la sauce soit brillante, crémeuse et nappe les spaghetti sans être liquide ni grumeleuse.",
+            "chefInstruction": "Mélange œufs dedans. Remuer 90 s, détendre à l'eau jusqu'à brillance.",
+            "tip": "Si c'est granuleux, la poêle était trop chaude : ajoutez un peu d'eau tiède et continuez à mélanger.",
+            "alerts": [
+              "Ajoutez maintenant un peu d'eau de cuisson si la sauce épaissit"
+            ]
+          },
+          "es": {
+            "instruction": "Vierte la mezcla de huevo y queso sobre la pasta y mezcla rápido y sin parar unos 90 segundos, añadiendo agua de cocción de cucharada en cucharada, hasta que la salsa esté brillante, cremosa y se pegue a los espaguetis sin verse aguada ni cortada.",
+            "chefInstruction": "Mezcla de huevo. Mezclar fuerte 90 s, aligerar con agua hasta que brille.",
+            "tip": "Si se ve granulosa, la sartén estaba muy caliente: añade un chorrito de agua templada y sigue mezclando.",
+            "alerts": [
+              "Añade ahora otro chorrito de agua si la salsa está espesa"
+            ]
+          },
+          "pt": {
+            "instruction": "Despeje a mistura de ovo e queijo sobre a massa e misture rápido e sem parar por cerca de 90 segundos, juntando água do cozimento uma colher de cada vez, até o molho ficar brilhante, cremoso e agarrado ao espaguete, sem parecer aguado nem talhado.",
+            "chefInstruction": "Mistura de ovo. Mexer 90 s, soltar com água até brilhar.",
+            "tip": "Se ficar granulado, a frigideira estava quente demais: junte um pouco de água morna e continue mexendo.",
+            "alerts": [
+              "Junte agora mais um pouco de água se o molho estiver grosso"
+            ]
+          },
+          "pcm": {
+            "instruction": "Pour di egg and cheese mix on top di pasta and dey toss am fast fast non-stop like 90 seconds. Dey add pasta water one tablespoon at a time until di sauce shine, creamy and hold di spaghetti, e no suppose watery or scatter.",
+            "chefInstruction": "Egg mix inside. Toss fast 90 s, add pasta water till e shine.",
+            "tip": "If e look like sand-sand, di pan too hot: add small pasta water wey don cool and continue to toss.",
+            "alerts": [
+              "Add small pasta water now if di sauce don too thick"
+            ]
+          },
+          "hi": {
+            "instruction": "अंडे और चीज़ का मिश्रण पास्ता पर डालें और लगभग 90 सेकंड तेज़ी से लगातार उछालें, एक-एक चम्मच पास्ता पानी डालते हुए, जब तक सॉस चमकदार, मलाईदार होकर स्पेगेटी से लिपट न जाए, न पानीदार लगे न फटी हुई।",
+            "chefInstruction": "अंडा मिश्रण डालें। 90 सेकंड तेज़ी से मिलाएँ, पानी से ढीला करें।",
+            "tip": "अगर दानेदार लगे तो पैन बहुत गर्म था: थोड़ा ठंडा पास्ता पानी डालें और मिलाते रहें।",
+            "alerts": [
+              "सॉस गाढ़ी लगे तो अभी थोड़ा और पास्ता पानी डालें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 8,
+        "instruction": "Divide between warm bowls straight away, scatter over the remaining pecorino and pepper, and eat immediately while the sauce is silky.",
+        "chefInstruction": "Plate now. Top with remaining pecorino and pepper.",
+        "timerSec": 0,
+        "tip": "Carbonara waits for no one: have everyone seated before you add the eggs.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Répartissez aussitôt dans des assiettes chaudes, parsemez du reste de pecorino et de poivre, et mangez tout de suite tant que la sauce est soyeuse.",
+            "chefInstruction": "Servir. Reste de pecorino et poivre dessus.",
+            "tip": "La carbonara n'attend personne : que tout le monde soit à table avant d'ajouter les œufs.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Reparte enseguida en platos calientes, espolvorea el resto del pecorino y la pimienta, y come de inmediato mientras la salsa está sedosa.",
+            "chefInstruction": "Emplatar ya. Resto de pecorino y pimienta.",
+            "tip": "La carbonara no espera a nadie: que todos estén sentados antes de añadir el huevo.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Divida logo em pratos aquecidos, polvilhe o restante do pecorino e da pimenta e coma imediatamente, enquanto o molho está sedoso.",
+            "chefInstruction": "Servir já. Resto do pecorino e pimenta por cima.",
+            "tip": "A carbonara não espera ninguém: todos sentados antes de juntar o ovo.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Share am for warm plates sharp sharp, sprinkle di remaining pecorino and pepper for top, and chop am immediately while di sauce still dey smooth.",
+            "chefInstruction": "Serve now. Put remaining cheese and pepper.",
+            "tip": "Carbonara no dey wait anybody: make everybody siddon before you pour di egg.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "तुरंत गर्म कटोरों में बाँटें, ऊपर बचा पेकोरिनो और काली मिर्च छिड़कें, और सॉस मुलायम रहते ही तुरंत खाएँ।",
+            "chefInstruction": "तुरंत परोसें। बचा पेकोरिनो और मिर्च ऊपर।",
+            "tip": "कार्बोनारा किसी का इंतज़ार नहीं करती: अंडे डालने से पहले सबको बिठा लें।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 786,
+      "protein": 29.8,
+      "carbs": 74.4,
+      "fat": 41.5
+    },
+    "translations": {
+      "fr": {
+        "title": "Spaghetti à la carbonara",
+        "storySummary": "Le grand plat de pâtes romain, fait seulement de guanciale, d'œufs, de pecorino et de poivre noir, sans crème."
+      },
+      "es": {
+        "title": "Espaguetis a la carbonara",
+        "storySummary": "El gran plato de pasta romano, hecho solo con guanciale, huevo, pecorino y pimienta negra, sin nata."
+      },
+      "pt": {
+        "title": "Espaguete à carbonara",
+        "storySummary": "O grande prato de massa de Roma, feito só com guanciale, ovo, pecorino e pimenta-do-reino, sem creme de leite."
+      },
+      "pcm": {
+        "title": "Spaghetti Carbonara",
+        "storySummary": "Rome people sweet pasta wey dem make with guanciale, egg, pecorino cheese and black pepper only, no cream at all."
+      },
+      "hi": {
+        "title": "स्पेगेटी कार्बोनारा",
+        "storySummary": "रोम का मशहूर पास्ता, जो सिर्फ़ गुआनचाले, अंडे, पेकोरिनो और काली मिर्च से बनता है, बिना क्रीम के।"
+      }
+    },
+    "relatedRecipeIds": [
+      "italy-lasagna",
+      "italy-risotto",
+      "uk-full-english"
+    ]
+  },
+  {
+    "id": "italy-margherita-pizza",
+    "countryId": "italy",
+    "title": "Pizza Margherita",
+    "slug": "margherita-pizza",
+    "emoji": "🍕",
+    "imageUrl": "",
+    "difficulty": "intermediate",
+    "prepMin": 30,
+    "cookMin": 40,
+    "servings": 4,
+    "story": "Naples gave the world pizza, and the Margherita is its purest form: tomato, mozzarella and basil, red, white and green like the Italian flag. Neapolitans have baked flatbreads with toppings for centuries, and the popular story ties this combination to a royal visit in 1889, though pizzaioli were making it before then. Today Neapolitan pizza-making is recognised by UNESCO as cultural heritage, and every family argues about whose is best.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "main",
+    "tags": [
+      "vegetarian",
+      "baked",
+      "party",
+      "comfort",
+      "dairy"
+    ],
+    "spiceLevel": 0,
+    "ingredients": [
+      {
+        "key": "flour-00",
+        "name": "Tipo 00 flour",
+        "amount": 500,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "italy-tipo-00-flour",
+        "gPerCup": 125,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1700,
+          "protein": 50,
+          "carbs": 360,
+          "fat": 7.5
+        },
+        "cost": {
+          "uk": 0.75,
+          "us": 2.75,
+          "ng": 1400,
+          "gh": 23
+        },
+        "nameTranslations": {
+          "fr": "Farine type 00",
+          "es": "Harina tipo 00",
+          "pt": "Farinha tipo 00",
+          "pcm": "00 flour",
+          "hi": "टिपो 00 आटा"
+        }
+      },
+      {
+        "key": "water",
+        "name": "Lukewarm water",
+        "amount": 325,
+        "unit": "ml",
+        "aisle": "drinks",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0,
+          "us": 0,
+          "ng": 0,
+          "gh": 0
+        },
+        "nameTranslations": {
+          "fr": "Eau tiède",
+          "es": "Agua tibia",
+          "pt": "Água morna",
+          "pcm": "Warm water",
+          "hi": "गुनगुना पानी"
+        }
+      },
+      {
+        "key": "yeast",
+        "name": "Fast-action dried yeast",
+        "amount": 3,
+        "unit": "g",
+        "aisle": "bakery",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 10,
+          "protein": 1.2,
+          "carbs": 1.2,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.25,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Levure sèche de boulanger",
+          "es": "Levadura seca de panadería",
+          "pt": "Fermento biológico seco",
+          "pcm": "Dry yeast",
+          "hi": "सूखा ख़मीर (ईस्ट)"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "Fine sea salt",
+        "amount": 12,
+        "unit": "g",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.03,
+          "us": 0.05,
+          "ng": 30,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Sel fin",
+          "es": "Sal fina",
+          "pt": "Sal fino",
+          "pcm": "Fine salt",
+          "hi": "बारीक नमक"
+        }
+      },
+      {
+        "key": "tomatoes",
+        "name": "San Marzano whole peeled tomatoes",
+        "amount": 1,
+        "unit": "can",
+        "aisle": "pantry",
+        "pantryId": "italy-san-marzano-tomatoes",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 80,
+          "protein": 4,
+          "carbs": 14,
+          "fat": 0.8
+        },
+        "cost": {
+          "uk": 0.85,
+          "us": 3.48,
+          "ng": 1800,
+          "gh": 25
+        },
+        "nameTranslations": {
+          "fr": "Tomates San Marzano pelées",
+          "es": "Tomates San Marzano pelados",
+          "pt": "Tomates San Marzano pelados",
+          "pcm": "San Marzano tin tomatoes",
+          "hi": "सैन मार्ज़ानो छिले टमाटर (डिब्बा)"
+        }
+      },
+      {
+        "key": "mozzarella",
+        "name": "Fior di latte mozzarella",
+        "amount": 400,
+        "unit": "g",
+        "aisle": "dairy",
+        "pantryId": "italy-fior-di-latte",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1000,
+          "protein": 72,
+          "carbs": 8,
+          "fat": 76
+        },
+        "cost": {
+          "uk": 3.6,
+          "us": 9.98,
+          "ng": 10400,
+          "gh": 160
+        },
+        "nameTranslations": {
+          "fr": "Mozzarella fior di latte",
+          "es": "Mozzarella fior di latte",
+          "pt": "Muçarela fior di latte",
+          "pcm": "Fresh mozzarella",
+          "hi": "फ़िओर दी लात्ते मोज़ेरेला"
+        }
+      },
+      {
+        "key": "olive-oil",
+        "name": "Extra virgin olive oil",
+        "amount": 4,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": "italy-extra-virgin-olive-oil",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 477,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 54
+        },
+        "cost": {
+          "uk": 0.7,
+          "us": 0.95,
+          "ng": 1500,
+          "gh": 16
+        },
+        "nameTranslations": {
+          "fr": "Huile d'olive vierge extra",
+          "es": "Aceite de oliva virgen extra",
+          "pt": "Azeite extravirgem",
+          "pcm": "Olive oil",
+          "hi": "एक्स्ट्रा वर्जिन ऑलिव ऑयल"
+        }
+      },
+      {
+        "key": "basil",
+        "name": "Fresh basil leaves",
+        "amount": 1,
+        "unit": "handful",
+        "aisle": "produce",
+        "pantryId": "italy-fresh-basil",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 2,
+          "protein": 0.3,
+          "carbs": 0.3,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 1.25,
+          "us": 2.49,
+          "ng": 1500,
+          "gh": 10
+        },
+        "nameTranslations": {
+          "fr": "Feuilles de basilic frais",
+          "es": "Hojas de albahaca fresca",
+          "pt": "Folhas de manjericão fresco",
+          "pcm": "Fresh basil leaf",
+          "hi": "ताज़ी तुलसी (बेसिल) की पत्तियाँ"
+        }
+      },
+      {
+        "key": "semolina",
+        "name": "Fine semolina, for dusting",
+        "amount": 30,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "italy-semola-rimacinata",
+        "gPerCup": 167,
+        "optional": false,
+        "nutrition": {
+          "kcal": 108,
+          "protein": 3.8,
+          "carbs": 22,
+          "fat": 0.3
+        },
+        "cost": {
+          "uk": 0.06,
+          "us": 0.15,
+          "ng": 60,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Semoule fine (pour fariner)",
+          "es": "Sémola fina (para espolvorear)",
+          "pt": "Sêmola fina (para polvilhar)",
+          "pcm": "Fine semolina for dusting",
+          "hi": "छिड़कने के लिए बारीक सूजी"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Stir the yeast into the lukewarm water in a large bowl. Add about two-thirds of the flour and mix with a spoon, then add the salt and the rest of the flour and bring it together into a rough, shaggy dough.",
+        "chefInstruction": "Yeast into water. Add ⅔ flour, then salt and rest. Shaggy dough.",
+        "timerSec": 0,
+        "tip": "Keep salt and yeast apart at first: salt dropped straight on yeast slows it down.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Délayez la levure dans l'eau tiède dans un grand saladier. Ajoutez environ deux tiers de la farine et mélangez à la cuillère, puis le sel et le reste de la farine, jusqu'à obtenir une pâte grossière.",
+            "chefInstruction": "Levure dans l'eau. ⅔ farine, puis sel et reste. Pâte grossière.",
+            "tip": "Ne mettez pas le sel directement sur la levure : il la ralentit.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Disuelve la levadura en el agua tibia en un bol grande. Añade unos dos tercios de la harina y mezcla con una cuchara; luego la sal y el resto de la harina hasta formar una masa basta.",
+            "chefInstruction": "Levadura en agua. ⅔ harina, luego sal y resto. Masa basta.",
+            "tip": "No eches la sal directamente sobre la levadura: la frena.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Dissolva o fermento na água morna numa tigela grande. Junte cerca de dois terços da farinha e misture com uma colher; depois o sal e o resto da farinha até formar uma massa grosseira.",
+            "chefInstruction": "Fermento na água. ⅔ farinha, depois sal e resto. Massa grosseira.",
+            "tip": "Não jogue o sal direto sobre o fermento: ele desacelera a fermentação.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Mix di yeast inside di warm water for big bowl. Add like two-third of di flour and stir with spoon, then add salt and di remaining flour, mix am until e come together rough rough.",
+            "chefInstruction": "Yeast inside water. ⅔ flour, then salt and di rest. Rough dough.",
+            "tip": "No pour salt directly on top yeast, e dey slow am down.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "एक बड़े कटोरे में ख़मीर को गुनगुने पानी में घोलें। लगभग दो-तिहाई आटा डालकर चम्मच से मिलाएँ, फिर नमक और बाकी आटा डालकर खुरदुरा आटा गूँध लें।",
+            "chefInstruction": "ख़मीर पानी में। ⅔ आटा, फिर नमक और बाकी। खुरदुरा आटा।",
+            "tip": "नमक को सीधे ख़मीर पर न डालें: इससे ख़मीर धीमा हो जाता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Tip the dough onto a clean surface and knead for 10 minutes, pushing it away with the heel of your hand and folding it back, until it is smooth, soft and springs back when poked.",
+        "chefInstruction": "Knead 10 min until smooth and springy.",
+        "timerSec": 600,
+        "tip": "Resist adding extra flour. A slightly sticky dough makes a lighter, airier crust.",
+        "alerts": [
+          {
+            "atSec": 300,
+            "message": "Halfway there: if it still feels sticky, keep kneading rather than adding flour"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Renversez la pâte sur un plan de travail propre et pétrissez 10 minutes en la poussant avec la paume puis en la repliant, jusqu'à ce qu'elle soit lisse, souple et reprenne sa forme quand on l'enfonce.",
+            "chefInstruction": "Pétrir 10 min jusqu'à pâte lisse et élastique.",
+            "tip": "Évitez d'ajouter de la farine : une pâte un peu collante donne une croûte plus légère.",
+            "alerts": [
+              "À mi-chemin : si elle colle encore, continuez à pétrir au lieu d'ajouter de la farine"
+            ]
+          },
+          "es": {
+            "instruction": "Vuelca la masa sobre una superficie limpia y amasa 10 minutos, empujándola con la base de la mano y doblándola, hasta que esté lisa, suave y recupere la forma al presionarla.",
+            "chefInstruction": "Amasar 10 min hasta que esté lisa y elástica.",
+            "tip": "No añadas más harina: una masa algo pegajosa da una corteza más ligera.",
+            "alerts": [
+              "A mitad: si aún se pega, sigue amasando en vez de añadir harina"
+            ]
+          },
+          "pt": {
+            "instruction": "Vire a massa numa superfície limpa e sove por 10 minutos, empurrando com a base da mão e dobrando de volta, até ficar lisa, macia e voltar quando pressionada.",
+            "chefInstruction": "Sovar 10 min até ficar lisa e elástica.",
+            "tip": "Evite pôr mais farinha: uma massa um pouco grudenta dá uma borda mais leve.",
+            "alerts": [
+              "Metade do tempo: se ainda gruda, continue sovando em vez de pôr farinha"
+            ]
+          },
+          "pcm": {
+            "instruction": "Pour di dough for clean table and knead am 10 minutes. Push am with di back of your palm, fold am back, until e smooth, soft and e dey bounce back when you press am.",
+            "chefInstruction": "Knead 10 min till e smooth and bounce.",
+            "tip": "No dey add extra flour. If di dough sticky small, di crust go light well well.",
+            "alerts": [
+              "Half time don reach: if e still dey sticky, continue to knead, no add flour"
+            ]
+          },
+          "hi": {
+            "instruction": "आटे को साफ़ सतह पर पलटें और 10 मिनट गूँधें, हथेली के निचले हिस्से से आगे धकेलें और वापस मोड़ें, जब तक आटा चिकना, मुलायम न हो और दबाने पर वापस उभर आए।",
+            "chefInstruction": "10 मिनट गूँधें, चिकना और लचीला होने तक।",
+            "tip": "अतिरिक्त आटा न डालें। थोड़ा चिपचिपा आटा हल्की, हवादार परत बनाता है।",
+            "alerts": [
+              "आधा समय हुआ: अगर अब भी चिपचिपा है तो आटा डालने के बजाय गूँधते रहें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Put the dough back in the bowl, cover with a damp tea towel or cling film and leave somewhere warm for about 2 hours, until it has roughly doubled in size.",
+        "chefInstruction": "Cover. Rise 2 h until doubled.",
+        "timerSec": 7200,
+        "tip": "In a hot West African kitchen it may double in 1 hour; in a cold UK flat give it the full 2 hours or a bit more.",
+        "alerts": [
+          {
+            "atSec": 3600,
+            "message": "Peek at the dough: it should be puffy and clearly bigger"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Remettez la pâte dans le saladier, couvrez d'un torchon humide ou de film et laissez dans un endroit tiède environ 2 heures, jusqu'à ce qu'elle double de volume.",
+            "chefInstruction": "Couvrir. Pousser 2 h jusqu'à doubler.",
+            "tip": "Dans une cuisine très chaude elle peut doubler en 1 heure ; dans un logement froid, laissez 2 heures ou un peu plus.",
+            "alerts": [
+              "Jetez un œil : la pâte doit être gonflée et nettement plus grosse"
+            ]
+          },
+          "es": {
+            "instruction": "Vuelve a poner la masa en el bol, tápala con un paño húmedo o film y déjala en un sitio templado unas 2 horas, hasta que doble su tamaño.",
+            "chefInstruction": "Tapar. Levar 2 h hasta doblar.",
+            "tip": "En una cocina muy calurosa puede doblar en 1 hora; en una casa fría, dale las 2 horas completas o algo más.",
+            "alerts": [
+              "Echa un vistazo: debe estar hinchada y claramente más grande"
+            ]
+          },
+          "pt": {
+            "instruction": "Volte a massa para a tigela, cubra com um pano úmido ou filme e deixe num lugar morno por cerca de 2 horas, até dobrar de tamanho.",
+            "chefInstruction": "Cobrir. Crescer 2 h até dobrar.",
+            "tip": "Numa cozinha bem quente pode dobrar em 1 hora; numa casa fria, dê as 2 horas inteiras ou um pouco mais.",
+            "alerts": [
+              "Dê uma olhada: a massa deve estar inflada e bem maior"
+            ]
+          },
+          "pcm": {
+            "instruction": "Put di dough back inside di bowl, cover am with wet cloth or nylon wrap and leave am for warm place like 2 hours, until e don rise reach double.",
+            "chefInstruction": "Cover am. Leave 2 h make e double.",
+            "tip": "For hot Lagos or Accra kitchen e fit double for 1 hour; for cold UK house give am full 2 hours or more.",
+            "alerts": [
+              "Check di dough: e suppose don swell and big pass before"
+            ]
+          },
+          "hi": {
+            "instruction": "आटे को वापस कटोरे में रखें, गीले कपड़े या क्लिंग फ़िल्म से ढकें और लगभग 2 घंटे गर्म जगह पर रखें, जब तक वह लगभग दोगुना न हो जाए।",
+            "chefInstruction": "ढकें। 2 घंटे, दोगुना होने तक।",
+            "tip": "गर्म रसोई में यह 1 घंटे में दोगुना हो सकता है; ठंडे घर में पूरे 2 घंटे या थोड़ा ज़्यादा दें।",
+            "alerts": [
+              "आटा देखें: फूला हुआ और साफ़ तौर पर बड़ा होना चाहिए"
+            ]
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Knock the air out gently, divide the dough into 4 equal pieces (about 210 g each) and roll each into a tight, smooth ball. Set them on a floured tray, cover and leave to rest for 1 hour.",
+        "chefInstruction": "Divide into 4 x 210 g balls. Cover, rest 1 h.",
+        "timerSec": 3600,
+        "tip": "Tight balls hold their gas and stretch into round pizzas without tearing.",
+        "alerts": [
+          {
+            "atSec": 1200,
+            "message": "Turn your oven to its highest setting now, with a heavy baking tray or pizza stone inside"
+          },
+          {
+            "atSec": 2400,
+            "message": "Tear the mozzarella into pieces and leave it to drain on kitchen paper now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Dégazez doucement la pâte, divisez-la en 4 morceaux égaux (environ 210 g) et formez des boules bien serrées et lisses. Posez-les sur un plateau fariné, couvrez et laissez reposer 1 heure.",
+            "chefInstruction": "4 pâtons de 210 g. Couvrir, repos 1 h.",
+            "tip": "Des boules bien serrées gardent leur gaz et s'étirent en disques ronds sans se déchirer.",
+            "alerts": [
+              "Allumez le four au maximum maintenant, avec une plaque épaisse ou une pierre à pizza dedans",
+              "Déchirez la mozzarella et laissez-la s'égoutter sur du papier absorbant maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Desgasifica la masa con suavidad, divídela en 4 trozos iguales (unos 210 g) y forma bolas tensas y lisas. Colócalas en una bandeja enharinada, tápalas y déjalas reposar 1 hora.",
+            "chefInstruction": "4 bolas de 210 g. Tapar, reposar 1 h.",
+            "tip": "Las bolas bien tensas retienen el gas y se estiran redondas sin romperse.",
+            "alerts": [
+              "Enciende ahora el horno al máximo, con una bandeja gruesa o piedra dentro",
+              "Desmenuza ahora la mozzarella y déjala escurrir sobre papel de cocina"
+            ]
+          },
+          "pt": {
+            "instruction": "Tire o ar da massa com cuidado, divida em 4 partes iguais (cerca de 210 g) e enrole cada uma numa bola firme e lisa. Coloque numa assadeira enfarinhada, cubra e deixe descansar 1 hora.",
+            "chefInstruction": "4 bolas de 210 g. Cobrir, descansar 1 h.",
+            "tip": "Bolas bem firmes seguram o gás e abrem redondas sem rasgar.",
+            "alerts": [
+              "Ligue agora o forno na temperatura máxima, com uma assadeira grossa ou pedra dentro",
+              "Rasgue a muçarela agora e deixe escorrer sobre papel-toalha"
+            ]
+          },
+          "pcm": {
+            "instruction": "Press di air comot small, divide di dough into 4 equal pieces (like 210 g each) and roll each one into tight smooth ball. Put dem for tray wey you sprinkle flour, cover am and leave am rest 1 hour.",
+            "chefInstruction": "Divide into 4 balls of 210 g. Cover, rest 1 h.",
+            "tip": "Tight ball dey hold di air well and e go stretch round without tearing.",
+            "alerts": [
+              "On your oven reach di highest heat now, with heavy tray or pizza stone inside",
+              "Tear di mozzarella now and leave am drain for tissue paper"
+            ]
+          },
+          "hi": {
+            "instruction": "आटे की हवा धीरे से निकालें, 4 बराबर हिस्सों (लगभग 210 ग्राम) में बाँटें और हर एक को कसी हुई चिकनी लोई बनाएँ। आटा छिड़की ट्रे पर रखें, ढकें और 1 घंटा आराम दें।",
+            "chefInstruction": "4 लोइयाँ, 210 ग्राम। ढकें, 1 घंटा आराम।",
+            "tip": "कसी लोइयाँ गैस रोकती हैं और बिना फटे गोल फैलती हैं।",
+            "alerts": [
+              "अभी ओवन को सबसे ऊँचे तापमान पर चालू करें, अंदर भारी ट्रे या पिज़्ज़ा स्टोन रखें",
+              "अभी मोज़ेरेला तोड़कर किचन पेपर पर पानी निकलने दें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Make the sauce: tip the tomatoes into a bowl and crush them with your hands or a fork until fairly smooth but still with a little texture. Stir in a pinch of salt and 1 tbsp of the olive oil. Do not cook it: it cooks on the pizza.",
+        "chefInstruction": "Hand-crush tomatoes, pinch salt, 1 tbsp oil. Don't cook.",
+        "timerSec": 0,
+        "tip": "A raw sauce stays bright and fresh. If your tomatoes are very watery, drain off some juice first.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Préparez la sauce : versez les tomates dans un bol et écrasez-les à la main ou à la fourchette, assez lisses mais avec un peu de texture. Ajoutez une pincée de sel et 1 c. à soupe d'huile. Ne la faites pas cuire : elle cuit sur la pizza.",
+            "chefInstruction": "Écraser les tomates, pincée de sel, 1 c. à s. d'huile. Sans cuisson.",
+            "tip": "Une sauce crue reste vive et fraîche. Si les tomates sont très aqueuses, égouttez un peu de jus.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Haz la salsa: pon los tomates en un bol y aplástalos con las manos o un tenedor hasta que estén casi lisos pero con algo de textura. Añade una pizca de sal y 1 cda de aceite. No la cocines: se cocina sobre la pizza.",
+            "chefInstruction": "Aplastar tomates, pizca de sal, 1 cda de aceite. Sin cocinar.",
+            "tip": "La salsa cruda queda viva y fresca. Si el tomate está muy aguado, escurre un poco de jugo.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Faça o molho: coloque os tomates numa tigela e amasse com as mãos ou um garfo até ficarem quase lisos, com alguma textura. Junte uma pitada de sal e 1 col. de sopa de azeite. Não cozinhe: ele cozinha na pizza.",
+            "chefInstruction": "Amassar tomates, pitada de sal, 1 col. de azeite. Sem cozinhar.",
+            "tip": "O molho cru fica vivo e fresco. Se os tomates estiverem aguados, escorra um pouco do suco.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Make di sauce: pour di tomatoes inside bowl and crush dem with your hand or fork until e smooth but get small texture. Add small salt and 1 tbsp olive oil. No cook am o, e go cook for top di pizza.",
+            "chefInstruction": "Crush tomatoes, small salt, 1 tbsp oil. No cook.",
+            "tip": "Raw sauce dey fresh and bright. If di tomato too watery, drain small of di juice first.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "सॉस बनाएँ: टमाटर कटोरे में डालें और हाथ या काँटे से मसलें, ताकि काफ़ी चिकना हो पर थोड़ा दरदरापन रहे। एक चुटकी नमक और 1 बड़ा चम्मच ऑलिव ऑयल मिलाएँ। इसे पकाएँ नहीं: यह पिज़्ज़ा पर पकेगा।",
+            "chefInstruction": "टमाटर मसलें, चुटकी नमक, 1 चम्मच तेल। पकाएँ नहीं।",
+            "tip": "कच्ची सॉस ताज़ा और चटख रहती है। टमाटर बहुत पानीदार हों तो थोड़ा रस निकाल दें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 6,
+        "instruction": "Dust the worktop with semolina. Place a dough ball on it and press from the centre outwards with your fingertips, leaving a 1.5 cm rim untouched, then gently stretch it over your knuckles into a 28 cm round. Don't use a rolling pin.",
+        "chefInstruction": "Semolina down. Press from centre, 1.5 cm rim, stretch to 28 cm. No pin.",
+        "timerSec": 0,
+        "tip": "Leaving the rim alone pushes the air there, giving you the puffy, blistered cornicione.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Saupoudrez le plan de travail de semoule. Posez un pâton et appuyez du centre vers l'extérieur du bout des doigts en laissant un bord de 1,5 cm intact, puis étirez-le doucement sur vos poings en un disque de 28 cm. Pas de rouleau.",
+            "chefInstruction": "Semoule. Presser du centre, bord de 1,5 cm, étirer à 28 cm. Sans rouleau.",
+            "tip": "Ne pas toucher au bord y pousse l'air : vous obtenez une croûte gonflée et cloquée.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Espolvorea la encimera con sémola. Pon una bola y presiona desde el centro hacia fuera con las yemas de los dedos, dejando un borde de 1,5 cm sin tocar, luego estírala sobre los nudillos hasta 28 cm. Sin rodillo.",
+            "chefInstruction": "Sémola. Presionar del centro, borde de 1,5 cm, estirar a 28 cm. Sin rodillo.",
+            "tip": "No tocar el borde empuja el aire hacia él y consigues una corteza hinchada y con burbujas.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Polvilhe a bancada com sêmola. Coloque uma bola e pressione do centro para fora com as pontas dos dedos, deixando uma borda de 1,5 cm intacta, depois estique sobre os nós dos dedos até 28 cm. Sem rolo.",
+            "chefInstruction": "Sêmola. Pressionar do centro, borda de 1,5 cm, abrir até 28 cm. Sem rolo.",
+            "tip": "Não mexer na borda empurra o ar para lá, deixando-a alta e cheia de bolhas.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Sprinkle semolina for di table. Put one dough ball and use your finger tips press am from di middle go outside, leave 1.5 cm for di edge, then stretch am gently for your knuckles reach 28 cm round. No use rolling pin.",
+            "chefInstruction": "Semolina for table. Press from middle, leave 1.5 cm edge, stretch 28 cm. No pin.",
+            "tip": "If you no touch di edge, di air go stay there and di crust go swell fine.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "काम की सतह पर सूजी छिड़कें। एक लोई रखें और उँगलियों के सिरों से बीच से बाहर की ओर दबाएँ, किनारे पर 1.5 सेमी छोड़ दें, फिर मुट्ठियों पर धीरे से फैलाकर 28 सेमी गोल बनाएँ। बेलन का इस्तेमाल न करें।",
+            "chefInstruction": "सूजी छिड़कें। बीच से दबाएँ, 1.5 सेमी किनारा, 28 सेमी फैलाएँ। बेलन नहीं।",
+            "tip": "किनारे को न छूने से हवा वहीं रहती है और फूली हुई परत बनती है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 7,
+        "instruction": "Spread 3 tablespoons of sauce over the base in a spiral, stopping at the rim. Scatter over a quarter of the drained mozzarella and drizzle with a little olive oil. Slide it onto the hot tray or stone.",
+        "chefInstruction": "3 tbsp sauce, ¼ mozzarella, drizzle oil. Onto hot tray.",
+        "timerSec": 0,
+        "tip": "Less is more: too much sauce or cheese and the middle stays soggy in a home oven.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Étalez 3 c. à soupe de sauce en spirale sur la base, sans toucher le bord. Répartissez un quart de la mozzarella égouttée et arrosez d'un filet d'huile. Faites glisser sur la plaque ou la pierre chaude.",
+            "chefInstruction": "3 c. à s. de sauce, ¼ mozzarella, filet d'huile. Sur la plaque chaude.",
+            "tip": "Moins, c'est mieux : trop de sauce ou de fromage et le centre reste mou dans un four domestique.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Extiende 3 cucharadas de salsa en espiral sobre la base, sin llegar al borde. Reparte un cuarto de la mozzarella escurrida y riega con un hilo de aceite. Deslízala sobre la bandeja o piedra caliente.",
+            "chefInstruction": "3 cdas de salsa, ¼ mozzarella, hilo de aceite. A la bandeja caliente.",
+            "tip": "Menos es más: con demasiada salsa o queso el centro queda blando en un horno doméstico.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Espalhe 3 colheres de sopa de molho em espiral sobre a base, sem chegar à borda. Distribua um quarto da muçarela escorrida e regue com um fio de azeite. Deslize para a assadeira ou pedra quente.",
+            "chefInstruction": "3 col. de molho, ¼ da muçarela, fio de azeite. Na assadeira quente.",
+            "tip": "Menos é mais: molho ou queijo demais deixam o centro mole no forno de casa.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Spread 3 tablespoon sauce for di base like circle, no reach di edge. Scatter one quarter of di mozzarella wey you drain and pour small olive oil. Slide am enter di hot tray or stone.",
+            "chefInstruction": "3 tbsp sauce, ¼ mozzarella, small oil. Put for hot tray.",
+            "tip": "No put too much. If sauce or cheese too much, di middle go soft and soggy for home oven.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "बेस पर 3 बड़े चम्मच सॉस गोलाई में फैलाएँ, किनारे तक नहीं। पानी निकली मोज़ेरेला का एक-चौथाई बिखेरें और थोड़ा ऑलिव ऑयल डालें। इसे गर्म ट्रे या स्टोन पर सरका दें।",
+            "chefInstruction": "3 चम्मच सॉस, ¼ मोज़ेरेला, थोड़ा तेल। गर्म ट्रे पर।",
+            "tip": "कम ही ज़्यादा है: ज़्यादा सॉस या चीज़ से घरेलू ओवन में बीच का हिस्सा गीला रह जाता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 8,
+        "instruction": "Bake on the top shelf at your oven's highest setting (250–280°C) for about 8 minutes, until the crust is puffed and spotted with dark blisters and the cheese is bubbling.",
+        "chefInstruction": "Bake max heat (250–280°C), ~8 min.",
+        "timerSec": 480,
+        "tip": "No stone? A cast-iron pan heated on the hob, then finished under a hot grill, gives a brilliant crust.",
+        "alerts": [
+          {
+            "atSec": 300,
+            "message": "Rotate the pizza now so it browns evenly"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Enfournez en haut du four à la température maximale (250–280 °C) environ 8 minutes, jusqu'à ce que la croûte soit gonflée, tachetée de cloques sombres et le fromage bouillonnant.",
+            "chefInstruction": "Cuire à fond (250–280 °C), ~8 min.",
+            "tip": "Pas de pierre ? Une poêle en fonte chauffée sur le feu puis passée sous le gril donne une croûte superbe.",
+            "alerts": [
+              "Tournez la pizza maintenant pour une cuisson homogène"
+            ]
+          },
+          "es": {
+            "instruction": "Hornea en la parte alta del horno a la máxima temperatura (250–280 °C) unos 8 minutos, hasta que la corteza esté hinchada, con manchas tostadas, y el queso burbujee.",
+            "chefInstruction": "Hornear al máximo (250–280 °C), ~8 min.",
+            "tip": "¿Sin piedra? Una sartén de hierro calentada al fuego y terminada bajo el grill da una corteza estupenda.",
+            "alerts": [
+              "Gira la pizza ahora para que se dore por igual"
+            ]
+          },
+          "pt": {
+            "instruction": "Asse na parte de cima do forno na temperatura máxima (250–280 °C) por cerca de 8 minutos, até a borda inflar com pintas escuras e o queijo borbulhar.",
+            "chefInstruction": "Assar no máximo (250–280 °C), ~8 min.",
+            "tip": "Sem pedra? Uma frigideira de ferro aquecida no fogão e finalizada no grill dá uma borda ótima.",
+            "alerts": [
+              "Gire a pizza agora para dourar por igual"
+            ]
+          },
+          "pcm": {
+            "instruction": "Bake am for di top shelf for di highest heat wey your oven get (250–280°C) like 8 minutes, until di crust swell, get small black spots, and di cheese dey boil.",
+            "chefInstruction": "Bake highest heat (250–280°C), ~8 min.",
+            "tip": "No get stone? Heat iron pan for cooker, then finish am under hot grill, di crust go sweet well.",
+            "alerts": [
+              "Turn di pizza now make all side brown well"
+            ]
+          },
+          "hi": {
+            "instruction": "ओवन की सबसे ऊपरी शेल्फ़ पर अधिकतम तापमान (250–280°C) पर लगभग 8 मिनट बेक करें, जब तक किनारा फूलकर काले छालों वाला न हो जाए और चीज़ बुलबुले न छोड़े।",
+            "chefInstruction": "अधिकतम ताप (250–280°C) पर ~8 मिनट बेक।",
+            "tip": "स्टोन नहीं है? चूल्हे पर गर्म की गई कास्ट-आयरन कड़ाही, फिर गर्म ग्रिल के नीचे, शानदार परत देती है।",
+            "alerts": [
+              "अभी पिज़्ज़ा घुमाएँ ताकि बराबर सिके"
+            ]
+          }
+        }
+      },
+      {
+        "order": 9,
+        "instruction": "Take the pizza out, scatter over a few fresh basil leaves, add a thin thread of olive oil, slice and serve at once. Repeat with the remaining dough balls.",
+        "chefInstruction": "Out. Basil, thread of oil, slice. Repeat x3.",
+        "timerSec": 0,
+        "tip": "Basil goes on after baking so it stays green and fragrant, the colours of the Italian flag.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Sortez la pizza, parsemez quelques feuilles de basilic frais, ajoutez un mince filet d'huile, coupez et servez aussitôt. Recommencez avec les autres pâtons.",
+            "chefInstruction": "Sortir. Basilic, filet d'huile, couper. Recommencer x3.",
+            "tip": "Le basilic se met après la cuisson pour rester vert et parfumé, aux couleurs du drapeau italien.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Saca la pizza, reparte unas hojas de albahaca fresca, añade un hilo fino de aceite, córtala y sírvela al momento. Repite con el resto de las bolas.",
+            "chefInstruction": "Fuera. Albahaca, hilo de aceite, cortar. Repetir x3.",
+            "tip": "La albahaca va después del horno para que siga verde y aromática, los colores de la bandera italiana.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Retire a pizza, espalhe algumas folhas de manjericão fresco, um fio fino de azeite, corte e sirva na hora. Repita com as outras bolas de massa.",
+            "chefInstruction": "Retirar. Manjericão, fio de azeite, cortar. Repetir x3.",
+            "tip": "O manjericão vai depois de assar para continuar verde e perfumado, as cores da bandeira italiana.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Bring di pizza comot, put small fresh basil leaf for top, pour thin olive oil, cut am and serve am sharp sharp. Do di same thing for di remaining dough balls.",
+            "chefInstruction": "Comot am. Basil, small oil, cut. Repeat 3 times.",
+            "tip": "Put basil after you bake so e go still green and smell fine, like Italy flag colour.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "पिज़्ज़ा निकालें, ऊपर कुछ ताज़ी तुलसी की पत्तियाँ डालें, ऑलिव ऑयल की पतली धार डालें, काटें और तुरंत परोसें। बाकी लोइयों के साथ दोहराएँ।",
+            "chefInstruction": "निकालें। तुलसी, तेल की धार, काटें। 3 बार दोहराएँ।",
+            "tip": "तुलसी बेक करने के बाद डालें ताकि हरी और ख़ुशबूदार रहे, बिल्कुल इतालवी झंडे के रंगों जैसी।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 844,
+      "protein": 32.8,
+      "carbs": 101.4,
+      "fat": 34.7
+    },
+    "translations": {
+      "fr": {
+        "title": "Pizza Margherita",
+        "storySummary": "La pizza napolitaine la plus pure : tomate, mozzarella et basilic, aux couleurs du drapeau italien."
+      },
+      "es": {
+        "title": "Pizza Margarita",
+        "storySummary": "La pizza napolitana más pura: tomate, mozzarella y albahaca, con los colores de la bandera italiana."
+      },
+      "pt": {
+        "title": "Pizza Margherita",
+        "storySummary": "A pizza napolitana mais pura: tomate, muçarela e manjericão, nas cores da bandeira italiana."
+      },
+      "pcm": {
+        "title": "Pizza Margherita",
+        "storySummary": "Di original Naples pizza: tomato, mozzarella and basil, e get di same colour as Italy flag."
+      },
+      "hi": {
+        "title": "पिज़्ज़ा मार्गेरीटा",
+        "storySummary": "नेपल्स का सबसे शुद्ध पिज़्ज़ा: टमाटर, मोज़ेरेला और तुलसी, इतालवी झंडे के रंगों में।"
+      }
+    },
+    "relatedRecipeIds": [
+      "italy-lasagna",
+      "turkey-lahmacun",
+      "mexico-guacamole-chips"
+    ]
+  },
+  {
+    "id": "italy-lasagna",
+    "countryId": "italy",
+    "title": "Lasagne alla Bolognese",
+    "slug": "lasagna",
+    "emoji": "🧀",
+    "imageUrl": "",
+    "difficulty": "chef",
+    "prepMin": 30,
+    "cookMin": 200,
+    "servings": 8,
+    "story": "In Bologna and across Emilia-Romagna, lasagne is the Sunday and holiday dish, layered with a slow-cooked meat ragù, silky béchamel and plenty of Parmigiano Reggiano. Families guard their own ragù method and many still roll fresh green spinach pasta for it. It takes an afternoon, fills the house with the smell of simmering tomato, and feeds everyone you love.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "main",
+    "tags": [
+      "beef",
+      "pork",
+      "baked",
+      "comfort",
+      "party",
+      "impressive",
+      "dairy"
+    ],
+    "spiceLevel": 0,
+    "ingredients": [
+      {
+        "key": "olive-oil",
+        "name": "Extra virgin olive oil",
+        "amount": 2,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": "italy-extra-virgin-olive-oil",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 239,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 27
+        },
+        "cost": {
+          "uk": 0.35,
+          "us": 0.48,
+          "ng": 750,
+          "gh": 8
+        },
+        "nameTranslations": {
+          "fr": "Huile d'olive vierge extra",
+          "es": "Aceite de oliva virgen extra",
+          "pt": "Azeite extravirgem",
+          "pcm": "Olive oil",
+          "hi": "एक्स्ट्रा वर्जिन ऑलिव ऑयल"
+        }
+      },
+      {
+        "key": "pancetta",
+        "name": "Pancetta, finely diced",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "meat",
+        "pantryId": "italy-pancetta",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 400,
+          "protein": 15,
+          "carbs": 0,
+          "fat": 38
+        },
+        "cost": {
+          "uk": 2.0,
+          "us": 4.98,
+          "ng": 4300,
+          "gh": 57
+        },
+        "nameTranslations": {
+          "fr": "Pancetta en petits dés",
+          "es": "Panceta en daditos",
+          "pt": "Pancetta em cubinhos",
+          "pcm": "Pancetta, chopped small",
+          "hi": "बारीक कटा पैंचेटा"
+        }
+      },
+      {
+        "key": "onion",
+        "name": "Onion, finely chopped",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 60,
+          "protein": 1.6,
+          "carbs": 14,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.15,
+          "us": 0.5,
+          "ng": 250,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Oignon émincé finement",
+          "es": "Cebolla picada fina",
+          "pt": "Cebola picada fina",
+          "pcm": "Onion, chopped small",
+          "hi": "बारीक कटा प्याज़"
+        }
+      },
+      {
+        "key": "carrot",
+        "name": "Carrot, finely chopped",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 41,
+          "protein": 0.9,
+          "carbs": 10,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.08,
+          "us": 0.25,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Carotte hachée finement",
+          "es": "Zanahoria picada fina",
+          "pt": "Cenoura picada fina",
+          "pcm": "Carrot, chopped small",
+          "hi": "बारीक कटी गाजर"
+        }
+      },
+      {
+        "key": "celery",
+        "name": "Celery stick, finely chopped",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 10,
+          "protein": 0.4,
+          "carbs": 1.8,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.3,
+          "ng": 400,
+          "gh": 5
+        },
+        "nameTranslations": {
+          "fr": "Branche de céleri hachée",
+          "es": "Rama de apio picada",
+          "pt": "Talo de aipo picado",
+          "pcm": "Celery stick, chopped small",
+          "hi": "बारीक कटी सेलरी की डंडी"
+        }
+      },
+      {
+        "key": "beef-mince",
+        "name": "Beef mince (15% fat)",
+        "amount": 500,
+        "unit": "g",
+        "aisle": "meat",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1250,
+          "protein": 95,
+          "carbs": 0,
+          "fat": 95
+        },
+        "cost": {
+          "uk": 3.0,
+          "us": 5.5,
+          "ng": 5500,
+          "gh": 75
+        },
+        "nameTranslations": {
+          "fr": "Bœuf haché (15 % MG)",
+          "es": "Carne picada de ternera (15 % grasa)",
+          "pt": "Carne moída bovina (15% gordura)",
+          "pcm": "Minced beef",
+          "hi": "बीफ़ क़ीमा (15% वसा)"
+        }
+      },
+      {
+        "key": "pork-mince",
+        "name": "Pork mince",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "meat",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 660,
+          "protein": 43,
+          "carbs": 0,
+          "fat": 54
+        },
+        "cost": {
+          "uk": 1.75,
+          "us": 2.5,
+          "ng": 3500,
+          "gh": 45
+        },
+        "nameTranslations": {
+          "fr": "Porc haché",
+          "es": "Carne picada de cerdo",
+          "pt": "Carne moída suína",
+          "pcm": "Minced pork",
+          "hi": "पोर्क क़ीमा"
+        }
+      },
+      {
+        "key": "tomato-paste",
+        "name": "Tomato purée (double concentrated)",
+        "amount": 2,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 25,
+          "protein": 1.3,
+          "carbs": 5.6,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.2,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Concentré de tomate",
+          "es": "Concentrado de tomate",
+          "pt": "Extrato de tomate",
+          "pcm": "Tomato paste",
+          "hi": "टमाटर पेस्ट"
+        }
+      },
+      {
+        "key": "milk-ragu",
+        "name": "Whole milk (for the ragù)",
+        "amount": 200,
+        "unit": "ml",
+        "aisle": "dairy",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 128,
+          "protein": 6.6,
+          "carbs": 9.6,
+          "fat": 7.2
+        },
+        "cost": {
+          "uk": 0.25,
+          "us": 0.25,
+          "ng": 600,
+          "gh": 6
+        },
+        "nameTranslations": {
+          "fr": "Lait entier (pour le ragù)",
+          "es": "Leche entera (para el ragú)",
+          "pt": "Leite integral (para o ragu)",
+          "pcm": "Full-cream milk (for di sauce)",
+          "hi": "फुल क्रीम दूध (रागू के लिए)"
+        }
+      },
+      {
+        "key": "passata",
+        "name": "Passata",
+        "amount": 700,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "italy-passata",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 210,
+          "protein": 9,
+          "carbs": 42,
+          "fat": 1
+        },
+        "cost": {
+          "uk": 0.65,
+          "us": 2.99,
+          "ng": 2500,
+          "gh": 30
+        },
+        "nameTranslations": {
+          "fr": "Passata de tomates",
+          "es": "Passata de tomate",
+          "pt": "Passata de tomate",
+          "pcm": "Smooth tomato sauce (passata)",
+          "hi": "टमाटर पसाटा"
+        }
+      },
+      {
+        "key": "stock",
+        "name": "Beef stock",
+        "amount": 250,
+        "unit": "ml",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 15,
+          "protein": 2.5,
+          "carbs": 0.5,
+          "fat": 0.5
+        },
+        "cost": {
+          "uk": 0.15,
+          "us": 0.4,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Bouillon de bœuf",
+          "es": "Caldo de carne",
+          "pt": "Caldo de carne",
+          "pcm": "Beef stock",
+          "hi": "बीफ़ स्टॉक"
+        }
+      },
+      {
+        "key": "butter",
+        "name": "Unsalted butter",
+        "amount": 70,
+        "unit": "g",
+        "aisle": "dairy",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 502,
+          "protein": 0.6,
+          "carbs": 0,
+          "fat": 57
+        },
+        "cost": {
+          "uk": 0.55,
+          "us": 0.75,
+          "ng": 1400,
+          "gh": 20
+        },
+        "nameTranslations": {
+          "fr": "Beurre doux",
+          "es": "Mantequilla sin sal",
+          "pt": "Manteiga sem sal",
+          "pcm": "Butter (no salt)",
+          "hi": "बिना नमक का मक्खन"
+        }
+      },
+      {
+        "key": "flour",
+        "name": "Plain or 00 flour",
+        "amount": 70,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "italy-tipo-00-flour",
+        "gPerCup": 125,
+        "optional": false,
+        "nutrition": {
+          "kcal": 238,
+          "protein": 7,
+          "carbs": 50,
+          "fat": 1
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.4,
+          "ng": 200,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Farine",
+          "es": "Harina",
+          "pt": "Farinha de trigo",
+          "pcm": "Flour",
+          "hi": "मैदा"
+        }
+      },
+      {
+        "key": "milk-bechamel",
+        "name": "Whole milk (for the béchamel)",
+        "amount": 1,
+        "unit": "l",
+        "aisle": "dairy",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 640,
+          "protein": 33,
+          "carbs": 48,
+          "fat": 36
+        },
+        "cost": {
+          "uk": 1.25,
+          "us": 1.1,
+          "ng": 3000,
+          "gh": 30
+        },
+        "nameTranslations": {
+          "fr": "Lait entier (pour la béchamel)",
+          "es": "Leche entera (para la bechamel)",
+          "pt": "Leite integral (para o bechamel)",
+          "pcm": "Full-cream milk (for white sauce)",
+          "hi": "फुल क्रीम दूध (बेशमेल के लिए)"
+        }
+      },
+      {
+        "key": "nutmeg",
+        "name": "Nutmeg, freshly grated",
+        "amount": 1,
+        "unit": "pinch",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 2,
+          "protein": 0,
+          "carbs": 0.3,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Noix de muscade râpée",
+          "es": "Nuez moscada rallada",
+          "pt": "Noz-moscada ralada",
+          "pcm": "Nutmeg (ariwo), grated",
+          "hi": "कद्दूकस जायफल"
+        }
+      },
+      {
+        "key": "lasagne",
+        "name": "Dried egg lasagne sheets",
+        "amount": 300,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "italy-lasagne-sheets",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1110,
+          "protein": 42,
+          "carbs": 216,
+          "fat": 9
+        },
+        "cost": {
+          "uk": 0.7,
+          "us": 1.95,
+          "ng": 2400,
+          "gh": 34
+        },
+        "nameTranslations": {
+          "fr": "Feuilles de lasagne aux œufs",
+          "es": "Láminas de lasaña al huevo",
+          "pt": "Massa de lasanha com ovos",
+          "pcm": "Lasagna sheets",
+          "hi": "अंडे वाली लज़ान्या शीट्स"
+        }
+      },
+      {
+        "key": "parmigiano",
+        "name": "Parmigiano Reggiano, grated",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "dairy",
+        "pantryId": "italy-parmigiano-reggiano",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 470,
+          "protein": 43,
+          "carbs": 4,
+          "fat": 31
+        },
+        "cost": {
+          "uk": 3.25,
+          "us": 4.8,
+          "ng": 6200,
+          "gh": 88
+        },
+        "nameTranslations": {
+          "fr": "Parmigiano reggiano râpé",
+          "es": "Parmigiano reggiano rallado",
+          "pt": "Parmigiano reggiano ralado",
+          "pcm": "Parmesan cheese, grated",
+          "hi": "कद्दूकस पार्मिजानो"
+        }
+      },
+      {
+        "key": "salt-pepper",
+        "name": "Salt and black pepper",
+        "amount": 1,
+        "unit": "to taste",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.03,
+          "us": 0.05,
+          "ng": 30,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Sel et poivre noir",
+          "es": "Sal y pimienta negra",
+          "pt": "Sal e pimenta-do-reino",
+          "pcm": "Salt and black pepper",
+          "hi": "नमक और काली मिर्च"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Finely chop the onion, carrot and celery into very small, even pieces about the size of a grain of rice. This mix, the soffritto, is the flavour base of the ragù.",
+        "chefInstruction": "Soffritto: onion, carrot, celery, finely diced.",
+        "timerSec": 0,
+        "tip": "Take your time here. The smaller the pieces, the more they melt into the sauce.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Hachez finement l'oignon, la carotte et le céleri en tout petits morceaux réguliers, de la taille d'un grain de riz. Ce mélange, le soffritto, est la base aromatique du ragù.",
+            "chefInstruction": "Soffritto : oignon, carotte, céleri hachés fin.",
+            "tip": "Prenez votre temps : plus c'est fin, plus ça fond dans la sauce.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Pica muy fino la cebolla, la zanahoria y el apio en trocitos iguales del tamaño de un grano de arroz. Esta mezcla, el soffritto, es la base de sabor del ragú.",
+            "chefInstruction": "Soffritto: cebolla, zanahoria, apio muy picados.",
+            "tip": "Tómate tu tiempo: cuanto más pequeño, más se funde en la salsa.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Pique bem fino a cebola, a cenoura e o aipo em pedacinhos iguais do tamanho de um grão de arroz. Essa mistura, o soffritto, é a base de sabor do ragu.",
+            "chefInstruction": "Soffritto: cebola, cenoura, aipo bem picados.",
+            "tip": "Capriche aqui: quanto menor, mais derrete no molho.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Chop di onion, carrot and celery very small, like rice size, make all of dem equal. Dis mix, dem dey call am soffritto, na di base of di ragù taste.",
+            "chefInstruction": "Soffritto: chop onion, carrot, celery small.",
+            "tip": "Take your time. Di smaller e be, di more e go melt inside di sauce.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "प्याज़, गाजर और सेलरी को चावल के दाने जितने छोटे, एक जैसे टुकड़ों में बारीक काटें। यह मिश्रण, सॉफ़्रित्तो, रागू के स्वाद की नींव है।",
+            "chefInstruction": "सॉफ़्रित्तो: प्याज़, गाजर, सेलरी बारीक।",
+            "tip": "जल्दबाज़ी न करें। टुकड़े जितने छोटे होंगे, सॉस में उतने घुलेंगे।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Heat the olive oil in a large heavy pot over medium heat and fry the pancetta for 3 minutes until it releases its fat. Add the soffritto and cook gently for 10 minutes more, stirring often, until soft, sweet and lightly golden.",
+        "chefInstruction": "Oil + pancetta 3 min. Add soffritto, 10 min until soft.",
+        "timerSec": 780,
+        "tip": "Don't rush the soffritto with high heat. Sweet, soft vegetables give the ragù its depth.",
+        "alerts": [
+          {
+            "atSec": 180,
+            "message": "Add the onion, carrot and celery now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Chauffez l'huile dans une grande cocotte à feu moyen et faites revenir la pancetta 3 minutes jusqu'à ce qu'elle rende son gras. Ajoutez le soffritto et cuisez doucement 10 minutes de plus en remuant souvent, jusqu'à ce qu'il soit tendre, sucré et légèrement doré.",
+            "chefInstruction": "Huile + pancetta 3 min. Soffritto, 10 min jusqu'à tendreté.",
+            "tip": "Ne brusquez pas le soffritto à feu vif : des légumes doux et fondants donnent de la profondeur au ragù.",
+            "alerts": [
+              "Ajoutez maintenant l'oignon, la carotte et le céleri"
+            ]
+          },
+          "es": {
+            "instruction": "Calienta el aceite en una olla grande y pesada a fuego medio y fríe la panceta 3 minutos hasta que suelte la grasa. Añade el soffritto y cocina suave 10 minutos más, removiendo a menudo, hasta que esté blando, dulce y algo dorado.",
+            "chefInstruction": "Aceite + panceta 3 min. Soffritto, 10 min hasta ablandar.",
+            "tip": "No apresures el soffritto con fuego alto: verduras dulces y blandas dan profundidad al ragú.",
+            "alerts": [
+              "Añade ahora la cebolla, la zanahoria y el apio"
+            ]
+          },
+          "pt": {
+            "instruction": "Aqueça o azeite numa panela grande e pesada em fogo médio e frite a pancetta por 3 minutos até soltar a gordura. Junte o soffritto e cozinhe devagar por mais 10 minutos, mexendo sempre, até ficar macio, adocicado e levemente dourado.",
+            "chefInstruction": "Azeite + pancetta 3 min. Soffritto, 10 min até amaciar.",
+            "tip": "Não apresse o soffritto no fogo alto: legumes macios e doces dão profundidade ao ragu.",
+            "alerts": [
+              "Junte agora a cebola, a cenoura e o aipo"
+            ]
+          },
+          "pcm": {
+            "instruction": "Heat di olive oil for big heavy pot for medium fire and fry di pancetta 3 minutes until di oil comot from am. Add di soffritto and cook am gently another 10 minutes, dey stir am well, until e soft, sweet and brown small.",
+            "chefInstruction": "Oil + pancetta 3 min. Add soffritto, 10 min till e soft.",
+            "tip": "No rush di soffritto with high fire. When di vegetable soft and sweet, di ragù go get deep taste.",
+            "alerts": [
+              "Add di onion, carrot and celery now"
+            ]
+          },
+          "hi": {
+            "instruction": "एक बड़े भारी पतीले में मध्यम आँच पर ऑलिव ऑयल गर्म करें और पैंचेटा को 3 मिनट भूनें जब तक उसकी चर्बी न निकले। सॉफ़्रित्तो डालें और 10 मिनट और धीरे-धीरे पकाएँ, बार-बार चलाते हुए, जब तक नरम, मीठा और हल्का सुनहरा न हो।",
+            "chefInstruction": "तेल + पैंचेटा 3 मिनट। सॉफ़्रित्तो डालें, 10 मिनट।",
+            "tip": "सॉफ़्रित्तो को तेज़ आँच पर जल्दी न पकाएँ। नरम, मीठी सब्ज़ियाँ रागू को गहराई देती हैं।",
+            "alerts": [
+              "अभी प्याज़, गाजर और सेलरी डालें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Turn the heat up to medium-high, add the beef and pork mince and cook for 10 minutes, breaking it up with a wooden spoon, until all the pink has gone and the meat is lightly browned. Stir in the tomato purée for the last 3 minutes.",
+        "chefInstruction": "Mince in, medium-high, 10 min, break up. Tomato purée last 3 min.",
+        "timerSec": 600,
+        "tip": "Let the meat sit undisturbed for a minute at a time so it browns rather than steams.",
+        "alerts": [
+          {
+            "atSec": 420,
+            "message": "Stir in the tomato purée now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Montez le feu à moyen-vif, ajoutez le bœuf et le porc hachés et faites cuire 10 minutes en les émiettant à la cuillère en bois, jusqu'à ce qu'il n'y ait plus de rose et que la viande soit légèrement dorée. Incorporez le concentré de tomate les 3 dernières minutes.",
+            "chefInstruction": "Viandes, feu moyen-vif, 10 min, émietter. Concentré les 3 dernières min.",
+            "tip": "Laissez la viande sans la toucher une minute à la fois pour qu'elle dore au lieu de bouillir.",
+            "alerts": [
+              "Incorporez le concentré de tomate maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Sube el fuego a medio-alto, añade la carne de ternera y de cerdo y cocina 10 minutos, deshaciéndola con una cuchara de madera, hasta que no quede nada rosado y esté algo dorada. Incorpora el concentrado de tomate los últimos 3 minutos.",
+            "chefInstruction": "Carne, fuego medio-alto, 10 min, deshacer. Concentrado los últimos 3 min.",
+            "tip": "Deja la carne quieta un minuto cada vez para que se dore en lugar de cocerse.",
+            "alerts": [
+              "Incorpora ahora el concentrado de tomate"
+            ]
+          },
+          "pt": {
+            "instruction": "Aumente para fogo médio-alto, junte as carnes moídas e cozinhe por 10 minutos, soltando com uma colher de pau, até não ter mais partes rosadas e a carne dourar levemente. Junte o extrato de tomate nos últimos 3 minutos.",
+            "chefInstruction": "Carnes, fogo médio-alto, 10 min, soltar. Extrato nos últimos 3 min.",
+            "tip": "Deixe a carne parada um minuto de cada vez para dourar em vez de cozinhar no vapor.",
+            "alerts": [
+              "Junte o extrato de tomate agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Increase di fire to medium-high, add di minced beef and pork and cook am 10 minutes. Use wooden spoon scatter am, until no red-red remain and di meat don brown small. Add di tomato paste for di last 3 minutes.",
+            "chefInstruction": "Meat inside, medium-high, 10 min, scatter am. Tomato paste last 3 min.",
+            "tip": "Leave di meat for one minute at a time no touch am, so e go brown instead of make water.",
+            "alerts": [
+              "Stir di tomato paste inside now"
+            ]
+          },
+          "hi": {
+            "instruction": "आँच मध्यम-तेज़ करें, बीफ़ और पोर्क क़ीमा डालें और 10 मिनट पकाएँ, लकड़ी के चम्मच से तोड़ते हुए, जब तक गुलाबीपन ख़त्म न हो और मांस हल्का भूरा न हो। आख़िरी 3 मिनट में टमाटर पेस्ट मिलाएँ।",
+            "chefInstruction": "क़ीमा डालें, मध्यम-तेज़, 10 मिनट। आख़िरी 3 मिनट टमाटर पेस्ट।",
+            "tip": "मांस को एक-एक मिनट बिना छुए छोड़ें ताकि वह भाप में पकने के बजाय भूरा हो।",
+            "alerts": [
+              "अभी टमाटर पेस्ट मिलाएँ"
+            ]
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Pour in the 200 ml of milk and simmer for about 5 minutes, stirring, until it has almost all been absorbed by the meat.",
+        "chefInstruction": "Milk in. Simmer 5 min until absorbed.",
+        "timerSec": 300,
+        "tip": "Milk is the Bolognese secret: it makes the meat tender and rounds off the acidity of the tomato.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Versez les 200 ml de lait et laissez mijoter environ 5 minutes en remuant, jusqu'à ce que la viande l'ait presque entièrement absorbé.",
+            "chefInstruction": "Lait. Mijoter 5 min jusqu'à absorption.",
+            "tip": "Le lait est le secret bolonais : il attendrit la viande et adoucit l'acidité de la tomate.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Vierte los 200 ml de leche y cocina a fuego suave unos 5 minutos, removiendo, hasta que la carne la haya absorbido casi toda.",
+            "chefInstruction": "Leche. Cocinar 5 min hasta que se absorba.",
+            "tip": "La leche es el secreto boloñés: ablanda la carne y suaviza la acidez del tomate.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Despeje os 200 ml de leite e cozinhe por cerca de 5 minutos, mexendo, até a carne absorver quase tudo.",
+            "chefInstruction": "Leite. Cozinhar 5 min até absorver.",
+            "tip": "O leite é o segredo bolonhês: amacia a carne e equilibra a acidez do tomate.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Pour di 200 ml milk and make e simmer like 5 minutes, dey stir, until di meat don drink almost all di milk.",
+            "chefInstruction": "Milk inside. Simmer 5 min till e absorb.",
+            "tip": "Milk na di Bologna secret: e dey make di meat soft and e dey balance di sourness of tomato.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "200 मिली दूध डालें और चलाते हुए लगभग 5 मिनट धीमी आँच पर पकाएँ, जब तक मांस लगभग सारा दूध सोख न ले।",
+            "chefInstruction": "दूध डालें। 5 मिनट, सोखने तक।",
+            "tip": "दूध बोलोन्या का राज़ है: यह मांस को नरम करता है और टमाटर की खटास को संतुलित करता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Add the passata and the stock, season with a little salt and pepper and bring to a gentle bubble. Turn the heat right down, partly cover and simmer very gently for 2 hours, stirring every 20 minutes or so, until thick, rich and glossy.",
+        "chefInstruction": "Passata + stock. Season. Lowest heat, partly covered, 2 h.",
+        "timerSec": 7200,
+        "tip": "The ragù should barely blip. If it gets too thick before the 2 hours are up, add a splash of water.",
+        "alerts": [
+          {
+            "atSec": 2400,
+            "message": "Stir the ragù and add a splash of water if it's catching"
+          },
+          {
+            "atSec": 4800,
+            "message": "Stir again and taste for salt"
+          },
+          {
+            "atSec": 6600,
+            "message": "Start the béchamel now so it's ready when the ragù is"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Ajoutez la passata et le bouillon, salez et poivrez légèrement et portez à petits frémissements. Baissez le feu au minimum, couvrez à moitié et laissez mijoter très doucement 2 heures en remuant toutes les 20 minutes environ, jusqu'à ce que ce soit épais, riche et brillant.",
+            "chefInstruction": "Passata + bouillon. Assaisonner. Feu minimum, mi-couvert, 2 h.",
+            "tip": "Le ragù doit à peine frémir. S'il épaissit trop avant 2 heures, ajoutez un peu d'eau.",
+            "alerts": [
+              "Remuez le ragù et ajoutez un peu d'eau s'il accroche",
+              "Remuez encore et goûtez le sel",
+              "Commencez la béchamel maintenant pour qu'elle soit prête avec le ragù"
+            ]
+          },
+          "es": {
+            "instruction": "Añade la passata y el caldo, sazona con un poco de sal y pimienta y lleva a un hervor suave. Baja el fuego al mínimo, tapa a medias y cocina muy despacio 2 horas, removiendo cada 20 minutos, hasta que esté espeso, sabroso y brillante.",
+            "chefInstruction": "Passata + caldo. Sazonar. Fuego mínimo, medio tapado, 2 h.",
+            "tip": "El ragú apenas debe burbujear. Si espesa demasiado antes de las 2 horas, añade un chorrito de agua.",
+            "alerts": [
+              "Remueve el ragú y añade un poco de agua si se pega",
+              "Remueve otra vez y prueba de sal",
+              "Empieza ahora la bechamel para que esté lista con el ragú"
+            ]
+          },
+          "pt": {
+            "instruction": "Junte a passata e o caldo, tempere com um pouco de sal e pimenta e deixe borbulhar suavemente. Abaixe o fogo ao mínimo, tampe parcialmente e cozinhe bem devagar por 2 horas, mexendo a cada 20 minutos, até ficar grosso, encorpado e brilhante.",
+            "chefInstruction": "Passata + caldo. Temperar. Fogo mínimo, semitampado, 2 h.",
+            "tip": "O ragu deve mal borbulhar. Se engrossar demais antes das 2 horas, junte um pouco de água.",
+            "alerts": [
+              "Mexa o ragu e junte um pouco de água se estiver grudando",
+              "Mexa de novo e prove o sal",
+              "Comece o bechamel agora para ficar pronto junto com o ragu"
+            ]
+          },
+          "pcm": {
+            "instruction": "Add di passata and di stock, put small salt and pepper and make e boil small. Reduce di fire reach lowest, cover am half and leave am simmer gently for 2 hours. Stir am every 20 minutes or so, until e thick, rich and shine.",
+            "chefInstruction": "Passata + stock. Season. Lowest fire, half cover, 2 h.",
+            "tip": "Di ragù suppose dey bubble small small. If e don too thick before 2 hours, add small water.",
+            "alerts": [
+              "Stir di ragù and add small water if e dey stick for pot",
+              "Stir am again and taste di salt",
+              "Start di béchamel now so e go ready same time with di ragù"
+            ]
+          },
+          "hi": {
+            "instruction": "पसाटा और स्टॉक डालें, थोड़ा नमक और काली मिर्च डालें और हल्का उबाल आने दें। आँच बिल्कुल धीमी करें, आधा ढकें और 2 घंटे बहुत धीरे पकाएँ, हर 20 मिनट में चलाएँ, जब तक गाढ़ा, समृद्ध और चमकदार न हो।",
+            "chefInstruction": "पसाटा + स्टॉक। मसाला। सबसे धीमी आँच, आधा ढका, 2 घंटे।",
+            "tip": "रागू में बस हल्के बुलबुले आने चाहिए। 2 घंटे से पहले बहुत गाढ़ा हो जाए तो थोड़ा पानी डालें।",
+            "alerts": [
+              "रागू चलाएँ और तले में लगे तो थोड़ा पानी डालें",
+              "फिर से चलाएँ और नमक चखें",
+              "अभी बेशमेल शुरू करें ताकि रागू के साथ तैयार हो"
+            ]
+          }
+        }
+      },
+      {
+        "order": 6,
+        "instruction": "Make the béchamel: warm the litre of milk. In another pan melt the butter over medium heat, stir in the flour and cook for 2 minutes. Whisk in the warm milk a ladle at a time, then cook for 10 minutes, whisking, until it coats the back of a spoon. Season with nutmeg and salt.",
+        "chefInstruction": "Butter + flour 2 min. Whisk in warm milk gradually, 10 min. Nutmeg, salt.",
+        "timerSec": 720,
+        "tip": "Adding the milk slowly and warm is the trick to a lump-free sauce. If lumps appear, whisk hard off the heat.",
+        "alerts": [
+          {
+            "atSec": 120,
+            "message": "Start adding the warm milk now, a ladle at a time"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Préparez la béchamel : faites tiédir le litre de lait. Dans une autre casserole, faites fondre le beurre à feu moyen, ajoutez la farine et cuisez 2 minutes. Incorporez le lait chaud louche par louche en fouettant, puis cuisez 10 minutes en fouettant jusqu'à ce qu'elle nappe la cuillère. Assaisonnez de muscade et de sel.",
+            "chefInstruction": "Beurre + farine 2 min. Lait chaud petit à petit, 10 min. Muscade, sel.",
+            "tip": "Ajouter le lait chaud et doucement évite les grumeaux. S'il y en a, fouettez fort hors du feu.",
+            "alerts": [
+              "Commencez à ajouter le lait chaud maintenant, louche par louche"
+            ]
+          },
+          "es": {
+            "instruction": "Haz la bechamel: calienta el litro de leche. En otro cazo derrite la mantequilla a fuego medio, añade la harina y cocina 2 minutos. Incorpora la leche caliente cucharón a cucharón batiendo, y cocina 10 minutos más, batiendo, hasta que napé la cuchara. Sazona con nuez moscada y sal.",
+            "chefInstruction": "Mantequilla + harina 2 min. Leche caliente poco a poco, 10 min. Nuez moscada, sal.",
+            "tip": "Añadir la leche caliente y despacio evita grumos. Si salen, bate fuerte fuera del fuego.",
+            "alerts": [
+              "Empieza a añadir ahora la leche caliente, cucharón a cucharón"
+            ]
+          },
+          "pt": {
+            "instruction": "Faça o bechamel: aqueça o litro de leite. Noutra panela, derreta a manteiga em fogo médio, junte a farinha e cozinhe 2 minutos. Acrescente o leite quente uma concha de cada vez, batendo, e cozinhe 10 minutos, batendo, até cobrir as costas de uma colher. Tempere com noz-moscada e sal.",
+            "chefInstruction": "Manteiga + farinha 2 min. Leite quente aos poucos, 10 min. Noz-moscada, sal.",
+            "tip": "Colocar o leite quente e aos poucos evita grumos. Se aparecerem, bata forte fora do fogo.",
+            "alerts": [
+              "Comece a juntar o leite quente agora, uma concha de cada vez"
+            ]
+          },
+          "pcm": {
+            "instruction": "Make di béchamel (white sauce): warm di 1 litre milk. For another pot, melt di butter for medium fire, add di flour and cook am 2 minutes. Dey whisk in di warm milk one ladle at a time, then cook am 10 minutes dey whisk until e thick reach to cover back of spoon. Add nutmeg and salt.",
+            "chefInstruction": "Butter + flour 2 min. Add warm milk small small, 10 min. Nutmeg, salt.",
+            "tip": "If you add di milk warm and slowly, e no go get lumps. If lumps show, comot am from fire and whisk am hard.",
+            "alerts": [
+              "Start to add di warm milk now, one ladle at a time"
+            ]
+          },
+          "hi": {
+            "instruction": "बेशमेल बनाएँ: एक लीटर दूध गुनगुना करें। दूसरे पैन में मध्यम आँच पर मक्खन पिघलाएँ, मैदा मिलाएँ और 2 मिनट पकाएँ। गुनगुना दूध एक-एक करछी डालते हुए फेंटें, फिर 10 मिनट फेंटते हुए पकाएँ जब तक सॉस चम्मच के पीछे परत न बनाए। जायफल और नमक डालें।",
+            "chefInstruction": "मक्खन + मैदा 2 मिनट। धीरे-धीरे गुनगुना दूध, 10 मिनट। जायफल, नमक।",
+            "tip": "दूध गुनगुना और धीरे डालना ही गाँठ-रहित सॉस का राज़ है। गाँठें बनें तो आँच से हटाकर ज़ोर से फेंटें।",
+            "alerts": [
+              "अभी गुनगुना दूध डालना शुरू करें, एक-एक करछी"
+            ]
+          }
+        }
+      },
+      {
+        "order": 7,
+        "instruction": "Heat the oven to 180°C fan (200°C conventional). In a 30 x 20 cm baking dish spread a thin layer of ragù, then lay over lasagne sheets. Top with ragù, a layer of béchamel and a handful of parmigiano. Repeat to make 5 layers, finishing with béchamel and a generous blanket of parmigiano.",
+        "chefInstruction": "Oven 180°C fan. Layer: ragù, sheets, ragù, béchamel, parmigiano x5. Finish béchamel + cheese.",
+        "timerSec": 0,
+        "tip": "Spread each layer right to the edges so the sheets cook evenly and don't curl up dry.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Préchauffez le four à 180 °C chaleur tournante (200 °C traditionnel). Dans un plat de 30 x 20 cm, étalez une fine couche de ragù puis des feuilles de lasagne. Couvrez de ragù, de béchamel et d'une poignée de parmigiano. Répétez pour 5 couches et terminez par la béchamel et une bonne couche de parmigiano.",
+            "chefInstruction": "Four 180 °C. Couches : ragù, pâtes, ragù, béchamel, parmigiano x5. Finir béchamel + fromage.",
+            "tip": "Étalez chaque couche jusqu'aux bords pour que les pâtes cuisent uniformément sans se dessécher.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Precalienta el horno a 180 °C con ventilador (200 °C convencional). En una fuente de 30 x 20 cm extiende una capa fina de ragú y coloca encima láminas de lasaña. Cubre con ragú, una capa de bechamel y un puñado de parmigiano. Repite hasta 5 capas y termina con bechamel y bastante parmigiano.",
+            "chefInstruction": "Horno 180 °C. Capas: ragú, láminas, ragú, bechamel, parmigiano x5. Terminar con bechamel + queso.",
+            "tip": "Extiende cada capa hasta los bordes para que las láminas se cuezan por igual y no se sequen.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Preaqueça o forno a 180 °C com ventilação (200 °C convencional). Numa travessa de 30 x 20 cm, espalhe uma camada fina de ragu e cubra com folhas de lasanha. Por cima, ragu, uma camada de bechamel e um punhado de parmigiano. Repita até 5 camadas e termine com bechamel e bastante parmigiano.",
+            "chefInstruction": "Forno 180 °C. Camadas: ragu, massa, ragu, bechamel, parmigiano x5. Finalizar bechamel + queijo.",
+            "tip": "Espalhe cada camada até as bordas para a massa cozinhar por igual e não ressecar.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Heat di oven reach 180°C fan (200°C normal oven). For 30 x 20 cm baking dish, spread thin ragù, then arrange lasagna sheets. Put ragù, white sauce and one handful parmesan for top. Repeat am reach 5 layers, finish with white sauce and plenty parmesan.",
+            "chefInstruction": "Oven 180°C fan. Layer: ragù, sheets, ragù, béchamel, cheese x5. Finish with béchamel + cheese.",
+            "tip": "Spread every layer reach di edge so di sheets go cook equal and no dry.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "ओवन 180°C फ़ैन (200°C सामान्य) पर गर्म करें। 30 x 20 सेमी बेकिंग डिश में रागू की पतली परत फैलाएँ, फिर लज़ान्या शीट्स रखें। ऊपर रागू, बेशमेल की परत और मुट्ठी भर पार्मिजानो डालें। 5 परतें बनाने तक दोहराएँ, आख़िर में बेशमेल और भरपूर पार्मिजानो डालें।",
+            "chefInstruction": "ओवन 180°C फ़ैन। परतें: रागू, शीट, रागू, बेशमेल, चीज़ x5। अंत में बेशमेल + चीज़।",
+            "tip": "हर परत किनारों तक फैलाएँ ताकि शीट्स बराबर पकें और सूखकर मुड़ें नहीं।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 8,
+        "instruction": "Cover the dish with foil and bake for 25 minutes, then remove the foil and bake for 20 minutes more until the top is golden and the edges are bubbling.",
+        "chefInstruction": "Foil on, bake 25 min. Foil off, 20 min more.",
+        "timerSec": 2700,
+        "tip": "Put a tray on the shelf below to catch any drips.",
+        "alerts": [
+          {
+            "atSec": 1500,
+            "message": "Remove the foil now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Couvrez le plat de papier aluminium et enfournez 25 minutes, puis retirez l'aluminium et cuisez encore 20 minutes jusqu'à ce que le dessus soit doré et que les bords bouillonnent.",
+            "chefInstruction": "Aluminium, 25 min. Sans aluminium, 20 min.",
+            "tip": "Placez une plaque en dessous pour récupérer les débordements.",
+            "alerts": [
+              "Retirez l'aluminium maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Cubre la fuente con papel de aluminio y hornea 25 minutos; luego quita el aluminio y hornea 20 minutos más, hasta que la superficie esté dorada y los bordes burbujeen.",
+            "chefInstruction": "Con aluminio 25 min. Sin aluminio 20 min.",
+            "tip": "Pon una bandeja debajo para recoger los goteos.",
+            "alerts": [
+              "Quita el papel de aluminio ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Cubra a travessa com papel-alumínio e asse por 25 minutos; depois retire o alumínio e asse mais 20 minutos, até o topo dourar e as bordas borbulharem.",
+            "chefInstruction": "Com alumínio 25 min. Sem alumínio 20 min.",
+            "tip": "Coloque uma assadeira na grade de baixo para aparar respingos.",
+            "alerts": [
+              "Retire o papel-alumínio agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Cover di dish with foil and bake am 25 minutes, then remove di foil and bake am another 20 minutes until di top don brown fine and di side dey bubble.",
+            "chefInstruction": "Foil on, bake 25 min. Foil off, 20 min more.",
+            "tip": "Put tray for under shelf make e catch anything wey drop.",
+            "alerts": [
+              "Remove di foil now"
+            ]
+          },
+          "hi": {
+            "instruction": "डिश को फ़ॉइल से ढकें और 25 मिनट बेक करें, फिर फ़ॉइल हटाकर 20 मिनट और बेक करें जब तक ऊपर सुनहरा न हो और किनारे बुलबुले न छोड़ें।",
+            "chefInstruction": "फ़ॉइल लगाकर 25 मिनट। फ़ॉइल हटाकर 20 मिनट।",
+            "tip": "टपकन पकड़ने के लिए नीचे वाली शेल्फ़ पर एक ट्रे रखें।",
+            "alerts": [
+              "अभी फ़ॉइल हटाएँ"
+            ]
+          }
+        }
+      },
+      {
+        "order": 9,
+        "instruction": "Let the lasagne rest on the counter for 20 minutes before cutting so the layers set and hold their shape.",
+        "chefInstruction": "Rest 20 min before slicing.",
+        "timerSec": 1200,
+        "tip": "It tastes even better the next day, so it's perfect to make ahead for a party.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Laissez reposer les lasagnes 20 minutes avant de les couper pour que les couches se tiennent.",
+            "chefInstruction": "Repos 20 min avant de couper.",
+            "tip": "Elles sont encore meilleures le lendemain : parfaites à préparer à l'avance pour une fête.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Deja reposar la lasaña 20 minutos antes de cortarla para que las capas se asienten y mantengan la forma.",
+            "chefInstruction": "Reposar 20 min antes de cortar.",
+            "tip": "Al día siguiente está aún mejor, ideal para preparar con antelación para una fiesta.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Deixe a lasanha descansar 20 minutos antes de cortar para as camadas firmarem e manterem a forma.",
+            "chefInstruction": "Descansar 20 min antes de cortar.",
+            "tip": "Fica ainda melhor no dia seguinte, perfeita para preparar antes de uma festa.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Leave di lasagna rest for 20 minutes before you cut am, so di layers go set and hold their shape.",
+            "chefInstruction": "Rest 20 min before you cut.",
+            "tip": "E dey sweet pass di next day, so e good to prepare am before party.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "काटने से पहले लज़ान्या को 20 मिनट आराम दें ताकि परतें जम जाएँ और आकार बना रहे।",
+            "chefInstruction": "काटने से पहले 20 मिनट आराम।",
+            "tip": "अगले दिन इसका स्वाद और भी अच्छा होता है, इसलिए पार्टी के लिए पहले से बनाना बढ़िया है।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 750,
+      "protein": 37.6,
+      "carbs": 50.2,
+      "fat": 44.7
+    },
+    "translations": {
+      "fr": {
+        "title": "Lasagnes à la bolognaise",
+        "storySummary": "Le grand plat du dimanche d'Émilie-Romagne : ragù mijoté, béchamel soyeuse et parmigiano, en couches."
+      },
+      "es": {
+        "title": "Lasaña a la boloñesa",
+        "storySummary": "El gran plato de domingo de Emilia-Romaña: ragú a fuego lento, bechamel sedosa y parmigiano, en capas."
+      },
+      "pt": {
+        "title": "Lasanha à bolonhesa",
+        "storySummary": "O grande prato de domingo da Emília-Romanha: ragu cozido devagar, bechamel sedoso e parmigiano, em camadas."
+      },
+      "pcm": {
+        "title": "Lasagna Bolognese",
+        "storySummary": "Di big Sunday food for Bologna: slow-cooked meat sauce, white sauce and parmesan, layer upon layer."
+      },
+      "hi": {
+        "title": "लज़ान्या आला बोलोनेज़े",
+        "storySummary": "एमिलिया-रोमान्या का रविवार वाला ख़ास व्यंजन: धीमी आँच पर पका रागू, मुलायम बेशमेल और पार्मिजानो की परतें।"
+      }
+    },
+    "relatedRecipeIds": [
+      "italy-margherita-pizza",
+      "italy-spaghetti-carbonara",
+      "uk-shepherds-pie"
+    ]
+  },
+  {
+    "id": "italy-risotto",
+    "countryId": "italy",
+    "title": "Risotto alla Milanese",
+    "slug": "risotto",
+    "emoji": "🍚",
+    "imageUrl": "",
+    "difficulty": "intermediate",
+    "prepMin": 10,
+    "cookMin": 35,
+    "servings": 4,
+    "story": "Golden saffron risotto is the pride of Milan, where rice has been grown on the wet plains of Lombardy and Piedmont for centuries. Milanese families serve it on its own or beside braised ossobuco, and the secret is patience: stirring in hot stock a ladle at a time until the grains turn creamy. Its glowing yellow colour makes even a quiet weeknight dinner feel like a celebration.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "rice",
+    "tags": [
+      "vegetarian",
+      "rice",
+      "comfort",
+      "dairy"
+    ],
+    "spiceLevel": 0,
+    "ingredients": [
+      {
+        "key": "stock",
+        "name": "Vegetable stock, hot",
+        "amount": 1.2,
+        "unit": "l",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 60,
+          "protein": 2,
+          "carbs": 10,
+          "fat": 1
+        },
+        "cost": {
+          "uk": 0.4,
+          "us": 0.8,
+          "ng": 300,
+          "gh": 4
+        },
+        "nameTranslations": {
+          "fr": "Bouillon de légumes chaud",
+          "es": "Caldo de verduras caliente",
+          "pt": "Caldo de legumes quente",
+          "pcm": "Vegetable stock, hot",
+          "hi": "गर्म वेजिटेबल स्टॉक"
+        }
+      },
+      {
+        "key": "saffron",
+        "name": "Saffron threads",
+        "amount": 0.2,
+        "unit": "g",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1,
+          "protein": 0,
+          "carbs": 0.1,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 1.5,
+          "us": 2.5,
+          "ng": 2500,
+          "gh": 30
+        },
+        "nameTranslations": {
+          "fr": "Pistils de safran",
+          "es": "Hebras de azafrán",
+          "pt": "Pistilos de açafrão",
+          "pcm": "Saffron threads",
+          "hi": "केसर के धागे"
+        }
+      },
+      {
+        "key": "onion",
+        "name": "Small onion or 2 shallots, very finely chopped",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 40,
+          "protein": 1.1,
+          "carbs": 9.3,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.15,
+          "us": 0.4,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Petit oignon ou 2 échalotes, hachés très fin",
+          "es": "Cebolla pequeña o 2 chalotas, muy picadas",
+          "pt": "Cebola pequena ou 2 chalotas, bem picadas",
+          "pcm": "Small onion, chopped very small",
+          "hi": "छोटा प्याज़ या 2 शैलट, बहुत बारीक कटे"
+        }
+      },
+      {
+        "key": "butter-cook",
+        "name": "Unsalted butter (to cook)",
+        "amount": 40,
+        "unit": "g",
+        "aisle": "dairy",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 287,
+          "protein": 0.3,
+          "carbs": 0,
+          "fat": 32.4
+        },
+        "cost": {
+          "uk": 0.32,
+          "us": 0.43,
+          "ng": 800,
+          "gh": 11
+        },
+        "nameTranslations": {
+          "fr": "Beurre doux (pour la cuisson)",
+          "es": "Mantequilla sin sal (para cocinar)",
+          "pt": "Manteiga sem sal (para refogar)",
+          "pcm": "Butter (for cooking)",
+          "hi": "बिना नमक का मक्खन (पकाने के लिए)"
+        }
+      },
+      {
+        "key": "rice",
+        "name": "Carnaroli or arborio rice",
+        "amount": 320,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "italy-carnaroli-rice",
+        "gPerCup": 200,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1140,
+          "protein": 21,
+          "carbs": 253,
+          "fat": 2
+        },
+        "cost": {
+          "uk": 1.3,
+          "us": 3.2,
+          "ng": 3500,
+          "gh": 48
+        },
+        "nameTranslations": {
+          "fr": "Riz carnaroli ou arborio",
+          "es": "Arroz carnaroli o arborio",
+          "pt": "Arroz carnaroli ou arbóreo",
+          "pcm": "Carnaroli or arborio rice",
+          "hi": "कार्नारोली या आर्बोरियो चावल"
+        }
+      },
+      {
+        "key": "wine",
+        "name": "Dry white wine (optional)",
+        "amount": 100,
+        "unit": "ml",
+        "aisle": "drinks",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": true,
+        "nutrition": {
+          "kcal": 82,
+          "protein": 0.1,
+          "carbs": 2.6,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.8,
+          "us": 1.2,
+          "ng": 1500,
+          "gh": 18
+        },
+        "nameTranslations": {
+          "fr": "Vin blanc sec (facultatif)",
+          "es": "Vino blanco seco (opcional)",
+          "pt": "Vinho branco seco (opcional)",
+          "pcm": "White wine (if you want)",
+          "hi": "ड्राई व्हाइट वाइन (वैकल्पिक)"
+        }
+      },
+      {
+        "key": "butter-finish",
+        "name": "Cold unsalted butter, cubed (to finish)",
+        "amount": 40,
+        "unit": "g",
+        "aisle": "dairy",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 287,
+          "protein": 0.3,
+          "carbs": 0,
+          "fat": 32.4
+        },
+        "cost": {
+          "uk": 0.32,
+          "us": 0.43,
+          "ng": 800,
+          "gh": 11
+        },
+        "nameTranslations": {
+          "fr": "Beurre doux froid en dés (pour finir)",
+          "es": "Mantequilla fría en dados (para terminar)",
+          "pt": "Manteiga gelada em cubos (para finalizar)",
+          "pcm": "Cold butter, cut small (for finishing)",
+          "hi": "ठंडा मक्खन, टुकड़ों में (अंत के लिए)"
+        }
+      },
+      {
+        "key": "parmigiano",
+        "name": "Parmigiano Reggiano, finely grated",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "dairy",
+        "pantryId": "italy-parmigiano-reggiano",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 235,
+          "protein": 21.5,
+          "carbs": 2,
+          "fat": 15.5
+        },
+        "cost": {
+          "uk": 1.6,
+          "us": 2.4,
+          "ng": 3100,
+          "gh": 44
+        },
+        "nameTranslations": {
+          "fr": "Parmigiano reggiano râpé fin",
+          "es": "Parmigiano reggiano rallado fino",
+          "pt": "Parmigiano reggiano ralado fino",
+          "pcm": "Parmesan cheese, grated fine",
+          "hi": "बारीक कद्दूकस पार्मिजानो"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "Salt",
+        "amount": 1,
+        "unit": "to taste",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.02,
+          "us": 0.05,
+          "ng": 20,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Sel",
+          "es": "Sal",
+          "pt": "Sal",
+          "pcm": "Salt",
+          "hi": "नमक"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Bring the stock to a gentle simmer in a saucepan and keep it hot on a back burner. Spoon 3 tablespoons of the hot stock into a small cup, crumble in the saffron and leave it to steep while you start the rice.",
+        "chefInstruction": "Stock at a simmer. Saffron steeping in 3 tbsp hot stock.",
+        "timerSec": 300,
+        "tip": "Hot stock keeps the rice cooking steadily; cold stock shocks it and makes the risotto gluey.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Portez le bouillon à frémissement dans une casserole et gardez-le chaud à l'arrière. Versez 3 c. à soupe de bouillon chaud dans une tasse, émiettez-y le safran et laissez infuser pendant que vous commencez le riz.",
+            "chefInstruction": "Bouillon frémissant. Safran infusé dans 3 c. à s. de bouillon.",
+            "tip": "Un bouillon chaud cuit le riz régulièrement ; froid, il le saisit et rend le risotto collant.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Lleva el caldo a un hervor suave en un cazo y mantenlo caliente en un fuego trasero. Pon 3 cucharadas de caldo caliente en una taza, desmenuza el azafrán dentro y deja que infusione mientras empiezas el arroz.",
+            "chefInstruction": "Caldo hirviendo suave. Azafrán en 3 cdas de caldo.",
+            "tip": "El caldo caliente mantiene la cocción constante; frío, frena el arroz y lo vuelve pastoso.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Leve o caldo a ferver suavemente numa panela e mantenha-o quente numa boca de trás. Coloque 3 colheres de sopa de caldo quente numa xícara, esfarele o açafrão e deixe em infusão enquanto começa o arroz.",
+            "chefInstruction": "Caldo fervilhando. Açafrão em 3 col. de caldo quente.",
+            "tip": "Caldo quente mantém o arroz cozinhando por igual; frio, ele trava o cozimento e deixa o risoto empapado.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Make di stock dey simmer small for one pot and keep am hot for back burner. Put 3 tablespoon of di hot stock inside small cup, crush di saffron inside and leave am soak as you dey start di rice.",
+            "chefInstruction": "Stock dey simmer. Saffron soak for 3 tbsp hot stock.",
+            "tip": "Hot stock dey make di rice cook steady. Cold stock go shock di rice and make am gum gum.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "एक सॉसपैन में स्टॉक को हल्का उबालें और पीछे वाले बर्नर पर गर्म रखें। एक छोटे कप में 3 बड़े चम्मच गर्म स्टॉक डालें, उसमें केसर मसलकर डालें और चावल शुरू करते समय भीगने दें।",
+            "chefInstruction": "स्टॉक धीमा उबलता रहे। केसर 3 चम्मच स्टॉक में भिगोएँ।",
+            "tip": "गर्म स्टॉक चावल को लगातार पकाता है; ठंडा स्टॉक उसे झटका देकर रिसोट्टो को चिपचिपा बनाता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Melt the first 40 g of butter in a wide, heavy pan over medium-low heat. Add the onion and cook gently for 6 minutes, stirring, until soft and translucent but not browned.",
+        "chefInstruction": "Butter, onion, medium-low 6 min. No colour.",
+        "timerSec": 360,
+        "tip": "A wide pan gives the rice room to cook evenly in a shallow layer.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Faites fondre les 40 premiers grammes de beurre dans une sauteuse large et épaisse à feu moyen-doux. Ajoutez l'oignon et cuisez doucement 6 minutes en remuant, jusqu'à ce qu'il soit tendre et translucide sans colorer.",
+            "chefInstruction": "Beurre, oignon, feu moyen-doux 6 min. Sans coloration.",
+            "tip": "Une sauteuse large permet au riz de cuire en couche fine et régulière.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Derrite los primeros 40 g de mantequilla en una sartén ancha y pesada a fuego medio-bajo. Añade la cebolla y cocínala 6 minutos, removiendo, hasta que esté blanda y transparente pero sin dorar.",
+            "chefInstruction": "Mantequilla, cebolla, fuego medio-bajo 6 min. Sin dorar.",
+            "tip": "Una sartén ancha deja que el arroz se cueza en capa fina y por igual.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Derreta os primeiros 40 g de manteiga numa panela larga e pesada em fogo médio-baixo. Junte a cebola e cozinhe devagar por 6 minutos, mexendo, até ficar macia e translúcida, sem dourar.",
+            "chefInstruction": "Manteiga, cebola, fogo médio-baixo 6 min. Sem dourar.",
+            "tip": "Uma panela larga deixa o arroz cozinhar numa camada fina e uniforme.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Melt di first 40 g butter for wide heavy pan for medium-low fire. Add di onion and cook am gently 6 minutes, dey stir, until e soft and clear but e no brown.",
+            "chefInstruction": "Butter, onion, medium-low 6 min. No brown am.",
+            "tip": "Wide pan dey give di rice space to cook equal.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "चौड़े, भारी पैन में मध्यम-धीमी आँच पर पहला 40 ग्राम मक्खन पिघलाएँ। प्याज़ डालें और 6 मिनट धीरे-धीरे चलाते हुए पकाएँ, जब तक नरम और पारदर्शी न हो पर भूरा न हो।",
+            "chefInstruction": "मक्खन, प्याज़, मध्यम-धीमी 6 मिनट। भूरा नहीं।",
+            "tip": "चौड़ा पैन चावल को पतली परत में बराबर पकने की जगह देता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Add the rice (don't rinse it) and stir for 2 minutes over medium heat until every grain is coated in butter, hot to the touch and the edges look translucent.",
+        "chefInstruction": "Rice in, unwashed. Toast 2 min.",
+        "timerSec": 120,
+        "tip": "This toasting, the tostatura, seals the grains so they stay distinct while releasing creamy starch.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Ajoutez le riz (sans le rincer) et remuez 2 minutes à feu moyen, jusqu'à ce que chaque grain soit enrobé de beurre, bien chaud et translucide sur les bords.",
+            "chefInstruction": "Riz, non rincé. Nacrer 2 min.",
+            "tip": "Ce nacrage, la tostatura, scelle les grains : ils restent séparés tout en libérant un amidon crémeux.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Añade el arroz (sin lavarlo) y remueve 2 minutos a fuego medio, hasta que cada grano esté cubierto de mantequilla, caliente y con los bordes translúcidos.",
+            "chefInstruction": "Arroz sin lavar. Tostar 2 min.",
+            "tip": "Este tostado, la tostatura, sella los granos para que queden sueltos mientras sueltan almidón cremoso.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Junte o arroz (sem lavar) e mexa por 2 minutos em fogo médio, até cada grão estar envolvido em manteiga, bem quente e com as bordas translúcidas.",
+            "chefInstruction": "Arroz sem lavar. Tostar 2 min.",
+            "tip": "Essa tostatura sela os grãos para continuarem soltos enquanto liberam amido cremoso.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Add di rice (no wash am o) and stir am 2 minutes for medium fire until butter cover every grain, e hot and di side don clear.",
+            "chefInstruction": "Rice inside, no wash. Toast 2 min.",
+            "tip": "Dis toasting dey seal di rice so e no go scatter, but e go still release creamy starch.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "चावल डालें (धोएँ नहीं) और मध्यम आँच पर 2 मिनट चलाएँ, जब तक हर दाने पर मक्खन लग जाए, वह गर्म हो जाए और किनारे पारदर्शी दिखें।",
+            "chefInstruction": "बिना धोए चावल डालें। 2 मिनट भूनें।",
+            "tip": "यह भूनना (तोस्तातूरा) दानों को सील करता है, ताकि वे अलग रहें और मलाईदार स्टार्च छोड़ें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "If using wine, pour it in now and stir for about 1 minute until the sharp smell has gone and it has nearly evaporated. If not, add a first ladle of stock instead.",
+        "chefInstruction": "Wine in, stir 1 min to evaporate (or first ladle of stock).",
+        "timerSec": 60,
+        "tip": "Skipping wine? Stir 1 tsp of lemon juice into the risotto at the very end for the same gentle acidity.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Si vous utilisez du vin, versez-le maintenant et remuez environ 1 minute jusqu'à ce que l'odeur piquante disparaisse et qu'il soit presque évaporé. Sinon, ajoutez une première louche de bouillon.",
+            "chefInstruction": "Vin, remuer 1 min pour évaporer (ou 1re louche de bouillon).",
+            "tip": "Sans vin ? Ajoutez 1 c. à café de jus de citron tout à la fin pour la même légère acidité.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Si usas vino, viértelo ahora y remueve 1 minuto hasta que desaparezca el olor fuerte y casi se evapore. Si no, añade el primer cucharón de caldo.",
+            "chefInstruction": "Vino, remover 1 min hasta evaporar (o primer cucharón de caldo).",
+            "tip": "¿Sin vino? Añade 1 cdta de zumo de limón al final para la misma acidez suave.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Se for usar vinho, despeje agora e mexa por cerca de 1 minuto, até o cheiro forte sumir e quase evaporar. Se não, junte a primeira concha de caldo.",
+            "chefInstruction": "Vinho, mexer 1 min até evaporar (ou 1ª concha de caldo).",
+            "tip": "Sem vinho? Junte 1 col. de chá de suco de limão no fim para a mesma acidez suave.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "If you dey use wine, pour am now and stir am like 1 minute until di strong smell go and e don almost dry. If you no dey use wine, add di first ladle of stock instead.",
+            "chefInstruction": "Wine inside, stir 1 min make e dry (or first ladle of stock).",
+            "tip": "No wine? Add 1 tsp lemon juice for di end, e go give di same small sour taste.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "अगर वाइन इस्तेमाल कर रहे हैं तो अभी डालें और लगभग 1 मिनट चलाएँ जब तक तीखी गंध चली न जाए और वह लगभग सूख न जाए। अगर नहीं, तो पहली करछी स्टॉक डालें।",
+            "chefInstruction": "वाइन डालें, 1 मिनट (या स्टॉक की पहली करछी)।",
+            "tip": "वाइन नहीं? अंत में 1 छोटा चम्मच नींबू रस मिलाएँ, वही हल्की खटास मिलेगी।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Add the hot stock one ladle at a time, stirring often and adding the next ladle only when the last has almost been absorbed. Keep it at a lively simmer. After 8 minutes stir in the saffron and its liquid. Cook for about 17 minutes in total, until the rice is tender with just a tiny bite in the centre.",
+        "chefInstruction": "Stock ladle by ladle, stirring, ~17 min. Saffron in at 8 min.",
+        "timerSec": 1020,
+        "tip": "You may not need all the stock, or you may need a splash of hot water: trust the taste of the rice, not the measuring jug.",
+        "alerts": [
+          {
+            "atSec": 480,
+            "message": "Stir in the saffron and its liquid now"
+          },
+          {
+            "atSec": 840,
+            "message": "Start tasting the rice: it should be nearly tender with a slight bite"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Ajoutez le bouillon chaud louche par louche en remuant souvent, et n'ajoutez la suivante que lorsque la précédente est presque absorbée. Gardez un frémissement vif. Au bout de 8 minutes, incorporez le safran et son liquide. Cuisez environ 17 minutes au total, jusqu'à ce que le riz soit tendre avec un léger croquant au cœur.",
+            "chefInstruction": "Bouillon louche par louche, ~17 min. Safran à 8 min.",
+            "tip": "Vous n'utiliserez peut-être pas tout le bouillon, ou il faudra un peu d'eau chaude : fiez-vous au goût du riz, pas au verre doseur.",
+            "alerts": [
+              "Incorporez le safran et son liquide maintenant",
+              "Commencez à goûter : le riz doit être presque tendre, encore un peu ferme"
+            ]
+          },
+          "es": {
+            "instruction": "Añade el caldo caliente cucharón a cucharón, removiendo a menudo, y añade el siguiente solo cuando el anterior casi se haya absorbido. Mantén un hervor vivo. A los 8 minutos incorpora el azafrán con su líquido. Cocina unos 17 minutos en total, hasta que el arroz esté tierno con un ligero punto en el centro.",
+            "chefInstruction": "Caldo cucharón a cucharón, ~17 min. Azafrán a los 8 min.",
+            "tip": "Puede que no uses todo el caldo, o que necesites un poco de agua caliente: fíate del sabor del arroz, no del medidor.",
+            "alerts": [
+              "Incorpora ahora el azafrán con su líquido",
+              "Empieza a probar el arroz: debe estar casi tierno, con un ligero punto"
+            ]
+          },
+          "pt": {
+            "instruction": "Junte o caldo quente uma concha de cada vez, mexendo sempre, e só acrescente a próxima quando a anterior estiver quase absorvida. Mantenha uma fervura viva. Aos 8 minutos, junte o açafrão com o líquido. Cozinhe cerca de 17 minutos no total, até o arroz ficar macio com um leve ponto no centro.",
+            "chefInstruction": "Caldo concha a concha, ~17 min. Açafrão aos 8 min.",
+            "tip": "Talvez não use todo o caldo, ou precise de um pouco de água quente: confie no sabor do arroz, não no medidor.",
+            "alerts": [
+              "Junte agora o açafrão com o líquido",
+              "Comece a provar o arroz: deve estar quase macio, com leve ponto"
+            ]
+          },
+          "pcm": {
+            "instruction": "Dey add di hot stock one ladle at a time, dey stir am well, and only add di next one when di rice don almost drink di last one. Make e dey bubble well. After 8 minutes, add di saffron and di water wey e soak. Cook am like 17 minutes total, until di rice soft but still get small strength for middle.",
+            "chefInstruction": "Stock one ladle at a time, ~17 min. Saffron at 8 min.",
+            "tip": "You fit no use all di stock, or you fit need small hot water: taste di rice, no follow measuring cup only.",
+            "alerts": [
+              "Add di saffron and di water wey e soak now",
+              "Start to taste di rice: e suppose almost soft with small strength"
+            ]
+          },
+          "hi": {
+            "instruction": "गर्म स्टॉक एक-एक करछी डालें, बार-बार चलाएँ, और अगली करछी तभी डालें जब पिछली लगभग सोख ली जाए। हल्का तेज़ उबाल बनाए रखें। 8 मिनट बाद केसर और उसका पानी मिलाएँ। कुल लगभग 17 मिनट पकाएँ, जब तक चावल नरम हो पर बीच में हल्की सख़्ती बची रहे।",
+            "chefInstruction": "एक-एक करछी स्टॉक, ~17 मिनट। 8 मिनट पर केसर।",
+            "tip": "हो सकता है पूरा स्टॉक न लगे, या थोड़ा गर्म पानी लगे: मापने वाले कप पर नहीं, चावल के स्वाद पर भरोसा करें।",
+            "alerts": [
+              "अभी केसर और उसका पानी मिलाएँ",
+              "चावल चखना शुरू करें: लगभग नरम, हल्की सख़्ती के साथ होना चाहिए"
+            ]
+          }
+        }
+      },
+      {
+        "order": 6,
+        "instruction": "Take the pan off the heat. Add the cold cubed butter and the parmigiano and beat vigorously with a wooden spoon for about 1 minute. This is the mantecatura: the risotto should turn creamy and flow like a slow wave when you shake the pan. Taste and add salt if needed.",
+        "chefInstruction": "Off heat. Cold butter + parmigiano, beat 1 min. Season.",
+        "timerSec": 60,
+        "tip": "If it's stiff, beat in another splash of hot stock. Risotto should be all'onda, loose enough to ripple.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Retirez la sauteuse du feu. Ajoutez le beurre froid en dés et le parmigiano et battez énergiquement à la cuillère en bois environ 1 minute. C'est la mantecatura : le risotto devient crémeux et ondule comme une vague lente quand on secoue la sauteuse. Goûtez et salez si besoin.",
+            "chefInstruction": "Hors du feu. Beurre froid + parmigiano, battre 1 min. Saler.",
+            "tip": "S'il est trop ferme, ajoutez un peu de bouillon chaud. Le risotto doit être all'onda, assez souple pour onduler.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Retira la sartén del fuego. Añade la mantequilla fría en dados y el parmigiano y bate con energía con una cuchara de madera 1 minuto. Es la mantecatura: el risotto debe quedar cremoso y moverse como una ola lenta al sacudir la sartén. Prueba y sala si hace falta.",
+            "chefInstruction": "Fuera del fuego. Mantequilla fría + parmigiano, batir 1 min. Salar.",
+            "tip": "Si está duro, añade un chorrito de caldo caliente. Debe quedar all'onda, suelto como una ola.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Tire a panela do fogo. Junte a manteiga gelada em cubos e o parmigiano e bata vigorosamente com a colher de pau por cerca de 1 minuto. É a mantecatura: o risoto deve ficar cremoso e ondular como uma onda lenta ao sacudir a panela. Prove e acerte o sal.",
+            "chefInstruction": "Fora do fogo. Manteiga gelada + parmigiano, bater 1 min. Sal.",
+            "tip": "Se estiver firme, junte um pouco de caldo quente. O risoto deve ficar all'onda, solto como uma onda.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Comot di pan from fire. Add di cold butter and di parmesan and beat am well well with wooden spoon like 1 minute. Dem dey call am mantecatura: di risotto go turn creamy and e go move like slow wave when you shake di pan. Taste am and add salt if e need.",
+            "chefInstruction": "Off fire. Cold butter + parmesan, beat 1 min. Salt.",
+            "tip": "If e too stiff, add small hot stock. Risotto suppose dey loose like wave.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "पैन को आँच से हटाएँ। ठंडे मक्खन के टुकड़े और पार्मिजानो डालें और लकड़ी के चम्मच से लगभग 1 मिनट ज़ोर से फेंटें। यह मान्तेकातूरा है: रिसोट्टो मलाईदार हो जाना चाहिए और पैन हिलाने पर धीमी लहर की तरह बहना चाहिए। चखकर ज़रूरत हो तो नमक डालें।",
+            "chefInstruction": "आँच से हटाएँ। ठंडा मक्खन + पार्मिजानो, 1 मिनट फेंटें। नमक।",
+            "tip": "अगर सख़्त लगे तो थोड़ा गर्म स्टॉक और फेंटें। रिसोट्टो 'आल'ओन्दा' यानी लहर जैसा ढीला होना चाहिए।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 7,
+        "instruction": "Cover the pan and let the risotto rest for 2 minutes so the flavours settle and the texture turns silky.",
+        "chefInstruction": "Cover, rest 2 min.",
+        "timerSec": 120,
+        "tip": "Warm your plates now: risotto thickens quickly on a cold plate.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Couvrez et laissez reposer le risotto 2 minutes pour que les saveurs se posent et que la texture devienne soyeuse.",
+            "chefInstruction": "Couvrir, repos 2 min.",
+            "tip": "Chauffez les assiettes maintenant : le risotto épaissit vite dans une assiette froide.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Tapa la sartén y deja reposar el risotto 2 minutos para que los sabores se asienten y la textura quede sedosa.",
+            "chefInstruction": "Tapar, reposar 2 min.",
+            "tip": "Calienta los platos ahora: el risotto espesa rápido en un plato frío.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Tampe a panela e deixe o risoto descansar 2 minutos para os sabores assentarem e a textura ficar sedosa.",
+            "chefInstruction": "Tampar, descansar 2 min.",
+            "tip": "Aqueça os pratos agora: o risoto engrossa rápido num prato frio.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Cover di pan and leave di risotto rest 2 minutes so di taste go settle and e go smooth.",
+            "chefInstruction": "Cover, rest 2 min.",
+            "tip": "Warm your plates now: risotto dey thick quick for cold plate.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "पैन ढकें और रिसोट्टो को 2 मिनट आराम दें ताकि स्वाद जम जाए और बनावट रेशमी हो जाए।",
+            "chefInstruction": "ढकें, 2 मिनट आराम।",
+            "tip": "अभी प्लेटें गर्म करें: ठंडी प्लेट पर रिसोट्टो जल्दी गाढ़ा हो जाता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 8,
+        "instruction": "Spoon the risotto onto warm flat plates and tap the underside of each plate so it spreads into an even layer. Serve straight away with extra parmigiano at the table.",
+        "chefInstruction": "Plate flat, tap to spread. Serve now.",
+        "timerSec": 0,
+        "tip": "In Milan it's eaten from the edges inwards with a fork, where it has cooled slightly.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Déposez le risotto dans des assiettes plates chaudes et tapotez le dessous de chaque assiette pour qu'il s'étale en couche régulière. Servez aussitôt avec du parmigiano à table.",
+            "chefInstruction": "Assiettes plates, tapoter pour étaler. Servir.",
+            "tip": "À Milan, on le mange à la fourchette en partant des bords, là où il a un peu refroidi.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Sirve el risotto en platos llanos calientes y golpea suavemente la base de cada plato para que se extienda en una capa uniforme. Sirve al momento con más parmigiano en la mesa.",
+            "chefInstruction": "Platos llanos, golpear para extender. Servir ya.",
+            "tip": "En Milán se come con tenedor desde los bordes hacia dentro, donde se ha enfriado un poco.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Coloque o risoto em pratos rasos aquecidos e bata de leve por baixo de cada prato para ele se espalhar numa camada uniforme. Sirva na hora com mais parmigiano à mesa.",
+            "chefInstruction": "Pratos rasos, bater para espalhar. Servir já.",
+            "tip": "Em Milão come-se com garfo, das bordas para o centro, onde já esfriou um pouco.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Dish di risotto for warm flat plate and knock di bottom of di plate small so e spread equal. Serve am sharp sharp with extra parmesan for table.",
+            "chefInstruction": "Flat plate, knock am to spread. Serve now.",
+            "tip": "For Milan, dem dey chop am with fork from di side go middle, where e don cool small.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "रिसोट्टो को गर्म, सपाट प्लेटों पर डालें और हर प्लेट के नीचे हल्के से थपथपाएँ ताकि वह बराबर परत में फैल जाए। मेज़ पर अतिरिक्त पार्मिजानो के साथ तुरंत परोसें।",
+            "chefInstruction": "सपाट प्लेट, थपथपाकर फैलाएँ। तुरंत परोसें।",
+            "tip": "मिलान में इसे काँटे से किनारों से बीच की ओर खाया जाता है, जहाँ यह थोड़ा ठंडा हो चुका होता है।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 533,
+      "protein": 11.6,
+      "carbs": 69.2,
+      "fat": 20.9
+    },
+    "translations": {
+      "fr": {
+        "title": "Risotto à la milanaise",
+        "storySummary": "Le risotto doré au safran de Milan, cuit patiemment louche par louche jusqu'à devenir crémeux."
+      },
+      "es": {
+        "title": "Risotto a la milanesa",
+        "storySummary": "El risotto dorado de azafrán de Milán, cocinado con paciencia cucharón a cucharón hasta quedar cremoso."
+      },
+      "pt": {
+        "title": "Risoto à milanesa",
+        "storySummary": "O risoto dourado de açafrão de Milão, cozido com paciência, concha a concha, até ficar cremoso."
+      },
+      "pcm": {
+        "title": "Milan Saffron Risotto",
+        "storySummary": "Milan yellow saffron rice wey dem dey cook with patience, one ladle of stock at a time, till e creamy."
+      },
+      "hi": {
+        "title": "रिसोट्टो आला मिलानेज़े (केसर रिसोट्टो)",
+        "storySummary": "मिलान का सुनहरा केसर रिसोट्टो, जो धैर्य से एक-एक करछी स्टॉक डालकर मलाईदार बनाया जाता है।"
+      }
+    },
+    "relatedRecipeIds": [
+      "italy-spaghetti-carbonara",
+      "nigeria-jollof-rice",
+      "india-biryani"
+    ]
+  },
+  {
+    "id": "italy-tiramisu",
+    "countryId": "italy",
+    "title": "Tiramisù",
+    "slug": "tiramisu",
+    "emoji": "🍰",
+    "imageUrl": "",
+    "difficulty": "beginner",
+    "prepMin": 30,
+    "cookMin": 0,
+    "servings": 8,
+    "story": "Tiramisù means 'pick me up', and this layered dessert of coffee-soaked savoiardi and mascarpone cream has been lifting spirits since it appeared in the Veneto in the second half of the 20th century. Treviso and Friuli both proudly claim it, and the early versions served there were made without any alcohol, just like this one. It needs no oven, only patience while it rests overnight in the fridge.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "dessert",
+    "tags": [
+      "dessert",
+      "sweet",
+      "party",
+      "impressive",
+      "dairy",
+      "caffeinated"
+    ],
+    "spiceLevel": 0,
+    "ingredients": [
+      {
+        "key": "espresso",
+        "name": "Strong espresso or moka coffee, cooled",
+        "amount": 400,
+        "unit": "ml",
+        "aisle": "drinks",
+        "pantryId": "italy-ground-espresso",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 8,
+          "protein": 0.5,
+          "carbs": 0,
+          "fat": 0.7
+        },
+        "cost": {
+          "uk": 0.6,
+          "us": 0.95,
+          "ng": 900,
+          "gh": 13
+        },
+        "nameTranslations": {
+          "fr": "Espresso fort, refroidi",
+          "es": "Café espresso fuerte, frío",
+          "pt": "Café espresso forte, frio",
+          "pcm": "Strong coffee, cold",
+          "hi": "ठंडी की हुई कड़क एस्प्रेसो कॉफ़ी"
+        }
+      },
+      {
+        "key": "eggs",
+        "name": "Very fresh large eggs, separated",
+        "amount": 4,
+        "unit": "piece",
+        "aisle": "dairy",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 286,
+          "protein": 25,
+          "carbs": 1.5,
+          "fat": 19
+        },
+        "cost": {
+          "uk": 0.8,
+          "us": 1.2,
+          "ng": 1000,
+          "gh": 10
+        },
+        "nameTranslations": {
+          "fr": "Gros œufs très frais, séparés",
+          "es": "Huevos grandes muy frescos, separados",
+          "pt": "Ovos grandes bem frescos, separados",
+          "pcm": "Fresh big eggs, separate di yolk and white",
+          "hi": "बहुत ताज़े बड़े अंडे, ज़र्दी-सफ़ेदी अलग"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "Caster sugar",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": 200,
+        "optional": false,
+        "nutrition": {
+          "kcal": 400,
+          "protein": 0,
+          "carbs": 100,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.2,
+          "ng": 250,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Sucre en poudre",
+          "es": "Azúcar extrafino",
+          "pt": "Açúcar refinado",
+          "pcm": "Fine sugar",
+          "hi": "बारीक चीनी"
+        }
+      },
+      {
+        "key": "mascarpone",
+        "name": "Mascarpone, fridge-cold",
+        "amount": 500,
+        "unit": "g",
+        "aisle": "dairy",
+        "pantryId": "italy-mascarpone",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 2150,
+          "protein": 23,
+          "carbs": 20,
+          "fat": 220
+        },
+        "cost": {
+          "uk": 2.58,
+          "us": 8.96,
+          "ng": 13000,
+          "gh": 190
+        },
+        "nameTranslations": {
+          "fr": "Mascarpone bien froid",
+          "es": "Mascarpone muy frío",
+          "pt": "Mascarpone gelado",
+          "pcm": "Mascarpone, cold from fridge",
+          "hi": "फ़्रिज से ठंडा मस्कारपोने"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "Fine salt",
+        "amount": 1,
+        "unit": "pinch",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.01,
+          "us": 0.01,
+          "ng": 10,
+          "gh": 0.2
+        },
+        "nameTranslations": {
+          "fr": "Pincée de sel",
+          "es": "Pizca de sal",
+          "pt": "Pitada de sal",
+          "pcm": "Small salt",
+          "hi": "चुटकी भर नमक"
+        }
+      },
+      {
+        "key": "savoiardi",
+        "name": "Savoiardi (ladyfinger biscuits)",
+        "amount": 300,
+        "unit": "g",
+        "aisle": "bakery",
+        "pantryId": "italy-savoiardi",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1170,
+          "protein": 24,
+          "carbs": 240,
+          "fat": 12
+        },
+        "cost": {
+          "uk": 1.8,
+          "us": 6.4,
+          "ng": 5250,
+          "gh": 75
+        },
+        "nameTranslations": {
+          "fr": "Biscuits à la cuillère",
+          "es": "Bizcochos de soletilla",
+          "pt": "Biscoitos champanhe",
+          "pcm": "Ladyfinger biscuit",
+          "hi": "सवोयार्डी बिस्कुट"
+        }
+      },
+      {
+        "key": "cocoa",
+        "name": "Unsweetened cocoa powder",
+        "amount": 20,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 46,
+          "protein": 4,
+          "carbs": 11,
+          "fat": 2.7
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.45,
+          "ng": 600,
+          "gh": 8
+        },
+        "nameTranslations": {
+          "fr": "Cacao en poudre non sucré",
+          "es": "Cacao en polvo sin azúcar",
+          "pt": "Cacau em pó sem açúcar",
+          "pcm": "Cocoa powder (no sugar)",
+          "hi": "बिना चीनी का कोको पाउडर"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Brew 400 ml of strong espresso or moka-pot coffee, pour it into a shallow dish and leave it to cool completely, about 20 minutes.",
+        "chefInstruction": "Brew 400 ml espresso. Cool 20 min in a shallow dish.",
+        "timerSec": 1200,
+        "tip": "Hot coffee melts the biscuits. Speed it up by setting the dish over a bowl of iced water.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Préparez 400 ml d'espresso fort ou de café à la cafetière italienne, versez-le dans un plat peu profond et laissez-le refroidir complètement, environ 20 minutes.",
+            "chefInstruction": "400 ml d'espresso. Refroidir 20 min dans un plat creux.",
+            "tip": "Un café chaud fait fondre les biscuits. Pour aller plus vite, posez le plat sur un bol d'eau glacée.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Prepara 400 ml de espresso fuerte o café de cafetera moka, viértelo en una fuente poco honda y deja que se enfríe del todo, unos 20 minutos.",
+            "chefInstruction": "400 ml de espresso. Enfriar 20 min en fuente baja.",
+            "tip": "El café caliente deshace los bizcochos. Acelera poniendo la fuente sobre un bol con agua helada.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Prepare 400 ml de espresso forte ou café de cafeteira italiana, despeje numa travessa rasa e deixe esfriar completamente, cerca de 20 minutos.",
+            "chefInstruction": "400 ml de espresso. Esfriar 20 min em travessa rasa.",
+            "tip": "Café quente desmancha os biscoitos. Para acelerar, apoie a travessa numa tigela com água gelada.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Make 400 ml strong espresso or moka coffee, pour am inside flat dish and leave am make e cool well well, like 20 minutes.",
+            "chefInstruction": "Make 400 ml espresso. Cool 20 min for flat dish.",
+            "tip": "Hot coffee go melt di biscuits. To make am cool fast, put di dish on top bowl of ice water.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "400 मिली कड़क एस्प्रेसो या मोका कॉफ़ी बनाएँ, एक उथली डिश में डालें और पूरी तरह ठंडा होने दें, लगभग 20 मिनट।",
+            "chefInstruction": "400 मिली एस्प्रेसो बनाएँ। उथली डिश में 20 मिनट ठंडा करें।",
+            "tip": "गर्म कॉफ़ी बिस्कुट गला देती है। जल्दी ठंडा करने के लिए डिश को बर्फ़ीले पानी के कटोरे पर रखें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Separate the eggs, putting the whites in a spotlessly clean bowl. Whisk the yolks with the sugar for about 5 minutes, with an electric whisk if you have one, until very pale, thick and the mixture falls in a ribbon.",
+        "chefInstruction": "Separate eggs. Whisk yolks + sugar 5 min to a pale ribbon.",
+        "timerSec": 300,
+        "tip": "Use the freshest eggs you can, or pasteurised eggs, since they are not cooked. Not recommended for pregnant women unless pasteurised.",
+        "alerts": [
+          {
+            "atSec": 150,
+            "message": "Scrape down the sides of the bowl now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Séparez les œufs en mettant les blancs dans un bol parfaitement propre. Fouettez les jaunes avec le sucre environ 5 minutes, au batteur électrique si possible, jusqu'à ce que le mélange soit très pâle, épais et fasse le ruban.",
+            "chefInstruction": "Séparer les œufs. Jaunes + sucre 5 min jusqu'au ruban.",
+            "tip": "Prenez des œufs extra-frais ou pasteurisés, car ils ne sont pas cuits. Déconseillé aux femmes enceintes sauf œufs pasteurisés.",
+            "alerts": [
+              "Raclez les parois du bol maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Separa los huevos, poniendo las claras en un bol muy limpio. Bate las yemas con el azúcar unos 5 minutos, con batidora eléctrica si tienes, hasta que estén muy pálidas, espesas y caigan formando una cinta.",
+            "chefInstruction": "Separar huevos. Yemas + azúcar 5 min hasta hacer cinta.",
+            "tip": "Usa huevos muy frescos o pasteurizados, ya que no se cocinan. No recomendado en el embarazo salvo con huevo pasteurizado.",
+            "alerts": [
+              "Rebaña ahora las paredes del bol"
+            ]
+          },
+          "pt": {
+            "instruction": "Separe os ovos, colocando as claras numa tigela bem limpa. Bata as gemas com o açúcar por cerca de 5 minutos, com batedeira se tiver, até ficarem bem claras, grossas e caírem em fita.",
+            "chefInstruction": "Separar ovos. Gemas + açúcar 5 min até formar fita.",
+            "tip": "Use ovos bem frescos ou pasteurizados, pois não são cozidos. Não recomendado na gravidez, salvo com ovos pasteurizados.",
+            "alerts": [
+              "Raspe agora as laterais da tigela"
+            ]
+          },
+          "pcm": {
+            "instruction": "Separate di eggs, put di white inside very clean bowl. Whisk di yolk with di sugar like 5 minutes (use electric mixer if you get) until e turn very pale, thick, and e dey fall like ribbon.",
+            "chefInstruction": "Separate eggs. Whisk yolk + sugar 5 min till e pale.",
+            "tip": "Use very fresh eggs or pasteurised eggs because dem no go cook am. Pregnant woman no suppose chop am unless di eggs pasteurised.",
+            "alerts": [
+              "Scrape di side of di bowl now"
+            ]
+          },
+          "hi": {
+            "instruction": "अंडों की ज़र्दी और सफ़ेदी अलग करें, सफ़ेदी को बिल्कुल साफ़ कटोरे में रखें। ज़र्दी को चीनी के साथ लगभग 5 मिनट फेंटें, हो सके तो इलेक्ट्रिक बीटर से, जब तक मिश्रण बहुत हल्के रंग का, गाढ़ा न हो और रिबन की तरह न गिरे।",
+            "chefInstruction": "अंडे अलग करें। ज़र्दी + चीनी 5 मिनट, रिबन बनने तक।",
+            "tip": "सबसे ताज़े या पाश्चुरीकृत अंडे लें, क्योंकि ये पकते नहीं। गर्भवती महिलाओं के लिए पाश्चुरीकृत अंडों के बिना उचित नहीं।",
+            "alerts": [
+              "अभी कटोरे के किनारे खुरचें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Add the cold mascarpone to the yolks and beat for about 1 minute, just until smooth and thick. Stop as soon as it comes together.",
+        "chefInstruction": "Beat in cold mascarpone, 1 min, just smooth.",
+        "timerSec": 60,
+        "tip": "Over-beaten mascarpone turns grainy and can split, so go gently.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Ajoutez le mascarpone froid aux jaunes et battez environ 1 minute, juste jusqu'à ce que ce soit lisse et épais. Arrêtez dès que c'est homogène.",
+            "chefInstruction": "Mascarpone froid, battre 1 min, juste lisse.",
+            "tip": "Trop battu, le mascarpone devient granuleux et peut trancher : allez-y doucement.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Añade el mascarpone frío a las yemas y bate 1 minuto, solo hasta que esté liso y espeso. Para en cuanto se integre.",
+            "chefInstruction": "Mascarpone frío, batir 1 min, solo hasta alisar.",
+            "tip": "Si lo bates de más se vuelve granuloso y puede cortarse: con suavidad.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Junte o mascarpone gelado às gemas e bata por cerca de 1 minuto, só até ficar liso e grosso. Pare assim que incorporar.",
+            "chefInstruction": "Mascarpone gelado, bater 1 min, só até alisar.",
+            "tip": "Mascarpone batido demais fica granulado e pode talhar, vá com calma.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Add di cold mascarpone to di yolk mix and beat am like 1 minute, just until e smooth and thick. Stop once e don mix.",
+            "chefInstruction": "Beat in cold mascarpone 1 min, just smooth.",
+            "tip": "If you beat mascarpone too much, e go turn like sand and fit scatter, so take am easy.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "ठंडा मस्कारपोने ज़र्दी में डालें और लगभग 1 मिनट फेंटें, बस चिकना और गाढ़ा होने तक। एक जैसा होते ही रुक जाएँ।",
+            "chefInstruction": "ठंडा मस्कारपोने, 1 मिनट, बस चिकना।",
+            "tip": "ज़्यादा फेंटा मस्कारपोने दानेदार होकर फट सकता है, इसलिए धीरे करें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Add the pinch of salt to the egg whites and whisk for about 3 minutes until they hold stiff peaks that don't flop over when you lift the whisk.",
+        "chefInstruction": "Whites + pinch salt, stiff peaks, ~3 min.",
+        "timerSec": 180,
+        "tip": "Any trace of yolk or grease stops whites whipping, so wipe the bowl with a little lemon juice first.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Ajoutez la pincée de sel aux blancs et fouettez environ 3 minutes jusqu'à obtenir des pics fermes qui ne retombent pas quand on soulève le fouet.",
+            "chefInstruction": "Blancs + sel, en neige ferme, ~3 min.",
+            "tip": "La moindre trace de jaune ou de gras empêche les blancs de monter : essuyez le bol avec un peu de citron.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Añade la pizca de sal a las claras y bate unos 3 minutos hasta que formen picos firmes que no se caigan al levantar las varillas.",
+            "chefInstruction": "Claras + sal, a punto de nieve firme, ~3 min.",
+            "tip": "Cualquier resto de yema o grasa impide que monten: limpia el bol con un poco de limón antes.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Junte a pitada de sal às claras e bata por cerca de 3 minutos até formar picos firmes que não caem ao levantar o batedor.",
+            "chefInstruction": "Claras + sal, ponto de neve firme, ~3 min.",
+            "tip": "Qualquer resto de gema ou gordura impede as claras de crescer: passe um pouco de limão na tigela antes.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Add di small salt to di egg white and whisk am like 3 minutes until e stand strong for peak, e no go fall when you lift di whisk.",
+            "chefInstruction": "Egg white + salt, whisk stiff, ~3 min.",
+            "tip": "If small yolk or oil touch di white, e no go rise. Clean di bowl with small lemon first.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "सफ़ेदी में चुटकी भर नमक डालें और लगभग 3 मिनट फेंटें जब तक सख़्त चोटियाँ न बन जाएँ जो व्हिस्क उठाने पर गिरें नहीं।",
+            "chefInstruction": "सफ़ेदी + नमक, सख़्त चोटियाँ, ~3 मिनट।",
+            "tip": "ज़र्दी या चिकनाई का ज़रा-सा अंश भी सफ़ेदी को फूलने नहीं देता, पहले कटोरे को थोड़े नींबू से पोंछें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Fold the whites into the mascarpone mixture in three additions with a large spoon or spatula, cutting down through the middle and turning the bowl, until no white streaks remain. Keep as much air in as you can.",
+        "chefInstruction": "Fold whites into mascarpone in 3 goes. Keep the air.",
+        "timerSec": 0,
+        "tip": "Mix the first spoonful in firmly to loosen it; fold the rest in gently.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Incorporez les blancs au mélange au mascarpone en trois fois avec une grande cuillère ou une maryse, en coupant par le centre et en tournant le bol, jusqu'à ce qu'il n'y ait plus de traces blanches. Gardez le plus d'air possible.",
+            "chefInstruction": "Incorporer les blancs en 3 fois. Garder l'air.",
+            "tip": "Mélangez franchement la première cuillerée pour détendre, puis incorporez le reste délicatement.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Incorpora las claras a la mezcla de mascarpone en tres veces con una cuchara grande o espátula, con movimientos envolventes desde el centro y girando el bol, hasta que no queden vetas blancas. Conserva todo el aire posible.",
+            "chefInstruction": "Integrar claras en 3 veces, envolviendo. Mantener el aire.",
+            "tip": "Mezcla con firmeza la primera cucharada para aligerar; el resto, con suavidad.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Incorpore as claras ao creme de mascarpone em três vezes com uma colher grande ou espátula, cortando pelo meio e girando a tigela, até não restarem riscos brancos. Mantenha o máximo de ar.",
+            "chefInstruction": "Incorporar claras em 3 vezes. Manter o ar.",
+            "tip": "Misture bem a primeira colherada para soltar; o resto, com delicadeza.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Fold di egg white into di mascarpone mix for three times with big spoon or spatula. Cut from middle go down and turn di bowl, until white line no remain. Try keep di air inside.",
+            "chefInstruction": "Fold white into mascarpone, 3 times. Keep di air.",
+            "tip": "Mix di first spoon well to loosen am; fold di rest gently.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "बड़े चम्मच या स्पैचुला से सफ़ेदी को मस्कारपोने मिश्रण में तीन बार में फ़ोल्ड करें, बीच से नीचे काटते हुए और कटोरा घुमाते हुए, जब तक सफ़ेद धारियाँ न बचें। जितनी हो सके हवा बनाए रखें।",
+            "chefInstruction": "सफ़ेदी 3 बार में फ़ोल्ड करें। हवा बनाए रखें।",
+            "tip": "पहला चम्मच अच्छे से मिलाएँ ताकि मिश्रण ढीला हो; बाकी धीरे से फ़ोल्ड करें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 6,
+        "instruction": "Dip each savoiardo very briefly in the cooled coffee, about 1 second per side, and lay them side by side in a 20 x 28 cm dish to make a single snug layer.",
+        "chefInstruction": "Dip biscuits 1 s per side. Single layer in 20 x 28 cm dish.",
+        "timerSec": 0,
+        "tip": "Quick dips only: a biscuit that is still slightly firm in the middle will soften perfectly overnight.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Trempez chaque biscuit très rapidement dans le café refroidi, environ 1 seconde par face, et disposez-les côte à côte dans un plat de 20 x 28 cm en une seule couche serrée.",
+            "chefInstruction": "Tremper 1 s par face. Une couche dans un plat de 20 x 28 cm.",
+            "tip": "Trempez vite : un biscuit encore un peu ferme au centre ramollira parfaitement pendant la nuit.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Moja cada bizcocho muy rápido en el café frío, 1 segundo por lado, y colócalos uno junto a otro en una fuente de 20 x 28 cm formando una sola capa apretada.",
+            "chefInstruction": "Mojar 1 s por lado. Una capa en fuente de 20 x 28 cm.",
+            "tip": "Solo mojar rápido: un bizcocho algo firme por dentro se ablandará perfecto durante la noche.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Mergulhe cada biscoito bem rapidamente no café frio, cerca de 1 segundo de cada lado, e arrume-os lado a lado numa travessa de 20 x 28 cm, numa só camada justa.",
+            "chefInstruction": "Molhar 1 s de cada lado. Uma camada em travessa de 20 x 28 cm.",
+            "tip": "Só mergulhos rápidos: um biscoito ainda firme no meio amolece perfeitamente durante a noite.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Dip each biscuit inside di cold coffee quick quick, like 1 second each side, and arrange dem side by side for 20 x 28 cm dish, one tight layer.",
+            "chefInstruction": "Dip biscuit 1 s each side. One layer for 20 x 28 cm dish.",
+            "tip": "Dip am quick only: if di middle still strong small, e go soft well overnight.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "हर सवोयार्डी बिस्कुट को ठंडी कॉफ़ी में बहुत जल्दी, हर तरफ़ लगभग 1 सेकंड डुबोएँ, और 20 x 28 सेमी डिश में एक के बगल एक कसी हुई परत में रखें।",
+            "chefInstruction": "बिस्कुट हर तरफ़ 1 सेकंड डुबोएँ। 20 x 28 सेमी डिश में एक परत।",
+            "tip": "बस जल्दी डुबोएँ: बीच से थोड़ा सख़्त बिस्कुट रात भर में बिल्कुल सही नरम हो जाता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 7,
+        "instruction": "Spread half the mascarpone cream evenly over the biscuits. Dip the remaining savoiardi and lay them on top in a second layer, then cover with the rest of the cream and smooth the surface.",
+        "chefInstruction": "Half cream. Second biscuit layer. Rest of cream, smooth.",
+        "timerSec": 0,
+        "tip": "An offset spatula or the back of a spoon gives the neatest finish.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Étalez la moitié de la crème au mascarpone sur les biscuits. Trempez le reste des biscuits, posez-les en une seconde couche, puis couvrez du reste de crème et lissez la surface.",
+            "chefInstruction": "Moitié de la crème. 2e couche de biscuits. Reste de crème, lisser.",
+            "tip": "Une spatule coudée ou le dos d'une cuillère donne la finition la plus nette.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Extiende la mitad de la crema de mascarpone sobre los bizcochos. Moja los bizcochos restantes y colócalos encima en una segunda capa; cubre con el resto de la crema y alisa la superficie.",
+            "chefInstruction": "Mitad de crema. Segunda capa de bizcochos. Resto de crema, alisar.",
+            "tip": "Una espátula acodada o el dorso de una cuchara dan el acabado más limpio.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Espalhe metade do creme de mascarpone sobre os biscoitos. Molhe os biscoitos restantes e faça uma segunda camada; cubra com o resto do creme e alise a superfície.",
+            "chefInstruction": "Metade do creme. Segunda camada de biscoitos. Resto do creme, alisar.",
+            "tip": "Uma espátula angulada ou as costas de uma colher dão o acabamento mais bonito.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Spread half of di mascarpone cream on top di biscuits. Dip di remaining biscuits and arrange dem as second layer, then cover am with di remaining cream and make di top smooth.",
+            "chefInstruction": "Half cream. Second biscuit layer. Remaining cream, smooth am.",
+            "tip": "Use spatula or di back of spoon, e go fine well.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "आधी मस्कारपोने क्रीम बिस्कुटों पर बराबर फैलाएँ। बाकी बिस्कुट डुबोकर दूसरी परत बनाएँ, फिर बची क्रीम से ढककर ऊपरी सतह चिकनी करें।",
+            "chefInstruction": "आधी क्रीम। बिस्कुट की दूसरी परत। बाकी क्रीम, चिकना करें।",
+            "tip": "ऑफ़सेट स्पैचुला या चम्मच का पिछला हिस्सा सबसे साफ़ फ़िनिश देता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 8,
+        "instruction": "Cover the dish and chill in the fridge for at least 6 hours, ideally overnight, so the cream sets and the biscuits turn soft and cake-like.",
+        "chefInstruction": "Cover. Chill 6 h minimum, ideally overnight.",
+        "timerSec": 21600,
+        "tip": "This is the step that makes tiramisu: don't cut it short.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Couvrez le plat et réfrigérez au moins 6 heures, idéalement une nuit, pour que la crème prenne et que les biscuits deviennent moelleux comme un gâteau.",
+            "chefInstruction": "Couvrir. Frigo 6 h minimum, idéalement une nuit.",
+            "tip": "C'est cette étape qui fait le tiramisu : ne l'écourtez pas.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Tapa la fuente y refrigera al menos 6 horas, mejor toda la noche, para que la crema cuaje y los bizcochos queden tiernos como un pastel.",
+            "chefInstruction": "Tapar. Nevera mínimo 6 h, mejor toda la noche.",
+            "tip": "Este paso es el que hace el tiramisú: no lo acortes.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Cubra a travessa e leve à geladeira por pelo menos 6 horas, de preferência a noite toda, para o creme firmar e os biscoitos ficarem macios como bolo.",
+            "chefInstruction": "Cobrir. Geladeira 6 h no mínimo, ideal a noite toda.",
+            "tip": "É esta etapa que faz o tiramisù: não encurte.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Cover di dish and put am for fridge at least 6 hours, better overnight, so di cream go set and di biscuits go soft like cake.",
+            "chefInstruction": "Cover. Fridge 6 h minimum, overnight better.",
+            "tip": "Na dis step dey make tiramisu: no cut am short.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "डिश ढकें और कम से कम 6 घंटे, बेहतर हो रात भर, फ़्रिज में रखें ताकि क्रीम जम जाए और बिस्कुट केक जैसे नरम हो जाएँ।",
+            "chefInstruction": "ढकें। कम से कम 6 घंटे फ़्रिज, बेहतर रात भर।",
+            "tip": "यही चरण तिरामिसु बनाता है: इसे छोटा न करें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 9,
+        "instruction": "Just before serving, dust the top generously with cocoa powder through a fine sieve. Cut into squares with a knife dipped in hot water and lift out with a spatula.",
+        "chefInstruction": "Sift cocoa on top. Slice with a hot knife.",
+        "timerSec": 0,
+        "tip": "Dust the cocoa at the last minute; it goes damp and dark if added too early.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Juste avant de servir, saupoudrez généreusement de cacao à travers une passoire fine. Coupez en carrés avec un couteau trempé dans l'eau chaude et servez à la spatule.",
+            "chefInstruction": "Cacao tamisé dessus. Couper au couteau chaud.",
+            "tip": "Saupoudrez le cacao au dernier moment ; trop tôt, il devient humide et foncé.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Justo antes de servir, espolvorea abundante cacao con un colador fino. Corta en cuadrados con un cuchillo mojado en agua caliente y sírvelos con una espátula.",
+            "chefInstruction": "Cacao tamizado encima. Cortar con cuchillo caliente.",
+            "tip": "Espolvorea el cacao en el último momento; si no, se humedece y oscurece.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Pouco antes de servir, polvilhe bastante cacau por uma peneira fina. Corte em quadrados com uma faca mergulhada em água quente e sirva com uma espátula.",
+            "chefInstruction": "Cacau peneirado por cima. Cortar com faca quente.",
+            "tip": "Polvilhe o cacau na hora; antes disso ele umedece e escurece.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Just before you serve, use small sieve sprinkle plenty cocoa powder for top. Cut am into square with knife wey you dip for hot water and use spatula carry am comot.",
+            "chefInstruction": "Sieve cocoa for top. Cut with hot knife.",
+            "tip": "Put di cocoa last minute; if you put am early, e go wet and turn dark.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "परोसने से ठीक पहले, महीन छलनी से ऊपर भरपूर कोको पाउडर छिड़कें। गर्म पानी में डुबोए चाकू से चौकोर टुकड़े काटें और स्पैचुला से निकालें।",
+            "chefInstruction": "ऊपर कोको छानें। गर्म चाकू से काटें।",
+            "tip": "कोको आख़िरी समय पर छिड़कें; जल्दी डालने पर यह गीला और गहरा हो जाता है।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 508,
+      "protein": 9.6,
+      "carbs": 46.6,
+      "fat": 31.8
+    },
+    "translations": {
+      "fr": {
+        "title": "Tiramisu",
+        "storySummary": "Le dessert vénitien « remonte-moi » : biscuits imbibés de café et crème au mascarpone, sans cuisson ni alcool."
+      },
+      "es": {
+        "title": "Tiramisú",
+        "storySummary": "El postre véneto «levántame»: bizcochos empapados en café y crema de mascarpone, sin horno ni alcohol."
+      },
+      "pt": {
+        "title": "Tiramisù",
+        "storySummary": "A sobremesa do Vêneto que «levanta o ânimo»: biscoitos com café e creme de mascarpone, sem forno nem álcool."
+      },
+      "pcm": {
+        "title": "Tiramisu",
+        "storySummary": "Di 'pick me up' sweet from northern Italy: coffee biscuits and mascarpone cream, no oven, no alcohol."
+      },
+      "hi": {
+        "title": "तिरामिसु",
+        "storySummary": "वेनेतो की 'मुझे उठाओ' मिठाई: कॉफ़ी में भीगे बिस्कुट और मस्कारपोने क्रीम, बिना ओवन और बिना शराब।"
+      }
+    },
+    "relatedRecipeIds": [
+      "italy-espresso",
+      "turkey-baklava",
+      "turkey-turkish-coffee"
+    ]
+  }
+]
