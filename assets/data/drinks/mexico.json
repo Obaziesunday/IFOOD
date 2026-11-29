@@ -1,0 +1,1009 @@
+[
+  {
+    "id": "mexico-horchata",
+    "countryId": "mexico",
+    "title": "Horchata",
+    "slug": "horchata",
+    "emoji": "🥛",
+    "imageUrl": "",
+    "difficulty": "beginner",
+    "prepMin": 20,
+    "cookMin": 0,
+    "servings": 6,
+    "story": "Horchata travelled from Valencia, where it was made with tiger nuts, and in Mexico became a cool, creamy drink of rice and cinnamon. It is one of the great aguas frescas, poured from big glass barrels at taquerías and market stalls across the country. Sweet, milky and fragrant with canela, it is the drink every Mexican child reaches for alongside a plate of tacos.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "drink",
+    "tags": [
+      "sweet",
+      "cold-drink",
+      "refreshing",
+      "vegetarian",
+      "gluten-free",
+      "dairy"
+    ],
+    "spiceLevel": 0,
+    "isHot": false,
+    "isAlcoholFree": true,
+    "ingredients": [
+      {
+        "key": "rice",
+        "name": "Long-grain white rice",
+        "amount": 200,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": 185,
+        "optional": false,
+        "nutrition": {
+          "kcal": 730,
+          "protein": 14,
+          "carbs": 160,
+          "fat": 1.2
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.4,
+          "ng": 400,
+          "gh": 5
+        },
+        "nameTranslations": {
+          "fr": "Riz blanc à grain long",
+          "es": "Arroz blanco de grano largo",
+          "pt": "Arroz branco agulhinha",
+          "pcm": "White rice",
+          "hi": "लंबे दाने वाले सफ़ेद चावल"
+        }
+      },
+      {
+        "key": "almonds",
+        "name": "Blanched almonds",
+        "amount": 50,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": true,
+        "nutrition": {
+          "kcal": 290,
+          "protein": 10.5,
+          "carbs": 10,
+          "fat": 25
+        },
+        "cost": {
+          "uk": 0.9,
+          "us": 0.8,
+          "ng": 1500,
+          "gh": 15
+        },
+        "nameTranslations": {
+          "fr": "Amandes mondées",
+          "es": "Almendras peladas",
+          "pt": "Amêndoas sem pele",
+          "pcm": "Almond nut (peeled)",
+          "hi": "छिले बादाम"
+        }
+      },
+      {
+        "key": "canela",
+        "name": "Mexican cinnamon stick (10 cm)",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "spices",
+        "pantryId": "mexico-mexican-cinnamon",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 12,
+          "protein": 0.2,
+          "carbs": 4,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.4,
+          "us": 0.4,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Bâton de cannelle de Ceylan",
+          "es": "Raja de canela",
+          "pt": "Pau de canela",
+          "pcm": "Cinnamon stick",
+          "hi": "दालचीनी की डंडी"
+        }
+      },
+      {
+        "key": "water",
+        "name": "Water",
+        "amount": 1500,
+        "unit": "ml",
+        "aisle": "drinks",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0,
+          "us": 0,
+          "ng": 0,
+          "gh": 0
+        },
+        "nameTranslations": {
+          "fr": "Eau",
+          "es": "Agua",
+          "pt": "Água",
+          "pcm": "Water",
+          "hi": "पानी"
+        }
+      },
+      {
+        "key": "milk",
+        "name": "Whole milk",
+        "amount": 250,
+        "unit": "ml",
+        "aisle": "dairy",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 160,
+          "protein": 8,
+          "carbs": 12,
+          "fat": 9
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.3,
+          "ng": 500,
+          "gh": 8
+        },
+        "nameTranslations": {
+          "fr": "Lait entier",
+          "es": "Leche entera",
+          "pt": "Leite integral",
+          "pcm": "Full cream milk",
+          "hi": "फ़ुल क्रीम दूध"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "Caster sugar",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": 200,
+        "optional": false,
+        "nutrition": {
+          "kcal": 464,
+          "protein": 0,
+          "carbs": 120,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.12,
+          "us": 0.2,
+          "ng": 250,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Sucre en poudre",
+          "es": "Azúcar",
+          "pt": "Açúcar",
+          "pcm": "Sugar",
+          "hi": "चीनी"
+        }
+      },
+      {
+        "key": "vanilla",
+        "name": "Vanilla extract",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 12,
+          "protein": 0,
+          "carbs": 0.5,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.4,
+          "ng": 300,
+          "gh": 4
+        },
+        "nameTranslations": {
+          "fr": "Extrait de vanille",
+          "es": "Extracto de vainilla",
+          "pt": "Extrato de baunilha",
+          "pcm": "Vanilla",
+          "hi": "वनीला एसेंस"
+        }
+      },
+      {
+        "key": "ice",
+        "name": "Ice cubes, to serve",
+        "amount": 2,
+        "unit": "handful",
+        "aisle": "frozen",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.3,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Glaçons",
+          "es": "Hielo",
+          "pt": "Cubos de gelo",
+          "pcm": "Ice block",
+          "hi": "बर्फ़ के टुकड़े"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Rinse the rice in a sieve until the water runs clear. Put it in a bowl with the almonds and the cinnamon stick broken into pieces, pour over 750 ml of hot (not boiling) water and leave to soak for 4 hours, or overnight in the fridge.",
+        "chefInstruction": "Rinse rice. Soak with almonds, canela, 750 ml hot water 4 h.",
+        "timerSec": 14400,
+        "tip": "The longer soak softens the rice so it blends into a creamy milk rather than a gritty one.",
+        "alerts": [
+          {
+            "atSec": 7200,
+            "message": "Give the rice a stir so it soaks evenly"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Rincez le riz jusqu'à ce que l'eau soit claire. Mettez-le dans un bol avec les amandes et la cannelle cassée, versez 750 ml d'eau chaude (pas bouillante) et laissez tremper 4 heures, ou une nuit au frais.",
+            "chefInstruction": "Rincer le riz. Tremper avec amandes, cannelle, 750 ml d'eau chaude 4 h.",
+            "tip": "Un long trempage ramollit le riz pour un lait crémeux, pas granuleux.",
+            "alerts": [
+              "Remuez le riz pour un trempage égal"
+            ]
+          },
+          "es": {
+            "instruction": "Enjuaga el arroz hasta que el agua salga clara. Ponlo en un tazón con las almendras y la canela en trozos, cúbrelo con 750 ml de agua caliente (no hirviendo) y déjalo remojar 4 horas, o toda la noche en el refri.",
+            "chefInstruction": "Enjuagar arroz. Remojar con almendras, canela y 750 ml de agua 4 h.",
+            "tip": "Un remojo largo ablanda el arroz y la horchata queda cremosa, no arenosa.",
+            "alerts": [
+              "Mueve el arroz para que se remoje parejo"
+            ]
+          },
+          "pt": {
+            "instruction": "Lave o arroz até a água sair limpa. Coloque numa tigela com as amêndoas e a canela partida, cubra com 750 ml de água quente (não fervente) e deixe de molho 4 horas, ou a noite toda na geladeira.",
+            "chefInstruction": "Lavar o arroz. Deixar de molho com amêndoas, canela e 750 ml de água 4 h.",
+            "tip": "O molho longo amolece o arroz e a bebida fica cremosa, não arenosa.",
+            "alerts": [
+              "Mexa o arroz para hidratar por igual"
+            ]
+          },
+          "pcm": {
+            "instruction": "Wash the rice till the water clear. Put am for bowl with the almond and the cinnamon wey you break, pour 750 ml hot water (no be boiling) and leave am soak 4 hours, or overnight for fridge.",
+            "chefInstruction": "Wash rice. Soak with almond, cinnamon, 750 ml hot water 4 hrs.",
+            "tip": "Long soaking dey make the rice soft so the drink go creamy, e no go get sand-sand feel.",
+            "alerts": [
+              "Stir the rice make e soak well"
+            ]
+          },
+          "hi": {
+            "instruction": "चावल को तब तक धोएँ जब तक पानी साफ़ न हो जाए। इसे बादाम और टूटी दालचीनी के साथ कटोरे में रखें, 750 मिली गरम (उबलता नहीं) पानी डालें और 4 घंटे या रात भर फ़्रिज में भिगोएँ।",
+            "chefInstruction": "चावल धोएँ। बादाम, दालचीनी, 750 मिली गरम पानी में 4 घंटे भिगोएँ।",
+            "tip": "लंबा भिगोने से चावल नरम होता है और पेय मलाईदार बनता है, किरकिरा नहीं।",
+            "alerts": [
+              "चावल हिलाएँ ताकि बराबर भीगे"
+            ]
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Tip the rice, almonds, cinnamon and all the soaking water into a blender and blend on high for 3 minutes, until the rice is ground as fine as possible.",
+        "chefInstruction": "Blend everything with soaking water 3 min on high.",
+        "timerSec": 180,
+        "tip": "Blend in two batches if your blender is small — a crowded jug leaves gritty bits.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Versez riz, amandes, cannelle et l'eau de trempage dans le blender et mixez à pleine puissance 3 minutes.",
+            "chefInstruction": "Mixer le tout avec l'eau 3 min.",
+            "tip": "Mixez en deux fois si votre blender est petit.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Vacía el arroz, las almendras, la canela y toda el agua del remojo en la licuadora y licúa a velocidad alta 3 minutos.",
+            "chefInstruction": "Licuar todo con el agua del remojo 3 min.",
+            "tip": "Licúa en dos tandas si tu licuadora es chica.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Coloque arroz, amêndoas, canela e toda a água do molho no liquidificador e bata em velocidade alta por 3 minutos.",
+            "chefInstruction": "Bater tudo com a água por 3 min.",
+            "tip": "Bata em duas levas se o liquidificador for pequeno.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Pour the rice, almond, cinnamon and all the soaking water inside blender, blend am for high 3 minutes till e fine well.",
+            "chefInstruction": "Blend everything with the water 3 min.",
+            "tip": "If your blender small, blend am two times.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "चावल, बादाम, दालचीनी और भिगोने का सारा पानी ब्लेंडर में डालकर तेज़ गति पर 3 मिनट पीसें।",
+            "chefInstruction": "सब कुछ पानी के साथ 3 मिनट पीसें।",
+            "tip": "ब्लेंडर छोटा हो तो दो बार में पीसें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Line a sieve with muslin, a clean thin tea towel or a nut-milk bag and set it over a large jug. Pour in the rice mixture and squeeze firmly to extract all the liquid. Discard the pulp.",
+        "chefInstruction": "Strain through muslin, squeeze well. Discard pulp.",
+        "timerSec": 0,
+        "tip": "Strain twice for the silkiest horchata.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Tapissez une passoire d'étamine ou d'un torchon fin au-dessus d'un grand pichet. Versez le mélange et pressez fort pour extraire tout le liquide.",
+            "chefInstruction": "Filtrer à l'étamine, bien presser.",
+            "tip": "Filtrez deux fois pour une horchata soyeuse.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Pon una manta de cielo o un trapo delgado sobre un colador encima de una jarra grande. Vierte la mezcla y exprime bien para sacar todo el líquido.",
+            "chefInstruction": "Colar con manta de cielo y exprimir.",
+            "tip": "Cuela dos veces para una horchata más sedosa.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Forre uma peneira com um pano fino limpo sobre uma jarra grande. Despeje a mistura e esprema bem para extrair todo o líquido.",
+            "chefInstruction": "Coar no pano e espremer bem.",
+            "tip": "Coe duas vezes para uma horchata mais sedosa.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Put clean thin cloth (or chaff bag for akamu) for sieve on top big jug. Pour the mixture and squeeze am well make all the liquid comot. Throw the chaff away.",
+            "chefInstruction": "Sieve with cloth, squeeze well.",
+            "tip": "Sieve am two times make e smooth pass.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "छलनी में मलमल का कपड़ा बिछाकर बड़े जग पर रखें। मिश्रण डालें और कसकर निचोड़ें ताकि सारा तरल निकल जाए। बचा गूदा फेंक दें।",
+            "chefInstruction": "मलमल से छानें, अच्छी तरह निचोड़ें।",
+            "tip": "सबसे मुलायम होर्चाटा के लिए दो बार छानें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Stir in the remaining 750 ml of cold water, the milk, sugar and vanilla until the sugar dissolves. Taste and add more sugar if you like, then chill for at least 1 hour.",
+        "chefInstruction": "Add 750 ml cold water, milk, sugar, vanilla. Chill 1 h.",
+        "timerSec": 3600,
+        "tip": "For a dairy-free version, use more water or almond milk instead of milk.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Ajoutez les 750 ml d'eau froide restants, le lait, le sucre et la vanille, remuez jusqu'à dissolution. Goûtez, puis réfrigérez au moins 1 heure.",
+            "chefInstruction": "Ajouter eau, lait, sucre, vanille. Réfrigérer 1 h.",
+            "tip": "Version sans lactose : remplacez le lait par de l'eau ou du lait d'amande.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Agrega los 750 ml de agua fría restantes, la leche, el azúcar y la vainilla, y mueve hasta disolver. Prueba y enfría al menos 1 hora.",
+            "chefInstruction": "Agregar agua, leche, azúcar, vainilla. Enfriar 1 h.",
+            "tip": "Sin lácteos: usa más agua o leche de almendra.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Junte os 750 ml de água fria restantes, o leite, o açúcar e a baunilha, mexendo até dissolver. Prove e leve à geladeira por pelo menos 1 hora.",
+            "chefInstruction": "Juntar água, leite, açúcar, baunilha. Gelar 1 h.",
+            "tip": "Sem lactose: use mais água ou leite de amêndoa.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Add the remaining 750 ml cold water, milk, sugar and vanilla, stir till sugar melt. Taste am, then put am for fridge at least 1 hour.",
+            "chefInstruction": "Add water, milk, sugar, vanilla. Chill 1 hr.",
+            "tip": "If you no dey take milk, use more water or almond milk.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "बचा 750 मिली ठंडा पानी, दूध, चीनी और वनीला डालकर चीनी घुलने तक हिलाएँ। चखें और कम से कम 1 घंटा ठंडा करें।",
+            "chefInstruction": "पानी, दूध, चीनी, वनीला डालें। 1 घंटा ठंडा करें।",
+            "tip": "डेयरी-फ़्री के लिए दूध की जगह पानी या बादाम दूध लें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Stir well (the rice settles to the bottom), pour over ice and finish with a dusting of ground cinnamon. Keeps for 3 days in the fridge.",
+        "chefInstruction": "Stir, pour over ice, dust with cinnamon.",
+        "timerSec": 0,
+        "tip": "Horchata is the perfect partner for spicy tacos — the creamy rice milk cools the chile.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Remuez bien (le riz se dépose), servez sur glace avec une pincée de cannelle. Se garde 3 jours au frais.",
+            "chefInstruction": "Remuer, servir sur glace, cannelle.",
+            "tip": "L'horchata est l'alliée des tacos épicés : elle apaise le piment.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Mueve bien (el arroz se asienta), sirve con hielo y espolvorea canela molida. Dura 3 días en el refri.",
+            "chefInstruction": "Mover, servir con hielo y canela.",
+            "tip": "La horchata es la pareja ideal de los tacos picosos: calma el chile.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Mexa bem (o arroz assenta), sirva com gelo e polvilhe canela em pó. Dura 3 dias na geladeira.",
+            "chefInstruction": "Mexer, servir com gelo e canela.",
+            "tip": "Horchata é a parceira ideal de tacos picantes: acalma a pimenta.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Stir am well (the rice dey settle for bottom), pour am on top ice and sprinkle small cinnamon. E fit stay 3 days for fridge.",
+            "chefInstruction": "Stir, pour on ice, sprinkle cinnamon.",
+            "tip": "Horchata na the best partner for hot pepper taco — e dey cool the mouth.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "अच्छी तरह हिलाएँ (चावल नीचे बैठ जाता है), बर्फ़ पर डालें और ऊपर पिसी दालचीनी छिड़कें। फ़्रिज में 3 दिन चलता है।",
+            "chefInstruction": "हिलाएँ, बर्फ़ पर डालें, दालचीनी छिड़कें।",
+            "tip": "होर्चाटा तीखे टाको का सबसे अच्छा साथी है — मिर्च की जलन शांत करता है।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 278,
+      "protein": 5.5,
+      "carbs": 51.1,
+      "fat": 5.9
+    },
+    "translations": {
+      "fr": {
+        "title": "Horchata",
+        "storySummary": "Boisson fraîche et crémeuse de riz et cannelle, servie dans toutes les taquerías du Mexique."
+      },
+      "es": {
+        "title": "Horchata",
+        "storySummary": "Agua fresca cremosa de arroz y canela, la favorita de las taquerías y los mercados."
+      },
+      "pt": {
+        "title": "Horchata",
+        "storySummary": "Bebida gelada e cremosa de arroz e canela, servida em todas as taquerias do México."
+      },
+      "pcm": {
+        "title": "Horchata",
+        "storySummary": "Cold creamy rice and cinnamon drink wey every taco seller for Mexico dey sell."
+      },
+      "hi": {
+        "title": "होर्चाटा",
+        "storySummary": "चावल और दालचीनी का ठंडा मलाईदार पेय, मेक्सिको की हर टाकेरिया में मिलता है।"
+      }
+    },
+    "relatedRecipeIds": [
+      "mexico-agua-fresca",
+      "mexico-birria-tacos",
+      "nigeria-zobo",
+      "india-mango-lassi"
+    ]
+  },
+  {
+    "id": "mexico-agua-fresca",
+    "countryId": "mexico",
+    "title": "Agua Fresca de Sandía",
+    "slug": "agua-fresca",
+    "emoji": "🍉",
+    "imageUrl": "",
+    "difficulty": "beginner",
+    "prepMin": 10,
+    "cookMin": 0,
+    "servings": 6,
+    "story": "Agua fresca simply means 'fresh water': ripe fruit blended with water, a squeeze of lime and a little sugar. Every Mexican market has a stall of glass vitroleros glowing pink, green and orange, and watermelon — sandía — is the summer favourite. It is how Mexico stays cool: light, thirst-quenching and made from whatever fruit is sweetest that day.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "drink",
+    "tags": [
+      "cold-drink",
+      "refreshing",
+      "vegan",
+      "vegetarian",
+      "healthy",
+      "quick",
+      "gluten-free",
+      "sweet"
+    ],
+    "spiceLevel": 0,
+    "isHot": false,
+    "isAlcoholFree": true,
+    "ingredients": [
+      {
+        "key": "watermelon",
+        "name": "Watermelon flesh, cubed",
+        "amount": 1200,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 360,
+          "protein": 7,
+          "carbs": 90,
+          "fat": 1.8
+        },
+        "cost": {
+          "uk": 2.5,
+          "us": 3.5,
+          "ng": 2000,
+          "gh": 20
+        },
+        "nameTranslations": {
+          "fr": "Pastèque en cubes",
+          "es": "Sandía en cubos",
+          "pt": "Melancia em cubos",
+          "pcm": "Watermelon",
+          "hi": "तरबूज़ के टुकड़े"
+        }
+      },
+      {
+        "key": "water",
+        "name": "Cold water",
+        "amount": 1000,
+        "unit": "ml",
+        "aisle": "drinks",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0,
+          "us": 0,
+          "ng": 0,
+          "gh": 0
+        },
+        "nameTranslations": {
+          "fr": "Eau froide",
+          "es": "Agua fría",
+          "pt": "Água gelada",
+          "pcm": "Cold water",
+          "hi": "ठंडा पानी"
+        }
+      },
+      {
+        "key": "lime",
+        "name": "Limes",
+        "amount": 2,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 40,
+          "protein": 1,
+          "carbs": 14,
+          "fat": 0.3
+        },
+        "cost": {
+          "uk": 0.6,
+          "us": 0.6,
+          "ng": 400,
+          "gh": 4
+        },
+        "nameTranslations": {
+          "fr": "Citrons verts",
+          "es": "Limones",
+          "pt": "Limões",
+          "pcm": "Lime",
+          "hi": "नींबू"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "Sugar (adjust to the melon's sweetness)",
+        "amount": 50,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": 200,
+        "optional": false,
+        "nutrition": {
+          "kcal": 194,
+          "protein": 0,
+          "carbs": 50,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.1,
+          "ng": 100,
+          "gh": 1.5
+        },
+        "nameTranslations": {
+          "fr": "Sucre",
+          "es": "Azúcar",
+          "pt": "Açúcar",
+          "pcm": "Sugar",
+          "hi": "चीनी"
+        }
+      },
+      {
+        "key": "mint",
+        "name": "Fresh mint",
+        "amount": 1,
+        "unit": "handful",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 4,
+          "protein": 0.3,
+          "carbs": 0.8,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.7,
+          "us": 1.0,
+          "ng": 300,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Menthe fraîche",
+          "es": "Hierbabuena",
+          "pt": "Hortelã",
+          "pcm": "Fresh mint (Na'a na)",
+          "hi": "पुदीना"
+        }
+      },
+      {
+        "key": "tajin",
+        "name": "Chile-lime salt (e.g. Tajín), for the rim",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": true,
+        "nutrition": {
+          "kcal": 5,
+          "protein": 0,
+          "carbs": 1,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.2,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Sel pimenté au citron vert",
+          "es": "Chile en polvo con limón",
+          "pt": "Sal com pimenta e limão",
+          "pcm": "Pepper-lime salt",
+          "hi": "मिर्च-नींबू नमक"
+        }
+      },
+      {
+        "key": "ice",
+        "name": "Ice cubes",
+        "amount": 2,
+        "unit": "handful",
+        "aisle": "frozen",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.3,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Glaçons",
+          "es": "Hielo",
+          "pt": "Cubos de gelo",
+          "pcm": "Ice block",
+          "hi": "बर्फ़ के टुकड़े"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Cut the watermelon flesh away from the rind and chop it into rough cubes. You don't need to remove the black seeds; they'll be strained out.",
+        "chefInstruction": "Cube watermelon, discard rind.",
+        "timerSec": 0,
+        "tip": "Choose a melon that feels heavy for its size and sounds hollow when tapped — it'll be the juiciest.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Retirez l'écorce de la pastèque et coupez la chair en gros cubes. Inutile d'ôter les pépins noirs, ils seront filtrés.",
+            "chefInstruction": "Couper la pastèque en cubes.",
+            "tip": "Choisissez une pastèque lourde qui sonne creux : c'est la plus juteuse.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Retira la cáscara de la sandía y córtala en cubos. No hace falta quitar las semillas negras; se van a colar.",
+            "chefInstruction": "Cortar la sandía en cubos.",
+            "tip": "Escoge una sandía pesada que suene hueca al tocarla: será la más jugosa.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Retire a casca da melancia e corte a polpa em cubos. Não precisa tirar as sementes pretas; serão coadas.",
+            "chefInstruction": "Cortar a melancia em cubos.",
+            "tip": "Escolha uma melancia pesada que soe oca ao bater: é a mais suculenta.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Cut the watermelon comot from the skin and chop am to cubes. No need to remove the black seed; you go sieve dem.",
+            "chefInstruction": "Cut watermelon to cubes.",
+            "tip": "Choose the watermelon wey heavy and sound empty when you knock am — e go get plenty water.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "तरबूज़ का छिलका हटाकर गूदे के मोटे टुकड़े काटें। काले बीज निकालने की ज़रूरत नहीं; वे छन जाएँगे।",
+            "chefInstruction": "तरबूज़ के टुकड़े काटें।",
+            "tip": "भारी और थपथपाने पर खोखला बोलने वाला तरबूज़ चुनें — वही सबसे रसीला होता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Blend the watermelon with 500 ml of the water for about 1 minute, until completely liquid.",
+        "chefInstruction": "Blend melon + 500 ml water 1 min.",
+        "timerSec": 60,
+        "tip": "Pulse rather than blitzing for ages — over-blending crushes the seeds and adds bitterness.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mixez la pastèque avec 500 ml d'eau environ 1 minute.",
+            "chefInstruction": "Mixer pastèque + 500 ml d'eau 1 min.",
+            "tip": "Ne mixez pas trop longtemps : les pépins écrasés donnent de l'amertume.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Licúa la sandía con 500 ml del agua alrededor de 1 minuto.",
+            "chefInstruction": "Licuar sandía + 500 ml de agua 1 min.",
+            "tip": "No licúes de más: las semillas trituradas amargan.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Bata a melancia com 500 ml da água por cerca de 1 minuto.",
+            "chefInstruction": "Bater melancia + 500 ml de água 1 min.",
+            "tip": "Não bata demais: sementes trituradas amargam.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Blend the watermelon with 500 ml water about 1 minute till e turn liquid.",
+            "chefInstruction": "Blend melon + 500 ml water 1 min.",
+            "tip": "No blend am too long — crushed seed go make am bitter.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "तरबूज़ को 500 मिली पानी के साथ लगभग 1 मिनट ब्लेंड करें।",
+            "chefInstruction": "तरबूज़ + 500 मिली पानी 1 मिनट पीसें।",
+            "tip": "ज़्यादा देर न पीसें — पिसे बीज कड़वाहट लाते हैं।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Pour through a sieve into a large jug, pressing gently on the pulp. Leave a little pulp in if you like a more rustic texture.",
+        "chefInstruction": "Strain into a large jug.",
+        "timerSec": 0,
+        "tip": "In Mexico it's served from big glass barrels called vitroleros — any large clear jug looks the part.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Filtrez dans un grand pichet en pressant légèrement la pulpe.",
+            "chefInstruction": "Filtrer dans un pichet.",
+            "tip": "Au Mexique on la sert dans de grands bocaux en verre, les vitroleros.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Cuela en una jarra grande presionando un poco la pulpa.",
+            "chefInstruction": "Colar en una jarra.",
+            "tip": "En México se sirve en vitroleros; cualquier jarra de vidrio grande queda perfecta.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Coe numa jarra grande pressionando levemente a polpa.",
+            "chefInstruction": "Coar numa jarra.",
+            "tip": "No México é servida em grandes jarros de vidro, os vitroleros.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Sieve am inside big jug, press the chaff small.",
+            "chefInstruction": "Sieve into big jug.",
+            "tip": "For Mexico dem dey serve am from big glass jar wey dem call vitrolero.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "बड़े जग में छान लें, गूदे को हल्का दबाएँ।",
+            "chefInstruction": "बड़े जग में छानें।",
+            "tip": "मेक्सिको में इसे बड़े काँच के जार 'वित्रोलेरो' से परोसा जाता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Add the remaining 500 ml of water, the juice of both limes and the sugar, and stir until dissolved. Taste — a very sweet melon may need little or no sugar. Chill for 30 minutes.",
+        "chefInstruction": "Add water, lime juice, sugar. Stir, chill 30 min.",
+        "timerSec": 1800,
+        "tip": "Add sugar a spoonful at a time: agua fresca should taste of fruit first, sweetness second.",
+        "alerts": [
+          {
+            "atSec": 900,
+            "message": "Stir again — the pulp settles as it chills"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Ajoutez les 500 ml d'eau restants, le jus des deux citrons verts et le sucre, remuez. Goûtez, puis réfrigérez 30 minutes.",
+            "chefInstruction": "Ajouter eau, citron, sucre. Réfrigérer 30 min.",
+            "tip": "Sucrez cuillère par cuillère : le fruit d'abord, le sucre ensuite.",
+            "alerts": [
+              "Remuez à nouveau, la pulpe se dépose"
+            ]
+          },
+          "es": {
+            "instruction": "Agrega los 500 ml de agua restantes, el jugo de los limones y el azúcar, y mueve hasta disolver. Prueba y enfría 30 minutos.",
+            "chefInstruction": "Agregar agua, limón y azúcar. Enfriar 30 min.",
+            "tip": "Endulza poco a poco: debe saber primero a fruta.",
+            "alerts": [
+              "Vuelve a mover, la pulpa se asienta"
+            ]
+          },
+          "pt": {
+            "instruction": "Junte os 500 ml de água restantes, o suco dos limões e o açúcar, mexendo até dissolver. Prove e gele 30 minutos.",
+            "chefInstruction": "Juntar água, limão e açúcar. Gelar 30 min.",
+            "tip": "Adoce aos poucos: deve saber primeiro a fruta.",
+            "alerts": [
+              "Mexa de novo, a polpa assenta"
+            ]
+          },
+          "pcm": {
+            "instruction": "Add the remaining 500 ml water, the juice of the two lime and the sugar, stir till e melt. Taste am — sweet watermelon no need plenty sugar. Put am for fridge 30 minutes.",
+            "chefInstruction": "Add water, lime, sugar. Chill 30 min.",
+            "tip": "Add sugar small small: e suppose taste fruit first before sweet.",
+            "alerts": [
+              "Stir am again — the chaff dey settle"
+            ]
+          },
+          "hi": {
+            "instruction": "बचा 500 मिली पानी, दोनों नींबू का रस और चीनी डालकर घुलने तक हिलाएँ। चखें — मीठे तरबूज़ में कम चीनी चाहिए। 30 मिनट ठंडा करें।",
+            "chefInstruction": "पानी, नींबू रस, चीनी डालें। 30 मिनट ठंडा करें।",
+            "tip": "चीनी थोड़ी-थोड़ी डालें: पहले फल का स्वाद आना चाहिए।",
+            "alerts": [
+              "फिर से हिलाएँ — गूदा नीचे बैठ जाता है"
+            ]
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "If you like, wet the rims of the glasses with lime and dip them in chile-lime salt. Fill with ice, pour in the agua fresca and top with mint leaves.",
+        "chefInstruction": "Optional chile-salt rim. Serve over ice with mint.",
+        "timerSec": 0,
+        "tip": "The same method works for melon, pineapple, mango or cucumber-lime: about 1 kg fruit to 1 litre water.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Si vous voulez, humectez le bord des verres de citron vert et trempez-les dans le sel pimenté. Ajoutez glaçons, agua fresca et feuilles de menthe.",
+            "chefInstruction": "Bord sel pimenté (facultatif). Servir sur glace, menthe.",
+            "tip": "Même méthode pour melon, ananas, mangue ou concombre-citron : 1 kg de fruit pour 1 litre d'eau.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Si quieres, escarcha los vasos con limón y chile en polvo. Llénalos de hielo, sirve el agua fresca y decora con hierbabuena.",
+            "chefInstruction": "Escarchar con chile (opcional). Servir con hielo y hierbabuena.",
+            "tip": "Igual se hace de melón, piña, mango o pepino con limón: 1 kg de fruta por litro de agua.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Se quiser, umedeça a borda dos copos com limão e passe na sal com pimenta. Coloque gelo, sirva e finalize com hortelã.",
+            "chefInstruction": "Borda com sal e pimenta (opcional). Servir com gelo e hortelã.",
+            "tip": "O mesmo vale para melão, abacaxi, manga ou pepino com limão: 1 kg de fruta por litro de água.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "If you like, wet the cup edge with lime and dip am for pepper-lime salt. Put ice, pour the agua fresca, put mint leaf on top.",
+            "chefInstruction": "Pepper-salt rim (optional). Serve with ice and mint.",
+            "tip": "Same way you fit do am with pineapple, mango or cucumber: 1 kg fruit to 1 litre water.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "चाहें तो गिलासों के किनारे नींबू से गीले कर मिर्च-नींबू नमक में डुबोएँ। बर्फ़ डालें, आगुआ फ़्रेस्का भरें और ऊपर पुदीना रखें।",
+            "chefInstruction": "चाहें तो मिर्च-नमक किनारा। बर्फ़ और पुदीने के साथ परोसें।",
+            "tip": "यही तरीका ख़रबूज़े, अनानास, आम या खीरे-नींबू के साथ: 1 किलो फल पर 1 लीटर पानी।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 100,
+      "protein": 1.4,
+      "carbs": 26.0,
+      "fat": 0.4
+    },
+    "translations": {
+      "fr": {
+        "title": "Agua fresca à la pastèque",
+        "storySummary": "Pastèque mixée avec de l'eau, du citron vert et un peu de sucre, servie dans tous les marchés mexicains."
+      },
+      "es": {
+        "title": "Agua fresca de sandía",
+        "storySummary": "Sandía licuada con agua, limón y poquita azúcar, la reina de los vitroleros en verano."
+      },
+      "pt": {
+        "title": "Agua fresca de melancia",
+        "storySummary": "Melancia batida com água, limão e um pouco de açúcar, servida em todos os mercados mexicanos."
+      },
+      "pcm": {
+        "title": "Watermelon Agua Fresca",
+        "storySummary": "Watermelon wey dem blend with water, lime and small sugar — Mexico market cold drink for hot afternoon."
+      },
+      "hi": {
+        "title": "तरबूज़ आगुआ फ़्रेस्का",
+        "storySummary": "पानी, नींबू और थोड़ी चीनी के साथ पिसा तरबूज़, मेक्सिको के बाज़ारों का गर्मी का पेय।"
+      }
+    },
+    "relatedRecipeIds": [
+      "mexico-horchata",
+      "mexico-guacamole-chips",
+      "ghana-sobolo",
+      "jamaica-sorrel"
+    ]
+  }
+]

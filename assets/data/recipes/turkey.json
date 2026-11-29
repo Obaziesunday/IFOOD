@@ -1,0 +1,4285 @@
+[
+  {
+    "id": "turkey-adana-kebab",
+    "countryId": "turkey",
+    "title": "Adana Kebab",
+    "slug": "adana-kebab",
+    "emoji": "🍢",
+    "imageUrl": "",
+    "difficulty": "intermediate",
+    "prepMin": 40,
+    "cookMin": 20,
+    "servings": 4,
+    "story": "Adana kebab comes from the cotton-growing city of Adana in southern Türkiye, where usta grill masters still chop lamb and tail fat by hand with a long curved knife called a zırh. It is fiery, smoky and proudly simple: just meat, fat, red pepper and salt, pressed onto wide iron skewers and cooked over roaring charcoal. In Adana it arrives on thin lavaş with sumac onions and blistered tomatoes, and nobody uses a fork.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "main",
+    "tags": [
+      "spicy",
+      "lamb",
+      "grill",
+      "impressive"
+    ],
+    "spiceLevel": 3,
+    "ingredients": [
+      {
+        "key": "lamb-mince",
+        "name": "Lamb mince (20% fat)",
+        "amount": 600,
+        "unit": "g",
+        "aisle": "meat",
+        "pantryId": "turkey-lamb-mince",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1690,
+          "protein": 100,
+          "carbs": 0,
+          "fat": 140
+        },
+        "cost": {
+          "uk": 6.75,
+          "us": 13.5,
+          "ng": 9000,
+          "gh": 135
+        },
+        "nameTranslations": {
+          "fr": "Agneau haché (20 % de gras)",
+          "es": "Carne picada de cordero (20 % grasa)",
+          "pt": "Carne de cordeiro moída (20% gordura)",
+          "pcm": "Minced ram meat",
+          "hi": "भेड़ का कीमा (20% चर्बी)"
+        }
+      },
+      {
+        "key": "tail-fat",
+        "name": "Lamb tail fat, finely diced",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "meat",
+        "pantryId": "turkey-tail-fat",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 800,
+          "protein": 2,
+          "carbs": 0,
+          "fat": 88
+        },
+        "cost": {
+          "uk": 1.0,
+          "us": 1.5,
+          "ng": 1500,
+          "gh": 20
+        },
+        "nameTranslations": {
+          "fr": "Graisse de queue d'agneau, en petits dés",
+          "es": "Grasa de cola de cordero, en daditos",
+          "pt": "Gordura de cauda de cordeiro, em cubinhos",
+          "pcm": "Ram fat, cut small small",
+          "hi": "भेड़ की पूंछ की चर्बी, बारीक कटी"
+        }
+      },
+      {
+        "key": "red-pepper",
+        "name": "Red bell pepper, very finely chopped",
+        "amount": 150,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 46,
+          "protein": 1.5,
+          "carbs": 9,
+          "fat": 0.4
+        },
+        "cost": {
+          "uk": 0.6,
+          "us": 1.2,
+          "ng": 500,
+          "gh": 8
+        },
+        "nameTranslations": {
+          "fr": "Poivron rouge, haché très fin",
+          "es": "Pimiento rojo, muy picado",
+          "pt": "Pimentão vermelho, bem picado",
+          "pcm": "Red tatashe, chop am fine",
+          "hi": "लाल शिमला मिर्च, बहुत बारीक कटी"
+        }
+      },
+      {
+        "key": "pul-biber",
+        "name": "Pul biber (Aleppo pepper flakes)",
+        "amount": 2,
+        "unit": "tbsp",
+        "aisle": "spices",
+        "pantryId": "turkey-pul-biber",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 35,
+          "protein": 1.5,
+          "carbs": 6,
+          "fat": 1.5
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.6,
+          "ng": 200,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Pul biber (piment d'Alep)",
+          "es": "Pul biber (pimiento de Alepo)",
+          "pt": "Pul biber (pimenta de Alepo)",
+          "pcm": "Turkish pepper flakes",
+          "hi": "पुल बिबर (अलेप्पो मिर्च)"
+        }
+      },
+      {
+        "key": "isot",
+        "name": "Isot (Urfa) pepper",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": "turkey-isot-biber",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 9,
+          "protein": 0.4,
+          "carbs": 1.5,
+          "fat": 0.4
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.4,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Piment isot (Urfa)",
+          "es": "Pimiento isot (Urfa)",
+          "pt": "Pimenta isot (Urfa)",
+          "pcm": "Urfa pepper",
+          "hi": "इसोत मिर्च"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "Salt",
+        "amount": 1.5,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.02,
+          "us": 0.03,
+          "ng": 20,
+          "gh": 0.2
+        },
+        "nameTranslations": {
+          "fr": "Sel",
+          "es": "Sal",
+          "pt": "Sal",
+          "pcm": "Salt",
+          "hi": "नमक"
+        }
+      },
+      {
+        "key": "black-pepper",
+        "name": "Ground black pepper",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 6,
+          "protein": 0.2,
+          "carbs": 1.5,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Poivre noir moulu",
+          "es": "Pimienta negra molida",
+          "pt": "Pimenta-do-reino moída",
+          "pcm": "Black pepper",
+          "hi": "पिसी काली मिर्च"
+        }
+      },
+      {
+        "key": "lavash",
+        "name": "Lavaş flatbreads",
+        "amount": 4,
+        "unit": "piece",
+        "aisle": "bakery",
+        "pantryId": "turkey-lavash",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 760,
+          "protein": 24,
+          "carbs": 150,
+          "fat": 6
+        },
+        "cost": {
+          "uk": 1.25,
+          "us": 3.0,
+          "ng": 1500,
+          "gh": 25
+        },
+        "nameTranslations": {
+          "fr": "Pains lavash",
+          "es": "Panes lavash",
+          "pt": "Pães lavash",
+          "pcm": "Lavash bread",
+          "hi": "लवाश रोटियाँ"
+        }
+      },
+      {
+        "key": "red-onion",
+        "name": "Red onions, thinly sliced",
+        "amount": 300,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 120,
+          "protein": 3,
+          "carbs": 28,
+          "fat": 0.3
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 1.2,
+          "ng": 600,
+          "gh": 8
+        },
+        "nameTranslations": {
+          "fr": "Oignons rouges, émincés",
+          "es": "Cebollas moradas, en juliana",
+          "pt": "Cebolas roxas, fatiadas",
+          "pcm": "Red onions, slice am thin",
+          "hi": "लाल प्याज़, पतले कटे"
+        }
+      },
+      {
+        "key": "parsley",
+        "name": "Flat-leaf parsley",
+        "amount": 1,
+        "unit": "bunch",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 22,
+          "protein": 1.8,
+          "carbs": 3.8,
+          "fat": 0.5
+        },
+        "cost": {
+          "uk": 0.7,
+          "us": 1.0,
+          "ng": 300,
+          "gh": 5
+        },
+        "nameTranslations": {
+          "fr": "Persil plat",
+          "es": "Perejil liso",
+          "pt": "Salsinha",
+          "pcm": "Parsley leaf",
+          "hi": "अजमोद (पार्सले)"
+        }
+      },
+      {
+        "key": "sumac",
+        "name": "Sumac",
+        "amount": 1,
+        "unit": "tbsp",
+        "aisle": "spices",
+        "pantryId": "turkey-sumac",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 20,
+          "protein": 0.3,
+          "carbs": 4.5,
+          "fat": 0.9
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.4,
+          "ng": 100,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Sumac",
+          "es": "Zumaque",
+          "pt": "Sumagre",
+          "pcm": "Sumac",
+          "hi": "सुमाक"
+        }
+      },
+      {
+        "key": "tomatoes",
+        "name": "Tomatoes, whole",
+        "amount": 4,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 86,
+          "protein": 4,
+          "carbs": 19,
+          "fat": 1
+        },
+        "cost": {
+          "uk": 1.0,
+          "us": 2.0,
+          "ng": 1000,
+          "gh": 12
+        },
+        "nameTranslations": {
+          "fr": "Tomates entières",
+          "es": "Tomates enteros",
+          "pt": "Tomates inteiros",
+          "pcm": "Whole tomatoes",
+          "hi": "साबुत टमाटर"
+        }
+      },
+      {
+        "key": "green-peppers",
+        "name": "Sivri biber (long green peppers)",
+        "amount": 4,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "turkey-sivri-biber",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 20,
+          "protein": 1,
+          "carbs": 4.6,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.7,
+          "us": 1.0,
+          "ng": 300,
+          "gh": 5
+        },
+        "nameTranslations": {
+          "fr": "Piments verts longs",
+          "es": "Pimientos verdes largos",
+          "pt": "Pimentos verdes compridos",
+          "pcm": "Long green pepper",
+          "hi": "लंबी हरी मिर्च"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Dice the tail fat into rice-sized pieces and chop the red pepper as finely as you can. Squeeze the chopped pepper in a clean cloth to remove its juice, then spread the fat and pepper on a plate and chill in the freezer.",
+        "chefInstruction": "Dice fat, chop + squeeze pepper. Freeze 20 min.",
+        "timerSec": 1200,
+        "tip": "Wet pepper is the number one reason kebabs fall off the skewer, so squeeze hard.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Coupez la graisse en dés de la taille d'un grain de riz et hachez le poivron très finement. Pressez le poivron dans un torchon pour retirer le jus, puis étalez graisse et poivron sur une assiette et mettez au congélateur.",
+            "chefInstruction": "Graisse en dés, poivron haché et pressé. Congélateur 20 min.",
+            "tip": "Un poivron trop humide fait tomber la viande de la brochette : pressez fort.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Corta la grasa en daditos del tamaño de un grano de arroz y pica el pimiento lo más fino posible. Exprime el pimiento en un paño limpio para quitarle el jugo y enfría la grasa y el pimiento en el congelador.",
+            "chefInstruction": "Grasa en dados, pimiento picado y escurrido. Congelador 20 min.",
+            "tip": "El pimiento húmedo es la causa número uno de que la carne se caiga del pincho: exprime bien.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Corte a gordura em cubinhos do tamanho de um grão de arroz e pique o pimentão o mais fino possível. Esprema o pimentão num pano limpo para tirar o suco e leve a gordura e o pimentão ao congelador.",
+            "chefInstruction": "Gordura em cubos, pimentão picado e espremido. Congelador 20 min.",
+            "tip": "Pimentão molhado faz o kebab cair do espeto, então esprema bem.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Cut the fat small small like rice, chop the red pepper well well. Put the pepper inside clean cloth, squeeze all the water comot, then put fat and pepper for plate inside freezer.",
+            "chefInstruction": "Cut fat, chop and squeeze pepper. Freezer 20 min.",
+            "tip": "If pepper get water, the meat go fall from the stick, so squeeze am well.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "चर्बी को चावल के दाने जितने छोटे टुकड़ों में काटें और लाल शिमला मिर्च को जितना हो सके बारीक काटें। मिर्च को साफ़ कपड़े में रखकर रस निचोड़ लें, फिर चर्बी और मिर्च को प्लेट पर फैलाकर फ्रीज़र में ठंडा करें।",
+            "chefInstruction": "चर्बी काटें, मिर्च काटकर निचोड़ें। फ्रीज़र 20 मिनट।",
+            "tip": "गीली मिर्च से कबाब सीख से गिर जाता है, इसलिए अच्छी तरह निचोड़ें।",
+            "alerts": []
+          }
+        },
+        "order": 1
+      },
+      {
+        "instruction": "Put the lamb, chilled fat and pepper, pul biber, isot, salt and black pepper in a large bowl. Knead firmly with your hands until the mixture turns sticky and holds together, like a soft dough.",
+        "chefInstruction": "Combine meat, fat, pepper, spices. Knead 8 min till sticky.",
+        "timerSec": 480,
+        "tip": "Dip your hands in ice water while kneading so the fat does not melt.",
+        "alerts": [
+          {
+            "atSec": 240,
+            "message": "Splash in 1–2 tbsp ice-cold water now if the mix feels dry"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mettez l'agneau, la graisse et le poivron froids, le pul biber, l'isot, le sel et le poivre dans un grand saladier. Pétrissez fermement à la main jusqu'à ce que le mélange devienne collant et se tienne comme une pâte souple.",
+            "chefInstruction": "Mélanger viande, graisse, poivron, épices. Pétrir 8 min.",
+            "tip": "Trempez vos mains dans l'eau glacée pour que la graisse ne fonde pas.",
+            "alerts": [
+              "Ajoutez maintenant 1–2 c. à soupe d'eau glacée si le mélange est sec"
+            ]
+          },
+          "es": {
+            "instruction": "Pon el cordero, la grasa y el pimiento fríos, el pul biber, el isot, la sal y la pimienta en un bol grande. Amasa con firmeza hasta que la mezcla esté pegajosa y se mantenga unida como una masa blanda.",
+            "chefInstruction": "Mezclar carne, grasa, pimiento y especias. Amasar 8 min.",
+            "tip": "Moja las manos en agua helada al amasar para que la grasa no se derrita.",
+            "alerts": [
+              "Añade ahora 1–2 cucharadas de agua helada si la mezcla está seca"
+            ]
+          },
+          "pt": {
+            "instruction": "Coloque o cordeiro, a gordura e o pimentão gelados, o pul biber, o isot, o sal e a pimenta numa tigela grande. Sove com firmeza até a mistura ficar pegajosa e firme, como uma massa macia.",
+            "chefInstruction": "Misturar carne, gordura, pimentão e temperos. Sovar 8 min.",
+            "tip": "Molhe as mãos em água gelada para a gordura não derreter.",
+            "alerts": [
+              "Junte agora 1–2 colheres de sopa de água gelada se a mistura estiver seca"
+            ]
+          },
+          "pcm": {
+            "instruction": "Put the meat, cold fat and pepper, pul biber, isot, salt and black pepper for big bowl. Knead am well with your hand until e dey sticky and hold together like soft dough.",
+            "chefInstruction": "Mix meat, fat, pepper, spice. Knead 8 min.",
+            "tip": "Dip your hand for ice water as you dey knead so fat no go melt.",
+            "alerts": [
+              "Add 1–2 tablespoon ice water now if e dry"
+            ]
+          },
+          "hi": {
+            "instruction": "बड़े कटोरे में कीमा, ठंडी चर्बी और मिर्च, पुल बिबर, इसोत, नमक और काली मिर्च डालें। हाथों से ज़ोर से गूंधें जब तक मिश्रण चिपचिपा होकर नरम आटे जैसा न बंध जाए।",
+            "chefInstruction": "कीमा, चर्बी, मिर्च, मसाले मिलाएँ। 8 मिनट गूंधें।",
+            "tip": "गूंधते समय हाथ बर्फ़ीले पानी में डुबोएँ ताकि चर्बी न पिघले।",
+            "alerts": [
+              "अगर मिश्रण सूखा लगे तो अभी 1–2 बड़े चम्मच बर्फ़ीला पानी डालें"
+            ]
+          }
+        },
+        "order": 2
+      },
+      {
+        "instruction": "Cover the bowl and rest the meat in the fridge for 1 hour so the flavours settle and the mix firms up.",
+        "chefInstruction": "Cover, chill 1 hr.",
+        "timerSec": 3600,
+        "tip": "You can leave it overnight; the flavour only gets better.",
+        "alerts": [
+          {
+            "atSec": 3000,
+            "message": "Light the charcoal or preheat the grill now so it is blazing hot in 10 minutes"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Couvrez et laissez reposer la viande 1 heure au réfrigérateur pour que les saveurs se fondent et que le mélange se raffermisse.",
+            "chefInstruction": "Couvrir, frigo 1 h.",
+            "tip": "Vous pouvez la laisser une nuit : c'est encore meilleur.",
+            "alerts": [
+              "Allumez le charbon ou préchauffez le grill maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Tapa el bol y deja reposar la carne 1 hora en la nevera para que se asienten los sabores y se endurezca.",
+            "chefInstruction": "Tapar, nevera 1 h.",
+            "tip": "Puedes dejarla toda la noche; mejora aún más.",
+            "alerts": [
+              "Enciende el carbón o precalienta la parrilla ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Cubra a tigela e deixe a carne descansar 1 hora na geladeira para os sabores assentarem e a mistura firmar.",
+            "chefInstruction": "Cobrir, geladeira 1 h.",
+            "tip": "Pode deixar de um dia para o outro; fica ainda melhor.",
+            "alerts": [
+              "Acenda o carvão ou pré-aqueça a grelha agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Cover the bowl, put the meat for fridge 1 hour make e set well and the taste enter.",
+            "chefInstruction": "Cover, fridge 1 hour.",
+            "tip": "You fit leave am overnight, e go sweet pass.",
+            "alerts": [
+              "Light your charcoal or on the grill now"
+            ]
+          },
+          "hi": {
+            "instruction": "कटोरे को ढककर कीमे को 1 घंटा फ्रिज में रखें ताकि स्वाद घुल जाए और मिश्रण सख़्त हो जाए।",
+            "chefInstruction": "ढकें, 1 घंटा फ्रिज में।",
+            "tip": "रात भर भी रख सकते हैं, स्वाद और अच्छा होगा।",
+            "alerts": [
+              "अभी कोयला जलाएँ या ग्रिल गरम करें"
+            ]
+          }
+        },
+        "order": 3
+      },
+      {
+        "instruction": "Make the onion salad: slice the onions thinly, rub with a pinch of salt for 1 minute, rinse and squeeze dry. Toss with chopped parsley and the sumac.",
+        "chefInstruction": "Onions + salt, rinse, toss with parsley and sumac.",
+        "timerSec": 0,
+        "tip": "Rubbing with salt takes away the harsh bite but keeps the crunch.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Préparez la salade d'oignons : émincez finement, frottez avec une pincée de sel 1 minute, rincez et essorez. Mélangez avec le persil haché et le sumac.",
+            "chefInstruction": "Oignons salés, rincés, persil et sumac.",
+            "tip": "Le sel adoucit l'oignon tout en gardant le croquant.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Prepara la ensalada de cebolla: córtala fina, frótala con una pizca de sal 1 minuto, enjuágala y escúrrela. Mézclala con perejil picado y zumaque.",
+            "chefInstruction": "Cebolla con sal, enjuagar, perejil y zumaque.",
+            "tip": "La sal quita el picor pero mantiene lo crujiente.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Faça a salada de cebola: fatie fino, esfregue com uma pitada de sal por 1 minuto, lave e esprema. Misture com salsinha picada e sumagre.",
+            "chefInstruction": "Cebola com sal, lavar, salsinha e sumagre.",
+            "tip": "O sal tira o ardido mas mantém a crocância.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Make onion salad: slice the onion thin, rub am with small salt for 1 minute, wash am and squeeze. Mix with chopped parsley and sumac.",
+            "chefInstruction": "Onion + salt, wash, mix parsley and sumac.",
+            "tip": "The salt go remove the onion sharpness but e go still crunch.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "प्याज़ सलाद बनाएँ: प्याज़ पतला काटें, 1 मिनट चुटकी भर नमक से मलें, धोकर निचोड़ लें। कटा अजमोद और सुमाक मिलाएँ।",
+            "chefInstruction": "प्याज़ में नमक, धोएँ, अजमोद और सुमाक मिलाएँ।",
+            "tip": "नमक से तीखापन कम होता है पर कुरकुरापन बना रहता है।",
+            "alerts": []
+          }
+        },
+        "order": 4
+      },
+      {
+        "instruction": "Wet your hands. Take about 150 g of meat, squeeze it around a wide flat skewer and press it into a long, even sausage about 25 cm long. Pinch gentle ridges along it with your thumb and finger.",
+        "chefInstruction": "Wet hands. 150 g per flat skewer, 25 cm long, pinch ridges.",
+        "timerSec": 0,
+        "tip": "No flat skewers? Shape long patties and cook them on a hot griddle pan.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mouillez vos mains. Prenez environ 150 g de viande, enrobez une brochette plate et large et formez un long boudin régulier de 25 cm. Pincez de légères crêtes avec le pouce et l'index.",
+            "chefInstruction": "Mains mouillées. 150 g par brochette plate, 25 cm, crêtes.",
+            "tip": "Pas de brochettes plates ? Formez de longues galettes et cuisez-les à la poêle-gril.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Mójate las manos. Toma unos 150 g de carne, apriétala alrededor de un pincho plano y ancho y forma un cilindro uniforme de 25 cm. Pellizca suaves crestas con el pulgar y el índice.",
+            "chefInstruction": "Manos mojadas. 150 g por pincho plano, 25 cm, crestas.",
+            "tip": "¿Sin pinchos planos? Forma tiras largas y hazlas en una plancha.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Molhe as mãos. Pegue cerca de 150 g de carne, aperte em volta de um espeto largo e chato e forme um rolo uniforme de 25 cm. Faça leves sulcos com o polegar e o indicador.",
+            "chefInstruction": "Mãos molhadas. 150 g por espeto chato, 25 cm, sulcos.",
+            "tip": "Sem espetos chatos? Faça hambúrgueres compridos numa chapa.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Wet your hand. Take like 150 g meat, press am round one flat wide skewer, make am long like 25 cm. Use your thumb pinch small lines for top.",
+            "chefInstruction": "Wet hand. 150 g per flat skewer, 25 cm, pinch lines.",
+            "tip": "No flat skewer? Make long patty, cook am for hot pan.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "हाथ गीले करें। लगभग 150 ग्राम कीमा लेकर चौड़ी चपटी सीख पर दबाएँ और लगभग 25 सेमी लंबा बराबर कबाब बनाएँ। अंगूठे और उंगली से हल्की धारियाँ बनाएँ।",
+            "chefInstruction": "गीले हाथ। हर चपटी सीख पर 150 ग्राम, 25 सेमी, धारियाँ।",
+            "tip": "चपटी सीख नहीं है? लंबी टिक्की बनाकर गरम तवे पर पकाएँ।",
+            "alerts": []
+          }
+        },
+        "order": 5
+      },
+      {
+        "instruction": "Grill the whole tomatoes and green peppers over the hot coals until blistered and soft.",
+        "chefInstruction": "Grill tomatoes + peppers 8 min.",
+        "timerSec": 480,
+        "tip": "Put them at the edge of the grill so the centre stays free for the kebabs.",
+        "alerts": [
+          {
+            "atSec": 240,
+            "message": "Turn the tomatoes and peppers now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Grillez les tomates entières et les piments verts sur les braises jusqu'à ce qu'ils cloquent et ramollissent.",
+            "chefInstruction": "Griller tomates et piments 8 min.",
+            "tip": "Placez-les au bord du grill pour garder le centre aux brochettes.",
+            "alerts": [
+              "Retournez les tomates et les piments maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Asa los tomates enteros y los pimientos verdes sobre las brasas hasta que se ampollen y se ablanden.",
+            "chefInstruction": "Asar tomates y pimientos 8 min.",
+            "tip": "Ponlos en el borde para dejar el centro a los pinchos.",
+            "alerts": [
+              "Da la vuelta a los tomates y pimientos ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Grelhe os tomates inteiros e os pimentos verdes nas brasas até ficarem com bolhas e macios.",
+            "chefInstruction": "Grelhar tomates e pimentos 8 min.",
+            "tip": "Coloque-os na borda da grelha, deixando o centro para os espetos.",
+            "alerts": [
+              "Vire os tomates e pimentos agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Grill the whole tomato and green pepper for the hot charcoal until the skin blister and dem soft.",
+            "chefInstruction": "Grill tomato + pepper 8 min.",
+            "tip": "Put dem for the side of grill, leave middle for the kebab.",
+            "alerts": [
+              "Turn the tomato and pepper now"
+            ]
+          },
+          "hi": {
+            "instruction": "साबुत टमाटर और हरी मिर्च को गरम कोयलों पर तब तक भूनें जब तक छिलके पर छाले न पड़ जाएँ और वे नरम न हो जाएँ।",
+            "chefInstruction": "टमाटर और मिर्च 8 मिनट ग्रिल करें।",
+            "tip": "इन्हें ग्रिल के किनारे रखें ताकि बीच में कबाब के लिए जगह रहे।",
+            "alerts": [
+              "अभी टमाटर और मिर्च पलटें"
+            ]
+          }
+        },
+        "order": 6
+      },
+      {
+        "instruction": "Grill the kebabs over the hottest part of the coals, about 8–10 cm above the heat, turning often until browned outside and just cooked through.",
+        "chefInstruction": "Grill kebabs 9 min, turn every 2 min.",
+        "timerSec": 540,
+        "tip": "Fat dripping on the coals will flare up; that smoky char is exactly what you want, just keep turning.",
+        "alerts": [
+          {
+            "atSec": 120,
+            "message": "Turn the skewers now"
+          },
+          {
+            "atSec": 240,
+            "message": "Turn the skewers again"
+          },
+          {
+            "atSec": 360,
+            "message": "Turn once more and check the colour"
+          },
+          {
+            "atSec": 450,
+            "message": "Lay the lavaş over the kebabs now to soak up the juices"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Grillez les brochettes sur la partie la plus chaude, à 8–10 cm des braises, en les retournant souvent jusqu'à ce qu'elles soient dorées et juste cuites.",
+            "chefInstruction": "Griller 9 min, retourner toutes les 2 min.",
+            "tip": "La graisse fait flamber les braises : ce goût fumé est exactement ce qu'on veut.",
+            "alerts": [
+              "Retournez les brochettes maintenant",
+              "Retournez-les encore",
+              "Retournez une dernière fois et vérifiez la couleur",
+              "Posez le lavash sur les brochettes pour absorber le jus"
+            ]
+          },
+          "es": {
+            "instruction": "Asa los pinchos sobre la zona más caliente, a 8–10 cm del calor, girándolos a menudo hasta que estén dorados y justo hechos.",
+            "chefInstruction": "Asar 9 min, girar cada 2 min.",
+            "tip": "La grasa hará llamaradas; ese toque ahumado es justo lo que buscas.",
+            "alerts": [
+              "Gira los pinchos ahora",
+              "Gíralos otra vez",
+              "Gira una vez más y mira el color",
+              "Pon el lavash sobre los pinchos para que absorba el jugo"
+            ]
+          },
+          "pt": {
+            "instruction": "Grelhe os espetos na parte mais quente, a 8–10 cm do calor, virando sempre até dourarem e ficarem no ponto.",
+            "chefInstruction": "Grelhar 9 min, virar a cada 2 min.",
+            "tip": "A gordura vai levantar chamas; esse defumado é exatamente o que se quer.",
+            "alerts": [
+              "Vire os espetos agora",
+              "Vire de novo",
+              "Vire mais uma vez e confira a cor",
+              "Coloque o lavash sobre os espetos para absorver o suco"
+            ]
+          },
+          "pcm": {
+            "instruction": "Grill the kebab for the hottest part of the charcoal, like 8–10 cm from fire. Dey turn am well until e brown outside and done inside.",
+            "chefInstruction": "Grill 9 min, turn every 2 min.",
+            "tip": "Fat go drop for fire and flame go rise; that smoky taste na the main thing.",
+            "alerts": [
+              "Turn the skewer now",
+              "Turn am again",
+              "Turn one more time, check the colour",
+              "Put lavash on top the kebab now make e soak the juice"
+            ]
+          },
+          "hi": {
+            "instruction": "कबाब को कोयलों के सबसे गरम हिस्से पर, आँच से 8–10 सेमी ऊपर, बार-बार पलटते हुए तब तक सेकें जब तक बाहर से भूरे और अंदर से पक न जाएँ।",
+            "chefInstruction": "कबाब 9 मिनट ग्रिल करें, हर 2 मिनट पलटें।",
+            "tip": "चर्बी टपकने से लपटें उठेंगी; यही धुएँदार स्वाद चाहिए, बस पलटते रहें।",
+            "alerts": [
+              "अभी सीखें पलटें",
+              "फिर से पलटें",
+              "एक बार और पलटें और रंग देखें",
+              "अभी लवाश को कबाब पर रखें ताकि रस सोख ले"
+            ]
+          }
+        },
+        "order": 7
+      },
+      {
+        "instruction": "Slide each kebab onto a juicy lavaş, add the grilled tomato and pepper and a big pile of sumac onions. Serve straight away with ayran.",
+        "chefInstruction": "Kebab on lavaş, add veg + onions. Serve hot.",
+        "timerSec": 0,
+        "tip": "Squeeze the soft grilled tomato over the bread; it becomes a sauce.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Faites glisser chaque brochette sur un lavash imbibé de jus, ajoutez tomate et piment grillés et une bonne poignée d'oignons au sumac. Servez aussitôt avec un ayran.",
+            "chefInstruction": "Brochette sur lavash, légumes, oignons. Servir chaud.",
+            "tip": "Écrasez la tomate grillée sur le pain : elle devient une sauce.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Desliza cada pincho sobre un lavash jugoso, añade el tomate y el pimiento asados y un buen montón de cebolla con zumaque. Sirve enseguida con ayran.",
+            "chefInstruction": "Pincho sobre lavash, verduras, cebolla. Servir caliente.",
+            "tip": "Aplasta el tomate asado sobre el pan; se convierte en salsa.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Deslize cada kebab sobre um lavash suculento, junte o tomate e o pimento grelhados e bastante cebola com sumagre. Sirva logo com ayran.",
+            "chefInstruction": "Kebab no lavash, legumes, cebola. Servir quente.",
+            "tip": "Esmague o tomate grelhado sobre o pão; vira um molho.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Slide each kebab put for the lavash wey don soak juice, add grilled tomato and pepper and plenty sumac onion. Serve am sharp sharp with ayran.",
+            "chefInstruction": "Kebab on lavash, add veg and onion. Serve hot.",
+            "tip": "Press the soft tomato on the bread, e go turn sauce.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "हर कबाब को रस से भीगे लवाश पर खिसकाएँ, भुना टमाटर, मिर्च और ढेर सारा सुमाक प्याज़ डालें। तुरंत आयरान के साथ परोसें।",
+            "chefInstruction": "कबाब लवाश पर, सब्ज़ी और प्याज़। गरम परोसें।",
+            "tip": "भुने नरम टमाटर को रोटी पर दबाएँ, वह चटनी बन जाता है।",
+            "alerts": []
+          }
+        },
+        "order": 8
+      }
+    ],
+    "nutrition": {
+      "kcal": 904,
+      "protein": 34.9,
+      "carbs": 57.0,
+      "fat": 59.8
+    },
+    "translations": {
+      "fr": {
+        "title": "Kebab d'Adana",
+        "storySummary": "Kebab d'agneau épicé, haché au couteau et grillé sur charbon, né dans la ville d'Adana au sud de la Turquie."
+      },
+      "es": {
+        "title": "Kebab de Adana",
+        "storySummary": "Kebab de cordero picante, picado a cuchillo y asado al carbón, nacido en la ciudad de Adana, en el sur de Turquía."
+      },
+      "pt": {
+        "title": "Kebab de Adana",
+        "storySummary": "Kebab de cordeiro picante, picado à faca e grelhado no carvão, nascido na cidade de Adana, no sul da Turquia."
+      },
+      "pcm": {
+        "title": "Adana Kebab",
+        "storySummary": "Spicy ram meat kebab wey dem chop with knife and grill for charcoal, e come from Adana town for south Turkey."
+      },
+      "hi": {
+        "title": "अदाना कबाब",
+        "storySummary": "हाथ से कटे भेड़ के कीमे का तीखा कबाब, कोयले पर सिका, दक्षिणी तुर्की के अदाना शहर से।"
+      }
+    },
+    "relatedRecipeIds": [
+      "turkey-iskender-kebab",
+      "turkey-lahmacun",
+      "nigeria-suya",
+      "india-tandoori-chicken"
+    ]
+  },
+  {
+    "id": "turkey-lahmacun",
+    "countryId": "turkey",
+    "title": "Lahmacun",
+    "slug": "lahmacun",
+    "emoji": "🫓",
+    "imageUrl": "",
+    "difficulty": "intermediate",
+    "prepMin": 75,
+    "cookMin": 30,
+    "servings": 4,
+    "story": "Lahmacun, from the Arabic for \"meat with dough\", is the paper-thin flatbread of south-eastern Türkiye, baked in seconds in the wood-fired ovens of Gaziantep and Urfa. Bakeries turn out stacks of them all day, and people eat them rolled around parsley and a squeeze of lemon, standing at the counter or walking down the street. It is everyday food, cheap and fast, but making it well at home is a real point of pride.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "street",
+    "tags": [
+      "street-food",
+      "beef",
+      "lamb",
+      "baked",
+      "spicy"
+    ],
+    "spiceLevel": 2,
+    "ingredients": [
+      {
+        "key": "flour",
+        "name": "Strong white bread flour",
+        "amount": 500,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": 125,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1820,
+          "protein": 50,
+          "carbs": 380,
+          "fat": 5
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 0.8,
+          "ng": 800,
+          "gh": 10
+        },
+        "nameTranslations": {
+          "fr": "Farine de blé à pain",
+          "es": "Harina de fuerza",
+          "pt": "Farinha de trigo para pão",
+          "pcm": "Bread flour",
+          "hi": "मैदा (ब्रेड फ्लोर)"
+        }
+      },
+      {
+        "key": "yeast",
+        "name": "Instant dried yeast",
+        "amount": 7,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 22,
+          "protein": 2.8,
+          "carbs": 2.9,
+          "fat": 0.5
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.5,
+          "ng": 200,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Levure sèche instantanée",
+          "es": "Levadura seca instantánea",
+          "pt": "Fermento biológico seco",
+          "pcm": "Yeast",
+          "hi": "इंस्टेंट सूखा ख़मीर"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "Sugar",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": 200,
+        "optional": false,
+        "nutrition": {
+          "kcal": 16,
+          "protein": 0,
+          "carbs": 4,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.02,
+          "us": 0.03,
+          "ng": 20,
+          "gh": 0.3
+        },
+        "nameTranslations": {
+          "fr": "Sucre",
+          "es": "Azúcar",
+          "pt": "Açúcar",
+          "pcm": "Sugar",
+          "hi": "चीनी"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "Salt",
+        "amount": 2,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.02,
+          "us": 0.03,
+          "ng": 20,
+          "gh": 0.2
+        },
+        "nameTranslations": {
+          "fr": "Sel",
+          "es": "Sal",
+          "pt": "Sal",
+          "pcm": "Salt",
+          "hi": "नमक"
+        }
+      },
+      {
+        "key": "water",
+        "name": "Warm water",
+        "amount": 300,
+        "unit": "ml",
+        "aisle": "drinks",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0,
+          "us": 0,
+          "ng": 0,
+          "gh": 0
+        },
+        "nameTranslations": {
+          "fr": "Eau tiède",
+          "es": "Agua tibia",
+          "pt": "Água morna",
+          "pcm": "Warm water",
+          "hi": "गुनगुना पानी"
+        }
+      },
+      {
+        "key": "olive-oil",
+        "name": "Olive oil",
+        "amount": 2,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 240,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 27
+        },
+        "cost": {
+          "uk": 0.4,
+          "us": 0.5,
+          "ng": 400,
+          "gh": 6
+        },
+        "nameTranslations": {
+          "fr": "Huile d'olive",
+          "es": "Aceite de oliva",
+          "pt": "Azeite",
+          "pcm": "Olive oil",
+          "hi": "जैतून का तेल"
+        }
+      },
+      {
+        "key": "mince",
+        "name": "Lamb or beef mince (20% fat)",
+        "amount": 300,
+        "unit": "g",
+        "aisle": "meat",
+        "pantryId": "turkey-lamb-mince",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 845,
+          "protein": 50,
+          "carbs": 0,
+          "fat": 70
+        },
+        "cost": {
+          "uk": 3.4,
+          "us": 6.75,
+          "ng": 4500,
+          "gh": 68
+        },
+        "nameTranslations": {
+          "fr": "Viande hachée d'agneau ou de bœuf",
+          "es": "Carne picada de cordero o ternera",
+          "pt": "Carne moída de cordeiro ou boi",
+          "pcm": "Minced meat (ram or cow)",
+          "hi": "भेड़ या बीफ़ का कीमा"
+        }
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "amount": 150,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 60,
+          "protein": 1.6,
+          "carbs": 14,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.5,
+          "ng": 300,
+          "gh": 4
+        },
+        "nameTranslations": {
+          "fr": "Oignon",
+          "es": "Cebolla",
+          "pt": "Cebola",
+          "pcm": "Onion",
+          "hi": "प्याज़"
+        }
+      },
+      {
+        "key": "tomato",
+        "name": "Ripe tomatoes",
+        "amount": 200,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 36,
+          "protein": 1.8,
+          "carbs": 7.8,
+          "fat": 0.4
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 1.0,
+          "ng": 500,
+          "gh": 6
+        },
+        "nameTranslations": {
+          "fr": "Tomates mûres",
+          "es": "Tomates maduros",
+          "pt": "Tomates maduros",
+          "pcm": "Ripe tomato",
+          "hi": "पके टमाटर"
+        }
+      },
+      {
+        "key": "red-pepper",
+        "name": "Red bell pepper",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 31,
+          "protein": 1,
+          "carbs": 6,
+          "fat": 0.3
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 1.0,
+          "ng": 300,
+          "gh": 5
+        },
+        "nameTranslations": {
+          "fr": "Poivron rouge",
+          "es": "Pimiento rojo",
+          "pt": "Pimentão vermelho",
+          "pcm": "Red tatashe",
+          "hi": "लाल शिमला मिर्च"
+        }
+      },
+      {
+        "key": "green-pepper",
+        "name": "Sivri biber (long green peppers)",
+        "amount": 2,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "turkey-sivri-biber",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 10,
+          "protein": 0.5,
+          "carbs": 2.3,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.35,
+          "us": 0.5,
+          "ng": 150,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Piments verts longs",
+          "es": "Pimientos verdes largos",
+          "pt": "Pimentos verdes compridos",
+          "pcm": "Long green pepper",
+          "hi": "लंबी हरी मिर्च"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic",
+        "amount": 3,
+        "unit": "clove",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 13,
+          "protein": 0.6,
+          "carbs": 3,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.15,
+          "ng": 100,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Ail",
+          "es": "Ajo",
+          "pt": "Alho",
+          "pcm": "Garlic",
+          "hi": "लहसुन"
+        }
+      },
+      {
+        "key": "parsley",
+        "name": "Flat-leaf parsley",
+        "amount": 1,
+        "unit": "bunch",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 22,
+          "protein": 1.8,
+          "carbs": 3.8,
+          "fat": 0.5
+        },
+        "cost": {
+          "uk": 0.7,
+          "us": 1.0,
+          "ng": 300,
+          "gh": 5
+        },
+        "nameTranslations": {
+          "fr": "Persil plat",
+          "es": "Perejil liso",
+          "pt": "Salsinha",
+          "pcm": "Parsley leaf",
+          "hi": "अजमोद (पार्सले)"
+        }
+      },
+      {
+        "key": "pepper-paste",
+        "name": "Biber salçası (Turkish red pepper paste)",
+        "amount": 2,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": "turkey-biber-salcasi",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 28,
+          "protein": 1,
+          "carbs": 5,
+          "fat": 0.5
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.6,
+          "ng": 300,
+          "gh": 4
+        },
+        "nameTranslations": {
+          "fr": "Pâte de piment turque",
+          "es": "Pasta de pimiento turca",
+          "pt": "Pasta de pimentão turca",
+          "pcm": "Turkish pepper paste",
+          "hi": "बिबर सालचासी (मिर्च पेस्ट)"
+        }
+      },
+      {
+        "key": "tomato-paste",
+        "name": "Domates salçası (tomato paste)",
+        "amount": 1,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": "turkey-domates-salcasi",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 13,
+          "protein": 0.7,
+          "carbs": 3,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.15,
+          "ng": 100,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Concentré de tomate",
+          "es": "Concentrado de tomate",
+          "pt": "Extrato de tomate",
+          "pcm": "Tomato paste",
+          "hi": "टमाटर पेस्ट"
+        }
+      },
+      {
+        "key": "pul-biber",
+        "name": "Pul biber (Aleppo pepper flakes)",
+        "amount": 2,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": "turkey-pul-biber",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 12,
+          "protein": 0.5,
+          "carbs": 2,
+          "fat": 0.5
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.4,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Pul biber (piment d'Alep)",
+          "es": "Pul biber (pimiento de Alepo)",
+          "pt": "Pul biber (pimenta de Alepo)",
+          "pcm": "Turkish pepper flakes",
+          "hi": "पुल बिबर"
+        }
+      },
+      {
+        "key": "isot",
+        "name": "Isot (Urfa) pepper",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": "turkey-isot-biber",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 9,
+          "protein": 0.4,
+          "carbs": 1.5,
+          "fat": 0.4
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.4,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Piment isot",
+          "es": "Pimiento isot",
+          "pt": "Pimenta isot",
+          "pcm": "Urfa pepper",
+          "hi": "इसोत मिर्च"
+        }
+      },
+      {
+        "key": "cumin",
+        "name": "Ground cumin",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 8,
+          "protein": 0.4,
+          "carbs": 0.9,
+          "fat": 0.5
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Cumin moulu",
+          "es": "Comino molido",
+          "pt": "Cominho em pó",
+          "pcm": "Cumin",
+          "hi": "पिसा जीरा"
+        }
+      },
+      {
+        "key": "lemon",
+        "name": "Lemons, cut into wedges",
+        "amount": 2,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 34,
+          "protein": 1.3,
+          "carbs": 11,
+          "fat": 0.4
+        },
+        "cost": {
+          "uk": 0.6,
+          "us": 1.2,
+          "ng": 400,
+          "gh": 6
+        },
+        "nameTranslations": {
+          "fr": "Citrons en quartiers",
+          "es": "Limones en gajos",
+          "pt": "Limões em gomos",
+          "pcm": "Lemon, cut am",
+          "hi": "नींबू के टुकड़े"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Stir the yeast and sugar into the warm water (it should feel like a warm bath) and leave until foamy.",
+        "chefInstruction": "Yeast + sugar + warm water. Wait 5 min.",
+        "timerSec": 300,
+        "tip": "No foam after 5 minutes? The yeast is old or the water was too hot; start again.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mélangez la levure et le sucre dans l'eau tiède (comme un bain chaud) et attendez qu'elle mousse.",
+            "chefInstruction": "Levure + sucre + eau tiède. 5 min.",
+            "tip": "Pas de mousse après 5 minutes ? La levure est périmée ou l'eau trop chaude.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Disuelve la levadura y el azúcar en el agua tibia (como un baño caliente) y espera a que haga espuma.",
+            "chefInstruction": "Levadura + azúcar + agua tibia. 5 min.",
+            "tip": "¿Sin espuma a los 5 minutos? La levadura está vieja o el agua muy caliente.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Misture o fermento e o açúcar na água morna (como água de banho quente) e espere espumar.",
+            "chefInstruction": "Fermento + açúcar + água morna. 5 min.",
+            "tip": "Sem espuma em 5 minutos? O fermento está velho ou a água quente demais.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Mix the yeast and sugar inside warm water (e suppose warm like bath water) and wait make e foam.",
+            "chefInstruction": "Yeast + sugar + warm water. Wait 5 min.",
+            "tip": "If e no foam after 5 minutes, the yeast don old or the water too hot. Start again.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "गुनगुने पानी (नहाने के गरम पानी जैसा) में ख़मीर और चीनी घोलें और झाग आने तक छोड़ दें।",
+            "chefInstruction": "ख़मीर + चीनी + गुनगुना पानी। 5 मिनट।",
+            "tip": "5 मिनट में झाग न आए तो ख़मीर पुराना है या पानी बहुत गरम था।",
+            "alerts": []
+          }
+        },
+        "order": 1
+      },
+      {
+        "instruction": "Put the flour and salt in a large bowl, pour in the yeast water and olive oil and mix. Knead on a lightly floured surface until smooth and elastic.",
+        "chefInstruction": "Flour, salt, yeast water, oil. Knead 10 min.",
+        "timerSec": 600,
+        "tip": "The dough should be soft and slightly tacky; add flour a spoon at a time only if it sticks badly.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mettez la farine et le sel dans un grand saladier, versez l'eau à la levure et l'huile, mélangez. Pétrissez sur un plan fariné jusqu'à obtenir une pâte lisse et élastique.",
+            "chefInstruction": "Farine, sel, levure, huile. Pétrir 10 min.",
+            "tip": "La pâte doit être souple et un peu collante ; n'ajoutez de la farine que si elle colle beaucoup.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Pon la harina y la sal en un bol, añade el agua con levadura y el aceite y mezcla. Amasa en una superficie enharinada hasta que esté lisa y elástica.",
+            "chefInstruction": "Harina, sal, levadura, aceite. Amasar 10 min.",
+            "tip": "La masa debe ser blanda y algo pegajosa; añade harina solo si se pega mucho.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Coloque a farinha e o sal numa tigela, junte a água com fermento e o azeite e misture. Sove numa superfície enfarinhada até ficar lisa e elástica.",
+            "chefInstruction": "Farinha, sal, fermento, azeite. Sovar 10 min.",
+            "tip": "A massa deve ser macia e um pouco grudenta; só junte farinha se grudar muito.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Put flour and salt for big bowl, pour the yeast water and oil, mix am. Knead am for table wey get small flour until e smooth and stretch.",
+            "chefInstruction": "Flour, salt, yeast water, oil. Knead 10 min.",
+            "tip": "Dough suppose soft and small sticky; add flour only if e too sticky.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "बड़े कटोरे में आटा और नमक डालें, ख़मीर वाला पानी और तेल डालकर मिलाएँ। हल्के आटे वाली सतह पर चिकना और लचीला होने तक गूंधें।",
+            "chefInstruction": "आटा, नमक, ख़मीर पानी, तेल। 10 मिनट गूंधें।",
+            "tip": "आटा नरम और हल्का चिपचिपा होना चाहिए; बहुत चिपके तभी आटा डालें।",
+            "alerts": []
+          }
+        },
+        "order": 2
+      },
+      {
+        "instruction": "Put the dough back in the oiled bowl, cover with a damp cloth and leave somewhere warm to rise until doubled.",
+        "chefInstruction": "Cover, rise 45 min.",
+        "timerSec": 2700,
+        "tip": "In a cold UK or US kitchen, put the bowl in the oven with just the light switched on.",
+        "alerts": [
+          {
+            "atSec": 2100,
+            "message": "Heat the oven to its highest setting (250–280°C) with a baking tray inside now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Remettez la pâte dans le saladier huilé, couvrez d'un torchon humide et laissez lever au chaud jusqu'à ce qu'elle double.",
+            "chefInstruction": "Couvrir, lever 45 min.",
+            "tip": "Dans une cuisine froide, mettez le saladier dans le four avec seulement la lumière allumée.",
+            "alerts": [
+              "Préchauffez le four au maximum (250–280 °C) avec une plaque dedans"
+            ]
+          },
+          "es": {
+            "instruction": "Vuelve a poner la masa en el bol aceitado, tápala con un paño húmedo y déjala en un lugar cálido hasta que doble su tamaño.",
+            "chefInstruction": "Tapar, levar 45 min.",
+            "tip": "En una cocina fría, pon el bol en el horno solo con la luz encendida.",
+            "alerts": [
+              "Calienta ahora el horno al máximo (250–280 °C) con una bandeja dentro"
+            ]
+          },
+          "pt": {
+            "instruction": "Volte a massa para a tigela untada, cubra com um pano úmido e deixe num lugar quente até dobrar.",
+            "chefInstruction": "Cobrir, crescer 45 min.",
+            "tip": "Numa cozinha fria, coloque a tigela no forno só com a luz acesa.",
+            "alerts": [
+              "Aqueça agora o forno no máximo (250–280 °C) com uma assadeira dentro"
+            ]
+          },
+          "pcm": {
+            "instruction": "Put the dough back for bowl wey get oil, cover am with wet cloth, leave am for warm place make e rise double.",
+            "chefInstruction": "Cover, rise 45 min.",
+            "tip": "If your kitchen cold, put the bowl inside oven with only the light on.",
+            "alerts": [
+              "On the oven to the highest heat (250–280°C) with tray inside now"
+            ]
+          },
+          "hi": {
+            "instruction": "आटे को तेल लगे कटोरे में वापस रखें, गीले कपड़े से ढकें और गरम जगह पर दोगुना होने तक फूलने दें।",
+            "chefInstruction": "ढकें, 45 मिनट फूलने दें।",
+            "tip": "ठंडी रसोई में कटोरे को सिर्फ़ लाइट जलाकर ओवन में रखें।",
+            "alerts": [
+              "अभी ओवन को सबसे ऊँचे तापमान (250–280°C) पर ट्रे के साथ गरम करें"
+            ]
+          }
+        },
+        "order": 3
+      },
+      {
+        "instruction": "Make the topping: chop the onion, tomatoes, red and green peppers, garlic and half the parsley very finely (or pulse in a food processor). Tip into a sieve and press out the juice, then mix with the mince, both pastes, pul biber, isot, cumin and 1 tsp salt. Knead for 2 minutes.",
+        "chefInstruction": "Finely chop veg, drain, mix with mince, pastes, spices.",
+        "timerSec": 0,
+        "tip": "The topping must be paste-like and not watery, or the base goes soggy.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Garniture : hachez très finement l'oignon, les tomates, les poivrons, l'ail et la moitié du persil (ou au mixeur). Égouttez dans une passoire en pressant, puis mélangez avec la viande, les deux pâtes, le pul biber, l'isot, le cumin et 1 c. à café de sel. Pétrissez 2 minutes.",
+            "chefInstruction": "Hacher les légumes, égoutter, mélanger viande, pâtes, épices.",
+            "tip": "La garniture doit être une pâte, pas liquide, sinon la base sera molle.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Relleno: pica muy fino la cebolla, los tomates, los pimientos, el ajo y la mitad del perejil (o tritúralos). Escúrrelos en un colador apretando y mézclalos con la carne, las dos pastas, el pul biber, el isot, el comino y 1 cucharadita de sal. Amasa 2 minutos.",
+            "chefInstruction": "Picar verduras, escurrir, mezclar con carne, pastas y especias.",
+            "tip": "El relleno debe ser una pasta, no aguado, o la base quedará blanda.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Cobertura: pique bem fino a cebola, os tomates, os pimentões, o alho e metade da salsinha (ou no processador). Escorra numa peneira apertando e misture com a carne, as duas pastas, o pul biber, o isot, o cominho e 1 colher de chá de sal. Sove 2 minutos.",
+            "chefInstruction": "Picar legumes, escorrer, misturar carne, pastas, temperos.",
+            "tip": "A cobertura deve ser uma pasta, não aguada, senão a massa amolece.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Make the topping: chop onion, tomato, red and green pepper, garlic and half the parsley well well (or blend am small). Put am for sieve, press the water comot, then mix with the meat, the two paste, pul biber, isot, cumin and 1 teaspoon salt. Knead 2 minutes.",
+            "chefInstruction": "Chop veg fine, drain, mix with meat, paste, spice.",
+            "tip": "Topping must thick like paste, no water, or the bread go soft.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "टॉपिंग बनाएँ: प्याज़, टमाटर, लाल और हरी मिर्च, लहसुन और आधा अजमोद बहुत बारीक काटें (या फ़ूड प्रोसेसर में चलाएँ)। छलनी में दबाकर रस निकालें, फिर कीमा, दोनों पेस्ट, पुल बिबर, इसोत, जीरा और 1 छोटा चम्मच नमक मिलाएँ। 2 मिनट गूंधें।",
+            "chefInstruction": "सब्ज़ियाँ बारीक काटें, पानी निकालें, कीमा, पेस्ट, मसाले मिलाएँ।",
+            "tip": "टॉपिंग पेस्ट जैसी हो, पानीदार नहीं, वरना बेस गीला हो जाएगा।",
+            "alerts": []
+          }
+        },
+        "order": 4
+      },
+      {
+        "instruction": "Knock back the dough, divide it into 8 equal balls (about 100 g each), cover and let them relax.",
+        "chefInstruction": "Divide into 8 balls. Rest 10 min.",
+        "timerSec": 600,
+        "tip": "Relaxed dough rolls out thin without shrinking back.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Dégazez la pâte, divisez-la en 8 boules égales (environ 100 g), couvrez et laissez reposer.",
+            "chefInstruction": "8 boules. Repos 10 min.",
+            "tip": "Une pâte reposée s'étale finement sans se rétracter.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Desgasifica la masa, divídela en 8 bolas iguales (unos 100 g), tápalas y déjalas reposar.",
+            "chefInstruction": "8 bolas. Reposo 10 min.",
+            "tip": "La masa reposada se estira fina sin encogerse.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Desinfle a massa, divida em 8 bolas iguais (cerca de 100 g), cubra e deixe descansar.",
+            "chefInstruction": "8 bolas. Descanso 10 min.",
+            "tip": "Massa descansada abre fina sem encolher.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Press the air comot the dough, divide am into 8 balls (like 100 g each), cover am make e rest.",
+            "chefInstruction": "8 balls. Rest 10 min.",
+            "tip": "When dough rest, e go roll thin and no go shrink back.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "आटे को दबाकर हवा निकालें, 8 बराबर लोई (लगभग 100 ग्राम) बनाएँ, ढककर आराम करने दें।",
+            "chefInstruction": "8 लोइयाँ। 10 मिनट आराम।",
+            "tip": "आराम किया आटा बिना सिकुड़े पतला बेलता है।",
+            "alerts": []
+          }
+        },
+        "order": 5
+      },
+      {
+        "instruction": "Roll each ball into a very thin round or oval, about 25 cm across. Spread about 65 g of topping right to the edges in a thin, even layer, pressing it in with your fingertips.",
+        "chefInstruction": "Roll 25 cm thin. Spread 65 g topping to edges.",
+        "timerSec": 0,
+        "tip": "Thin is the whole point: you should almost see the counter through the dough.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Étalez chaque boule en un disque très fin d'environ 25 cm. Répartissez environ 65 g de garniture jusqu'aux bords en couche fine, en appuyant du bout des doigts.",
+            "chefInstruction": "Étaler 25 cm. 65 g de garniture jusqu'aux bords.",
+            "tip": "La finesse est tout : on doit presque voir le plan de travail à travers.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Estira cada bola en un círculo u óvalo muy fino de unos 25 cm. Extiende unos 65 g de relleno hasta los bordes en capa fina, presionando con las yemas.",
+            "chefInstruction": "Estirar 25 cm. 65 g de relleno hasta el borde.",
+            "tip": "Lo fino es la clave: casi debes ver la mesa a través de la masa.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Abra cada bola num disco muito fino de cerca de 25 cm. Espalhe cerca de 65 g de cobertura até as bordas numa camada fina, pressionando com as pontas dos dedos.",
+            "chefInstruction": "Abrir 25 cm. 65 g de cobertura até a borda.",
+            "tip": "Fino é o segredo: quase dá para ver a bancada através da massa.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Roll each ball thin thin, round or long, like 25 cm. Spread like 65 g topping reach the edge, thin and even, press am with your finger.",
+            "chefInstruction": "Roll 25 cm thin. Spread 65 g topping reach edge.",
+            "tip": "Thin na the matter: you suppose almost see the table through am.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "हर लोई को लगभग 25 सेमी की बहुत पतली गोल या अंडाकार रोटी में बेलें। लगभग 65 ग्राम टॉपिंग किनारों तक पतली परत में फैलाएँ और उंगलियों से दबाएँ।",
+            "chefInstruction": "25 सेमी पतला बेलें। 65 ग्राम टॉपिंग किनारों तक।",
+            "tip": "पतलापन ही असली बात है: आटे के पार लगभग सतह दिखनी चाहिए।",
+            "alerts": []
+          }
+        },
+        "order": 6
+      },
+      {
+        "instruction": "Slide one or two lahmacun onto the very hot tray and bake until the edges are crisp and golden and the meat is cooked. Repeat with the rest.",
+        "chefInstruction": "Bake 7 min at max heat. Repeat.",
+        "timerSec": 420,
+        "tip": "Stack the baked lahmacun on top of each other; the steam keeps them soft enough to roll.",
+        "alerts": [
+          {
+            "atSec": 300,
+            "message": "Check the edges and rotate the tray now for even colour"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Glissez un ou deux lahmacun sur la plaque brûlante et cuisez jusqu'à ce que les bords soient croustillants et dorés et la viande cuite. Répétez.",
+            "chefInstruction": "Cuire 7 min au maximum. Répéter.",
+            "tip": "Empilez les lahmacun cuits : la vapeur les garde souples pour les rouler.",
+            "alerts": [
+              "Vérifiez les bords et tournez la plaque maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Desliza uno o dos lahmacun sobre la bandeja muy caliente y hornea hasta que los bordes estén crujientes y dorados y la carne hecha. Repite.",
+            "chefInstruction": "Hornear 7 min al máximo. Repetir.",
+            "tip": "Apila los lahmacun horneados; el vapor los mantiene blandos para enrollar.",
+            "alerts": [
+              "Mira los bordes y gira la bandeja ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Coloque um ou dois lahmacun na assadeira bem quente e asse até as bordas ficarem crocantes e douradas e a carne cozida. Repita.",
+            "chefInstruction": "Assar 7 min no máximo. Repetir.",
+            "tip": "Empilhe os lahmacun assados; o vapor deixa-os macios para enrolar.",
+            "alerts": [
+              "Confira as bordas e gire a assadeira agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Put one or two lahmacun for the hot tray, bake until the edge crisp and gold and meat done. Do the rest same way.",
+            "chefInstruction": "Bake 7 min, highest heat. Repeat.",
+            "tip": "Put the done ones on top each other, the steam go keep dem soft to roll.",
+            "alerts": [
+              "Check the edge and turn the tray now"
+            ]
+          },
+          "hi": {
+            "instruction": "एक या दो लहमाजुन बहुत गरम ट्रे पर रखें और किनारे कुरकुरे-सुनहरे और कीमा पकने तक बेक करें। बाक़ी के साथ दोहराएँ।",
+            "chefInstruction": "सबसे तेज़ आँच पर 7 मिनट बेक। दोहराएँ।",
+            "tip": "बेक हुए लहमाजुन एक के ऊपर एक रखें; भाप से वे रोल करने लायक नरम रहते हैं।",
+            "alerts": [
+              "अभी किनारे देखें और ट्रे घुमाएँ"
+            ]
+          }
+        },
+        "order": 7
+      },
+      {
+        "instruction": "To eat, scatter the remaining parsley over a lahmacun, squeeze over plenty of lemon, roll it up tightly and eat with your hands.",
+        "chefInstruction": "Parsley, lemon, roll, eat.",
+        "timerSec": 0,
+        "tip": "Add a few sumac onions or a slice of tomato inside the roll if you like.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Pour manger, parsemez de persil, arrosez généreusement de citron, roulez serré et mangez avec les mains.",
+            "chefInstruction": "Persil, citron, rouler, manger.",
+            "tip": "Ajoutez quelques oignons au sumac ou une tranche de tomate si vous voulez.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Para comer, esparce el resto del perejil, exprime bastante limón, enróllalo bien y cómelo con las manos.",
+            "chefInstruction": "Perejil, limón, enrollar, comer.",
+            "tip": "Añade cebolla con zumaque o una rodaja de tomate si te gusta.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Para comer, espalhe o resto da salsinha, esprema bastante limão, enrole bem e coma com as mãos.",
+            "chefInstruction": "Salsinha, limão, enrolar, comer.",
+            "tip": "Junte cebola com sumagre ou uma rodela de tomate se quiser.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "To chop am, pour the remaining parsley on top, squeeze plenty lemon, roll am tight, chop with hand.",
+            "chefInstruction": "Parsley, lemon, roll, chop.",
+            "tip": "You fit add sumac onion or tomato inside if you like.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "खाने के लिए बचा अजमोद छिड़कें, खूब नींबू निचोड़ें, कसकर रोल करें और हाथ से खाएँ।",
+            "chefInstruction": "अजमोद, नींबू, रोल करें, खाएँ।",
+            "tip": "चाहें तो अंदर सुमाक प्याज़ या टमाटर का टुकड़ा डालें।",
+            "alerts": []
+          }
+        },
+        "order": 8
+      }
+    ],
+    "nutrition": {
+      "kcal": 805,
+      "protein": 28.6,
+      "carbs": 111.8,
+      "fat": 26.6
+    },
+    "translations": {
+      "fr": {
+        "title": "Lahmacun",
+        "storySummary": "Galette ultra-fine garnie de viande épicée, cuite au four à bois dans le sud-est de la Turquie et roulée avec persil et citron."
+      },
+      "es": {
+        "title": "Lahmacun",
+        "storySummary": "Pan finísimo cubierto de carne especiada, horneado en horno de leña en el sureste de Turquía y enrollado con perejil y limón."
+      },
+      "pt": {
+        "title": "Lahmacun",
+        "storySummary": "Pão finíssimo coberto de carne temperada, assado em forno a lenha no sudeste da Turquia e enrolado com salsinha e limão."
+      },
+      "pcm": {
+        "title": "Lahmacun (Turkish meat flatbread)",
+        "storySummary": "Thin thin bread wey dem put spicy meat for top, bake am for wood oven for south-east Turkey, roll am with parsley and lemon."
+      },
+      "hi": {
+        "title": "लहमाजुन",
+        "storySummary": "मसालेदार कीमे वाली कागज़ जैसी पतली रोटी, दक्षिण-पूर्वी तुर्की के लकड़ी के ओवन में बनी, अजमोद और नींबू के साथ रोल की जाती है।"
+      }
+    },
+    "relatedRecipeIds": [
+      "turkey-adana-kebab",
+      "turkey-iskender-kebab",
+      "italy-margherita-pizza",
+      "mexico-birria-tacos"
+    ]
+  },
+  {
+    "id": "turkey-menemen",
+    "countryId": "turkey",
+    "title": "Menemen",
+    "slug": "menemen",
+    "emoji": "🍳",
+    "imageUrl": "",
+    "difficulty": "beginner",
+    "prepMin": 10,
+    "cookMin": 15,
+    "servings": 2,
+    "story": "Menemen is the soft, peppery scrambled-egg-and-tomato dish that anchors the Turkish weekend breakfast, the long, slow kahvaltı spread with olives, cheese, bread and endless glasses of tea. It is named after a town near İzmir and is cooked and served in a small two-handled pan called a sahan. Whether it should contain onion is a national argument that has never been settled.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "breakfast",
+    "tags": [
+      "breakfast",
+      "vegetarian",
+      "quick",
+      "comfort",
+      "healthy"
+    ],
+    "spiceLevel": 1,
+    "ingredients": [
+      {
+        "key": "eggs",
+        "name": "Large eggs",
+        "amount": 4,
+        "unit": "piece",
+        "aisle": "dairy",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 340,
+          "protein": 30,
+          "carbs": 2,
+          "fat": 23
+        },
+        "cost": {
+          "uk": 1.2,
+          "us": 1.6,
+          "ng": 600,
+          "gh": 8
+        },
+        "nameTranslations": {
+          "fr": "Gros œufs",
+          "es": "Huevos grandes",
+          "pt": "Ovos grandes",
+          "pcm": "Big eggs",
+          "hi": "बड़े अंडे"
+        }
+      },
+      {
+        "key": "tomatoes",
+        "name": "Ripe tomatoes",
+        "amount": 400,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 72,
+          "protein": 3.6,
+          "carbs": 15.6,
+          "fat": 0.8
+        },
+        "cost": {
+          "uk": 1.0,
+          "us": 2.0,
+          "ng": 1000,
+          "gh": 12
+        },
+        "nameTranslations": {
+          "fr": "Tomates bien mûres",
+          "es": "Tomates muy maduros",
+          "pt": "Tomates bem maduros",
+          "pcm": "Ripe tomato",
+          "hi": "पके टमाटर"
+        }
+      },
+      {
+        "key": "green-peppers",
+        "name": "Sivri biber (long green peppers)",
+        "amount": 3,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "turkey-sivri-biber",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 15,
+          "protein": 0.8,
+          "carbs": 3.5,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 0.75,
+          "ng": 250,
+          "gh": 4
+        },
+        "nameTranslations": {
+          "fr": "Piments verts longs",
+          "es": "Pimientos verdes largos",
+          "pt": "Pimentos verdes compridos",
+          "pcm": "Long green pepper",
+          "hi": "लंबी हरी मिर्च"
+        }
+      },
+      {
+        "key": "onion",
+        "name": "Small onion (optional, the great debate)",
+        "amount": 80,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": true,
+        "nutrition": {
+          "kcal": 32,
+          "protein": 0.9,
+          "carbs": 7.5,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.15,
+          "us": 0.3,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Petit oignon (facultatif)",
+          "es": "Cebolla pequeña (opcional)",
+          "pt": "Cebola pequena (opcional)",
+          "pcm": "Small onion (if you like)",
+          "hi": "छोटा प्याज़ (वैकल्पिक)"
+        }
+      },
+      {
+        "key": "butter",
+        "name": "Butter",
+        "amount": 20,
+        "unit": "g",
+        "aisle": "dairy",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 143,
+          "protein": 0.2,
+          "carbs": 0,
+          "fat": 16
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.25,
+          "ng": 300,
+          "gh": 4
+        },
+        "nameTranslations": {
+          "fr": "Beurre",
+          "es": "Mantequilla",
+          "pt": "Manteiga",
+          "pcm": "Butter",
+          "hi": "मक्खन"
+        }
+      },
+      {
+        "key": "olive-oil",
+        "name": "Olive oil",
+        "amount": 1,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 120,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 13.5
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.25,
+          "ng": 200,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Huile d'olive",
+          "es": "Aceite de oliva",
+          "pt": "Azeite",
+          "pcm": "Olive oil",
+          "hi": "जैतून का तेल"
+        }
+      },
+      {
+        "key": "pul-biber",
+        "name": "Pul biber (Aleppo pepper flakes)",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": "turkey-pul-biber",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 6,
+          "protein": 0.3,
+          "carbs": 1,
+          "fat": 0.3
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.2,
+          "ng": 80,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Pul biber (piment d'Alep)",
+          "es": "Pul biber (pimiento de Alepo)",
+          "pt": "Pul biber (pimenta de Alepo)",
+          "pcm": "Turkish pepper flakes",
+          "hi": "पुल बिबर"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "Salt",
+        "amount": 0.5,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.01,
+          "us": 0.01,
+          "ng": 10,
+          "gh": 0.1
+        },
+        "nameTranslations": {
+          "fr": "Sel",
+          "es": "Sal",
+          "pt": "Sal",
+          "pcm": "Salt",
+          "hi": "नमक"
+        }
+      },
+      {
+        "key": "black-pepper",
+        "name": "Black pepper",
+        "amount": 1,
+        "unit": "pinch",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1,
+          "protein": 0,
+          "carbs": 0.2,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.01,
+          "us": 0.02,
+          "ng": 10,
+          "gh": 0.1
+        },
+        "nameTranslations": {
+          "fr": "Poivre noir",
+          "es": "Pimienta negra",
+          "pt": "Pimenta-do-reino",
+          "pcm": "Black pepper",
+          "hi": "काली मिर्च"
+        }
+      },
+      {
+        "key": "white-cheese",
+        "name": "Beyaz peynir (white cheese), crumbled",
+        "amount": 50,
+        "unit": "g",
+        "aisle": "dairy",
+        "pantryId": "turkey-beyaz-peynir",
+        "gPerCup": null,
+        "optional": true,
+        "nutrition": {
+          "kcal": 130,
+          "protein": 7,
+          "carbs": 1,
+          "fat": 11
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 1.0,
+          "ng": 500,
+          "gh": 8
+        },
+        "nameTranslations": {
+          "fr": "Fromage blanc turc émietté",
+          "es": "Queso blanco turco desmenuzado",
+          "pt": "Queijo branco turco esfarelado",
+          "pcm": "White cheese, crumble am",
+          "hi": "बेयाज़ पेयनिर, चूरा किया"
+        }
+      },
+      {
+        "key": "bread",
+        "name": "Crusty bread",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "bakery",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 265,
+          "protein": 9,
+          "carbs": 49,
+          "fat": 3.2
+        },
+        "cost": {
+          "uk": 0.4,
+          "us": 0.8,
+          "ng": 400,
+          "gh": 5
+        },
+        "nameTranslations": {
+          "fr": "Pain croustillant",
+          "es": "Pan crujiente",
+          "pt": "Pão crocante",
+          "pcm": "Crusty bread",
+          "hi": "कुरकुरी ब्रेड"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Halve the tomatoes and grate the cut side on the coarse side of a box grater into a bowl, stopping when you reach the skin. Throw the skins away.",
+        "chefInstruction": "Grate tomatoes, discard skins.",
+        "timerSec": 0,
+        "tip": "Grating is the quickest way to \"peel\" tomatoes, and it gives the silkiest menemen.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Coupez les tomates en deux et râpez la face coupée sur une grosse râpe au-dessus d'un bol, jusqu'à la peau. Jetez les peaux.",
+            "chefInstruction": "Râper les tomates, jeter la peau.",
+            "tip": "Râper est la façon la plus rapide de « peler » les tomates.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Corta los tomates por la mitad y rállalos por el lado cortado con un rallador grueso sobre un bol, hasta llegar a la piel. Tira las pieles.",
+            "chefInstruction": "Rallar tomates, tirar la piel.",
+            "tip": "Rallar es la forma más rápida de «pelar» tomates.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Corte os tomates ao meio e rale o lado cortado no ralador grosso sobre uma tigela, até chegar à pele. Jogue as peles fora.",
+            "chefInstruction": "Ralar tomates, descartar a pele.",
+            "tip": "Ralar é a forma mais rápida de \"descascar\" tomates.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Cut the tomato into two, grate the cut side for big grater inside bowl until you reach the skin. Throw the skin away.",
+            "chefInstruction": "Grate tomato, throw skin.",
+            "tip": "Grating na the fastest way to peel tomato.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "टमाटर आधे काटें और कटे हिस्से को मोटे कद्दूकस पर कटोरे में घिसें, छिलका आने तक। छिलके फेंक दें।",
+            "chefInstruction": "टमाटर घिसें, छिलका फेंकें।",
+            "tip": "घिसना टमाटर \"छीलने\" का सबसे तेज़ तरीका है।",
+            "alerts": []
+          }
+        },
+        "order": 1
+      },
+      {
+        "instruction": "Slice the green peppers into thin rings, removing the stalks and most of the seeds. Finely chop the onion if you are using it.",
+        "chefInstruction": "Slice peppers. Chop onion (optional).",
+        "timerSec": 0,
+        "tip": "In Türkiye families argue for hours over whether menemen has onion. Both camps are right.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Coupez les piments verts en fines rondelles en retirant la queue et la plupart des graines. Hachez l'oignon si vous en mettez.",
+            "chefInstruction": "Piments en rondelles. Oignon (facultatif).",
+            "tip": "En Turquie, on se dispute des heures pour savoir si le menemen contient de l'oignon.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Corta los pimientos verdes en aros finos, quitando el tallo y casi todas las semillas. Pica la cebolla si la usas.",
+            "chefInstruction": "Pimientos en aros. Cebolla (opcional).",
+            "tip": "En Turquía se discute durante horas si el menemen lleva cebolla.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Corte os pimentos verdes em rodelas finas, tirando o talo e a maior parte das sementes. Pique a cebola se for usar.",
+            "chefInstruction": "Pimentos em rodelas. Cebola (opcional).",
+            "tip": "Na Turquia discute-se horas se o menemen leva cebola.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Cut the green pepper into thin rings, remove the head and most seed. Chop the onion if you wan use am.",
+            "chefInstruction": "Slice pepper. Chop onion (if you want).",
+            "tip": "For Turkey, people dey argue whole day whether menemen get onion. Both sides correct.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "हरी मिर्च को पतले छल्लों में काटें, डंठल और ज़्यादातर बीज निकाल दें। अगर प्याज़ डाल रहे हैं तो बारीक काटें।",
+            "chefInstruction": "मिर्च के छल्ले। प्याज़ (वैकल्पिक)।",
+            "tip": "तुर्की में घंटों बहस होती है कि मेनेमेन में प्याज़ डलता है या नहीं।",
+            "alerts": []
+          }
+        },
+        "order": 2
+      },
+      {
+        "instruction": "Melt the butter with the olive oil in a wide frying pan (or a traditional sahan) over medium heat. If using onion, fry it until soft, then add the peppers and cook until they soften and turn bright green.",
+        "chefInstruction": "Butter + oil, medium heat. Onion 2 min, peppers 3 min.",
+        "timerSec": 300,
+        "tip": "Keep the heat medium; browned peppers taste bitter in menemen.",
+        "alerts": [
+          {
+            "atSec": 120,
+            "message": "Add the green peppers now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Faites fondre le beurre avec l'huile dans une grande poêle (ou un sahan) à feu moyen. Si vous utilisez l'oignon, faites-le fondre, puis ajoutez les piments jusqu'à ce qu'ils ramollissent.",
+            "chefInstruction": "Beurre + huile, feu moyen. Oignon 2 min, piments 3 min.",
+            "tip": "Feu moyen : des piments trop colorés deviennent amers.",
+            "alerts": [
+              "Ajoutez les piments verts maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Derrite la mantequilla con el aceite en una sartén ancha (o un sahan) a fuego medio. Si usas cebolla, pochala y luego añade los pimientos hasta que se ablanden.",
+            "chefInstruction": "Mantequilla + aceite, fuego medio. Cebolla 2 min, pimientos 3 min.",
+            "tip": "Fuego medio: los pimientos tostados amargan.",
+            "alerts": [
+              "Añade los pimientos verdes ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Derreta a manteiga com o azeite numa frigideira larga (ou sahan) em fogo médio. Se usar cebola, refogue até amolecer e depois junte os pimentos até amolecerem.",
+            "chefInstruction": "Manteiga + azeite, fogo médio. Cebola 2 min, pimentos 3 min.",
+            "tip": "Fogo médio: pimentos tostados ficam amargos.",
+            "alerts": [
+              "Junte os pimentos verdes agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Melt butter with olive oil for wide frying pan on medium fire. If you dey use onion, fry am soft, then add pepper cook am until e soft and green well.",
+            "chefInstruction": "Butter + oil, medium fire. Onion 2 min, pepper 3 min.",
+            "tip": "No let the pepper brown, e go bitter.",
+            "alerts": [
+              "Add the green pepper now"
+            ]
+          },
+          "hi": {
+            "instruction": "चौड़े फ्राइंग पैन (या पारंपरिक साहान) में मध्यम आँच पर मक्खन और तेल गरम करें। प्याज़ डाल रहे हैं तो नरम होने तक भूनें, फिर मिर्च डालकर नरम होने तक पकाएँ।",
+            "chefInstruction": "मक्खन + तेल, मध्यम आँच। प्याज़ 2 मिनट, मिर्च 3 मिनट।",
+            "tip": "आँच मध्यम रखें; भूरी मिर्च कड़वी लगती है।",
+            "alerts": [
+              "अभी हरी मिर्च डालें"
+            ]
+          }
+        },
+        "order": 3
+      },
+      {
+        "instruction": "Pour in the grated tomatoes, add the salt and pul biber and simmer, stirring now and then, until most of the liquid has gone and the sauce is thick and jammy.",
+        "chefInstruction": "Add tomatoes, salt, pul biber. Reduce 8 min.",
+        "timerSec": 480,
+        "tip": "Do not rush this; watery tomatoes make a soupy menemen.",
+        "alerts": [
+          {
+            "atSec": 360,
+            "message": "Taste and adjust the salt now; the sauce should look thick and glossy"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Versez les tomates râpées, ajoutez le sel et le pul biber et laissez mijoter en remuant de temps en temps jusqu'à ce que la sauce soit épaisse et confite.",
+            "chefInstruction": "Tomates, sel, pul biber. Réduire 8 min.",
+            "tip": "Ne vous pressez pas : des tomates trop liquides donnent un menemen soupe.",
+            "alerts": [
+              "Goûtez et rectifiez le sel maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Añade el tomate rallado, la sal y el pul biber y cuece removiendo de vez en cuando hasta que la salsa esté espesa y melosa.",
+            "chefInstruction": "Tomate, sal, pul biber. Reducir 8 min.",
+            "tip": "Sin prisa: el tomate aguado da un menemen caldoso.",
+            "alerts": [
+              "Prueba y ajusta la sal ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Junte o tomate ralado, o sal e o pul biber e cozinhe mexendo de vez em quando até o molho ficar grosso e brilhante.",
+            "chefInstruction": "Tomate, sal, pul biber. Reduzir 8 min.",
+            "tip": "Sem pressa: tomate aguado deixa o menemen ralo.",
+            "alerts": [
+              "Prove e acerte o sal agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Pour the grated tomato, add salt and pul biber, cook am, dey stir small small until the water dry and e thick like jam.",
+            "chefInstruction": "Tomato, salt, pul biber. Cook down 8 min.",
+            "tip": "No rush am; watery tomato go make am like soup.",
+            "alerts": [
+              "Taste am and add salt now"
+            ]
+          },
+          "hi": {
+            "instruction": "घिसे टमाटर डालें, नमक और पुल बिबर मिलाएँ और बीच-बीच में चलाते हुए तब तक पकाएँ जब तक ज़्यादातर पानी सूख न जाए और चटनी गाढ़ी न हो जाए।",
+            "chefInstruction": "टमाटर, नमक, पुल बिबर। 8 मिनट गाढ़ा करें।",
+            "tip": "जल्दी न करें; पानीदार टमाटर से मेनेमेन पतला बनता है।",
+            "alerts": [
+              "अभी चखकर नमक ठीक करें"
+            ]
+          }
+        },
+        "order": 4
+      },
+      {
+        "instruction": "Turn the heat to low. Crack the eggs straight into the pan, wait a few seconds, then gently fold them through the sauce in big, lazy strokes until the whites are just set but the eggs are still soft and glossy.",
+        "chefInstruction": "Low heat. Eggs in, fold gently 2½ min. Keep soft.",
+        "timerSec": 150,
+        "tip": "Take it off the heat while it still looks slightly underdone; it keeps cooking in the pan.",
+        "alerts": [
+          {
+            "atSec": 30,
+            "message": "Start folding the eggs gently through the sauce now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Baissez le feu. Cassez les œufs directement dans la poêle, attendez quelques secondes, puis mélangez-les délicatement à grands gestes jusqu'à ce que les blancs soient juste pris et les œufs encore moelleux.",
+            "chefInstruction": "Feu doux. Œufs, mélanger doucement 2 min 30.",
+            "tip": "Retirez du feu quand c'est encore un peu baveux : ça continue de cuire.",
+            "alerts": [
+              "Commencez à mélanger doucement les œufs maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Baja el fuego. Casca los huevos en la sartén, espera unos segundos y mézclalos suavemente con la salsa en movimientos amplios hasta que las claras cuajen y sigan jugosos.",
+            "chefInstruction": "Fuego bajo. Huevos, mezclar suave 2 min y medio.",
+            "tip": "Retíralo cuando aún parezca un poco crudo; se sigue haciendo.",
+            "alerts": [
+              "Empieza a mezclar los huevos suavemente ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Abaixe o fogo. Quebre os ovos direto na frigideira, espere alguns segundos e misture delicadamente com o molho em movimentos largos até as claras firmarem mas os ovos continuarem cremosos.",
+            "chefInstruction": "Fogo baixo. Ovos, misturar devagar 2 min e meio.",
+            "tip": "Tire do fogo quando ainda parecer um pouco mole; continua cozinhando.",
+            "alerts": [
+              "Comece a misturar os ovos devagar agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Reduce the fire to low. Break the eggs inside the pan, wait small, then turn am gently gently with the sauce until the white set but the egg still soft.",
+            "chefInstruction": "Low fire. Egg in, turn gently 2½ min. Keep am soft.",
+            "tip": "Comot am from fire when e still look small wet, e go finish cook inside pan.",
+            "alerts": [
+              "Start to turn the egg gently now"
+            ]
+          },
+          "hi": {
+            "instruction": "आँच धीमी करें। अंडे सीधे पैन में तोड़ें, कुछ सेकंड रुकें, फिर बड़े धीमे हाथ से चटनी में मिलाएँ जब तक सफ़ेदी जम न जाए पर अंडे नरम और चमकदार रहें।",
+            "chefInstruction": "धीमी आँच। अंडे डालें, 2½ मिनट धीरे मिलाएँ।",
+            "tip": "थोड़ा कच्चा दिखे तभी आँच से हटाएँ; पैन में पकता रहता है।",
+            "alerts": [
+              "अभी अंडों को धीरे से मिलाना शुरू करें"
+            ]
+          }
+        },
+        "order": 5
+      },
+      {
+        "instruction": "Take the pan off the heat, scatter over the crumbled white cheese and a pinch of black pepper and let it sit for a minute so the cheese softens.",
+        "chefInstruction": "Off heat. Cheese + pepper. Rest 1 min.",
+        "timerSec": 60,
+        "tip": "Skip the cheese for a lighter, more classic version.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Retirez la poêle du feu, parsemez de fromage émietté et d'une pincée de poivre et laissez reposer une minute.",
+            "chefInstruction": "Hors du feu. Fromage + poivre. 1 min.",
+            "tip": "Sans fromage pour une version plus légère et classique.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Retira la sartén del fuego, esparce el queso desmenuzado y una pizca de pimienta y deja reposar un minuto.",
+            "chefInstruction": "Fuera del fuego. Queso + pimienta. 1 min.",
+            "tip": "Sin queso para una versión más ligera y clásica.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Tire a frigideira do fogo, espalhe o queijo esfarelado e uma pitada de pimenta e deixe descansar um minuto.",
+            "chefInstruction": "Fora do fogo. Queijo + pimenta. 1 min.",
+            "tip": "Sem queijo para uma versão mais leve e clássica.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Comot the pan from fire, pour the white cheese and small black pepper for top, leave am one minute make the cheese soft.",
+            "chefInstruction": "Off fire. Cheese + pepper. Rest 1 min.",
+            "tip": "Leave out cheese if you want am light.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "पैन आँच से उतारें, ऊपर चूरा किया सफ़ेद पनीर और चुटकी भर काली मिर्च डालें और एक मिनट रहने दें।",
+            "chefInstruction": "आँच बंद। पनीर + मिर्च। 1 मिनट।",
+            "tip": "हल्के और पारंपरिक स्वाद के लिए पनीर छोड़ दें।",
+            "alerts": []
+          }
+        },
+        "order": 6
+      },
+      {
+        "instruction": "Bring the pan straight to the table with crusty bread for dipping, an extra sprinkle of pul biber and glasses of hot çay.",
+        "chefInstruction": "Serve in the pan with bread and çay.",
+        "timerSec": 0,
+        "tip": "In Türkiye everyone dips from the same pan; that is half the joy.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Apportez la poêle à table avec du pain croustillant, un peu de pul biber et des verres de thé turc bien chaud.",
+            "chefInstruction": "Servir dans la poêle avec pain et thé.",
+            "tip": "En Turquie, tout le monde trempe son pain dans la même poêle.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Lleva la sartén a la mesa con pan crujiente para mojar, más pul biber y vasitos de té turco caliente.",
+            "chefInstruction": "Servir en la sartén con pan y té.",
+            "tip": "En Turquía todos mojan de la misma sartén; es la mitad de la gracia.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Leve a frigideira direto à mesa com pão crocante, mais pul biber e copinhos de chá turco quente.",
+            "chefInstruction": "Servir na frigideira com pão e chá.",
+            "tip": "Na Turquia todos molham o pão na mesma frigideira.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Carry the pan go table with crusty bread to dip, small more pul biber and hot Turkish tea.",
+            "chefInstruction": "Serve inside pan with bread and tea.",
+            "tip": "For Turkey, everybody dey dip from the same pan; na the sweet part.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "पैन को सीधे मेज़ पर ले जाएँ, डुबोने के लिए कुरकुरी ब्रेड, थोड़ा और पुल बिबर और गरम तुर्की चाय के साथ।",
+            "chefInstruction": "पैन में ही ब्रेड और चाय के साथ परोसें।",
+            "tip": "तुर्की में सब एक ही पैन से खाते हैं; यही असली मज़ा है।",
+            "alerts": []
+          }
+        },
+        "order": 7
+      }
+    ],
+    "nutrition": {
+      "kcal": 562,
+      "protein": 25.9,
+      "carbs": 39.9,
+      "fat": 34.0
+    },
+    "translations": {
+      "fr": {
+        "title": "Menemen (œufs brouillés à la tomate)",
+        "storySummary": "Œufs moelleux cuits dans une sauce tomate et piments verts, cœur du petit-déjeuner turc du week-end."
+      },
+      "es": {
+        "title": "Menemen (huevos revueltos con tomate)",
+        "storySummary": "Huevos jugosos en salsa de tomate y pimiento verde, el corazón del desayuno turco de fin de semana."
+      },
+      "pt": {
+        "title": "Menemen (ovos mexidos com tomate)",
+        "storySummary": "Ovos cremosos num molho de tomate e pimento verde, o coração do café da manhã turco de fim de semana."
+      },
+      "pcm": {
+        "title": "Menemen (Turkish egg and tomato)",
+        "storySummary": "Soft egg wey dem cook inside tomato and green pepper sauce, na the main thing for Turkish weekend breakfast."
+      },
+      "hi": {
+        "title": "मेनेमेन (टमाटर वाले अंडे)",
+        "storySummary": "टमाटर और हरी मिर्च की चटनी में पके नरम अंडे, तुर्की के सप्ताहांत नाश्ते की जान।"
+      }
+    },
+    "relatedRecipeIds": [
+      "turkey-turkish-coffee",
+      "uk-full-english",
+      "nigeria-jollof-rice",
+      "morocco-moroccan-salad"
+    ]
+  },
+  {
+    "id": "turkey-baklava",
+    "countryId": "turkey",
+    "title": "Pistachio Baklava",
+    "slug": "baklava",
+    "emoji": "🥮",
+    "imageUrl": "",
+    "difficulty": "chef",
+    "prepMin": 45,
+    "cookMin": 55,
+    "servings": 24,
+    "story": "Baklava was perfected in the kitchens of Topkapı Palace in Istanbul, where Ottoman sultans once paraded trays of it to the Janissaries during Ramadan. Today the city of Gaziantep is its spiritual home, famous for impossibly thin yufka and bright green Antep pistachios. Turkish families buy it by the kilo for bayram holidays, weddings and every good-news visit.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "dessert",
+    "tags": [
+      "dessert",
+      "sweet",
+      "vegetarian",
+      "baked",
+      "festive",
+      "impressive"
+    ],
+    "spiceLevel": 0,
+    "ingredients": [
+      {
+        "key": "filo",
+        "name": "Yufka / filo pastry sheets (about 24 sheets)",
+        "amount": 500,
+        "unit": "g",
+        "aisle": "bakery",
+        "pantryId": "turkey-yufka",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1500,
+          "protein": 36,
+          "carbs": 270,
+          "fat": 30
+        },
+        "cost": {
+          "uk": 4.0,
+          "us": 9.0,
+          "ng": 9000,
+          "gh": 120
+        },
+        "nameTranslations": {
+          "fr": "Feuilles de pâte filo",
+          "es": "Láminas de masa filo",
+          "pt": "Folhas de massa filo",
+          "pcm": "Filo pastry sheets",
+          "hi": "फ़िलो पेस्ट्री की परतें"
+        }
+      },
+      {
+        "key": "butter",
+        "name": "Sade yağ (clarified butter / ghee)",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "dairy",
+        "pantryId": "turkey-sade-yag",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 2200,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 249
+        },
+        "cost": {
+          "uk": 3.5,
+          "us": 7.0,
+          "ng": 4500,
+          "gh": 70
+        },
+        "nameTranslations": {
+          "fr": "Beurre clarifié",
+          "es": "Mantequilla clarificada",
+          "pt": "Manteiga clarificada",
+          "pcm": "Clarified butter (ghee)",
+          "hi": "घी"
+        }
+      },
+      {
+        "key": "pistachio",
+        "name": "Antep pistachios, shelled and unsalted",
+        "amount": 300,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "turkey-antep-pistachio",
+        "gPerCup": 123,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1680,
+          "protein": 61,
+          "carbs": 83,
+          "fat": 135
+        },
+        "cost": {
+          "uk": 8.0,
+          "us": 18.0,
+          "ng": 15000,
+          "gh": 220
+        },
+        "nameTranslations": {
+          "fr": "Pistaches d'Antep décortiquées",
+          "es": "Pistachos de Antep pelados",
+          "pt": "Pistaches de Antep sem casca",
+          "pcm": "Pistachio, no shell",
+          "hi": "छिले हुए अंतेप पिस्ते"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "Granulated sugar",
+        "amount": 450,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": 200,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1740,
+          "protein": 0,
+          "carbs": 450,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 0.9,
+          "ng": 900,
+          "gh": 12
+        },
+        "nameTranslations": {
+          "fr": "Sucre en poudre",
+          "es": "Azúcar blanco",
+          "pt": "Açúcar refinado",
+          "pcm": "Sugar",
+          "hi": "चीनी"
+        }
+      },
+      {
+        "key": "water",
+        "name": "Water",
+        "amount": 350,
+        "unit": "ml",
+        "aisle": "drinks",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0,
+          "us": 0,
+          "ng": 0,
+          "gh": 0
+        },
+        "nameTranslations": {
+          "fr": "Eau",
+          "es": "Agua",
+          "pt": "Água",
+          "pcm": "Water",
+          "hi": "पानी"
+        }
+      },
+      {
+        "key": "lemon",
+        "name": "Lemon juice",
+        "amount": 1,
+        "unit": "tbsp",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 6,
+          "protein": 0.1,
+          "carbs": 2,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.3,
+          "ng": 100,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Jus de citron",
+          "es": "Zumo de limón",
+          "pt": "Suco de limão",
+          "pcm": "Lemon juice",
+          "hi": "नींबू का रस"
+        }
+      },
+      {
+        "key": "kaymak",
+        "name": "Kaymak or clotted cream, to serve",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "dairy",
+        "pantryId": "turkey-kaymak",
+        "gPerCup": null,
+        "optional": true,
+        "nutrition": {
+          "kcal": 586,
+          "protein": 1.6,
+          "carbs": 2.3,
+          "fat": 63
+        },
+        "cost": {
+          "uk": 1.85,
+          "us": 4.5,
+          "ng": 3500,
+          "gh": 55
+        },
+        "nameTranslations": {
+          "fr": "Kaymak ou crème caillée",
+          "es": "Kaymak o nata cuajada",
+          "pt": "Kaymak ou nata coalhada",
+          "pcm": "Kaymak or thick cream",
+          "hi": "कायमाक या गाढ़ी मलाई"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Make the syrup first so it has time to cool: put the sugar and water in a pan, stir over medium heat until the sugar dissolves, then simmer without stirring.",
+        "chefInstruction": "Sugar + water. Simmer 10 min. Lemon at 9 min. Cool fully.",
+        "timerSec": 600,
+        "tip": "Cold syrup on hot baklava is the golden rule; hot on hot makes it soggy.",
+        "alerts": [
+          {
+            "atSec": 540,
+            "message": "Add the lemon juice now, then take the pan off the heat"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Préparez le sirop en premier pour qu'il refroidisse : sucre et eau dans une casserole, remuez à feu moyen jusqu'à dissolution, puis laissez frémir sans remuer.",
+            "chefInstruction": "Sucre + eau. 10 min. Citron à 9 min. Refroidir.",
+            "tip": "Sirop froid sur baklava chaud : c'est la règle d'or.",
+            "alerts": [
+              "Ajoutez le jus de citron maintenant puis retirez du feu"
+            ]
+          },
+          "es": {
+            "instruction": "Haz primero el almíbar para que se enfríe: pon el azúcar y el agua en un cazo, remueve a fuego medio hasta disolver y luego cuece sin remover.",
+            "chefInstruction": "Azúcar + agua. 10 min. Limón al minuto 9. Enfriar.",
+            "tip": "Almíbar frío sobre baklava caliente: es la regla de oro.",
+            "alerts": [
+              "Añade el zumo de limón ahora y retira del fuego"
+            ]
+          },
+          "pt": {
+            "instruction": "Faça primeiro a calda para dar tempo de esfriar: açúcar e água numa panela, mexa em fogo médio até dissolver e depois ferva sem mexer.",
+            "chefInstruction": "Açúcar + água. 10 min. Limão aos 9 min. Esfriar.",
+            "tip": "Calda fria sobre baklava quente: é a regra de ouro.",
+            "alerts": [
+              "Junte o suco de limão agora e tire do fogo"
+            ]
+          },
+          "pcm": {
+            "instruction": "Make the syrup first make e get time to cool: put sugar and water for pot, stir on medium fire until sugar melt, then let am boil small without stirring.",
+            "chefInstruction": "Sugar + water. Boil 10 min. Lemon at 9 min. Cool am well.",
+            "tip": "Cold syrup on top hot baklava na the main rule; hot on hot go make am soggy.",
+            "alerts": [
+              "Add the lemon juice now, then comot the pot from fire"
+            ]
+          },
+          "hi": {
+            "instruction": "पहले चाशनी बनाएँ ताकि ठंडी हो सके: पैन में चीनी और पानी डालें, मध्यम आँच पर चीनी घुलने तक चलाएँ, फिर बिना चलाए उबालें।",
+            "chefInstruction": "चीनी + पानी। 10 मिनट उबालें। 9 मिनट पर नींबू। पूरी तरह ठंडा करें।",
+            "tip": "गरम बकलावा पर ठंडी चाशनी, यही सुनहरा नियम है।",
+            "alerts": [
+              "अभी नींबू का रस डालें, फिर पैन आँच से हटाएँ"
+            ]
+          }
+        },
+        "order": 1
+      },
+      {
+        "instruction": "Gently melt the clarified butter over a low heat. If you are using ordinary butter, melt 300 g, skim off the foam and pour the clear golden fat away from the milky bit at the bottom.",
+        "chefInstruction": "Melt clarified butter, low heat, 5 min.",
+        "timerSec": 300,
+        "tip": "Milk solids burn in the oven, so clarified butter gives a cleaner, crisper bake.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Faites fondre doucement le beurre clarifié à feu doux. Avec du beurre ordinaire, faites fondre 300 g, écumez et versez le gras doré en laissant le petit-lait au fond.",
+            "chefInstruction": "Fondre le beurre clarifié, feu doux, 5 min.",
+            "tip": "Le petit-lait brûle au four : le beurre clarifié donne un baklava plus croustillant.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Derrite la mantequilla clarificada a fuego bajo. Si usas mantequilla normal, derrite 300 g, retira la espuma y separa la grasa dorada del suero del fondo.",
+            "chefInstruction": "Derretir la mantequilla clarificada, fuego bajo, 5 min.",
+            "tip": "Los sólidos lácteos se queman; la clarificada da un horneado más crujiente.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Derreta a manteiga clarificada em fogo baixo. Com manteiga comum, derreta 300 g, retire a espuma e separe a gordura dourada do soro do fundo.",
+            "chefInstruction": "Derreter a manteiga clarificada, fogo baixo, 5 min.",
+            "tip": "Os sólidos do leite queimam; a clarificada deixa mais crocante.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Melt the clarified butter slowly for low fire. If na normal butter, melt 300 g, remove the foam, pour the clear gold oil and leave the white milk for bottom.",
+            "chefInstruction": "Melt butter, low fire, 5 min.",
+            "tip": "The milk part dey burn for oven; clear butter go make am crisp.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "धीमी आँच पर घी धीरे से पिघलाएँ। साधारण मक्खन हो तो 300 ग्राम पिघलाएँ, झाग हटाएँ और नीचे के दूधिया हिस्से से साफ़ सुनहरा घी अलग कर लें।",
+            "chefInstruction": "घी धीमी आँच पर 5 मिनट पिघलाएँ।",
+            "tip": "दूध के ठोस हिस्से ओवन में जलते हैं, इसलिए घी से बकलावा ज़्यादा कुरकुरा बनता है।",
+            "alerts": []
+          }
+        },
+        "order": 2
+      },
+      {
+        "instruction": "Pulse the pistachios in a food processor until coarsely ground, like rough sand with a few bigger pieces. Set aside 2 tbsp of the finest green crumbs for decoration.",
+        "chefInstruction": "Pulse pistachios coarse. Save 2 tbsp for garnish.",
+        "timerSec": 0,
+        "tip": "Do not over-blend or they turn into paste.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mixez les pistaches par à-coups jusqu'à obtenir un sable grossier avec quelques morceaux. Réservez 2 c. à soupe de la poudre la plus verte pour décorer.",
+            "chefInstruction": "Mixer grossièrement. Garder 2 c. à soupe.",
+            "tip": "Ne mixez pas trop, sinon elles deviennent une pâte.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Tritura los pistachos a golpes hasta que parezcan arena gruesa con algunos trozos. Reserva 2 cucharadas de las migas más verdes para decorar.",
+            "chefInstruction": "Triturar grueso. Reservar 2 cucharadas.",
+            "tip": "No tritures de más o se harán pasta.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Triture os pistaches em pulsos até parecer areia grossa com alguns pedaços. Separe 2 colheres de sopa das migalhas mais verdes para decorar.",
+            "chefInstruction": "Triturar grosso. Reservar 2 colheres.",
+            "tip": "Não triture demais ou vira pasta.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Blend the pistachio small small until e be like rough sand with some big pieces. Keep 2 tablespoon of the green powder for decoration.",
+            "chefInstruction": "Blend pistachio rough. Keep 2 tbsp.",
+            "tip": "No blend am too much, e go turn paste.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "पिस्तों को फ़ूड प्रोसेसर में रुक-रुककर चलाएँ जब तक वे दरदरी रेत जैसे न हो जाएँ। सजावट के लिए 2 बड़े चम्मच सबसे हरा चूरा अलग रखें।",
+            "chefInstruction": "पिस्ते दरदरे पीसें। 2 बड़े चम्मच सजावट के लिए।",
+            "tip": "ज़्यादा न पीसें, वरना पेस्ट बन जाएगा।",
+            "alerts": []
+          }
+        },
+        "order": 3
+      },
+      {
+        "instruction": "Heat the oven to 180°C (160°C fan, 350°F). Brush a 25 x 35 cm baking tin with butter. Unroll the filo, trim it to the size of the tin and keep it covered with a clean, slightly damp tea towel.",
+        "chefInstruction": "Oven 180°C. Butter tin. Trim filo, keep covered.",
+        "timerSec": 0,
+        "tip": "Filo dries out in minutes when uncovered, so only take one sheet at a time.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Préchauffez le four à 180 °C (160 °C chaleur tournante). Beurrez un moule de 25 x 35 cm. Déroulez la filo, coupez-la à la taille du moule et couvrez-la d'un torchon légèrement humide.",
+            "chefInstruction": "Four 180 °C. Beurrer le moule. Couper la filo, couvrir.",
+            "tip": "La filo sèche en quelques minutes : prenez une feuille à la fois.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Precalienta el horno a 180 °C (160 °C con ventilador). Unta con mantequilla un molde de 25 x 35 cm. Desenrolla la filo, recórtala al tamaño del molde y cúbrela con un paño algo húmedo.",
+            "chefInstruction": "Horno 180 °C. Engrasar molde. Recortar filo, tapar.",
+            "tip": "La filo se seca en minutos: saca una lámina cada vez.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Pré-aqueça o forno a 180 °C (160 °C ventilado). Unte com manteiga uma forma de 25 x 35 cm. Desenrole a filo, corte no tamanho da forma e cubra com um pano levemente úmido.",
+            "chefInstruction": "Forno 180 °C. Untar forma. Cortar filo, cobrir.",
+            "tip": "A filo resseca em minutos: pegue uma folha de cada vez.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "On oven to 180°C. Rub butter for 25 x 35 cm baking tin. Open the filo, cut am to the size of the tin, cover am with clean cloth wey wet small.",
+            "chefInstruction": "Oven 180°C. Butter tin. Cut filo, cover am.",
+            "tip": "Filo dey dry quick quick if e open, so take one sheet at a time.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "ओवन 180°C (फ़ैन 160°C) पर गरम करें। 25 x 35 सेमी के टिन में घी लगाएँ। फ़िलो खोलें, टिन के आकार में काटें और हल्के गीले साफ़ कपड़े से ढक दें।",
+            "chefInstruction": "ओवन 180°C। टिन में घी। फ़िलो काटें, ढककर रखें।",
+            "tip": "खुली फ़िलो मिनटों में सूख जाती है, इसलिए एक बार में एक परत लें।",
+            "alerts": []
+          }
+        },
+        "order": 4
+      },
+      {
+        "instruction": "Lay one sheet of filo in the tin and brush it all over with butter. Repeat, buttering every sheet, until you have used half the sheets (about 12).",
+        "chefInstruction": "Layer 12 sheets, butter each.",
+        "timerSec": 0,
+        "tip": "Use a light, dabbing touch with the brush so the delicate sheets do not tear.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Posez une feuille de filo dans le moule et badigeonnez-la entièrement de beurre. Répétez en beurrant chaque feuille jusqu'à utiliser la moitié des feuilles (environ 12).",
+            "chefInstruction": "12 feuilles, beurrer chacune.",
+            "tip": "Tamponnez légèrement avec le pinceau pour ne pas déchirer.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Coloca una lámina en el molde y píntala entera con mantequilla. Repite, pintando cada lámina, hasta usar la mitad (unas 12).",
+            "chefInstruction": "12 láminas, pintar cada una.",
+            "tip": "Pinta con toques suaves para no romper las láminas.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Coloque uma folha na forma e pincele toda com manteiga. Repita, pincelando cada folha, até usar metade (cerca de 12).",
+            "chefInstruction": "12 folhas, pincelar cada uma.",
+            "tip": "Pincele com toques leves para não rasgar.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Lay one filo sheet for the tin, brush butter all over am. Do am again and again, butter every sheet, until you don use half (like 12).",
+            "chefInstruction": "12 sheets, butter each one.",
+            "tip": "Use brush gently so the thin sheet no tear.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "टिन में फ़िलो की एक परत रखें और पूरे पर घी लगाएँ। हर परत पर घी लगाते हुए दोहराएँ जब तक आधी परतें (लगभग 12) न लग जाएँ।",
+            "chefInstruction": "12 परतें, हर एक पर घी।",
+            "tip": "ब्रश हल्के हाथ से थपथपाएँ ताकि परतें न फटें।",
+            "alerts": []
+          }
+        },
+        "order": 5
+      },
+      {
+        "instruction": "Scatter the ground pistachios evenly over the pastry, right into the corners, and press down very lightly.",
+        "chefInstruction": "Spread pistachios evenly.",
+        "timerSec": 0,
+        "tip": "An even layer means every piece gets the same green stripe when you cut it.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Répartissez uniformément les pistaches moulues jusque dans les coins et tassez très légèrement.",
+            "chefInstruction": "Étaler les pistaches.",
+            "tip": "Une couche régulière donne la même bande verte à chaque part.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Esparce los pistachos uniformemente hasta las esquinas y presiona muy ligeramente.",
+            "chefInstruction": "Repartir los pistachos.",
+            "tip": "Una capa uniforme da a cada trozo la misma franja verde.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Espalhe os pistaches por igual até os cantos e pressione muito levemente.",
+            "chefInstruction": "Espalhar os pistaches.",
+            "tip": "Camada uniforme dá a cada pedaço a mesma faixa verde.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Pour the ground pistachio even even on top the pastry reach all corners, press am small.",
+            "chefInstruction": "Spread pistachio even.",
+            "tip": "If e even, every piece go get the same green line.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "पिसे पिस्ते पेस्ट्री पर कोनों तक बराबर फैलाएँ और बहुत हल्के से दबाएँ।",
+            "chefInstruction": "पिस्ते बराबर फैलाएँ।",
+            "tip": "बराबर परत से हर टुकड़े में एक जैसी हरी पट्टी आती है।",
+            "alerts": []
+          }
+        },
+        "order": 6
+      },
+      {
+        "instruction": "Cover with the remaining filo sheets, brushing each one with butter, and brush the top sheet generously.",
+        "chefInstruction": "Top with 12 sheets, butter each.",
+        "timerSec": 0,
+        "tip": "Save the neatest, untorn sheets for the top layer.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Recouvrez avec les feuilles restantes en beurrant chacune, et badigeonnez généreusement la dernière.",
+            "chefInstruction": "12 feuilles dessus, beurrer chacune.",
+            "tip": "Gardez les plus belles feuilles pour le dessus.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Cubre con las láminas restantes, pintando cada una, y unta bien la última.",
+            "chefInstruction": "12 láminas encima, pintar cada una.",
+            "tip": "Guarda las láminas más bonitas para arriba.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Cubra com as folhas restantes, pincelando cada uma, e pincele bem a última.",
+            "chefInstruction": "12 folhas por cima, pincelar cada uma.",
+            "tip": "Guarde as folhas mais bonitas para cima.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Cover am with the remaining filo, butter each one, and put plenty butter for the top sheet.",
+            "chefInstruction": "12 sheets on top, butter each.",
+            "tip": "Keep the fine sheets wey no tear for the top.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "बची हुई फ़िलो परतों से ढकें, हर एक पर घी लगाएँ, और सबसे ऊपर की परत पर भरपूर घी लगाएँ।",
+            "chefInstruction": "ऊपर 12 परतें, हर एक पर घी।",
+            "tip": "बिना फटी सबसे अच्छी परतें ऊपर के लिए रखें।",
+            "alerts": []
+          }
+        },
+        "order": 7
+      },
+      {
+        "instruction": "With a very sharp knife, cut the baklava all the way to the bottom into diamonds or 4 cm squares (about 24 pieces). Pour any remaining butter over the top so it runs into the cuts.",
+        "chefInstruction": "Cut into 24 diamonds, through to the base. Pour over remaining butter.",
+        "timerSec": 0,
+        "tip": "Cut before baking; baked filo shatters if you try afterwards.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Avec un couteau très aiguisé, découpez le baklava jusqu'au fond en losanges ou carrés de 4 cm (environ 24 parts). Versez le reste du beurre pour qu'il coule dans les entailles.",
+            "chefInstruction": "24 losanges jusqu'au fond. Verser le beurre restant.",
+            "tip": "Coupez avant la cuisson : la filo cuite éclate sous le couteau.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Con un cuchillo muy afilado, corta la baklava hasta el fondo en rombos o cuadrados de 4 cm (unos 24). Vierte el resto de la mantequilla para que entre en los cortes.",
+            "chefInstruction": "24 rombos hasta el fondo. Verter la mantequilla.",
+            "tip": "Corta antes de hornear; después la filo se rompe.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Com uma faca bem afiada, corte a baklava até o fundo em losangos ou quadrados de 4 cm (cerca de 24). Despeje o resto da manteiga para escorrer nos cortes.",
+            "chefInstruction": "24 losangos até o fundo. Despejar a manteiga.",
+            "tip": "Corte antes de assar; depois a filo se despedaça.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Use sharp knife cut the baklava reach bottom into diamond or 4 cm square (like 24 pieces). Pour the remaining butter on top make e enter the cuts.",
+            "chefInstruction": "Cut 24 diamond reach bottom. Pour remaining butter.",
+            "tip": "Cut am before you bake; after bake the filo go scatter.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "बहुत तेज़ चाकू से बकलावा को तली तक हीरे के आकार या 4 सेमी के चौकोर टुकड़ों (लगभग 24) में काटें। बचा घी ऊपर डालें ताकि कटों में जाए।",
+            "chefInstruction": "24 टुकड़े तली तक काटें। बचा घी डालें।",
+            "tip": "बेक करने से पहले काटें; बाद में फ़िलो बिखर जाती है।",
+            "alerts": []
+          }
+        },
+        "order": 8
+      },
+      {
+        "instruction": "Bake on the middle shelf until deep golden brown all over and crisp.",
+        "chefInstruction": "Bake 48 min, 180°C, until deep gold.",
+        "timerSec": 2880,
+        "tip": "Pale baklava will turn soggy under the syrup; be brave with the colour.",
+        "alerts": [
+          {
+            "atSec": 1500,
+            "message": "Turn the tin around now for even colour"
+          },
+          {
+            "atSec": 2400,
+            "message": "Check the colour now: it should be deep golden, not pale"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Enfournez à mi-hauteur jusqu'à ce que le baklava soit bien doré et croustillant.",
+            "chefInstruction": "Cuire 48 min à 180 °C, bien doré.",
+            "tip": "Un baklava pâle ramollira sous le sirop : osez la couleur.",
+            "alerts": [
+              "Tournez le moule maintenant",
+              "Vérifiez la couleur : bien dorée, pas pâle"
+            ]
+          },
+          "es": {
+            "instruction": "Hornea en la bandeja central hasta que esté bien dorada y crujiente.",
+            "chefInstruction": "Hornear 48 min a 180 °C, bien dorada.",
+            "tip": "Una baklava pálida se ablanda con el almíbar; atrévete con el color.",
+            "alerts": [
+              "Gira el molde ahora",
+              "Mira el color: dorado intenso, no pálido"
+            ]
+          },
+          "pt": {
+            "instruction": "Asse na prateleira do meio até ficar bem dourada e crocante.",
+            "chefInstruction": "Assar 48 min a 180 °C, bem dourada.",
+            "tip": "Baklava pálida amolece com a calda; capriche na cor.",
+            "alerts": [
+              "Gire a forma agora",
+              "Confira a cor: dourado intenso, não pálido"
+            ]
+          },
+          "pcm": {
+            "instruction": "Bake am for middle shelf until e gold well well and crisp.",
+            "chefInstruction": "Bake 48 min, 180°C, till deep gold.",
+            "tip": "If e pale, syrup go make am soft; make e brown well.",
+            "alerts": [
+              "Turn the tin now make the colour even",
+              "Check the colour now: e suppose deep gold, no pale"
+            ]
+          },
+          "hi": {
+            "instruction": "बीच वाली शेल्फ़ पर तब तक बेक करें जब तक पूरा गहरा सुनहरा और कुरकुरा न हो जाए।",
+            "chefInstruction": "180°C पर 48 मिनट, गहरा सुनहरा होने तक।",
+            "tip": "हल्के रंग का बकलावा चाशनी में गीला हो जाता है; रंग गहरा आने दें।",
+            "alerts": [
+              "अभी टिन घुमाएँ ताकि रंग बराबर आए",
+              "अभी रंग देखें: गहरा सुनहरा हो, फीका नहीं"
+            ]
+          }
+        },
+        "order": 9
+      },
+      {
+        "instruction": "As soon as the tin comes out of the oven, ladle the cold syrup evenly over the hot baklava. It should sizzle loudly.",
+        "chefInstruction": "Cold syrup over hot baklava immediately.",
+        "timerSec": 0,
+        "tip": "Pour slowly along the cut lines so the syrup reaches the bottom layers.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Dès la sortie du four, versez le sirop froid uniformément sur le baklava brûlant. Il doit grésiller fort.",
+            "chefInstruction": "Sirop froid sur baklava chaud, tout de suite.",
+            "tip": "Versez lentement le long des entailles pour atteindre le fond.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Nada más sacarla del horno, vierte el almíbar frío por igual sobre la baklava caliente. Debe chisporrotear.",
+            "chefInstruction": "Almíbar frío sobre baklava caliente, enseguida.",
+            "tip": "Vierte despacio por los cortes para que llegue al fondo.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Assim que sair do forno, despeje a calda fria por igual sobre a baklava quente. Deve chiar alto.",
+            "chefInstruction": "Calda fria na baklava quente, na hora.",
+            "tip": "Despeje devagar pelos cortes para chegar ao fundo.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "As you comot am from oven, pour the cold syrup even even on the hot baklava. E go make loud sizzle sound.",
+            "chefInstruction": "Cold syrup on hot baklava sharp sharp.",
+            "tip": "Pour am slow along the cut lines so syrup reach bottom.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "जैसे ही टिन ओवन से निकले, ठंडी चाशनी गरम बकलावा पर बराबर डालें। ज़ोर से छनछनाहट होनी चाहिए।",
+            "chefInstruction": "गरम बकलावा पर तुरंत ठंडी चाशनी।",
+            "tip": "कटों के साथ धीरे डालें ताकि चाशनी तली तक पहुँचे।",
+            "alerts": []
+          }
+        },
+        "order": 10
+      },
+      {
+        "instruction": "Leave the baklava uncovered at room temperature to soak up the syrup and set. Do not put it in the fridge.",
+        "chefInstruction": "Rest uncovered 4 hrs, room temp.",
+        "timerSec": 14400,
+        "tip": "Covering it traps steam and softens the top; leave it open to stay crisp.",
+        "alerts": [
+          {
+            "atSec": 7200,
+            "message": "Tilt the tin now: the syrup should be almost fully absorbed"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Laissez le baklava à découvert à température ambiante pour qu'il absorbe le sirop. Pas de réfrigérateur.",
+            "chefInstruction": "Reposer 4 h à découvert, température ambiante.",
+            "tip": "Couvert, il ramollit : laissez-le à l'air pour qu'il reste croustillant.",
+            "alerts": [
+              "Inclinez le moule : le sirop doit être presque absorbé"
+            ]
+          },
+          "es": {
+            "instruction": "Deja la baklava destapada a temperatura ambiente para que absorba el almíbar. No la metas en la nevera.",
+            "chefInstruction": "Reposar 4 h destapada, temperatura ambiente.",
+            "tip": "Tapada se ablanda; déjala al aire para que siga crujiente.",
+            "alerts": [
+              "Inclina el molde: el almíbar debe estar casi absorbido"
+            ]
+          },
+          "pt": {
+            "instruction": "Deixe a baklava descoberta em temperatura ambiente para absorver a calda. Não leve à geladeira.",
+            "chefInstruction": "Descansar 4 h descoberta, temperatura ambiente.",
+            "tip": "Coberta ela amolece; deixe descoberta para ficar crocante.",
+            "alerts": [
+              "Incline a forma: a calda deve estar quase absorvida"
+            ]
+          },
+          "pcm": {
+            "instruction": "Leave the baklava open for room make e drink the syrup and set. No put am for fridge.",
+            "chefInstruction": "Rest open 4 hours, room temp.",
+            "tip": "If you cover am, e go soft; leave am open make e crisp.",
+            "alerts": [
+              "Tilt the tin now: syrup suppose don almost finish"
+            ]
+          },
+          "hi": {
+            "instruction": "बकलावा को कमरे के तापमान पर बिना ढके छोड़ दें ताकि चाशनी सोख ले। फ्रिज में न रखें।",
+            "chefInstruction": "बिना ढके 4 घंटे कमरे के तापमान पर।",
+            "tip": "ढकने से ऊपर की परत नरम हो जाती है; खुला रखें।",
+            "alerts": [
+              "अभी टिन झुकाकर देखें: चाशनी लगभग सोख ली गई होनी चाहिए"
+            ]
+          }
+        },
+        "order": 11
+      },
+      {
+        "instruction": "Sprinkle the reserved pistachio crumbs down the middle of each piece. Serve with a spoonful of kaymak and a small cup of Turkish coffee.",
+        "chefInstruction": "Garnish pistachio. Serve with kaymak + coffee.",
+        "timerSec": 0,
+        "tip": "Baklava keeps crisp for 4–5 days at room temperature, loosely covered with paper.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Parsemez la poudre de pistache réservée au centre de chaque part. Servez avec une cuillerée de kaymak et un petit café turc.",
+            "chefInstruction": "Décorer de pistache. Servir avec kaymak + café.",
+            "tip": "Le baklava reste croustillant 4–5 jours à température ambiante, sous papier.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Espolvorea el pistacho reservado en el centro de cada trozo. Sirve con una cucharada de kaymak y un café turco.",
+            "chefInstruction": "Decorar con pistacho. Servir con kaymak + café.",
+            "tip": "La baklava aguanta crujiente 4–5 días a temperatura ambiente, tapada con papel.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Polvilhe o pistache reservado no centro de cada pedaço. Sirva com uma colherada de kaymak e um café turco.",
+            "chefInstruction": "Decorar com pistache. Servir com kaymak + café.",
+            "tip": "A baklava fica crocante 4–5 dias em temperatura ambiente, coberta com papel.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Sprinkle the pistachio powder wey you keep for the middle of each piece. Serve with one spoon kaymak and small cup Turkish coffee.",
+            "chefInstruction": "Pistachio on top. Serve with kaymak + coffee.",
+            "tip": "Baklava go still crisp for 4–5 days for room, cover am with paper.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "रखा हुआ पिस्ता चूरा हर टुकड़े के बीच में छिड़कें। एक चम्मच कायमाक और छोटे कप तुर्की कॉफ़ी के साथ परोसें।",
+            "chefInstruction": "पिस्ते से सजाएँ। कायमाक और कॉफ़ी के साथ परोसें।",
+            "tip": "बकलावा कमरे के तापमान पर कागज़ से ढककर 4–5 दिन कुरकुरा रहता है।",
+            "alerts": []
+          }
+        },
+        "order": 12
+      }
+    ],
+    "nutrition": {
+      "kcal": 321,
+      "protein": 4.1,
+      "carbs": 33.6,
+      "fat": 19.9
+    },
+    "translations": {
+      "fr": {
+        "title": "Baklava à la pistache",
+        "storySummary": "Pâtisserie feuilletée aux pistaches et au sirop, née au palais de Topkapı et aujourd'hui fierté de Gaziantep."
+      },
+      "es": {
+        "title": "Baklava de pistacho",
+        "storySummary": "Hojaldre de pistacho y almíbar, nacido en el palacio de Topkapı y hoy orgullo de Gaziantep."
+      },
+      "pt": {
+        "title": "Baklava de pistache",
+        "storySummary": "Massa folhada de pistache com calda, nascida no palácio de Topkapı e hoje orgulho de Gaziantep."
+      },
+      "pcm": {
+        "title": "Pistachio Baklava",
+        "storySummary": "Sweet layer pastry with pistachio and syrup, e start for Ottoman palace for Istanbul and now na Gaziantep pride."
+      },
+      "hi": {
+        "title": "पिस्ता बकलावा",
+        "storySummary": "पिस्ते और चाशनी वाली परतदार मिठाई, इस्तांबुल के तोपकापी महल में बनी और आज गाज़ियांतेप की शान।"
+      }
+    },
+    "relatedRecipeIds": [
+      "turkey-turkish-coffee",
+      "morocco-lamb-pastilla",
+      "italy-tiramisu",
+      "india-masala-chai"
+    ]
+  },
+  {
+    "id": "turkey-iskender-kebab",
+    "countryId": "turkey",
+    "title": "İskender Kebab",
+    "slug": "iskender-kebab",
+    "emoji": "🥩",
+    "imageUrl": "",
+    "difficulty": "intermediate",
+    "prepMin": 70,
+    "cookMin": 30,
+    "servings": 4,
+    "story": "İskender kebab was created in Bursa in the 1860s by İskender Efendi, who turned the lamb spit upright and gave the world döner. His family still serves it there: thin slices of lamb over soft pide, bathed in tomato sauce, with cool yogurt on the side and hot butter poured over at the table. It is the dish Turks drive across the country for.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "main",
+    "tags": [
+      "lamb",
+      "comfort",
+      "dairy",
+      "impressive"
+    ],
+    "spiceLevel": 1,
+    "ingredients": [
+      {
+        "key": "lamb",
+        "name": "Boneless lamb leg (or beef sirloin)",
+        "amount": 600,
+        "unit": "g",
+        "aisle": "meat",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1140,
+          "protein": 120,
+          "carbs": 0,
+          "fat": 72
+        },
+        "cost": {
+          "uk": 9.0,
+          "us": 15.0,
+          "ng": 9000,
+          "gh": 140
+        },
+        "nameTranslations": {
+          "fr": "Gigot d'agneau désossé (ou faux-filet de bœuf)",
+          "es": "Pierna de cordero deshuesada (o lomo de ternera)",
+          "pt": "Pernil de cordeiro desossado (ou contrafilé)",
+          "pcm": "Ram leg meat, no bone (or cow meat)",
+          "hi": "बिना हड्डी की भेड़ की टांग (या बीफ़)"
+        }
+      },
+      {
+        "key": "onion",
+        "name": "Onion, grated",
+        "amount": 150,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 60,
+          "protein": 1.6,
+          "carbs": 14,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.5,
+          "ng": 300,
+          "gh": 4
+        },
+        "nameTranslations": {
+          "fr": "Oignon râpé",
+          "es": "Cebolla rallada",
+          "pt": "Cebola ralada",
+          "pcm": "Onion, grate am",
+          "hi": "कद्दूकस किया प्याज़"
+        }
+      },
+      {
+        "key": "yogurt",
+        "name": "Thick Turkish yogurt (2 tbsp for marinade, rest to serve)",
+        "amount": 440,
+        "unit": "g",
+        "aisle": "dairy",
+        "pantryId": "turkey-yogurt",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 270,
+          "protein": 15,
+          "carbs": 21,
+          "fat": 14
+        },
+        "cost": {
+          "uk": 1.4,
+          "us": 3.0,
+          "ng": 2000,
+          "gh": 28
+        },
+        "nameTranslations": {
+          "fr": "Yaourt turc épais",
+          "es": "Yogur turco espeso",
+          "pt": "Iogurte turco espesso",
+          "pcm": "Thick plain yogurt",
+          "hi": "गाढ़ा तुर्की दही"
+        }
+      },
+      {
+        "key": "olive-oil",
+        "name": "Olive oil",
+        "amount": 3,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 360,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 40
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 0.7,
+          "ng": 500,
+          "gh": 8
+        },
+        "nameTranslations": {
+          "fr": "Huile d'olive",
+          "es": "Aceite de oliva",
+          "pt": "Azeite",
+          "pcm": "Olive oil",
+          "hi": "जैतून का तेल"
+        }
+      },
+      {
+        "key": "oregano",
+        "name": "Dried oregano (kekik)",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 3,
+          "protein": 0.1,
+          "carbs": 0.7,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Origan séché",
+          "es": "Orégano seco",
+          "pt": "Orégano seco",
+          "pcm": "Dry oregano",
+          "hi": "सूखा अजवायन पत्ता (ओरिगैनो)"
+        }
+      },
+      {
+        "key": "black-pepper",
+        "name": "Ground black pepper",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 6,
+          "protein": 0.2,
+          "carbs": 1.5,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Poivre noir moulu",
+          "es": "Pimienta negra molida",
+          "pt": "Pimenta-do-reino moída",
+          "pcm": "Black pepper",
+          "hi": "पिसी काली मिर्च"
+        }
+      },
+      {
+        "key": "pide",
+        "name": "Pide or crusty flatbread",
+        "amount": 400,
+        "unit": "g",
+        "aisle": "bakery",
+        "pantryId": "turkey-lavash",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1060,
+          "protein": 36,
+          "carbs": 200,
+          "fat": 12
+        },
+        "cost": {
+          "uk": 1.5,
+          "us": 3.5,
+          "ng": 1500,
+          "gh": 25
+        },
+        "nameTranslations": {
+          "fr": "Pain pide",
+          "es": "Pan pide",
+          "pt": "Pão pide",
+          "pcm": "Pide bread (flat bread)",
+          "hi": "पीदे रोटी"
+        }
+      },
+      {
+        "key": "butter",
+        "name": "Butter (20 g for sauce, 40 g to finish)",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "dairy",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 430,
+          "protein": 0.5,
+          "carbs": 0,
+          "fat": 48.6
+        },
+        "cost": {
+          "uk": 0.6,
+          "us": 0.8,
+          "ng": 900,
+          "gh": 12
+        },
+        "nameTranslations": {
+          "fr": "Beurre",
+          "es": "Mantequilla",
+          "pt": "Manteiga",
+          "pcm": "Butter",
+          "hi": "मक्खन"
+        }
+      },
+      {
+        "key": "tomato-paste",
+        "name": "Domates salçası (tomato paste)",
+        "amount": 2,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": "turkey-domates-salcasi",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 26,
+          "protein": 1.4,
+          "carbs": 6,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.3,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Concentré de tomate",
+          "es": "Concentrado de tomate",
+          "pt": "Extrato de tomate",
+          "pcm": "Tomato paste",
+          "hi": "टमाटर पेस्ट"
+        }
+      },
+      {
+        "key": "tomatoes",
+        "name": "Ripe tomatoes, grated",
+        "amount": 300,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 54,
+          "protein": 2.7,
+          "carbs": 11.7,
+          "fat": 0.6
+        },
+        "cost": {
+          "uk": 0.75,
+          "us": 1.5,
+          "ng": 750,
+          "gh": 9
+        },
+        "nameTranslations": {
+          "fr": "Tomates râpées",
+          "es": "Tomates rallados",
+          "pt": "Tomates ralados",
+          "pcm": "Grated tomato",
+          "hi": "घिसे टमाटर"
+        }
+      },
+      {
+        "key": "water",
+        "name": "Water",
+        "amount": 150,
+        "unit": "ml",
+        "aisle": "drinks",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0,
+          "us": 0,
+          "ng": 0,
+          "gh": 0
+        },
+        "nameTranslations": {
+          "fr": "Eau",
+          "es": "Agua",
+          "pt": "Água",
+          "pcm": "Water",
+          "hi": "पानी"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic, crushed",
+        "amount": 1,
+        "unit": "clove",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 4,
+          "protein": 0.2,
+          "carbs": 1,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.05,
+          "ng": 30,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Ail écrasé",
+          "es": "Ajo machacado",
+          "pt": "Alho amassado",
+          "pcm": "Garlic, crush am",
+          "hi": "कुचला लहसुन"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "Salt",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.02,
+          "us": 0.03,
+          "ng": 20,
+          "gh": 0.2
+        },
+        "nameTranslations": {
+          "fr": "Sel",
+          "es": "Sal",
+          "pt": "Sal",
+          "pcm": "Salt",
+          "hi": "नमक"
+        }
+      },
+      {
+        "key": "green-peppers",
+        "name": "Sivri biber, grilled, to garnish",
+        "amount": 4,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "turkey-sivri-biber",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 20,
+          "protein": 1,
+          "carbs": 4.6,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.7,
+          "us": 1.0,
+          "ng": 300,
+          "gh": 5
+        },
+        "nameTranslations": {
+          "fr": "Piments verts grillés",
+          "es": "Pimientos verdes asados",
+          "pt": "Pimentos verdes grelhados",
+          "pcm": "Grilled green pepper",
+          "hi": "भुनी हरी मिर्च"
+        }
+      },
+      {
+        "key": "pul-biber",
+        "name": "Pul biber, to finish",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": "turkey-pul-biber",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 6,
+          "protein": 0.3,
+          "carbs": 1,
+          "fat": 0.3
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.2,
+          "ng": 80,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Pul biber",
+          "es": "Pul biber",
+          "pt": "Pul biber",
+          "pcm": "Turkish pepper flakes",
+          "hi": "पुल बिबर"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Wrap the meat in cling film and put it in the freezer until firm at the edges. Then slice it across the grain as thinly as you possibly can, ideally 2–3 mm.",
+        "chefInstruction": "Freeze meat 30 min. Slice 2–3 mm thin.",
+        "timerSec": 1800,
+        "tip": "Half-frozen meat is the home cook's secret to döner-thin slices without a rotating spit.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Enveloppez la viande dans du film et mettez-la au congélateur jusqu'à ce qu'elle durcisse sur les bords. Tranchez-la ensuite contre le grain aussi finement que possible, 2–3 mm.",
+            "chefInstruction": "Congeler 30 min. Trancher à 2–3 mm.",
+            "tip": "La viande à moitié congelée permet des tranches fines comme un döner, sans broche.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Envuelve la carne en film y congélala hasta que los bordes estén firmes. Luego córtala a contrafibra lo más fina posible, 2–3 mm.",
+            "chefInstruction": "Congelar 30 min. Cortar a 2–3 mm.",
+            "tip": "La carne medio congelada permite lonchas finas como döner sin asador.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Embrulhe a carne em filme e leve ao congelador até firmar nas bordas. Depois fatie contra a fibra o mais fino possível, 2–3 mm.",
+            "chefInstruction": "Congelar 30 min. Fatiar 2–3 mm.",
+            "tip": "Carne meio congelada dá fatias finas como döner sem espeto giratório.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Wrap the meat with nylon, put am for freezer until the side hard small. Then slice am thin thin across the lines, like 2–3 mm.",
+            "chefInstruction": "Freeze meat 30 min. Slice 2–3 mm thin.",
+            "tip": "Half-frozen meat na the secret to cut am thin like doner.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "मांस को क्लिंग फ़िल्म में लपेटकर फ्रीज़र में रखें जब तक किनारे सख़्त न हो जाएँ। फिर रेशों के आर-पार जितना हो सके पतला, 2–3 मिमी काटें।",
+            "chefInstruction": "मांस 30 मिनट फ्रीज़ करें। 2–3 मिमी पतला काटें।",
+            "tip": "आधा जमा मांस घर पर डोनर जैसे पतले टुकड़े काटने का राज़ है।",
+            "alerts": []
+          }
+        },
+        "order": 1
+      },
+      {
+        "instruction": "Squeeze the grated onion through a sieve and keep only the juice. Mix the onion juice with 2 tbsp of the yogurt, 2 tbsp olive oil, the oregano and black pepper, toss the meat in it and leave to marinate.",
+        "chefInstruction": "Onion juice, yogurt, oil, oregano, pepper. Marinate 30 min.",
+        "timerSec": 1800,
+        "tip": "Onion juice tenderises without leaving burnt onion bits in the pan. You can marinate overnight.",
+        "alerts": [
+          {
+            "atSec": 1500,
+            "message": "Start the tomato sauce now so it is ready with the meat"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Pressez l'oignon râpé dans une passoire et gardez seulement le jus. Mélangez-le avec 2 c. à soupe de yaourt, 2 c. à soupe d'huile, l'origan et le poivre, enrobez la viande et laissez mariner.",
+            "chefInstruction": "Jus d'oignon, yaourt, huile, origan, poivre. Mariner 30 min.",
+            "tip": "Le jus d'oignon attendrit sans laisser de morceaux brûlés.",
+            "alerts": [
+              "Commencez la sauce tomate maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Exprime la cebolla rallada en un colador y guarda solo el jugo. Mézclalo con 2 cucharadas de yogur, 2 de aceite, el orégano y la pimienta, mezcla con la carne y deja marinar.",
+            "chefInstruction": "Jugo de cebolla, yogur, aceite, orégano, pimienta. Marinar 30 min.",
+            "tip": "El jugo de cebolla ablanda sin dejar trozos quemados.",
+            "alerts": [
+              "Empieza ahora la salsa de tomate"
+            ]
+          },
+          "pt": {
+            "instruction": "Esprema a cebola ralada numa peneira e fique só com o suco. Misture com 2 colheres de iogurte, 2 de azeite, o orégano e a pimenta, envolva a carne e deixe marinar.",
+            "chefInstruction": "Suco de cebola, iogurte, azeite, orégano, pimenta. Marinar 30 min.",
+            "tip": "O suco de cebola amacia sem deixar pedaços queimados.",
+            "alerts": [
+              "Comece o molho de tomate agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Squeeze the grated onion for sieve, keep only the water. Mix am with 2 tablespoon yogurt, 2 tablespoon oil, oregano and black pepper, rub am for the meat, leave am to marinate.",
+            "chefInstruction": "Onion water, yogurt, oil, oregano, pepper. Marinate 30 min.",
+            "tip": "Onion water dey make meat soft and e no go burn for pan.",
+            "alerts": [
+              "Start the tomato sauce now"
+            ]
+          },
+          "hi": {
+            "instruction": "कद्दूकस किए प्याज़ को छलनी से निचोड़कर सिर्फ़ रस रखें। रस में 2 बड़े चम्मच दही, 2 बड़े चम्मच तेल, ओरिगैनो और काली मिर्च मिलाएँ, मांस को लपेटें और मैरीनेट होने दें।",
+            "chefInstruction": "प्याज़ रस, दही, तेल, ओरिगैनो, मिर्च। 30 मिनट मैरीनेट।",
+            "tip": "प्याज़ का रस मांस को नरम करता है और पैन में जले टुकड़े नहीं छोड़ता।",
+            "alerts": [
+              "अभी टमाटर की चटनी शुरू करें"
+            ]
+          }
+        },
+        "order": 2
+      },
+      {
+        "instruction": "For the sauce, melt 20 g of the butter in a small pan, add the tomato paste and fry for a minute. Add the grated tomatoes, water and half the salt and simmer until slightly thickened but still pourable.",
+        "chefInstruction": "Butter + paste 1 min, tomatoes + water. Simmer 10 min.",
+        "timerSec": 600,
+        "tip": "The sauce should be thin enough to soak into the bread, like a light gravy.",
+        "alerts": [
+          {
+            "atSec": 60,
+            "message": "Pour in the grated tomatoes and water now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Pour la sauce, faites fondre 20 g de beurre, ajoutez le concentré et faites revenir une minute. Ajoutez les tomates râpées, l'eau et la moitié du sel et laissez mijoter jusqu'à ce qu'elle épaississe légèrement.",
+            "chefInstruction": "Beurre + concentré 1 min, tomates + eau. 10 min.",
+            "tip": "La sauce doit rester assez fluide pour imbiber le pain.",
+            "alerts": [
+              "Versez les tomates râpées et l'eau maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Para la salsa, derrite 20 g de mantequilla, añade el concentrado y sofríe un minuto. Añade el tomate rallado, el agua y la mitad de la sal y cuece hasta que espese un poco.",
+            "chefInstruction": "Mantequilla + concentrado 1 min, tomate + agua. 10 min.",
+            "tip": "La salsa debe ser lo bastante ligera para empapar el pan.",
+            "alerts": [
+              "Añade ahora el tomate rallado y el agua"
+            ]
+          },
+          "pt": {
+            "instruction": "Para o molho, derreta 20 g de manteiga, junte o extrato e frite um minuto. Junte o tomate ralado, a água e metade do sal e cozinhe até engrossar um pouco.",
+            "chefInstruction": "Manteiga + extrato 1 min, tomate + água. 10 min.",
+            "tip": "O molho deve ser ralo o suficiente para encharcar o pão.",
+            "alerts": [
+              "Junte agora o tomate ralado e a água"
+            ]
+          },
+          "pcm": {
+            "instruction": "For the sauce, melt 20 g butter for small pot, add tomato paste fry am one minute. Add the grated tomato, water and half the salt, cook am until e thick small but still dey flow.",
+            "chefInstruction": "Butter + paste 1 min, tomato + water. Cook 10 min.",
+            "tip": "Sauce suppose light so e go soak inside the bread.",
+            "alerts": [
+              "Pour the grated tomato and water now"
+            ]
+          },
+          "hi": {
+            "instruction": "चटनी के लिए छोटे पैन में 20 ग्राम मक्खन पिघलाएँ, टमाटर पेस्ट डालकर एक मिनट भूनें। घिसे टमाटर, पानी और आधा नमक डालकर हल्का गाढ़ा होने तक पकाएँ।",
+            "chefInstruction": "मक्खन + पेस्ट 1 मिनट, टमाटर + पानी। 10 मिनट पकाएँ।",
+            "tip": "चटनी इतनी पतली हो कि रोटी में समा जाए।",
+            "alerts": [
+              "अभी घिसे टमाटर और पानी डालें"
+            ]
+          }
+        },
+        "order": 3
+      },
+      {
+        "instruction": "Stir the crushed garlic and a pinch of salt into the remaining yogurt and leave it out of the fridge so it is not ice-cold when served.",
+        "chefInstruction": "Garlic + salt into yogurt. Keep at room temp.",
+        "timerSec": 0,
+        "tip": "Leave the garlic out if you prefer the plain yogurt of Bursa, where İskender was born.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mélangez l'ail écrasé et une pincée de sel au reste du yaourt et laissez-le hors du réfrigérateur.",
+            "chefInstruction": "Ail + sel dans le yaourt. Température ambiante.",
+            "tip": "Sans ail pour le yaourt nature de Bursa, berceau de l'İskender.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Mezcla el ajo machacado y una pizca de sal con el resto del yogur y déjalo fuera de la nevera.",
+            "chefInstruction": "Ajo + sal en el yogur. A temperatura ambiente.",
+            "tip": "Sin ajo, como el yogur natural de Bursa, cuna del İskender.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Misture o alho amassado e uma pitada de sal no resto do iogurte e deixe fora da geladeira.",
+            "chefInstruction": "Alho + sal no iogurte. Temperatura ambiente.",
+            "tip": "Sem alho, como o iogurte puro de Bursa, berço do İskender.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Mix the crushed garlic and small salt inside the remaining yogurt, leave am outside fridge make e no too cold.",
+            "chefInstruction": "Garlic + salt inside yogurt. Leave am outside.",
+            "tip": "Leave out garlic if you want am plain like for Bursa where İskender start.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "बचे दही में कुचला लहसुन और चुटकी भर नमक मिलाएँ और फ्रिज से बाहर रखें ताकि परोसते समय बहुत ठंडा न हो।",
+            "chefInstruction": "दही में लहसुन + नमक। कमरे के तापमान पर रखें।",
+            "tip": "बुर्सा के सादे दही जैसा चाहिए तो लहसुन छोड़ दें।",
+            "alerts": []
+          }
+        },
+        "order": 4
+      },
+      {
+        "instruction": "Cut the pide into 3 cm cubes, spread on a tray and toast in a 200°C oven until the edges are crisp but the centres still soft.",
+        "chefInstruction": "Cube pide, toast 6 min at 200°C.",
+        "timerSec": 360,
+        "tip": "Day-old bread works perfectly here.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Coupez le pide en cubes de 3 cm et faites-les griller au four à 200 °C jusqu'à ce que les bords soient croustillants.",
+            "chefInstruction": "Pide en cubes, four 200 °C 6 min.",
+            "tip": "Le pain de la veille est parfait.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Corta el pide en dados de 3 cm y tuéstalos en el horno a 200 °C hasta que los bordes estén crujientes.",
+            "chefInstruction": "Pide en dados, horno 200 °C 6 min.",
+            "tip": "El pan del día anterior va perfecto.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Corte o pide em cubos de 3 cm e torre no forno a 200 °C até as bordas ficarem crocantes.",
+            "chefInstruction": "Pide em cubos, forno 200 °C 6 min.",
+            "tip": "Pão do dia anterior é perfeito.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Cut the pide into 3 cm cubes, toast am for oven 200°C until the side crisp but middle still soft.",
+            "chefInstruction": "Cube pide, toast 6 min 200°C.",
+            "tip": "Yesterday bread dey work well here.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "पीदे को 3 सेमी के टुकड़ों में काटें और 200°C के ओवन में किनारे कुरकुरे होने तक सेकें, बीच नरम रहे।",
+            "chefInstruction": "पीदे के टुकड़े, 200°C पर 6 मिनट।",
+            "tip": "एक दिन पुरानी रोटी यहाँ बिल्कुल सही है।",
+            "alerts": []
+          }
+        },
+        "order": 5
+      },
+      {
+        "instruction": "Heat a heavy frying pan until smoking hot with the last tablespoon of oil. Sear the meat in three batches, spreading it in a single layer and tossing once, until browned at the edges. Season with the rest of the salt.",
+        "chefInstruction": "Sear meat in 3 batches, 2 min each, smoking-hot pan.",
+        "timerSec": 360,
+        "tip": "Crowding the pan steams the meat grey; small batches give döner-style crispy edges.",
+        "alerts": [
+          {
+            "atSec": 120,
+            "message": "Tip out the first batch and add the second now"
+          },
+          {
+            "atSec": 240,
+            "message": "Tip out the second batch and add the last now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Chauffez une poêle épaisse jusqu'à ce qu'elle fume avec la dernière cuillerée d'huile. Saisissez la viande en trois fois, en une seule couche, en la retournant une fois. Salez.",
+            "chefInstruction": "Saisir en 3 fois, 2 min chacune, poêle fumante.",
+            "tip": "Trop de viande à la fois la fait bouillir ; petites quantités = bords croustillants.",
+            "alerts": [
+              "Retirez la première fournée et ajoutez la deuxième",
+              "Retirez la deuxième et ajoutez la dernière"
+            ]
+          },
+          "es": {
+            "instruction": "Calienta una sartén gruesa hasta que humee con la última cucharada de aceite. Dora la carne en tres tandas, en una sola capa, removiendo una vez. Sala.",
+            "chefInstruction": "Dorar en 3 tandas, 2 min cada una, sartén humeante.",
+            "tip": "Si llenas la sartén la carne se cuece; tandas pequeñas dan bordes crujientes.",
+            "alerts": [
+              "Saca la primera tanda y pon la segunda",
+              "Saca la segunda y pon la última"
+            ]
+          },
+          "pt": {
+            "instruction": "Aqueça uma frigideira pesada até fumegar com a última colher de azeite. Sele a carne em três levas, numa só camada, virando uma vez. Tempere com sal.",
+            "chefInstruction": "Selar em 3 levas, 2 min cada, frigideira fumegante.",
+            "tip": "Frigideira cheia cozinha a carne no vapor; levas pequenas dão bordas crocantes.",
+            "alerts": [
+              "Retire a primeira leva e coloque a segunda",
+              "Retire a segunda e coloque a última"
+            ]
+          },
+          "pcm": {
+            "instruction": "Heat heavy frying pan with the last spoon of oil until e dey smoke. Fry the meat for three batches, spread am one layer, turn am once until the side brown. Add the remaining salt.",
+            "chefInstruction": "Fry meat 3 batches, 2 min each, very hot pan.",
+            "tip": "If you pack the pan full, meat go boil; small batch go give crispy edge.",
+            "alerts": [
+              "Comot first batch, put second one now",
+              "Comot second batch, put the last one now"
+            ]
+          },
+          "hi": {
+            "instruction": "भारी फ्राइंग पैन में आख़िरी चम्मच तेल धुआँ उठने तक गरम करें। मांस को तीन बार में एक परत में फैलाकर, एक बार पलटते हुए, किनारे भूरे होने तक सेकें। बाक़ी नमक डालें।",
+            "chefInstruction": "3 बार में मांस सेकें, हर बार 2 मिनट, बहुत गरम पैन।",
+            "tip": "पैन भरने से मांस उबल जाता है; थोड़ा-थोड़ा सेकने से कुरकुरे किनारे मिलते हैं।",
+            "alerts": [
+              "पहला बैच निकालें, अभी दूसरा डालें",
+              "दूसरा बैच निकालें, अभी आख़िरी डालें"
+            ]
+          }
+        },
+        "order": 6
+      },
+      {
+        "instruction": "Divide the toasted bread between four warm plates and spoon over some of the tomato sauce so it soaks in. Pile the meat on top, spoon over a little more sauce, and put a big dollop of garlic yogurt to one side.",
+        "chefInstruction": "Bread, sauce, meat, more sauce, yogurt on side.",
+        "timerSec": 0,
+        "tip": "Warm the plates in the switched-off oven; İskender cools fast.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Répartissez le pain grillé dans quatre assiettes chaudes et nappez de sauce tomate. Disposez la viande, ajoutez un peu de sauce et une belle cuillerée de yaourt à l'ail à côté.",
+            "chefInstruction": "Pain, sauce, viande, sauce, yaourt à côté.",
+            "tip": "Chauffez les assiettes dans le four éteint : l'İskender refroidit vite.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Reparte el pan tostado en cuatro platos calientes y riega con salsa de tomate. Pon la carne encima, un poco más de salsa y una buena cucharada de yogur con ajo al lado.",
+            "chefInstruction": "Pan, salsa, carne, salsa, yogur al lado.",
+            "tip": "Calienta los platos en el horno apagado; el İskender se enfría rápido.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Divida o pão torrado em quatro pratos quentes e regue com molho de tomate. Coloque a carne por cima, mais um pouco de molho e uma boa colherada de iogurte com alho ao lado.",
+            "chefInstruction": "Pão, molho, carne, molho, iogurte ao lado.",
+            "tip": "Aqueça os pratos no forno desligado; o İskender esfria rápido.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Share the toasted bread for four warm plate, pour small tomato sauce make e soak. Put the meat on top, add small more sauce, and one big spoon garlic yogurt for the side.",
+            "chefInstruction": "Bread, sauce, meat, sauce, yogurt for side.",
+            "tip": "Warm the plates inside oven wey you don off; İskender dey cold quick.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "सिकी रोटी चार गरम प्लेटों में बाँटें और ऊपर टमाटर चटनी डालें ताकि सोख ले। ऊपर मांस रखें, थोड़ी और चटनी डालें, और एक तरफ़ लहसुन वाला दही रखें।",
+            "chefInstruction": "रोटी, चटनी, मांस, चटनी, एक तरफ़ दही।",
+            "tip": "प्लेटें बंद ओवन में गरम करें; इस्केंदर जल्दी ठंडा होता है।",
+            "alerts": []
+          }
+        },
+        "order": 7
+      },
+      {
+        "instruction": "Melt the remaining 40 g butter in a small pan until it foams and turns light hazelnut brown.",
+        "chefInstruction": "Brown 40 g butter, 2 min.",
+        "timerSec": 120,
+        "tip": "Watch it closely; brown butter turns to burnt butter in seconds.",
+        "alerts": [
+          {
+            "atSec": 90,
+            "message": "Take the butter off the heat now; it should smell nutty"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Faites fondre les 40 g de beurre restants jusqu'à ce qu'ils moussent et deviennent noisette.",
+            "chefInstruction": "Beurre noisette 40 g, 2 min.",
+            "tip": "Surveillez : le beurre noisette brûle en quelques secondes.",
+            "alerts": [
+              "Retirez le beurre du feu maintenant, il doit sentir la noisette"
+            ]
+          },
+          "es": {
+            "instruction": "Derrite los 40 g de mantequilla restantes hasta que espumen y tomen color avellana.",
+            "chefInstruction": "Mantequilla avellana 40 g, 2 min.",
+            "tip": "Vigílala: se quema en segundos.",
+            "alerts": [
+              "Retira la mantequilla del fuego ahora; debe oler a avellana"
+            ]
+          },
+          "pt": {
+            "instruction": "Derreta os 40 g de manteiga restantes até espumar e ficar cor de avelã.",
+            "chefInstruction": "Manteiga noisette 40 g, 2 min.",
+            "tip": "Fique de olho: queima em segundos.",
+            "alerts": [
+              "Tire a manteiga do fogo agora; deve cheirar a avelã"
+            ]
+          },
+          "pcm": {
+            "instruction": "Melt the remaining 40 g butter for small pot until e foam and turn light brown.",
+            "chefInstruction": "Brown 40 g butter, 2 min.",
+            "tip": "Watch am well; e fit burn for few seconds.",
+            "alerts": [
+              "Comot the butter from fire now; e suppose smell like nut"
+            ]
+          },
+          "hi": {
+            "instruction": "बचा 40 ग्राम मक्खन छोटे पैन में झाग आने और हल्का भूरा होने तक पिघलाएँ।",
+            "chefInstruction": "40 ग्राम मक्खन भूरा करें, 2 मिनट।",
+            "tip": "ध्यान से देखें; भूरा मक्खन सेकंडों में जल जाता है।",
+            "alerts": [
+              "अभी मक्खन आँच से हटाएँ; उसमें मेवे जैसी खुशबू होनी चाहिए"
+            ]
+          }
+        },
+        "order": 8
+      },
+      {
+        "instruction": "At the table, pour the sizzling butter over the meat so it crackles, sprinkle with pul biber and add the grilled green peppers. Eat immediately.",
+        "chefInstruction": "Sizzling butter over meat at the table. Pul biber, peppers.",
+        "timerSec": 0,
+        "tip": "In Bursa the waiter asks \"Tereyağı?\" and pours until you say stop; be generous.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "À table, versez le beurre grésillant sur la viande, saupoudrez de pul biber et ajoutez les piments grillés. Mangez aussitôt.",
+            "chefInstruction": "Beurre grésillant sur la viande à table. Pul biber, piments.",
+            "tip": "À Bursa, le serveur verse le beurre jusqu'à ce que vous disiez stop.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "En la mesa, vierte la mantequilla chisporroteante sobre la carne, espolvorea pul biber y añade los pimientos asados. Cómelo enseguida.",
+            "chefInstruction": "Mantequilla caliente sobre la carne en la mesa. Pul biber, pimientos.",
+            "tip": "En Bursa el camarero vierte mantequilla hasta que dices basta.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "À mesa, despeje a manteiga chiando sobre a carne, polvilhe pul biber e junte os pimentos grelhados. Coma na hora.",
+            "chefInstruction": "Manteiga chiando sobre a carne à mesa. Pul biber, pimentos.",
+            "tip": "Em Bursa o garçom despeja manteiga até você dizer chega.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "For table, pour the hot butter on top the meat make e sizzle, sprinkle pul biber and add the grilled pepper. Chop am sharp sharp.",
+            "chefInstruction": "Hot butter on meat for table. Pul biber, pepper.",
+            "tip": "For Bursa, waiter go dey pour butter until you say stop.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "मेज़ पर छनछनाता मक्खन मांस पर डालें, पुल बिबर छिड़कें और भुनी हरी मिर्च रखें। तुरंत खाएँ।",
+            "chefInstruction": "मेज़ पर गरम मक्खन मांस पर। पुल बिबर, मिर्च।",
+            "tip": "बुर्सा में वेटर तब तक मक्खन डालता है जब तक आप रुकने को न कहें।",
+            "alerts": []
+          }
+        },
+        "order": 9
+      }
+    ],
+    "nutrition": {
+      "kcal": 860,
+      "protein": 44.8,
+      "carbs": 65.4,
+      "fat": 47.1
+    },
+    "translations": {
+      "fr": {
+        "title": "Kebab İskender",
+        "storySummary": "Fines tranches d'agneau sur pain pide, sauce tomate, yaourt et beurre grésillant, né à Bursa au XIXe siècle."
+      },
+      "es": {
+        "title": "Kebab İskender",
+        "storySummary": "Finas lonchas de cordero sobre pan pide con salsa de tomate, yogur y mantequilla caliente, nacido en Bursa en el siglo XIX."
+      },
+      "pt": {
+        "title": "Kebab İskender",
+        "storySummary": "Fatias finas de cordeiro sobre pão pide com molho de tomate, iogurte e manteiga quente, nascido em Bursa no século XIX."
+      },
+      "pcm": {
+        "title": "İskender Kebab",
+        "storySummary": "Thin ram meat on top pide bread with tomato sauce, yogurt and hot butter, e start for Bursa since 1800s."
+      },
+      "hi": {
+        "title": "इस्केंदर कबाब",
+        "storySummary": "पीदे रोटी पर भेड़ के पतले टुकड़े, टमाटर चटनी, दही और गरम मक्खन के साथ, 1800 के दशक में बुर्सा में जन्मा।"
+      }
+    },
+    "relatedRecipeIds": [
+      "turkey-adana-kebab",
+      "turkey-ayran",
+      "india-butter-chicken",
+      "jamaica-curry-goat"
+    ]
+  }
+]

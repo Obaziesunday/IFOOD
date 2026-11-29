@@ -1,0 +1,621 @@
+import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+import 'package:share_plus/share_plus.dart';
+
+import '../core/l10n.dart';
+import '../core/theme.dart';
+import '../core/units.dart';
+import '../models/country.dart';
+import '../models/pantry.dart';
+import '../models/recipe.dart';
+import '../services/analytics_service.dart';
+import '../services/auth_service.dart';
+import '../services/nutrition_service.dart';
+import '../state/content_provider.dart';
+import '../state/library_provider.dart';
+import '../state/settings_provider.dart';
+import '../widgets/food_image.dart';
+import '../widgets/nutrition_bars.dart';
+import '../widgets/recipe_card.dart';
+import '../widgets/sheets.dart';
+import '../widgets/video_player.dart';
+import 'cook_mode_screen.dart';
+
+const kSwapLocations = [('uk', '🇬🇧'), ('us', '🇺🇸'), ('ng', '🇳🇬'), ('gh', '🇬🇭')];
+const _locCountry = {'ng': 'nigeria', 'gh': 'ghana', 'uk': 'uk'};
+
+/// Resolved swap for one ingredient at a location (null = use the original).
+PantrySwap? activeSwap(Ingredient ing, Map<String, PantryItem> pantry, String location) {
+  final p = ing.pantryId == null ? null : pantry[ing.pantryId];
+  if (p == null) return null;
+  if (_locCountry[location] == p.originCountry) return null;
+  final s = p.swapFor(location);
+  if (s == null || s.isOriginal) return null;
+  return s;
+}
+
+class RecipeDetailScreen extends StatefulWidget {
+  const RecipeDetailScreen({super.key, required this.recipeId, this.initial});
+  final String recipeId;
+  final Recipe? initial;
+
+  @override
+  State<RecipeDetailScreen> createState() => _RecipeDetailScreenState();
+}
+
+class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
+  Recipe? _r;
+  int? _servings;
+  MeasurementSystem? _units;
+  bool? _swapOn;
+  String? _swapLoc;
+  String? _readLang;
+  Map<String, PantryItem> _pantry = const {};
+  List<Recipe> _related = const [];
+  bool _missing = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _r = widget.initial;
+    _load();
+    context.read<AnalyticsService>().recipeViewed(widget.recipeId);
+  }
+
+  Future<void> _load() async {
+    final content = context.read<ContentProvider>();
+    final r = await content.recipe(widget.recipeId) ?? widget.initial;
+    if (r == null) {
+      if (mounted) setState(() => _missing = true);
+      return;
+    }
+    final pantry = await content.pantryFor(r);
+    final related = await content.recipes(r.relatedRecipeIds);
+    if (!mounted) return;
+    setState(() {
+      _r = r;
+      _pantry = pantry;
+      _related = related;
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    if (_missing) {
+      return Scaffold(appBar: AppBar(), body: Center(child: Text(context.tr('recipe_not_found'))));
+    }
+    final r = _r;
+    if (r == null) return const Scaffold(body: Center(child: CircularProgressIndicator()));
+    final t = Theme.of(context);
+    final content = context.watch<ContentProvider>();
+    final settings = context.watch<SettingsProvider>();
+    final lib = context.watch<LibraryProvider>();
+    final country = content.country(r.countryId);
+    final lang = _readLang ?? context.lang;
+    final servings = _servings ?? r.servings;
+    final units = _units ?? country?.measurementDefault ?? MeasurementSystem.grams;
+    final swapOn = _swapOn ?? settings.autoSwap;
+    final swapLoc = _swapLoc ?? settings.swapLocation;
+    final perServing = context.read<NutritionCalculator>().perServing(r);
+    final hasSwaps = r.ingredients.any((i) => i.pantryId != null && _pantry.containsKey(i.pantryId));
+
+    return Scaffold(
+      body: CustomScrollView(slivers: [
+        SliverAppBar(
+          pinned: true,
+          expandedHeight: 320,
+          actions: [
+            IconButton(
+              tooltip: context.tr('save'),
+              icon: Icon(lib.isSaved(r.id) ? Icons.favorite_rounded : Icons.favorite_border_rounded),
+              onPressed: () => lib.toggleSaved(r.id),
+            ),
+            IconButton(
+              tooltip: context.tr('share'),
+              icon: const Icon(Icons.ios_share_rounded),
+              onPressed: () => SharePlus.instance.share(ShareParams(
+                text: context.tr('share_recipe_text', {'dish': r.localizedTitle(lang), 'country': country?.name ?? ''}),
+              )),
+            ),
+          ],
+          flexibleSpace: FlexibleSpaceBar(
+            background: Stack(fit: StackFit.expand, children: [
+              FoodImage(recipe: r, radius: 0, emojiSize: 96),
+              const DecoratedBox(
+                decoration: BoxDecoration(
+                  gradient: LinearGradient(
+                    begin: Alignment.topCenter,
+                    end: Alignment.bottomCenter,
+                    colors: [Colors.black26, Colors.transparent, Colors.black87],
+                    stops: [0, 0.4, 1],
+                  ),
+                ),
+              ),
+              Positioned(
+                left: 20,
+                right: 20,
+                bottom: 18,
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Wrap(spacing: 8, children: [
+                    if (country != null)
+                      _Pill('${country.flagEmoji} ${country.localizedName(context.lang)}'),
+                    _Pill(context.tr(r.isSignature ? 'badge_signature' : 'badge_community')),
+                    if (r.isDrink) _Pill(r.isHot ? context.tr('hot') : context.tr('cold')),
+                    if (r.isDrink && r.isAlcoholFree) _Pill(context.tr('alcohol_free')),
+                  ]),
+                  const SizedBox(height: 8),
+                  Text(r.localizedTitle(lang),
+                      style: t.textTheme.headlineMedium?.copyWith(color: Colors.white, height: 1.1)),
+                ]),
+              ),
+            ]),
+          ),
+        ),
+        // Video directly below the hero image. Hidden entirely when there is none.
+        SliverToBoxAdapter(child: VideoSection(recipe: r)),
+        SliverToBoxAdapter(
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(20, 18, 20, 0),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Wrap(spacing: 10, runSpacing: 10, children: [
+                _Fact(Icons.signal_cellular_alt_rounded, context.tr('difficulty_${r.difficulty.name}')),
+                _Fact(Icons.timer_outlined, context.tr('prep_n', {'n': timeLabel(context, r.prepMin)})),
+                _Fact(Icons.local_fire_department_outlined, context.tr('cook_n', {'n': timeLabel(context, r.cookMin)})),
+                if (r.spiceLevel > 0) _Fact(Icons.whatshot_rounded, '🌶️' * r.spiceLevel.clamp(1, 5)),
+              ]),
+              const SizedBox(height: 16),
+              Row(children: [
+                Expanded(
+                  child: FilledButton.icon(
+                    onPressed: () => startCooking(context, r),
+                    icon: const Icon(Icons.play_arrow_rounded),
+                    label: Text(context.tr('start_cooking')),
+                  ),
+                ),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: OutlinedButton.icon(
+                    onPressed: () => showAddToPlanSheet(context, r),
+                    icon: const Icon(Icons.event_available_rounded),
+                    label: Text(context.tr('add_to_plan')),
+                  ),
+                ),
+              ]),
+              const SizedBox(height: 8),
+              Align(
+                alignment: Alignment.centerLeft,
+                child: TextButton.icon(
+                  onPressed: () => lib.toggleSaved(r.id),
+                  icon: Icon(lib.isSaved(r.id) ? Icons.favorite_rounded : Icons.favorite_border_rounded),
+                  label: Text(context.tr(lib.isSaved(r.id) ? 'saved' : 'save')),
+                ),
+              ),
+            ]),
+          ),
+        ),
+        // Story + verification
+        SliverToBoxAdapter(
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(20, 10, 20, 0),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(context.tr('the_story'), style: t.textTheme.titleLarge),
+              const SizedBox(height: 8),
+              Text(r.story.isNotEmpty ? r.story : r.description, style: t.textTheme.bodyLarge?.copyWith(height: 1.5)),
+              if (lang != 'en' && r.storySummary(lang) != null) ...[
+                const SizedBox(height: 8),
+                Container(
+                  padding: const EdgeInsets.all(12),
+                  decoration: BoxDecoration(
+                      color: t.colorScheme.surfaceContainerLow, borderRadius: BorderRadius.circular(14)),
+                  child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    const Icon(Icons.translate_rounded, size: 18),
+                    const SizedBox(width: 8),
+                    Expanded(child: Text(r.storySummary(lang)!, style: t.textTheme.bodyMedium)),
+                  ]),
+                ),
+              ],
+              const SizedBox(height: 12),
+              _VerifiedBadge(recipe: r, country: country),
+              if (!r.isSignature) ...[
+                const SizedBox(height: 8),
+                Text(context.tr('community_note'), style: t.textTheme.bodySmall),
+              ],
+            ]),
+          ),
+        ),
+        // Language toggle for this recipe only.
+        SliverToBoxAdapter(
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(20, 18, 20, 0),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(context.tr('read_recipe_in'), style: t.textTheme.titleSmall),
+              const SizedBox(height: 6),
+              Wrap(spacing: 8, runSpacing: 6, children: [
+                for (final l in kLanguages)
+                  ChoiceChip(
+                    label: Text(l.nativeName),
+                    selected: lang == l.code,
+                    onSelected: (_) => setState(() => _readLang = l.code),
+                  ),
+              ]),
+              if (!r.isSignature && lang != 'en')
+                Padding(
+                  padding: const EdgeInsets.only(top: 6),
+                  child: Text(context.tr('translation_pending'), style: t.textTheme.bodySmall),
+                ),
+            ]),
+          ),
+        ),
+        // Ingredients
+        SliverToBoxAdapter(
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(20, 24, 20, 0),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Row(children: [
+                Expanded(child: Text(context.tr('ingredients'), style: t.textTheme.titleLarge)),
+                _ServingsStepper(
+                  value: servings,
+                  onChanged: (v) => setState(() => _servings = v),
+                ),
+              ]),
+              const SizedBox(height: 10),
+              SegmentedButton<MeasurementSystem>(
+                showSelectedIcon: false,
+                segments: [
+                  ButtonSegment(value: MeasurementSystem.cups, label: Text(context.tr('units_cups'))),
+                  ButtonSegment(value: MeasurementSystem.grams, label: Text(context.tr('units_grams'))),
+                  ButtonSegment(value: MeasurementSystem.gramsSpoons, label: Text(context.tr('units_spoons'))),
+                ],
+                selected: {units},
+                onSelectionChanged: (v) => setState(() => _units = v.first),
+              ),
+              if (hasSwaps) ...[
+                const SizedBox(height: 12),
+                Card(
+                  color: t.colorScheme.secondary.withValues(alpha: 0.12),
+                  child: Padding(
+                    padding: const EdgeInsets.fromLTRB(14, 8, 8, 10),
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                      SwitchListTile(
+                        contentPadding: EdgeInsets.zero,
+                        value: swapOn,
+                        onChanged: (v) => setState(() => _swapOn = v),
+                        title: Text(context.tr('pantry_swap_toggle', {'place': context.tr('loc_short_$swapLoc')}),
+                            style: t.textTheme.titleSmall),
+                        subtitle: Text(context.tr('pantry_swap_sub')),
+                      ),
+                      Wrap(spacing: 8, children: [
+                        for (final (code, flag) in kSwapLocations)
+                          ChoiceChip(
+                            label: Text('$flag ${context.tr('loc_short_$code')}'),
+                            selected: swapLoc == code,
+                            onSelected: (_) => setState(() {
+                              _swapLoc = code;
+                              _swapOn = true;
+                            }),
+                          ),
+                      ]),
+                    ]),
+                  ),
+                ),
+              ],
+              const SizedBox(height: 8),
+              for (final ing in r.ingredients)
+                _IngredientRow(
+                  ing: ing,
+                  scale: servings / r.servings,
+                  units: units,
+                  lang: lang,
+                  swap: swapOn ? activeSwap(ing, _pantry, swapLoc) : null,
+                  original: swapOn && ing.pantryId != null ? _pantry[ing.pantryId] : null,
+                  location: swapLoc,
+                ),
+            ]),
+          ),
+        ),
+        // Steps
+        SliverToBoxAdapter(
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(20, 24, 20, 0),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(context.tr('method'), style: t.textTheme.titleLarge),
+              const SizedBox(height: 8),
+              for (final s in r.steps) _StepRow(step: s, lang: lang),
+            ]),
+          ),
+        ),
+        SliverToBoxAdapter(
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(20, 20, 20, 0),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(context.tr('nutrition'), style: t.textTheme.titleLarge),
+              const SizedBox(height: 10),
+              NutritionPanel(perServing: perServing, servings: servings),
+              if (!r.hasVideo) ...[
+                const SizedBox(height: 14),
+                TextButton.icon(
+                  onPressed: () => _suggestVideo(context, r),
+                  icon: const Icon(Icons.video_call_outlined),
+                  label: Text(context.tr('suggest_a_video')),
+                ),
+              ],
+            ]),
+          ),
+        ),
+        if (_related.isNotEmpty) ...[
+          SliverToBoxAdapter(child: SectionHeader(context.tr('you_might_also_like'))),
+          SliverToBoxAdapter(
+            child: SizedBox(
+              height: 236,
+              child: ListView.separated(
+                scrollDirection: Axis.horizontal,
+                padding: const EdgeInsets.symmetric(horizontal: 20),
+                itemCount: _related.length,
+                separatorBuilder: (_, _) => const SizedBox(width: 12),
+                itemBuilder: (ctx, i) => RecipeCard(recipe: _related[i], width: 180, imageHeight: 140),
+              ),
+            ),
+          ),
+        ],
+        const SliverToBoxAdapter(child: SizedBox(height: 110)),
+      ]),
+      bottomNavigationBar: SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(16, 8, 16, 8),
+          child: FilledButton.icon(
+            onPressed: () => startCooking(context, r),
+            icon: const Icon(Icons.soup_kitchen_rounded),
+            label: Text(context.tr('start_cooking')),
+          ),
+        ),
+      ),
+    );
+  }
+
+  Future<void> _suggestVideo(BuildContext context, Recipe r) async {
+    final ctrl = TextEditingController();
+    final url = await showDialog<String>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: Text(ctx.tr('suggest_a_video')),
+        content: TextField(
+          controller: ctrl,
+          keyboardType: TextInputType.url,
+          decoration: const InputDecoration(hintText: 'https://www.youtube.com/watch?v=…'),
+        ),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(ctx), child: Text(ctx.tr('cancel'))),
+          FilledButton(onPressed: () => Navigator.pop(ctx, ctrl.text.trim()), child: Text(ctx.tr('send'))),
+        ],
+      ),
+    );
+    if (url == null || !context.mounted) return;
+    final valid = RegExp(r'(youtube\.com/watch\?v=|youtu\.be/|youtube\.com/shorts/)[\w-]{11}').hasMatch(url);
+    if (!valid) {
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(context.tr('invalid_youtube_link'))));
+      return;
+    }
+    await context
+        .read<ContentProvider>()
+        .repo
+        .suggestVideo(recipeId: r.id, youtubeUrl: url, userId: context.read<AuthService>().uid);
+    if (context.mounted) {
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(context.tr('video_suggested'))));
+    }
+  }
+}
+
+class _Pill extends StatelessWidget {
+  const _Pill(this.text);
+  final String text;
+  @override
+  Widget build(BuildContext context) => Container(
+        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+        decoration: BoxDecoration(color: Colors.white24, borderRadius: BorderRadius.circular(20)),
+        child: Text(text, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w600, fontSize: 12)),
+      );
+}
+
+class _Fact extends StatelessWidget {
+  const _Fact(this.icon, this.text);
+  final IconData icon;
+  final String text;
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+      decoration: BoxDecoration(
+        color: t.colorScheme.surfaceContainerLowest,
+        borderRadius: BorderRadius.circular(14),
+        border: Border.all(color: t.colorScheme.outlineVariant),
+      ),
+      child: Row(mainAxisSize: MainAxisSize.min, children: [
+        Icon(icon, size: 16, color: t.colorScheme.primary),
+        const SizedBox(width: 6),
+        Text(text, style: t.textTheme.labelLarge),
+      ]),
+    );
+  }
+}
+
+class _VerifiedBadge extends StatelessWidget {
+  const _VerifiedBadge({required this.recipe, required this.country});
+  final Recipe recipe;
+  final Country? country;
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final v = recipe.verifiedBy;
+    final text = v != null
+        ? context.tr('verified_by', {'name': v.name, 'from': v.from})
+        : context.tr('verification_pending', {'country': country?.localizedName(context.lang) ?? ''});
+    return Row(children: [
+      Icon(v != null ? Icons.verified_rounded : Icons.pending_outlined,
+          size: 20, color: v != null ? t.colorScheme.primary : t.colorScheme.onSurfaceVariant),
+      const SizedBox(width: 6),
+      Expanded(child: Text(text, style: t.textTheme.bodyMedium?.copyWith(fontWeight: FontWeight.w600))),
+    ]);
+  }
+}
+
+class _ServingsStepper extends StatelessWidget {
+  const _ServingsStepper({required this.value, required this.onChanged});
+  final int value;
+  final ValueChanged<int> onChanged;
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    return Container(
+      decoration: BoxDecoration(
+        color: t.colorScheme.surfaceContainerLowest,
+        borderRadius: BorderRadius.circular(30),
+        border: Border.all(color: t.colorScheme.outlineVariant),
+      ),
+      child: Row(mainAxisSize: MainAxisSize.min, children: [
+        IconButton(
+          visualDensity: VisualDensity.compact,
+          tooltip: context.tr('fewer_servings'),
+          onPressed: value > 1 ? () => onChanged(value - 1) : null,
+          icon: const Icon(Icons.remove_rounded),
+        ),
+        Text(context.tr('servings_n', {'n': value}), style: t.textTheme.titleSmall),
+        IconButton(
+          visualDensity: VisualDensity.compact,
+          tooltip: context.tr('more_servings'),
+          onPressed: value < 30 ? () => onChanged(value + 1) : null,
+          icon: const Icon(Icons.add_rounded),
+        ),
+      ]),
+    );
+  }
+}
+
+class _IngredientRow extends StatelessWidget {
+  const _IngredientRow({
+    required this.ing,
+    required this.scale,
+    required this.units,
+    required this.lang,
+    required this.swap,
+    required this.original,
+    required this.location,
+  });
+  final Ingredient ing;
+  final double scale;
+  final MeasurementSystem units;
+  final String lang;
+  final PantrySwap? swap;
+  final PantryItem? original;
+  final String location;
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final (amount, alt) = formatIngredientAmount(ing, scale, units);
+    final name = ing.localizedName(lang);
+    final showBoth = lang != 'en' && name != ing.name;
+    final originalHere = original != null && swap == null;
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 7),
+      child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        SizedBox(
+          width: 96,
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(amount == 'to taste' ? context.tr('to_taste') : amount,
+                style: t.textTheme.titleSmall?.copyWith(color: t.colorScheme.primary)),
+            if (alt != null) Text(alt, style: t.textTheme.bodySmall),
+          ]),
+        ),
+        Expanded(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            if (swap == null)
+              Text(showBoth ? '$name (${ing.name})' : name, style: t.textTheme.bodyLarge)
+            else ...[
+              Text(swap!.swapName, style: t.textTheme.bodyLarge?.copyWith(fontWeight: FontWeight.w600)),
+              Text(context.tr('swap_instead_of', {'name': showBoth ? '$name (${ing.name})' : name}),
+                  style: t.textTheme.bodySmall?.copyWith(decoration: TextDecoration.lineThrough)),
+              const SizedBox(height: 4),
+              Wrap(spacing: 6, runSpacing: 4, crossAxisAlignment: WrapCrossAlignment.center, children: [
+                _AuthChip(swap!.authenticity),
+                Text('${swap!.shop} · ${swap!.aisle} · ${formatMoney(swap!.price, location)}',
+                    style: t.textTheme.bodySmall),
+              ]),
+              if (swap!.note.isNotEmpty)
+                Text('💡 ${swap!.note}', style: t.textTheme.bodySmall?.copyWith(fontStyle: FontStyle.italic)),
+            ],
+            if (originalHere && original!.swapFor(location)?.isOriginal == true)
+              Text(context.tr('original_available', {'shop': original!.swapFor(location)!.shop}),
+                  style: t.textTheme.bodySmall?.copyWith(color: t.colorScheme.primary)),
+            if (ing.optional) Text(context.tr('optional'), style: t.textTheme.bodySmall),
+          ]),
+        ),
+      ]),
+    );
+  }
+}
+
+class _AuthChip extends StatelessWidget {
+  const _AuthChip(this.pct);
+  final int pct;
+  @override
+  Widget build(BuildContext context) {
+    final c = pct >= 85 ? const Color(0xFF2E7D32) : (pct >= 70 ? const Color(0xFFE09B1A) : const Color(0xFFC0532B));
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
+      decoration: BoxDecoration(color: c.withValues(alpha: 0.14), borderRadius: BorderRadius.circular(8)),
+      child: Text(context.tr('authenticity_pct', {'n': pct}),
+          style: TextStyle(color: c, fontSize: 11, fontWeight: FontWeight.w700)),
+    );
+  }
+}
+
+class _StepRow extends StatelessWidget {
+  const _StepRow({required this.step, required this.lang});
+  final RecipeStep step;
+  final String lang;
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final tip = step.tipText(lang);
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 10),
+      child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        CircleAvatar(
+          radius: 15,
+          backgroundColor: t.colorScheme.primary,
+          child: Text('${step.order}', style: TextStyle(color: t.colorScheme.onPrimary, fontWeight: FontWeight.w700)),
+        ),
+        const SizedBox(width: 12),
+        Expanded(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(step.text(lang), style: t.textTheme.bodyLarge?.copyWith(height: 1.45)),
+            if (step.timerSec > 0)
+              Padding(
+                padding: const EdgeInsets.only(top: 6),
+                child: Row(children: [
+                  Icon(Icons.timer_rounded, size: 16, color: t.colorScheme.primary),
+                  const SizedBox(width: 4),
+                  Text(formatDuration(step.timerSec),
+                      style: t.textTheme.labelLarge?.copyWith(color: t.colorScheme.primary)),
+                ]),
+              ),
+            if (tip.isNotEmpty)
+              Padding(
+                padding: const EdgeInsets.only(top: 6),
+                child: Text('💡 $tip', style: t.textTheme.bodyMedium?.copyWith(color: t.colorScheme.onSurfaceVariant)),
+              ),
+            if (step.imageUrl.isNotEmpty)
+              Padding(
+                padding: const EdgeInsets.only(top: 8),
+                child: ClipRRect(
+                  borderRadius: BorderRadius.circular(kRadius),
+                  child: Image.network(step.imageUrl, errorBuilder: (_, _, _) => const SizedBox.shrink()),
+                ),
+              ),
+          ]),
+        ),
+      ]),
+    );
+  }
+}

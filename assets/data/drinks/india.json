@@ -1,0 +1,1010 @@
+[
+ {
+  "id": "india-mango-lassi",
+  "countryId": "india",
+  "title": "Mango Lassi",
+  "slug": "mango-lassi",
+  "emoji": "🥭",
+  "imageUrl": "",
+  "difficulty": "beginner",
+  "prepMin": 5,
+  "cookMin": 0,
+  "servings": 2,
+  "story": "Lassi is the cooling yogurt drink of Punjab, churned in tall steel glasses and topped with a slab of malai at roadside stalls. When the Alphonso and Kesar mango season arrives each summer, mango lassi takes over — thick, golden, faintly scented with cardamom. The tinned pulp in every Indian grocer means you can have that summer all year round.",
+  "verifiedBy": null,
+  "type": "signature",
+  "category": "drink",
+  "tags": [
+   "cold-drink",
+   "sweet",
+   "vegetarian",
+   "refreshing",
+   "dairy",
+   "quick",
+   "gluten-free"
+  ],
+  "spiceLevel": 0,
+  "ingredients": [
+   {
+    "key": "mango-pulp",
+    "name": "Alphonso or Kesar mango pulp (or 2 ripe mangoes, blended)",
+    "amount": 250,
+    "unit": "g",
+    "aisle": "pantry",
+    "pantryId": "india-mango-pulp",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 250,
+     "protein": 1.5,
+     "carbs": 60,
+     "fat": 0.5
+    },
+    "cost": {
+     "uk": 0.8,
+     "us": 1.45,
+     "ng": 1000,
+     "gh": 12
+    },
+    "nameTranslations": {
+     "fr": "Pulpe de mangue Alphonso",
+     "es": "Pulpa de mango Alphonso",
+     "pt": "Polpa de manga Alphonso",
+     "pcm": "Mango pulp",
+     "hi": "आम का गूदा (हापुस/केसर)"
+    }
+   },
+   {
+    "key": "yogurt",
+    "name": "Plain full-fat yogurt, chilled",
+    "amount": 250,
+    "unit": "g",
+    "aisle": "dairy",
+    "pantryId": "india-yogurt",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 153,
+     "protein": 8.8,
+     "carbs": 11.8,
+     "fat": 8.3
+    },
+    "cost": {
+     "uk": 0.4,
+     "us": 0.85,
+     "ng": 1250,
+     "gh": 12
+    },
+    "nameTranslations": {
+     "fr": "Yaourt nature entier, bien froid",
+     "es": "Yogur natural entero, frío",
+     "pt": "Iogurte natural integral, frio",
+     "pcm": "Cold plain yoghurt",
+     "hi": "ठंडा दही"
+    }
+   },
+   {
+    "key": "milk",
+    "name": "Cold whole milk",
+    "amount": 120,
+    "unit": "ml",
+    "aisle": "dairy",
+    "pantryId": "india-milk",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 77,
+     "protein": 4,
+     "carbs": 5.8,
+     "fat": 4.1
+    },
+    "cost": {
+     "uk": 0.07,
+     "us": 0.15,
+     "ng": 300,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Lait entier froid",
+     "es": "Leche entera fría",
+     "pt": "Leite gordo frio",
+     "pcm": "Cold milk",
+     "hi": "ठंडा दूध"
+    }
+   },
+   {
+    "key": "sugar",
+    "name": "Sugar (to taste)",
+    "amount": 1,
+    "unit": "tbsp",
+    "aisle": "pantry",
+    "pantryId": "india-sugar",
+    "gPerCup": 200,
+    "optional": false,
+    "nutrition": {
+     "kcal": 48,
+     "protein": 0,
+     "carbs": 12,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.02,
+     "us": 0.05,
+     "ng": 30,
+     "gh": 0.3
+    },
+    "nameTranslations": {
+     "fr": "Sucre",
+     "es": "Azúcar",
+     "pt": "Açúcar",
+     "pcm": "Sugar",
+     "hi": "चीनी"
+    }
+   },
+   {
+    "key": "cardamom",
+    "name": "Green cardamom pods (seeds only, crushed)",
+    "amount": 2,
+    "unit": "piece",
+    "aisle": "spices",
+    "pantryId": "india-green-cardamom",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 3,
+     "protein": 0.1,
+     "carbs": 0.7,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.05,
+     "us": 0.12,
+     "ng": 75,
+     "gh": 0.7
+    },
+    "nameTranslations": {
+     "fr": "Graines de cardamome verte",
+     "es": "Semillas de cardamomo verde",
+     "pt": "Sementes de cardamomo verde",
+     "pcm": "Green cardamom seed",
+     "hi": "हरी इलायची के दाने"
+    }
+   },
+   {
+    "key": "ice",
+    "name": "Ice cubes",
+    "amount": 6,
+    "unit": "piece",
+    "aisle": "frozen",
+    "pantryId": null,
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.05,
+     "us": 0.05,
+     "ng": 50,
+     "gh": 0.5
+    },
+    "nameTranslations": {
+     "fr": "Glaçons",
+     "es": "Cubitos de hielo",
+     "pt": "Cubos de gelo",
+     "pcm": "Ice block",
+     "hi": "बर्फ़ के टुकड़े"
+    }
+   },
+   {
+    "key": "saffron",
+    "name": "Saffron strands, to garnish",
+    "amount": 0.05,
+    "unit": "g",
+    "aisle": "spices",
+    "pantryId": "india-saffron",
+    "gPerCup": null,
+    "optional": true,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.3,
+     "us": 1.0,
+     "ng": 300,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Pistils de safran",
+     "es": "Hebras de azafrán",
+     "pt": "Estames de açafrão",
+     "pcm": "Saffron",
+     "hi": "केसर"
+    }
+   },
+   {
+    "key": "pistachios",
+    "name": "Pistachios, chopped",
+    "amount": 8,
+    "unit": "g",
+    "aisle": "pantry",
+    "pantryId": "india-pistachios",
+    "gPerCup": null,
+    "optional": true,
+    "nutrition": {
+     "kcal": 45,
+     "protein": 1.6,
+     "carbs": 2.2,
+     "fat": 3.6
+    },
+    "cost": {
+     "uk": 0.24,
+     "us": 0.4,
+     "ng": 500,
+     "gh": 6
+    },
+    "nameTranslations": {
+     "fr": "Pistaches hachées",
+     "es": "Pistachos picados",
+     "pt": "Pistácios picados",
+     "pcm": "Pistachio (chopped)",
+     "hi": "कटे पिस्ते"
+    }
+   }
+  ],
+  "steps": [
+   {
+    "instruction": "Split the cardamom pods, tip out the tiny black seeds and crush them to a powder with a pinch of the sugar using a mortar or the back of a spoon.",
+    "chefInstruction": "Crush cardamom seeds with a pinch of sugar.",
+    "timerSec": 0,
+    "tip": "The sugar's grit helps grind the seeds finely.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Ouvrez les gousses de cardamome, récupérez les petites graines noires et écrasez-les en poudre avec une pincée de sucre au mortier ou avec le dos d'une cuillère.",
+      "chefInstruction": "Écraser la cardamome avec une pincée de sucre.",
+      "tip": "Le sucre agit comme un abrasif pour moudre finement.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Abre las vainas de cardamomo, saca las semillas negras y machácalas con una pizca de azúcar en un mortero o con el dorso de una cuchara.",
+      "chefInstruction": "Machacar el cardamomo con una pizca de azúcar.",
+      "tip": "El azúcar ayuda a moler fino las semillas.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Abra as vagens de cardamomo, tire as sementes pretas e esmague-as com uma pitada de açúcar num almofariz ou com as costas de uma colher.",
+      "chefInstruction": "Esmagar o cardamomo com uma pitada de açúcar.",
+      "tip": "O açúcar ajuda a moer as sementes bem fino.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Open di cardamom pods, pour out di small black seed, crush dem with small sugar using mortar or back of spoon.",
+      "chefInstruction": "Crush cardamom with small sugar.",
+      "tip": "Di sugar go help grind di seed fine.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "इलायची छीलकर काले दाने निकालें और ओखली या चम्मच के पिछले हिस्से से चुटकी भर चीनी के साथ बारीक पीस लें।",
+      "chefInstruction": "इलायची के दाने चुटकी भर चीनी के साथ पीसें।",
+      "tip": "चीनी के दानों से इलायची बारीक पिसती है।",
+      "alerts": []
+     }
+    },
+    "order": 1
+   },
+   {
+    "instruction": "Put the mango pulp, cold yogurt, milk, the rest of the sugar and the crushed cardamom in a blender. Blend for 45 seconds until completely smooth and frothy.",
+    "chefInstruction": "Blend mango, yogurt, milk, sugar, cardamom 45 s.",
+    "timerSec": 45,
+    "tip": "Tinned pulp is often sweetened — taste before adding all the sugar.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Mettez la pulpe de mangue, le yaourt froid, le lait, le reste du sucre et la cardamome dans un blender. Mixez 45 secondes jusqu'à ce que ce soit lisse et mousseux.",
+      "chefInstruction": "Mixer mangue, yaourt, lait, sucre, cardamome 45 s.",
+      "tip": "La pulpe en boîte est souvent sucrée : goûtez avant d'ajouter tout le sucre.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Pon en la batidora la pulpa de mango, el yogur frío, la leche, el resto del azúcar y el cardamomo. Bate 45 segundos hasta que esté liso y espumoso.",
+      "chefInstruction": "Batir mango, yogur, leche, azúcar, cardamomo 45 s.",
+      "tip": "La pulpa en lata suele llevar azúcar: prueba antes de añadirlo todo.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Ponha no liquidificador a polpa de manga, o iogurte frio, o leite, o resto do açúcar e o cardamomo. Bata 45 segundos até ficar liso e espumoso.",
+      "chefInstruction": "Bater manga, iogurte, leite, açúcar, cardamomo 45 s.",
+      "tip": "A polpa em lata costuma ser adoçada — prove antes de juntar o açúcar todo.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Put di mango pulp, cold yoghurt, milk, remaining sugar and crushed cardamom for blender. Blend am for 45 seconds until e smooth and foam.",
+      "chefInstruction": "Blend mango, yoghurt, milk, sugar, cardamom 45 s.",
+      "tip": "Tin mango pulp don get sugar already — taste before you add all di sugar.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "मिक्सर में आम का गूदा, ठंडा दही, दूध, बची चीनी और पिसी इलायची डालें। 45 सेकंड तक चिकना और झागदार होने तक चलाएँ।",
+      "chefInstruction": "आम, दही, दूध, चीनी, इलायची 45 सेकंड ब्लेंड करें।",
+      "tip": "डिब्बाबंद गूदे में अक्सर चीनी होती है — पूरी चीनी डालने से पहले चखें।",
+      "alerts": []
+     }
+    },
+    "order": 2
+   },
+   {
+    "instruction": "Add the ice cubes and blend for 10 seconds more. If it's too thick to pour, add a splash more milk.",
+    "chefInstruction": "Add ice. Blend 10 s. Adjust thickness.",
+    "timerSec": 10,
+    "tip": "A proper lassi should coat the glass but still pour slowly.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Ajoutez les glaçons et mixez encore 10 secondes. Si c'est trop épais, ajoutez un peu de lait.",
+      "chefInstruction": "Glaçons. Mixer 10 s. Ajuster.",
+      "tip": "Un vrai lassi nappe le verre mais coule encore lentement.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Añade el hielo y bate 10 segundos más. Si está muy espeso, añade un chorrito de leche.",
+      "chefInstruction": "Hielo. Batir 10 s. Ajustar.",
+      "tip": "Un buen lassi cubre el vaso pero aún cae despacio.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Junte o gelo e bata mais 10 segundos. Se estiver muito grosso, junte um pouco de leite.",
+      "chefInstruction": "Gelo. Bater 10 s. Ajustar.",
+      "tip": "Um bom lassi cobre o copo mas ainda escorre devagar.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Add di ice, blend am 10 seconds more. If e too thick, add small milk.",
+      "chefInstruction": "Add ice. Blend 10 s.",
+      "tip": "Correct lassi suppose cover di glass but still dey pour slow.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "बर्फ़ डालें और 10 सेकंड और चलाएँ। बहुत गाढ़ी हो तो थोड़ा दूध और डालें।",
+      "chefInstruction": "बर्फ़ डालें। 10 सेकंड। गाढ़ापन ठीक करें।",
+      "tip": "अच्छी लस्सी गिलास पर चढ़ती है पर धीरे-धीरे गिरती भी है।",
+      "alerts": []
+     }
+    },
+    "order": 3
+   },
+   {
+    "instruction": "Pour into two tall glasses, top with a few saffron strands and chopped pistachios, and serve immediately.",
+    "chefInstruction": "Pour. Garnish saffron + pistachio. Serve cold.",
+    "timerSec": 0,
+    "tip": "Chill the glasses in the freezer for 10 minutes beforehand on a hot day.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Versez dans deux grands verres, décorez de quelques pistils de safran et de pistaches hachées, et servez aussitôt.",
+      "chefInstruction": "Verser. Safran + pistaches. Servir frais.",
+      "tip": "Par forte chaleur, mettez les verres 10 minutes au congélateur avant.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Sirve en dos vasos altos, decora con unas hebras de azafrán y pistachos picados y sirve enseguida.",
+      "chefInstruction": "Servir. Azafrán + pistachos. Bien frío.",
+      "tip": "En días de calor, enfría los vasos 10 minutos en el congelador.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Deite em dois copos altos, decore com uns estames de açafrão e pistácios picados e sirva logo.",
+      "chefInstruction": "Servir. Açafrão + pistácios. Bem frio.",
+      "tip": "Em dias quentes, ponha os copos 10 minutos no congelador antes.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Pour am inside two tall glass, put small saffron and chopped pistachio for top, serve am sharp-sharp.",
+      "chefInstruction": "Pour. Add saffron + pistachio. Serve cold.",
+      "tip": "For hot afternoon, put di glass for freezer 10 minutes before.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "दो लंबे गिलासों में डालें, ऊपर केसर के कुछ धागे और कटे पिस्ते डालें और तुरंत परोसें।",
+      "chefInstruction": "गिलास में डालें। केसर + पिस्ता से सजाएँ। ठंडा परोसें।",
+      "tip": "गर्मी के दिन गिलासों को पहले 10 मिनट फ्रीज़र में रख दें।",
+      "alerts": []
+     }
+    },
+    "order": 4
+   }
+  ],
+  "nutrition": {
+   "kcal": 288,
+   "protein": 8.0,
+   "carbs": 46.2,
+   "fat": 8.2
+  },
+  "translations": {
+   "fr": {
+    "title": "Lassi à la mangue",
+    "storySummary": "La boisson au yaourt rafraîchissante du Pendjab, épaisse et dorée grâce aux mangues Alphonso, parfumée à la cardamome."
+   },
+   "es": {
+    "title": "Lassi de mango",
+    "storySummary": "La refrescante bebida de yogur del Punyab, espesa y dorada gracias a los mangos Alphonso, con aroma a cardamomo."
+   },
+   "pt": {
+    "title": "Lassi de manga",
+    "storySummary": "A refrescante bebida de iogurte do Punjab, espessa e dourada graças às mangas Alphonso, com aroma de cardamomo."
+   },
+   "pcm": {
+    "title": "Mango Lassi",
+    "storySummary": "Punjab cold yoghurt drink — thick, golden with Alphonso mango and small cardamom smell."
+   },
+   "hi": {
+    "title": "मैंगो लस्सी",
+    "storySummary": "पंजाब का ठंडा दही वाला पेय — हापुस आम से गाढ़ा और सुनहरा, इलायची की हल्की खुशबू के साथ।"
+   }
+  },
+  "relatedRecipeIds": [
+   "india-masala-chai",
+   "turkey-ayran",
+   "india-biryani"
+  ],
+  "isHot": false,
+  "isAlcoholFree": true
+ },
+ {
+  "id": "india-masala-chai",
+  "countryId": "india",
+  "title": "Masala Chai",
+  "slug": "masala-chai",
+  "emoji": "☕",
+  "imageUrl": "",
+  "difficulty": "beginner",
+  "prepMin": 5,
+  "cookMin": 10,
+  "servings": 2,
+  "story": "From railway platforms to office corridors, India runs on chai: strong Assam tea boiled with milk, sugar, ginger and cardamom, poured from a height into small glasses by the chaiwala on the corner. Every family has its own masala — this is a classic, warming everyday blend that tastes like home to millions in Leicester, Houston and Lagos alike.",
+  "verifiedBy": null,
+  "type": "signature",
+  "category": "drink",
+  "tags": [
+   "hot-drink",
+   "caffeinated",
+   "vegetarian",
+   "dairy",
+   "quick",
+   "comfort",
+   "gluten-free"
+  ],
+  "spiceLevel": 1,
+  "ingredients": [
+   {
+    "key": "water",
+    "name": "Water",
+    "amount": 250,
+    "unit": "ml",
+    "aisle": "drinks",
+    "pantryId": null,
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0,
+     "us": 0,
+     "ng": 0,
+     "gh": 0
+    },
+    "nameTranslations": {
+     "fr": "Eau",
+     "es": "Agua",
+     "pt": "Água",
+     "pcm": "Water",
+     "hi": "पानी"
+    }
+   },
+   {
+    "key": "milk",
+    "name": "Whole milk",
+    "amount": 250,
+    "unit": "ml",
+    "aisle": "dairy",
+    "pantryId": "india-milk",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 160,
+     "protein": 8.3,
+     "carbs": 12,
+     "fat": 8.5
+    },
+    "cost": {
+     "uk": 0.15,
+     "us": 0.3,
+     "ng": 600,
+     "gh": 4
+    },
+    "nameTranslations": {
+     "fr": "Lait entier",
+     "es": "Leche entera",
+     "pt": "Leite gordo",
+     "pcm": "Milk",
+     "hi": "दूध"
+    }
+   },
+   {
+    "key": "tea",
+    "name": "Strong Assam CTC tea leaves (or 3 tea bags)",
+    "amount": 2,
+    "unit": "tsp",
+    "aisle": "drinks",
+    "pantryId": "india-assam-tea",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 2,
+     "protein": 0,
+     "carbs": 0.4,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.08,
+     "us": 0.1,
+     "ng": 150,
+     "gh": 1.5
+    },
+    "nameTranslations": {
+     "fr": "Thé noir Assam",
+     "es": "Té negro Assam",
+     "pt": "Chá preto Assam",
+     "pcm": "Black tea leaf",
+     "hi": "असम चाय पत्ती"
+    }
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger, crushed",
+    "amount": 10,
+    "unit": "g",
+    "aisle": "produce",
+    "pantryId": "india-ginger",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 8,
+     "protein": 0.2,
+     "carbs": 1.8,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.07,
+     "us": 0.1,
+     "ng": 70,
+     "gh": 0.7
+    },
+    "nameTranslations": {
+     "fr": "Gingembre frais écrasé",
+     "es": "Jengibre fresco machacado",
+     "pt": "Gengibre fresco esmagado",
+     "pcm": "Fresh ginger (crushed)",
+     "hi": "कुटी हुई अदरक"
+    }
+   },
+   {
+    "key": "cardamom",
+    "name": "Green cardamom pods, cracked",
+    "amount": 3,
+    "unit": "piece",
+    "aisle": "spices",
+    "pantryId": "india-green-cardamom",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 5,
+     "protein": 0.2,
+     "carbs": 1,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.08,
+     "us": 0.18,
+     "ng": 110,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Gousses de cardamome écrasées",
+     "es": "Vainas de cardamomo abiertas",
+     "pt": "Vagens de cardamomo abertas",
+     "pcm": "Green cardamom (cracked)",
+     "hi": "कुटी हरी इलायची"
+    }
+   },
+   {
+    "key": "cloves",
+    "name": "Cloves",
+    "amount": 2,
+    "unit": "piece",
+    "aisle": "spices",
+    "pantryId": "india-cloves",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 2,
+     "protein": 0,
+     "carbs": 0.4,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.02,
+     "us": 0.05,
+     "ng": 20,
+     "gh": 0.2
+    },
+    "nameTranslations": {
+     "fr": "Clous de girofle",
+     "es": "Clavos de olor",
+     "pt": "Cravinhos",
+     "pcm": "Clove",
+     "hi": "लौंग"
+    }
+   },
+   {
+    "key": "cinnamon",
+    "name": "Cinnamon stick (2 cm)",
+    "amount": 1,
+    "unit": "piece",
+    "aisle": "spices",
+    "pantryId": "india-cinnamon-cassia",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 3,
+     "protein": 0,
+     "carbs": 0.8,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.05,
+     "us": 0.1,
+     "ng": 50,
+     "gh": 0.5
+    },
+    "nameTranslations": {
+     "fr": "Bâton de cannelle (2 cm)",
+     "es": "Rama de canela (2 cm)",
+     "pt": "Pau de canela (2 cm)",
+     "pcm": "Cinnamon stick",
+     "hi": "दालचीनी (2 सेमी)"
+    }
+   },
+   {
+    "key": "peppercorns",
+    "name": "Black peppercorns",
+    "amount": 2,
+    "unit": "piece",
+    "aisle": "spices",
+    "pantryId": "india-black-peppercorns",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.01,
+     "us": 0.02,
+     "ng": 10,
+     "gh": 0.1
+    },
+    "nameTranslations": {
+     "fr": "Grains de poivre noir",
+     "es": "Granos de pimienta negra",
+     "pt": "Grãos de pimenta-preta",
+     "pcm": "Black pepper seed",
+     "hi": "काली मिर्च"
+    }
+   },
+   {
+    "key": "sugar",
+    "name": "Sugar (to taste)",
+    "amount": 2,
+    "unit": "tsp",
+    "aisle": "pantry",
+    "pantryId": "india-sugar",
+    "gPerCup": 200,
+    "optional": false,
+    "nutrition": {
+     "kcal": 32,
+     "protein": 0,
+     "carbs": 8,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.01,
+     "us": 0.03,
+     "ng": 20,
+     "gh": 0.2
+    },
+    "nameTranslations": {
+     "fr": "Sucre",
+     "es": "Azúcar",
+     "pt": "Açúcar",
+     "pcm": "Sugar",
+     "hi": "चीनी"
+    }
+   }
+  ],
+  "steps": [
+   {
+    "instruction": "Lightly crush the cardamom pods, cloves, cinnamon and peppercorns in a mortar, and bash the ginger with the flat of a knife.",
+    "chefInstruction": "Crush whole spices. Bash ginger.",
+    "timerSec": 0,
+    "tip": "Crushing, not grinding, gives flavour without a gritty cup.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Écrasez légèrement la cardamome, les clous de girofle, la cannelle et le poivre au mortier, et écrasez le gingembre du plat d'un couteau.",
+      "chefInstruction": "Écraser les épices. Écraser le gingembre.",
+      "tip": "Écraser plutôt que moudre : du goût sans grains dans la tasse.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Machaca ligeramente el cardamomo, los clavos, la canela y la pimienta en un mortero, y aplasta el jengibre con la hoja de un cuchillo.",
+      "chefInstruction": "Machacar especias. Aplastar jengibre.",
+      "tip": "Machacar, no moler: sabor sin posos en la taza.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Esmague ligeiramente o cardamomo, os cravinhos, a canela e a pimenta num almofariz e esmague o gengibre com a lâmina de uma faca.",
+      "chefInstruction": "Esmagar especiarias. Esmagar gengibre.",
+      "tip": "Esmagar, não moer — sabor sem grãos na chávena.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Crush di cardamom, clove, cinnamon and black pepper small for mortar, and press di ginger with flat side of knife.",
+      "chefInstruction": "Crush spice. Press ginger.",
+      "tip": "Just crush am, no grind am — so di tea no go get sand-sand.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "इलायची, लौंग, दालचीनी और काली मिर्च को ओखली में हल्का कूट लें और अदरक को चाकू के सपाट हिस्से से कुचल लें।",
+      "chefInstruction": "साबुत मसाले कूटें। अदरक कुचलें।",
+      "tip": "पीसें नहीं, बस कूटें — स्वाद आएगा पर कप में किरकिरापन नहीं।",
+      "alerts": []
+     }
+    },
+    "order": 1
+   },
+   {
+    "instruction": "Put the water, ginger and crushed spices in a small saucepan, bring to a boil and let it bubble for 3 minutes so the spices colour and flavour the water.",
+    "chefInstruction": "Boil water + ginger + spices, 3 min.",
+    "timerSec": 180,
+    "tip": "Boiling the spices in water first, before the milk, extracts far more flavour.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Mettez l'eau, le gingembre et les épices dans une petite casserole, portez à ébullition et laissez bouillir 3 minutes pour que les épices parfument l'eau.",
+      "chefInstruction": "Bouillir eau + gingembre + épices, 3 min.",
+      "tip": "Faire bouillir les épices dans l'eau avant le lait extrait bien plus de goût.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Pon el agua, el jengibre y las especias en un cazo, lleva a ebullición y deja hervir 3 minutos para que aromaticen el agua.",
+      "chefInstruction": "Hervir agua + jengibre + especias, 3 min.",
+      "tip": "Hervir las especias en agua antes de la leche extrae mucho más sabor.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Ponha a água, o gengibre e as especiarias num tacho, leve a ferver e deixe borbulhar 3 minutos para aromatizar a água.",
+      "chefInstruction": "Ferver água + gengibre + especiarias, 3 min.",
+      "tip": "Ferver as especiarias em água antes do leite extrai muito mais sabor.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Put di water, ginger and crushed spice for small pot, boil am and make e bubble for 3 minutes so di spice go enter di water.",
+      "chefInstruction": "Boil water + ginger + spice, 3 min.",
+      "tip": "Boil di spice for water first before milk — e go bring out more taste.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "छोटे पैन में पानी, अदरक और कुटे मसाले डालें, उबाल आने दें और 3 मिनट तक उबलने दें ताकि मसालों का रंग और स्वाद पानी में आ जाए।",
+      "chefInstruction": "पानी + अदरक + मसाले 3 मिनट उबालें।",
+      "tip": "दूध से पहले मसाले पानी में उबालने से कहीं ज़्यादा स्वाद निकलता है।",
+      "alerts": []
+     }
+    },
+    "order": 2
+   },
+   {
+    "instruction": "Add the tea leaves and boil for 2 minutes until the liquid is a deep reddish-brown.",
+    "chefInstruction": "Add tea. Boil 2 min.",
+    "timerSec": 120,
+    "tip": "Indian chai is boiled, not steeped — that's what gives it its strength.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Ajoutez le thé et faites bouillir 2 minutes jusqu'à ce que le liquide soit brun rougeâtre foncé.",
+      "chefInstruction": "Ajouter le thé. Bouillir 2 min.",
+      "tip": "Le chai indien se fait bouillir, pas infuser : d'où sa force.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Añade el té y hierve 2 minutos hasta que el líquido esté marrón rojizo oscuro.",
+      "chefInstruction": "Añadir té. Hervir 2 min.",
+      "tip": "El chai indio se hierve, no se infusiona: de ahí su fuerza.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Junte o chá e ferva 2 minutos até o líquido ficar castanho-avermelhado escuro.",
+      "chefInstruction": "Juntar chá. Ferver 2 min.",
+      "tip": "O chai indiano ferve, não fica em infusão — daí a sua força.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Add di tea leaf, boil am for 2 minutes until di water turn deep red-brown.",
+      "chefInstruction": "Add tea. Boil 2 min.",
+      "tip": "Indian chai dey boil, e no be just soak — na im make am strong.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "चाय पत्ती डालें और 2 मिनट उबालें जब तक रंग गहरा लाल-भूरा न हो जाए।",
+      "chefInstruction": "चाय पत्ती डालें। 2 मिनट उबालें।",
+      "tip": "भारतीय चाय उबाली जाती है, भिगोई नहीं — इसी से कड़क बनती है।",
+      "alerts": []
+     }
+    },
+    "order": 3
+   },
+   {
+    "instruction": "Pour in the milk and the sugar. Bring back to a boil over medium heat; when the chai rises up the pan, lower the heat, let it settle, then let it rise again. Keep it gently bubbling for 3 minutes in total.",
+    "chefInstruction": "Add milk + sugar. Let it rise twice, 3 min.",
+    "timerSec": 180,
+    "tip": "Letting it rise twice ('ubaal') is how chai gets its creamy body — just don't walk away.",
+    "alerts": [
+     {
+      "atSec": 90,
+      "message": "Lower the heat as it rises, then let it bubble up a second time"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Versez le lait et le sucre. Ramenez à ébullition à feu moyen ; quand le chai monte, baissez le feu, laissez retomber, puis laissez remonter. Laissez frémir 3 minutes au total.",
+      "chefInstruction": "Lait + sucre. Laisser monter deux fois, 3 min.",
+      "tip": "Le laisser monter deux fois donne au chai son onctuosité — ne vous éloignez pas.",
+      "alerts": [
+       "Baissez le feu quand il monte, puis laissez-le remonter une seconde fois"
+      ]
+     },
+     "es": {
+      "instruction": "Añade la leche y el azúcar. Vuelve a hervir a fuego medio; cuando el chai suba, baja el fuego, deja que baje y deja que suba otra vez. Mantén un hervor suave 3 minutos en total.",
+      "chefInstruction": "Leche + azúcar. Dejar subir dos veces, 3 min.",
+      "tip": "Dejar que suba dos veces le da cuerpo cremoso; no te alejes.",
+      "alerts": [
+       "Baja el fuego cuando suba y deja que suba una segunda vez"
+      ]
+     },
+     "pt": {
+      "instruction": "Junte o leite e o açúcar. Volte a ferver em lume médio; quando o chai subir, baixe o lume, deixe assentar e deixe subir outra vez. Mantenha a borbulhar 3 minutos no total.",
+      "chefInstruction": "Leite + açúcar. Deixar subir duas vezes, 3 min.",
+      "tip": "Deixar subir duas vezes dá corpo cremoso — não se afaste.",
+      "alerts": [
+       "Baixe o lume quando subir e deixe subir uma segunda vez"
+      ]
+     },
+     "pcm": {
+      "instruction": "Pour di milk and sugar. Boil am again for medium fire; when di chai rise up, reduce fire make e go down, then make e rise again. Make e bubble small for 3 minutes total.",
+      "chefInstruction": "Add milk + sugar. Make e rise two times, 3 min.",
+      "tip": "To make am rise two times na im give chai di creamy body — no waka comot.",
+      "alerts": [
+       "Reduce fire when e rise, then make e rise second time"
+      ]
+     },
+     "hi": {
+      "instruction": "दूध और चीनी डालें। मध्यम आँच पर फिर उबालें; जब चाय ऊपर उठे तो आँच धीमी करें, बैठने दें, फिर दोबारा उठने दें। कुल 3 मिनट हल्का उबलने दें।",
+      "chefInstruction": "दूध + चीनी डालें। दो बार उबाल आने दें, 3 मिनट।",
+      "tip": "दो उबाल से ही चाय मलाईदार बनती है — बस चूल्हा छोड़कर न जाएँ।",
+      "alerts": [
+       "उबाल उठे तो आँच धीमी करें, फिर दूसरी बार उठने दें"
+      ]
+     }
+    },
+    "order": 4
+   },
+   {
+    "instruction": "Strain the chai into cups through a fine tea strainer. For extra froth, pour it back and forth between two cups from a height, the way chaiwalas do.",
+    "chefInstruction": "Strain into cups. Pour from height for froth.",
+    "timerSec": 0,
+    "tip": "Serve with Parle-G, rusks or a hot samosa for the full experience.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Filtrez le chai dans les tasses avec une petite passoire. Pour plus de mousse, versez-le d'une tasse à l'autre en hauteur, comme les chaiwalas.",
+      "chefInstruction": "Filtrer dans les tasses. Verser de haut pour mousser.",
+      "tip": "À servir avec des biscuits, des rusks ou un samosa chaud.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Cuela el chai en las tazas con un colador fino. Para más espuma, pásalo de una taza a otra desde lo alto, como los chaiwalas.",
+      "chefInstruction": "Colar en tazas. Verter desde lo alto para espuma.",
+      "tip": "Sírvelo con galletas, rusks o una samosa caliente.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Coe o chai para as chávenas com um passador fino. Para mais espuma, passe-o de uma chávena para outra de alto, como os chaiwalas.",
+      "chefInstruction": "Coar para as chávenas. Verter de alto para espuma.",
+      "tip": "Sirva com bolachas, tostinhas ou uma chamuça quente.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Sieve di chai inside cups. If you want foam, pour am from one cup go another from high, like di chaiwala dem dey do.",
+      "chefInstruction": "Sieve into cups. Pour from high for foam.",
+      "tip": "Drink am with biscuit, rusk or hot samosa — e complete.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "चाय को बारीक छलनी से कपों में छानें। ज़्यादा झाग के लिए चायवालों की तरह ऊँचाई से एक कप से दूसरे में उड़ेलें।",
+      "chefInstruction": "कपों में छानें। झाग के लिए ऊँचाई से उड़ेलें।",
+      "tip": "पूरे मज़े के लिए पारले-जी, रस्क या गरम समोसे के साथ परोसें।",
+      "alerts": []
+     }
+    },
+    "order": 5
+   }
+  ],
+  "nutrition": {
+   "kcal": 106,
+   "protein": 4.4,
+   "carbs": 12.2,
+   "fat": 4.4
+  },
+  "translations": {
+   "fr": {
+    "title": "Chai massala",
+    "storySummary": "Des quais de gare aux bureaux, l'Inde carbure au chai : thé Assam bouilli avec lait, sucre, gingembre et cardamome."
+   },
+   "es": {
+    "title": "Chai masala",
+    "storySummary": "De los andenes a las oficinas, la India funciona con chai: té Assam hervido con leche, azúcar, jengibre y cardamomo."
+   },
+   "pt": {
+    "title": "Chai masala",
+    "storySummary": "Das plataformas de comboio aos escritórios, a Índia vive de chai: chá Assam fervido com leite, açúcar, gengibre e cardamomo."
+   },
+   "pcm": {
+    "title": "Masala Chai (spice tea)",
+    "storySummary": "From train station reach office, India dey run on chai — strong tea wey dem boil with milk, sugar, ginger and cardamom."
+   },
+   "hi": {
+    "title": "मसाला चाय",
+    "storySummary": "रेलवे प्लेटफ़ॉर्म से दफ़्तर तक भारत चाय पर चलता है — दूध, चीनी, अदरक और इलायची के साथ उबली कड़क असम चाय।"
+   }
+  },
+  "relatedRecipeIds": [
+   "india-mango-lassi",
+   "uk-builders-tea",
+   "morocco-mint-tea",
+   "turkey-turkish-coffee"
+  ],
+  "isHot": true,
+  "isAlcoholFree": true
+ }
+]

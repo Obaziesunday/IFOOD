@@ -1,0 +1,19 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    # package:flutter/material.dart is deprecated in favour of package:material_ui,
+    # but flutter_localizations and youtube_player_iframe still build on it, so the
+    # whole app uses it to keep a single set of Material types.
+    deprecated_member_use: ignore
+    deprecated_member_use_from_same_package: ignore
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+
+linter:
+  rules:
+    prefer_const_constructors: false
+    use_build_context_synchronously: true

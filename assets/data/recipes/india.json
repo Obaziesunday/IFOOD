@@ -1,0 +1,5232 @@
+[
+ {
+  "id": "india-butter-chicken",
+  "countryId": "india",
+  "title": "Butter Chicken",
+  "slug": "butter-chicken",
+  "emoji": "🍛",
+  "imageUrl": "",
+  "difficulty": "intermediate",
+  "prepMin": 45,
+  "cookMin": 50,
+  "servings": 4,
+  "story": "Murgh makhani was born in the kitchens of Old Delhi after Partition, when cooks found a way to rescue leftover tandoori chicken by simmering it in a sauce of tomatoes, butter and cream. Today it is the dish half the world thinks of when they think of Indian food — mild, silky and impossible to stop eating with a piece of naan.",
+  "verifiedBy": null,
+  "type": "signature",
+  "category": "main",
+  "tags": [
+   "chicken",
+   "comfort",
+   "dairy",
+   "gluten-free",
+   "impressive"
+  ],
+  "spiceLevel": 2,
+  "ingredients": [
+   {
+    "key": "chicken-thighs",
+    "name": "Boneless chicken thighs",
+    "amount": 700,
+    "unit": "g",
+    "aisle": "meat",
+    "pantryId": "india-chicken-thighs",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 1050,
+     "protein": 133,
+     "carbs": 0,
+     "fat": 56
+    },
+    "cost": {
+     "uk": 3.85,
+     "us": 4.6,
+     "ng": 5250,
+     "gh": 63
+    },
+    "nameTranslations": {
+     "fr": "Hauts de cuisse de poulet désossés",
+     "es": "Muslos de pollo deshuesados",
+     "pt": "Coxas de frango desossadas",
+     "pcm": "Chicken thigh (no bone)",
+     "hi": "बोनलेस चिकन जांघ"
+    }
+   },
+   {
+    "key": "yogurt",
+    "name": "Plain full-fat yogurt (for marinade)",
+    "amount": 100,
+    "unit": "g",
+    "aisle": "dairy",
+    "pantryId": "india-yogurt",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 61,
+     "protein": 3.5,
+     "carbs": 4.7,
+     "fat": 3.3
+    },
+    "cost": {
+     "uk": 0.15,
+     "us": 0.35,
+     "ng": 500,
+     "gh": 5
+    },
+    "nameTranslations": {
+     "fr": "Yaourt nature entier",
+     "es": "Yogur natural entero",
+     "pt": "Iogurte natural integral",
+     "pcm": "Plain yoghurt",
+     "hi": "दही"
+    }
+   },
+   {
+    "key": "lemon-juice",
+    "name": "Lemon juice",
+    "amount": 1,
+    "unit": "tbsp",
+    "aisle": "produce",
+    "pantryId": "india-lemon",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 3,
+     "protein": 0,
+     "carbs": 1,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.2,
+     "us": 0.25,
+     "ng": 150,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Jus de citron",
+     "es": "Zumo de limón",
+     "pt": "Sumo de limão",
+     "pcm": "Lemon juice",
+     "hi": "नींबू का रस"
+    }
+   },
+   {
+    "key": "ginger-garlic-paste",
+    "name": "Ginger-garlic paste",
+    "amount": 1,
+    "unit": "tbsp",
+    "aisle": "pantry",
+    "pantryId": "india-ginger-garlic-paste",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 20,
+     "protein": 0.6,
+     "carbs": 4,
+     "fat": 0.2
+    },
+    "cost": {
+     "uk": 0.15,
+     "us": 0.3,
+     "ng": 200,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Pâte ail-gingembre",
+     "es": "Pasta de ajo y jengibre",
+     "pt": "Pasta de alho e gengibre",
+     "pcm": "Ginger-garlic paste",
+     "hi": "अदरक-लहसुन पेस्ट"
+    }
+   },
+   {
+    "key": "kashmiri-chilli-marinade",
+    "name": "Kashmiri chilli powder (marinade)",
+    "amount": 1.5,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-kashmiri-chilli-powder",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 12,
+     "protein": 0.5,
+     "carbs": 2,
+     "fat": 0.6
+    },
+    "cost": {
+     "uk": 0.06,
+     "us": 0.15,
+     "ng": 100,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Piment du Cachemire (marinade)",
+     "es": "Chile de Cachemira (adobo)",
+     "pt": "Pimenta da Caxemira (marinada)",
+     "pcm": "Kashmiri pepper (for marinade)",
+     "hi": "कश्मीरी लाल मिर्च (मैरिनेड)"
+    }
+   },
+   {
+    "key": "garam-masala",
+    "name": "Garam masala",
+    "amount": 1.5,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-garam-masala",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 10,
+     "protein": 0.4,
+     "carbs": 1.5,
+     "fat": 0.4
+    },
+    "cost": {
+     "uk": 0.08,
+     "us": 0.2,
+     "ng": 150,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Garam masala",
+     "es": "Garam masala",
+     "pt": "Garam masala",
+     "pcm": "Garam masala",
+     "hi": "गरम मसाला"
+    }
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "amount": 1.5,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-salt",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.01,
+     "us": 0.02,
+     "ng": 20,
+     "gh": 0.2
+    },
+    "nameTranslations": {
+     "fr": "Sel",
+     "es": "Sal",
+     "pt": "Sal",
+     "pcm": "Salt",
+     "hi": "नमक"
+    }
+   },
+   {
+    "key": "butter",
+    "name": "Unsalted butter",
+    "amount": 50,
+    "unit": "g",
+    "aisle": "dairy",
+    "pantryId": "india-butter",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 360,
+     "protein": 0.4,
+     "carbs": 0,
+     "fat": 41
+    },
+    "cost": {
+     "uk": 0.4,
+     "us": 0.9,
+     "ng": 600,
+     "gh": 7
+    },
+    "nameTranslations": {
+     "fr": "Beurre doux",
+     "es": "Mantequilla sin sal",
+     "pt": "Manteiga sem sal",
+     "pcm": "Butter (no salt)",
+     "hi": "बिना नमक का मक्खन"
+    }
+   },
+   {
+    "key": "oil",
+    "name": "Neutral oil",
+    "amount": 1,
+    "unit": "tbsp",
+    "aisle": "pantry",
+    "pantryId": "india-neutral-oil",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 124,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 14
+    },
+    "cost": {
+     "uk": 0.03,
+     "us": 0.05,
+     "ng": 50,
+     "gh": 0.5
+    },
+    "nameTranslations": {
+     "fr": "Huile neutre",
+     "es": "Aceite neutro",
+     "pt": "Óleo neutro",
+     "pcm": "Vegetable oil",
+     "hi": "रिफाइंड तेल"
+    }
+   },
+   {
+    "key": "green-cardamom",
+    "name": "Green cardamom pods",
+    "amount": 4,
+    "unit": "piece",
+    "aisle": "spices",
+    "pantryId": "india-green-cardamom",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 6,
+     "protein": 0.2,
+     "carbs": 1.4,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.1,
+     "us": 0.25,
+     "ng": 150,
+     "gh": 1.5
+    },
+    "nameTranslations": {
+     "fr": "Gousses de cardamome verte",
+     "es": "Vainas de cardamomo verde",
+     "pt": "Vagens de cardamomo verde",
+     "pcm": "Green cardamom",
+     "hi": "हरी इलायची"
+    }
+   },
+   {
+    "key": "cloves",
+    "name": "Cloves",
+    "amount": 3,
+    "unit": "piece",
+    "aisle": "spices",
+    "pantryId": "india-cloves",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 3,
+     "protein": 0.1,
+     "carbs": 0.6,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.03,
+     "us": 0.08,
+     "ng": 30,
+     "gh": 0.3
+    },
+    "nameTranslations": {
+     "fr": "Clous de girofle",
+     "es": "Clavos de olor",
+     "pt": "Cravinhos",
+     "pcm": "Clove",
+     "hi": "लौंग"
+    }
+   },
+   {
+    "key": "cinnamon",
+    "name": "Cinnamon stick (5 cm)",
+    "amount": 1,
+    "unit": "piece",
+    "aisle": "spices",
+    "pantryId": "india-cinnamon-cassia",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 5,
+     "protein": 0.1,
+     "carbs": 1.6,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.1,
+     "us": 0.2,
+     "ng": 100,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Bâton de cannelle (5 cm)",
+     "es": "Rama de canela (5 cm)",
+     "pt": "Pau de canela (5 cm)",
+     "pcm": "Cinnamon stick",
+     "hi": "दालचीनी (5 सेमी)"
+    }
+   },
+   {
+    "key": "tomatoes",
+    "name": "Ripe tomatoes, roughly chopped",
+    "amount": 600,
+    "unit": "g",
+    "aisle": "produce",
+    "pantryId": "india-tomato",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 108,
+     "protein": 5.3,
+     "carbs": 23,
+     "fat": 1.2
+    },
+    "cost": {
+     "uk": 1.5,
+     "us": 2.5,
+     "ng": 3600,
+     "gh": 30
+    },
+    "nameTranslations": {
+     "fr": "Tomates mûres, hachées",
+     "es": "Tomates maduros, picados",
+     "pt": "Tomates maduros, picados",
+     "pcm": "Ripe tomato (chopped)",
+     "hi": "पके टमाटर, कटे हुए"
+    }
+   },
+   {
+    "key": "cashews",
+    "name": "Unsalted cashews",
+    "amount": 40,
+    "unit": "g",
+    "aisle": "pantry",
+    "pantryId": "india-cashews",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 222,
+     "protein": 7.3,
+     "carbs": 12,
+     "fat": 17.6
+    },
+    "cost": {
+     "uk": 0.5,
+     "us": 0.9,
+     "ng": 500,
+     "gh": 5
+    },
+    "nameTranslations": {
+     "fr": "Noix de cajou nature",
+     "es": "Anacardos sin sal",
+     "pt": "Castanhas de caju sem sal",
+     "pcm": "Cashew nut (no salt)",
+     "hi": "काजू"
+    }
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger, chopped",
+    "amount": 15,
+    "unit": "g",
+    "aisle": "produce",
+    "pantryId": "india-ginger",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 12,
+     "protein": 0.3,
+     "carbs": 2.7,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.1,
+     "us": 0.15,
+     "ng": 100,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Gingembre frais, haché",
+     "es": "Jengibre fresco, picado",
+     "pt": "Gengibre fresco, picado",
+     "pcm": "Fresh ginger (chopped)",
+     "hi": "अदरक, कटी हुई"
+    }
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic cloves",
+    "amount": 4,
+    "unit": "clove",
+    "aisle": "produce",
+    "pantryId": "india-garlic",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 18,
+     "protein": 0.8,
+     "carbs": 4,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.12,
+     "us": 0.2,
+     "ng": 120,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Gousses d'ail",
+     "es": "Dientes de ajo",
+     "pt": "Dentes de alho",
+     "pcm": "Garlic",
+     "hi": "लहसुन की कलियाँ"
+    }
+   },
+   {
+    "key": "green-chilli",
+    "name": "Green chillies, slit",
+    "amount": 2,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "india-green-chilli",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 3,
+     "protein": 0.2,
+     "carbs": 0.7,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.1,
+     "us": 0.15,
+     "ng": 60,
+     "gh": 0.5
+    },
+    "nameTranslations": {
+     "fr": "Piments verts, fendus",
+     "es": "Chiles verdes, abiertos",
+     "pt": "Pimentas verdes, abertas",
+     "pcm": "Green pepper (slit)",
+     "hi": "हरी मिर्च, चीरी हुई"
+    }
+   },
+   {
+    "key": "kashmiri-chilli-gravy",
+    "name": "Kashmiri chilli powder (gravy)",
+    "amount": 2,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-kashmiri-chilli-powder",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 15,
+     "protein": 0.6,
+     "carbs": 2.8,
+     "fat": 0.8
+    },
+    "cost": {
+     "uk": 0.08,
+     "us": 0.2,
+     "ng": 130,
+     "gh": 1.2
+    },
+    "nameTranslations": {
+     "fr": "Piment du Cachemire (sauce)",
+     "es": "Chile de Cachemira (salsa)",
+     "pt": "Pimenta da Caxemira (molho)",
+     "pcm": "Kashmiri pepper (for sauce)",
+     "hi": "कश्मीरी लाल मिर्च (ग्रेवी)"
+    }
+   },
+   {
+    "key": "kasuri-methi",
+    "name": "Kasuri methi (dried fenugreek leaves)",
+    "amount": 1,
+    "unit": "tbsp",
+    "aisle": "spices",
+    "pantryId": "india-kasuri-methi",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 6,
+     "protein": 0.5,
+     "carbs": 1,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.05,
+     "us": 0.15,
+     "ng": 100,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Feuilles de fenugrec séchées",
+     "es": "Hojas secas de fenogreco",
+     "pt": "Folhas secas de feno-grego",
+     "pcm": "Dry methi leaf",
+     "hi": "कसूरी मेथी"
+    }
+   },
+   {
+    "key": "sugar",
+    "name": "Sugar or honey",
+    "amount": 1,
+    "unit": "tbsp",
+    "aisle": "pantry",
+    "pantryId": "india-sugar",
+    "gPerCup": 200,
+    "optional": false,
+    "nutrition": {
+     "kcal": 48,
+     "protein": 0,
+     "carbs": 12,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.02,
+     "us": 0.05,
+     "ng": 30,
+     "gh": 0.3
+    },
+    "nameTranslations": {
+     "fr": "Sucre ou miel",
+     "es": "Azúcar o miel",
+     "pt": "Açúcar ou mel",
+     "pcm": "Sugar or honey",
+     "hi": "चीनी या शहद"
+    }
+   },
+   {
+    "key": "cream",
+    "name": "Double cream",
+    "amount": 100,
+    "unit": "ml",
+    "aisle": "dairy",
+    "pantryId": "india-double-cream",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 445,
+     "protein": 1.7,
+     "carbs": 2.7,
+     "fat": 48
+    },
+    "cost": {
+     "uk": 0.4,
+     "us": 0.8,
+     "ng": 1000,
+     "gh": 12
+    },
+    "nameTranslations": {
+     "fr": "Crème entière",
+     "es": "Nata para montar",
+     "pt": "Natas",
+     "pcm": "Thick cream",
+     "hi": "क्रीम"
+    }
+   },
+   {
+    "key": "water",
+    "name": "Water",
+    "amount": 250,
+    "unit": "ml",
+    "aisle": "drinks",
+    "pantryId": null,
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0,
+     "us": 0,
+     "ng": 0,
+     "gh": 0
+    },
+    "nameTranslations": {
+     "fr": "Eau",
+     "es": "Agua",
+     "pt": "Água",
+     "pcm": "Water",
+     "hi": "पानी"
+    }
+   },
+   {
+    "key": "coriander",
+    "name": "Fresh coriander, to garnish",
+    "amount": 1,
+    "unit": "handful",
+    "aisle": "produce",
+    "pantryId": "india-fresh-coriander",
+    "gPerCup": null,
+    "optional": true,
+    "nutrition": {
+     "kcal": 2,
+     "protein": 0.2,
+     "carbs": 0.3,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.2,
+     "us": 0.25,
+     "ng": 150,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Coriandre fraîche, pour garnir",
+     "es": "Cilantro fresco, para decorar",
+     "pt": "Coentro fresco, para decorar",
+     "pcm": "Fresh coriander (for top)",
+     "hi": "हरा धनिया, सजाने के लिए"
+    }
+   }
+  ],
+  "steps": [
+   {
+    "instruction": "Cut the chicken into 4 cm chunks. In a bowl, mix the yogurt, lemon juice, ginger-garlic paste, 1½ tsp Kashmiri chilli, 1 tsp of the garam masala and 1 tsp salt. Add the chicken, coat every piece well, cover and leave to marinate for at least 30 minutes.",
+    "chefInstruction": "Cube chicken 4 cm. Marinate in yogurt, lemon, ginger-garlic, chilli, 1 tsp garam masala, salt. 30 min.",
+    "timerSec": 1800,
+    "tip": "Overnight in the fridge is even better — the yogurt tenderises the thighs beautifully.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Coupez le poulet en morceaux de 4 cm. Dans un bol, mélangez le yaourt, le jus de citron, la pâte ail-gingembre, 1½ c. à c. de piment du Cachemire, 1 c. à c. de garam masala et 1 c. à c. de sel. Ajoutez le poulet, enrobez bien, couvrez et laissez mariner au moins 30 minutes.",
+      "chefInstruction": "Poulet en cubes de 4 cm. Mariner yaourt, citron, ail-gingembre, piment, garam masala, sel. 30 min.",
+      "tip": "Une nuit au réfrigérateur, c'est encore mieux : le yaourt attendrit merveilleusement la viande.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Corta el pollo en trozos de 4 cm. En un bol, mezcla el yogur, el zumo de limón, la pasta de ajo y jengibre, 1½ cdta de chile de Cachemira, 1 cdta de garam masala y 1 cdta de sal. Añade el pollo, cúbrelo bien, tapa y deja marinar al menos 30 minutos.",
+      "chefInstruction": "Pollo en dados de 4 cm. Marinar en yogur, limón, ajo-jengibre, chile, garam masala, sal. 30 min.",
+      "tip": "Toda la noche en la nevera es aún mejor: el yogur ablanda los muslos de maravilla.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Corte o frango em pedaços de 4 cm. Numa tigela, misture o iogurte, o sumo de limão, a pasta de alho e gengibre, 1½ c. chá de pimenta da Caxemira, 1 c. chá de garam masala e 1 c. chá de sal. Junte o frango, envolva bem, tape e deixe marinar pelo menos 30 minutos.",
+      "chefInstruction": "Frango em cubos de 4 cm. Marinar em iogurte, limão, alho-gengibre, pimenta, garam masala, sal. 30 min.",
+      "tip": "De um dia para o outro no frigorífico fica ainda melhor — o iogurte amacia a carne.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Cut di chicken into 4 cm pieces. For one bowl, mix di yoghurt, lemon juice, ginger-garlic paste, 1½ tsp Kashmiri pepper, 1 tsp garam masala and 1 tsp salt. Put di chicken inside, rub am well-well, cover am and leave am to marinate for at least 30 minutes.",
+      "chefInstruction": "Cut chicken 4 cm. Marinate with yoghurt, lemon, ginger-garlic, pepper, garam masala, salt. 30 min.",
+      "tip": "If you leave am for fridge overnight, e go sweet pass — di yoghurt go make di meat soft well-well.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "चिकन को 4 सेमी के टुकड़ों में काटें। एक कटोरे में दही, नींबू का रस, अदरक-लहसुन पेस्ट, 1½ छोटा चम्मच कश्मीरी लाल मिर्च, 1 छोटा चम्मच गरम मसाला और 1 छोटा चम्मच नमक मिलाएँ। चिकन डालकर हर टुकड़े पर अच्छी तरह लपेटें, ढककर कम से कम 30 मिनट मैरिनेट होने दें।",
+      "chefInstruction": "चिकन 4 सेमी काटें। दही, नींबू, अदरक-लहसुन, मिर्च, गरम मसाला, नमक में 30 मिनट मैरिनेट करें।",
+      "tip": "रात भर फ्रिज में रखें तो और भी अच्छा — दही चिकन को बहुत मुलायम बना देता है।",
+      "alerts": []
+     }
+    },
+    "order": 1
+   },
+   {
+    "instruction": "Heat your grill (broiler) or air fryer to 220°C. Spread the chicken on a lined tray in a single layer and grill for 12 minutes, turning halfway, until lightly charred at the edges. It doesn't need to be fully cooked — it will finish in the sauce.",
+    "chefInstruction": "Grill chicken 220°C, 12 min, turn halfway. Char edges.",
+    "timerSec": 720,
+    "tip": "No grill? Sear in a very hot pan in two batches, 3 minutes per side — don't crowd the pan.",
+    "alerts": [
+     {
+      "atSec": 360,
+      "message": "Turn the chicken pieces now"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Préchauffez le gril ou la friteuse à air à 220 °C. Étalez le poulet sur une plaque en une seule couche et faites griller 12 minutes en retournant à mi-cuisson, jusqu'à ce que les bords soient légèrement grillés. Il finira de cuire dans la sauce.",
+      "chefInstruction": "Griller le poulet 220 °C, 12 min, retourner à mi-cuisson.",
+      "tip": "Pas de gril ? Saisissez-le dans une poêle très chaude en deux fois, 3 minutes par face.",
+      "alerts": [
+       "Retournez les morceaux de poulet maintenant"
+      ]
+     },
+     "es": {
+      "instruction": "Calienta el grill o la freidora de aire a 220 °C. Extiende el pollo en una bandeja en una sola capa y gratina 12 minutos, dándole la vuelta a la mitad, hasta que los bordes estén algo tostados. Terminará de hacerse en la salsa.",
+      "chefInstruction": "Gratinar pollo 220 °C, 12 min, voltear a la mitad.",
+      "tip": "¿Sin grill? Dóralo en una sartén muy caliente en dos tandas, 3 minutos por lado.",
+      "alerts": [
+       "Da la vuelta al pollo ahora"
+      ]
+     },
+     "pt": {
+      "instruction": "Aqueça o grelhador ou a air fryer a 220 °C. Espalhe o frango num tabuleiro numa só camada e grelhe 12 minutos, virando a meio, até as bordas ficarem tostadas. Termina de cozinhar no molho.",
+      "chefInstruction": "Grelhar frango 220 °C, 12 min, virar a meio.",
+      "tip": "Sem grelhador? Sele numa frigideira bem quente em duas levas, 3 minutos de cada lado.",
+      "alerts": [
+       "Vire os pedaços de frango agora"
+      ]
+     },
+     "pcm": {
+      "instruction": "Heat your grill or air fryer reach 220°C. Spread di chicken for tray, one layer, grill am for 12 minutes, turn am for halfway, until di edge small burn. E no need to done finish — e go finish inside di sauce.",
+      "chefInstruction": "Grill chicken 220°C, 12 min, turn am halfway.",
+      "tip": "No get grill? Fry am for hot pan two-two batch, 3 minutes each side — no pack di pan.",
+      "alerts": [
+       "Turn di chicken now"
+      ]
+     },
+     "hi": {
+      "instruction": "ग्रिल या एयर फ्रायर को 220°C पर गरम करें। चिकन को ट्रे पर एक परत में फैलाएँ और 12 मिनट ग्रिल करें, बीच में पलटें, जब तक किनारे हल्के जल न जाएँ। पूरा पकाने की ज़रूरत नहीं — ग्रेवी में पक जाएगा।",
+      "chefInstruction": "चिकन 220°C पर 12 मिनट ग्रिल करें, बीच में पलटें।",
+      "tip": "ग्रिल नहीं है? तेज़ गरम पैन में दो बार में 3-3 मिनट हर तरफ़ सेंक लें।",
+      "alerts": [
+       "अब चिकन के टुकड़े पलटें"
+      ]
+     }
+    },
+    "order": 2
+   },
+   {
+    "instruction": "In a heavy pan, melt 25 g of the butter with the oil over medium heat. Add the cardamom pods, cloves and cinnamon stick and let them sizzle for 1 minute until fragrant.",
+    "chefInstruction": "25 g butter + oil. Whole spices, sizzle 1 min.",
+    "timerSec": 60,
+    "tip": "The oil stops the butter from burning while the spices bloom.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Dans une casserole à fond épais, faites fondre 25 g de beurre avec l'huile à feu moyen. Ajoutez la cardamome, les clous de girofle et la cannelle et laissez grésiller 1 minute.",
+      "chefInstruction": "25 g de beurre + huile. Épices entières, 1 min.",
+      "tip": "L'huile empêche le beurre de brûler pendant que les épices s'ouvrent.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "En una olla de fondo grueso, derrite 25 g de mantequilla con el aceite a fuego medio. Añade el cardamomo, los clavos y la canela y deja chisporrotear 1 minuto hasta que huela.",
+      "chefInstruction": "25 g mantequilla + aceite. Especias enteras, 1 min.",
+      "tip": "El aceite evita que la mantequilla se queme mientras se abren las especias.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Numa panela de fundo grosso, derreta 25 g de manteiga com o óleo em lume médio. Junte o cardamomo, os cravinhos e a canela e deixe chiar 1 minuto até perfumar.",
+      "chefInstruction": "25 g manteiga + óleo. Especiarias inteiras, 1 min.",
+      "tip": "O óleo impede a manteiga de queimar enquanto as especiarias libertam aroma.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "For heavy pot, melt 25 g butter with di oil for medium fire. Put di cardamom, clove and cinnamon make dem sizzle for 1 minute till e begin smell nice.",
+      "chefInstruction": "25 g butter + oil. Whole spice, 1 min.",
+      "tip": "Di oil go stop di butter from burn while di spice dey open.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "भारी तले के पैन में मध्यम आँच पर 25 ग्राम मक्खन और तेल गरम करें। इलायची, लौंग और दालचीनी डालें और 1 मिनट तक चटकने दें जब तक खुशबू न आए।",
+      "chefInstruction": "25 ग्राम मक्खन + तेल। साबुत मसाले, 1 मिनट।",
+      "tip": "तेल मक्खन को जलने से बचाता है जब मसाले खिलते हैं।",
+      "alerts": []
+     }
+    },
+    "order": 3
+   },
+   {
+    "instruction": "Add the tomatoes, ginger, garlic, green chillies, cashews and 2 tsp Kashmiri chilli. Cover and cook on medium-low for 15 minutes, until the tomatoes have completely collapsed and the cashews are soft.",
+    "chefInstruction": "Add tomatoes, ginger, garlic, chillies, cashews, chilli. Cover, 15 min.",
+    "timerSec": 900,
+    "tip": "Watery supermarket tomatoes? Add 1 tbsp tomato purée for deeper colour.",
+    "alerts": [
+     {
+      "atSec": 450,
+      "message": "Stir and mash the tomatoes now so nothing catches"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Ajoutez les tomates, le gingembre, l'ail, les piments verts, les noix de cajou et 2 c. à c. de piment du Cachemire. Couvrez et cuisez à feu moyen-doux 15 minutes, jusqu'à ce que les tomates soient fondues et les noix tendres.",
+      "chefInstruction": "Tomates, gingembre, ail, piments, cajou, piment. Couvrir, 15 min.",
+      "tip": "Tomates fades ? Ajoutez 1 c. à s. de concentré de tomate pour la couleur.",
+      "alerts": [
+       "Remuez et écrasez les tomates maintenant pour que rien n'attache"
+      ]
+     },
+     "es": {
+      "instruction": "Añade los tomates, el jengibre, el ajo, los chiles verdes, los anacardos y 2 cdta de chile de Cachemira. Tapa y cocina a fuego medio-bajo 15 minutos, hasta que los tomates se deshagan y los anacardos estén blandos.",
+      "chefInstruction": "Tomates, jengibre, ajo, chiles, anacardos, chile. Tapar, 15 min.",
+      "tip": "¿Tomates aguados? Añade 1 cda de concentrado de tomate para más color.",
+      "alerts": [
+       "Remueve y aplasta los tomates ahora para que no se pegue nada"
+      ]
+     },
+     "pt": {
+      "instruction": "Junte os tomates, o gengibre, o alho, as pimentas verdes, os cajus e 2 c. chá de pimenta da Caxemira. Tape e cozinhe em lume médio-baixo 15 minutos, até os tomates desfazerem e os cajus amolecerem.",
+      "chefInstruction": "Tomate, gengibre, alho, pimentas, caju, pimenta. Tapar, 15 min.",
+      "tip": "Tomates aguados? Junte 1 c. sopa de concentrado de tomate para mais cor.",
+      "alerts": [
+       "Mexa e esmague os tomates agora para nada pegar"
+      ]
+     },
+     "pcm": {
+      "instruction": "Put di tomato, ginger, garlic, green pepper, cashew and 2 tsp Kashmiri pepper. Cover am, cook for medium-low fire for 15 minutes, until di tomato don melt finish and di cashew don soft.",
+      "chefInstruction": "Add tomato, ginger, garlic, pepper, cashew. Cover, 15 min.",
+      "tip": "If your tomato dey watery, add 1 tbsp tin tomato paste for better colour.",
+      "alerts": [
+       "Stir and mash di tomato now make nothing stick"
+      ]
+     },
+     "hi": {
+      "instruction": "टमाटर, अदरक, लहसुन, हरी मिर्च, काजू और 2 छोटे चम्मच कश्मीरी लाल मिर्च डालें। ढककर मध्यम-धीमी आँच पर 15 मिनट पकाएँ, जब तक टमाटर पूरी तरह गल न जाएँ और काजू नरम न हो जाएँ।",
+      "chefInstruction": "टमाटर, अदरक, लहसुन, मिर्च, काजू डालें। ढककर 15 मिनट।",
+      "tip": "टमाटर फीके हों तो गहरे रंग के लिए 1 बड़ा चम्मच टमाटर प्यूरी डालें।",
+      "alerts": [
+       "अब टमाटर चलाकर मसल दें ताकि कुछ चिपके नहीं"
+      ]
+     }
+    },
+    "order": 4
+   },
+   {
+    "instruction": "Take the pan off the heat and let it cool for 5 minutes. Fish out the cinnamon stick, then blend everything with the 250 ml water until completely smooth.",
+    "chefInstruction": "Cool 5 min. Remove cinnamon. Blend smooth with 250 ml water.",
+    "timerSec": 300,
+    "tip": "Never fill a blender more than half full with hot liquid — and hold the lid down with a towel.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Retirez du feu et laissez refroidir 5 minutes. Enlevez la cannelle, puis mixez le tout avec les 250 ml d'eau jusqu'à obtenir une sauce lisse.",
+      "chefInstruction": "Refroidir 5 min. Retirer la cannelle. Mixer avec 250 ml d'eau.",
+      "tip": "Ne remplissez jamais le blender à plus de moitié avec un liquide chaud.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Retira del fuego y deja enfriar 5 minutos. Saca la canela y tritura todo con los 250 ml de agua hasta que quede muy fino.",
+      "chefInstruction": "Enfriar 5 min. Quitar canela. Triturar con 250 ml de agua.",
+      "tip": "Nunca llenes la batidora más de la mitad con líquido caliente.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Retire do lume e deixe arrefecer 5 minutos. Tire o pau de canela e triture tudo com os 250 ml de água até ficar bem liso.",
+      "chefInstruction": "Arrefecer 5 min. Tirar canela. Triturar com 250 ml de água.",
+      "tip": "Nunca encha o liquidificador mais de metade com líquido quente.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Comot di pot from fire, leave am cool for 5 minutes. Pick out di cinnamon stick, then blend everything with di 250 ml water until e smooth well-well.",
+      "chefInstruction": "Cool 5 min. Remove cinnamon. Blend with 250 ml water.",
+      "tip": "No fill blender pass half with hot thing — hold di cover with towel.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "पैन को आँच से उतारकर 5 मिनट ठंडा होने दें। दालचीनी निकाल दें, फिर सब कुछ 250 मिली पानी के साथ बिल्कुल चिकना पीस लें।",
+      "chefInstruction": "5 मिनट ठंडा करें। दालचीनी निकालें। 250 मिली पानी के साथ पीसें।",
+      "tip": "मिक्सर में गरम चीज़ आधे से ज़्यादा न भरें और ढक्कन तौलिए से दबाकर रखें।",
+      "alerts": []
+     }
+    },
+    "order": 5
+   },
+   {
+    "instruction": "Pour the purée through a sieve back into the pan, pressing with a spoon. Discard the fibres and spice husks left behind.",
+    "chefInstruction": "Sieve purée back into pan.",
+    "timerSec": 0,
+    "tip": "This is the restaurant secret for a velvety, glossy makhani sauce.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Passez la purée au tamis dans la casserole en pressant avec une cuillère. Jetez les fibres et les restes d'épices.",
+      "chefInstruction": "Tamiser la sauce dans la casserole.",
+      "tip": "C'est le secret des restaurants pour une sauce makhani veloutée et brillante.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Pasa el puré por un colador de vuelta a la olla, presionando con una cuchara. Desecha las fibras y restos de especias.",
+      "chefInstruction": "Colar el puré a la olla.",
+      "tip": "Es el secreto de restaurante para una salsa makhani sedosa y brillante.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Passe o puré por um passador de volta para a panela, pressionando com uma colher. Descarte as fibras e restos de especiarias.",
+      "chefInstruction": "Coar o puré para a panela.",
+      "tip": "É o segredo dos restaurantes para um molho makhani aveludado e brilhante.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Pour di blended sauce pass sieve go back inside di pot, press am with spoon. Throw away di chaff wey remain.",
+      "chefInstruction": "Sieve sauce back to pot.",
+      "tip": "Na di restaurant secret be dis — e go make di sauce smooth like velvet.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "प्यूरी को छलनी से छानकर वापस पैन में डालें, चम्मच से दबाते हुए। बचे हुए रेशे और मसालों के छिलके फेंक दें।",
+      "chefInstruction": "प्यूरी छानकर पैन में डालें।",
+      "tip": "रेस्टोरेंट जैसी मखमली, चमकदार मखनी ग्रेवी का यही राज़ है।",
+      "alerts": []
+     }
+    },
+    "order": 6
+   },
+   {
+    "instruction": "Return the pan to a low heat, add the remaining 25 g butter and simmer the sauce gently for 10 minutes, stirring now and then, until it thickens enough to coat the back of a spoon.",
+    "chefInstruction": "Add 25 g butter. Simmer low 10 min till it coats a spoon.",
+    "timerSec": 600,
+    "tip": "Keep a lid half-on — makhani sauce splutters like a volcano.",
+    "alerts": [
+     {
+      "atSec": 300,
+      "message": "Add the sugar and ½ tsp salt now, then taste"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Remettez sur feu doux, ajoutez les 25 g de beurre restants et laissez mijoter doucement 10 minutes en remuant de temps en temps, jusqu'à ce que la sauce nappe la cuillère.",
+      "chefInstruction": "Ajouter 25 g de beurre. Mijoter 10 min, doit napper.",
+      "tip": "Gardez un couvercle à moitié posé : la sauce éclabousse.",
+      "alerts": [
+       "Ajoutez le sucre et ½ c. à c. de sel maintenant, puis goûtez"
+      ]
+     },
+     "es": {
+      "instruction": "Vuelve a fuego bajo, añade los 25 g de mantequilla restantes y cuece suavemente 10 minutos, removiendo de vez en cuando, hasta que la salsa cubra el dorso de una cuchara.",
+      "chefInstruction": "Añadir 25 g mantequilla. Hervir suave 10 min.",
+      "tip": "Deja la tapa a medias: esta salsa salpica como un volcán.",
+      "alerts": [
+       "Añade ahora el azúcar y ½ cdta de sal, y prueba"
+      ]
+     },
+     "pt": {
+      "instruction": "Volte a lume brando, junte os 25 g de manteiga restantes e deixe apurar 10 minutos, mexendo de vez em quando, até o molho cobrir as costas de uma colher.",
+      "chefInstruction": "Juntar 25 g manteiga. Apurar 10 min.",
+      "tip": "Mantenha a tampa meio posta — o molho salpica como um vulcão.",
+      "alerts": [
+       "Junte agora o açúcar e ½ c. chá de sal e prove"
+      ]
+     },
+     "pcm": {
+      "instruction": "Put di pot back for low fire, add di remaining 25 g butter, make am simmer small-small for 10 minutes, dey stir am, until e thick reach to cover back of spoon.",
+      "chefInstruction": "Add 25 g butter. Simmer low 10 min.",
+      "tip": "Half-cover di pot — dis sauce dey splash like volcano.",
+      "alerts": [
+       "Add di sugar and ½ tsp salt now, then taste am"
+      ]
+     },
+     "hi": {
+      "instruction": "पैन को धीमी आँच पर रखें, बचा हुआ 25 ग्राम मक्खन डालें और 10 मिनट धीरे-धीरे पकाएँ, बीच-बीच में चलाते रहें, जब तक ग्रेवी चम्मच पर चढ़ने लायक गाढ़ी न हो जाए।",
+      "chefInstruction": "25 ग्राम मक्खन डालें। धीमी आँच पर 10 मिनट।",
+      "tip": "ढक्कन आधा रखें — मखनी ग्रेवी ज्वालामुखी की तरह उछलती है।",
+      "alerts": [
+       "अब चीनी और ½ छोटा चम्मच नमक डालें, फिर चखें"
+      ]
+     }
+    },
+    "order": 7
+   },
+   {
+    "instruction": "Add the grilled chicken and any juices from the tray. Simmer for 8 minutes until the chicken is cooked through (no pink inside, 75°C at the centre).",
+    "chefInstruction": "Add chicken + juices. Simmer 8 min to 75°C.",
+    "timerSec": 480,
+    "tip": "Thighs forgive a few extra minutes; breast meat would turn dry, so don't swap.",
+    "alerts": [
+     {
+      "atSec": 360,
+      "message": "Crush the kasuri methi between your palms and add it now"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Ajoutez le poulet grillé et son jus. Laissez mijoter 8 minutes jusqu'à ce qu'il soit bien cuit (plus de rose, 75 °C à cœur).",
+      "chefInstruction": "Ajouter poulet + jus. Mijoter 8 min, 75 °C à cœur.",
+      "tip": "Les hauts de cuisse pardonnent quelques minutes de plus ; le blanc sècherait.",
+      "alerts": [
+       "Écrasez le kasuri methi entre vos paumes et ajoutez-le maintenant"
+      ]
+     },
+     "es": {
+      "instruction": "Añade el pollo gratinado y sus jugos. Cuece 8 minutos hasta que esté hecho (sin rosa, 75 °C en el centro).",
+      "chefInstruction": "Añadir pollo + jugos. 8 min, 75 °C.",
+      "tip": "Los muslos perdonan unos minutos de más; la pechuga se secaría.",
+      "alerts": [
+       "Desmenuza el kasuri methi entre las palmas y añádelo ahora"
+      ]
+     },
+     "pt": {
+      "instruction": "Junte o frango grelhado e os sucos do tabuleiro. Cozinhe 8 minutos até estar bem cozinhado (sem rosa, 75 °C no centro).",
+      "chefInstruction": "Juntar frango + sucos. 8 min, 75 °C.",
+      "tip": "As coxas aguentam uns minutos extra; o peito ficaria seco.",
+      "alerts": [
+       "Esfregue o kasuri methi entre as palmas e junte agora"
+      ]
+     },
+     "pcm": {
+      "instruction": "Put di grilled chicken plus di juice wey dey tray. Simmer am for 8 minutes until di chicken done well (no pink for inside).",
+      "chefInstruction": "Add chicken + juice. Simmer 8 min.",
+      "tip": "Thigh no dey vex if e cook small more; breast go dry, so no change am.",
+      "alerts": [
+       "Crush di kasuri methi for your palm and add am now"
+      ]
+     },
+     "hi": {
+      "instruction": "ग्रिल किया हुआ चिकन और ट्रे का रस डालें। 8 मिनट पकाएँ जब तक चिकन पूरा पक न जाए (अंदर गुलाबी न रहे, बीच में 75°C)।",
+      "chefInstruction": "चिकन + रस डालें। 8 मिनट पकाएँ।",
+      "tip": "जांघ का मांस कुछ मिनट ज़्यादा पकने पर भी रसीला रहता है; ब्रेस्ट सूख जाएगा।",
+      "alerts": [
+       "अब कसूरी मेथी हथेलियों में मसलकर डालें"
+      ]
+     }
+    },
+    "order": 8
+   },
+   {
+    "instruction": "Turn the heat to low, stir in the cream and the last ½ tsp garam masala and warm for 2 minutes — don't let it boil hard. Scatter with coriander and serve with naan or basmati rice.",
+    "chefInstruction": "Stir in cream + garam masala. 2 min, no boil. Garnish, serve.",
+    "timerSec": 120,
+    "tip": "Save a spoonful of cream to swirl on top just before serving.",
+    "alerts": [
+     {
+      "atSec": 60,
+      "message": "Turn off the heat now and let it rest"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Baissez le feu, incorporez la crème et la dernière ½ c. à c. de garam masala et réchauffez 2 minutes sans faire bouillir. Parsemez de coriandre et servez avec du naan ou du riz basmati.",
+      "chefInstruction": "Crème + garam masala. 2 min sans bouillir. Servir.",
+      "tip": "Gardez une cuillerée de crème pour la verser en spirale au moment de servir.",
+      "alerts": [
+       "Éteignez le feu maintenant et laissez reposer"
+      ]
+     },
+     "es": {
+      "instruction": "Baja el fuego, añade la nata y la última ½ cdta de garam masala y calienta 2 minutos sin que hierva fuerte. Esparce cilantro y sirve con naan o arroz basmati.",
+      "chefInstruction": "Nata + garam masala. 2 min sin hervir. Servir.",
+      "tip": "Guarda una cucharada de nata para dibujar un remolino al servir.",
+      "alerts": [
+       "Apaga el fuego ahora y deja reposar"
+      ]
+     },
+     "pt": {
+      "instruction": "Baixe o lume, junte as natas e a última ½ c. chá de garam masala e aqueça 2 minutos sem ferver. Polvilhe coentros e sirva com naan ou arroz basmati.",
+      "chefInstruction": "Natas + garam masala. 2 min sem ferver. Servir.",
+      "tip": "Guarde uma colher de natas para fazer um redemoinho por cima.",
+      "alerts": [
+       "Desligue o lume agora e deixe repousar"
+      ]
+     },
+     "pcm": {
+      "instruction": "Reduce di fire, stir in di cream and di last ½ tsp garam masala, warm am for 2 minutes — no make am boil hard. Sprinkle coriander, serve with naan or basmati rice.",
+      "chefInstruction": "Add cream + garam masala. 2 min. Serve.",
+      "tip": "Keep one spoon cream to swirl for top before you serve.",
+      "alerts": [
+       "Off di fire now make e rest"
+      ]
+     },
+     "hi": {
+      "instruction": "आँच धीमी करें, क्रीम और बचा हुआ ½ छोटा चम्मच गरम मसाला मिलाएँ और 2 मिनट गरम करें — तेज़ उबाल न आने दें। हरा धनिया डालें और नान या बासमती चावल के साथ परोसें।",
+      "chefInstruction": "क्रीम + गरम मसाला मिलाएँ। 2 मिनट। सजाकर परोसें।",
+      "tip": "परोसने से ठीक पहले ऊपर घुमाने के लिए एक चम्मच क्रीम बचा लें।",
+      "alerts": [
+       "अब आँच बंद करें और रहने दें"
+      ]
+     }
+    },
+    "order": 9
+   }
+  ],
+  "nutrition": {
+   "kcal": 633,
+   "protein": 38.9,
+   "carbs": 19.5,
+   "fat": 45.9
+  },
+  "translations": {
+   "fr": {
+    "title": "Poulet au beurre",
+    "storySummary": "Né à Delhi après la Partition, ce poulet tandoori mijoté dans une sauce tomate au beurre et à la crème est devenu le plat indien le plus aimé au monde."
+   },
+   "es": {
+    "title": "Pollo a la mantequilla",
+    "storySummary": "Nacido en Delhi tras la Partición, este pollo tandoori guisado en salsa de tomate, mantequilla y nata es el plato indio más querido del mundo."
+   },
+   "pt": {
+    "title": "Frango com manteiga",
+    "storySummary": "Nascido em Deli após a Partição, este frango tandoori em molho de tomate, manteiga e natas tornou-se o prato indiano mais amado do mundo."
+   },
+   "pcm": {
+    "title": "Butter Chicken",
+    "storySummary": "Dem born am for Delhi after Partition — tandoori chicken wey dem cook inside tomato, butter and cream sauce, and now di whole world love am."
+   },
+   "hi": {
+    "title": "बटर चिकन",
+    "storySummary": "विभाजन के बाद पुरानी दिल्ली में जन्मा यह व्यंजन — टमाटर, मक्खन और क्रीम की ग्रेवी में पका तंदूरी चिकन — आज दुनिया का सबसे प्रिय भारतीय पकवान है।"
+   }
+  },
+  "relatedRecipeIds": [
+   "india-tandoori-chicken",
+   "uk-chicken-tikka-masala",
+   "india-palak-paneer",
+   "nigeria-jollof-rice"
+  ]
+ },
+ {
+  "id": "india-biryani",
+  "countryId": "india",
+  "title": "Hyderabadi Chicken Dum Biryani",
+  "slug": "biryani",
+  "emoji": "🍚",
+  "imageUrl": "",
+  "difficulty": "chef",
+  "prepMin": 60,
+  "cookMin": 70,
+  "servings": 6,
+  "story": "Biryani travelled to India with Persian and Mughal cooks, and in the royal kitchens of the Nizams of Hyderabad it became an art: raw marinated meat and half-cooked rice sealed in one pot and steamed together until every grain is perfumed. Weddings, Eid, Sunday lunches — across India and the diaspora, a pot of biryani is how families say 'this is an occasion'.",
+  "verifiedBy": null,
+  "type": "signature",
+  "category": "rice",
+  "tags": [
+   "rice",
+   "chicken",
+   "festive",
+   "impressive",
+   "party",
+   "spicy"
+  ],
+  "spiceLevel": 3,
+  "ingredients": [
+   {
+    "key": "basmati",
+    "name": "Aged basmati rice",
+    "amount": 500,
+    "unit": "g",
+    "aisle": "pantry",
+    "pantryId": "india-basmati-rice",
+    "gPerCup": 185,
+    "optional": false,
+    "nutrition": {
+     "kcal": 1800,
+     "protein": 37,
+     "carbs": 395,
+     "fat": 3
+    },
+    "cost": {
+     "uk": 1.75,
+     "us": 2.5,
+     "ng": 2250,
+     "gh": 28
+    },
+    "nameTranslations": {
+     "fr": "Riz basmati vieilli",
+     "es": "Arroz basmati añejo",
+     "pt": "Arroz basmati envelhecido",
+     "pcm": "Basmati rice",
+     "hi": "पुराना बासमती चावल"
+    }
+   },
+   {
+    "key": "chicken",
+    "name": "Chicken thighs & drumsticks, skinless, bone-in",
+    "amount": 1000,
+    "unit": "g",
+    "aisle": "meat",
+    "pantryId": "india-chicken-legs",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 1150,
+     "protein": 150,
+     "carbs": 0,
+     "fat": 60
+    },
+    "cost": {
+     "uk": 3.5,
+     "us": 4.2,
+     "ng": 6500,
+     "gh": 70
+    },
+    "nameTranslations": {
+     "fr": "Cuisses et pilons de poulet sans peau",
+     "es": "Muslos y contramuslos de pollo sin piel",
+     "pt": "Coxas e sobrecoxas sem pele",
+     "pcm": "Chicken thigh and drumstick (no skin)",
+     "hi": "चिकन (हड्डी वाला, बिना खाल)"
+    }
+   },
+   {
+    "key": "yogurt",
+    "name": "Plain full-fat yogurt",
+    "amount": 200,
+    "unit": "g",
+    "aisle": "dairy",
+    "pantryId": "india-yogurt",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 122,
+     "protein": 7,
+     "carbs": 9.4,
+     "fat": 6.6
+    },
+    "cost": {
+     "uk": 0.3,
+     "us": 0.7,
+     "ng": 1000,
+     "gh": 10
+    },
+    "nameTranslations": {
+     "fr": "Yaourt nature entier",
+     "es": "Yogur natural entero",
+     "pt": "Iogurte natural integral",
+     "pcm": "Plain yoghurt",
+     "hi": "दही"
+    }
+   },
+   {
+    "key": "onions",
+    "name": "Onions, thinly sliced",
+    "amount": 450,
+    "unit": "g",
+    "aisle": "produce",
+    "pantryId": "india-onion",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 180,
+     "protein": 5,
+     "carbs": 40,
+     "fat": 0.5
+    },
+    "cost": {
+     "uk": 0.4,
+     "us": 1.1,
+     "ng": 1500,
+     "gh": 12
+    },
+    "nameTranslations": {
+     "fr": "Oignons émincés finement",
+     "es": "Cebollas en juliana fina",
+     "pt": "Cebolas em fatias finas",
+     "pcm": "Onion (sliced thin)",
+     "hi": "पतले कटे प्याज़"
+    }
+   },
+   {
+    "key": "oil",
+    "name": "Neutral oil (for frying onions; about 60 g is absorbed)",
+    "amount": 200,
+    "unit": "ml",
+    "aisle": "pantry",
+    "pantryId": "india-neutral-oil",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 530,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 60
+    },
+    "cost": {
+     "uk": 0.35,
+     "us": 0.6,
+     "ng": 900,
+     "gh": 7
+    },
+    "nameTranslations": {
+     "fr": "Huile neutre (pour frire les oignons)",
+     "es": "Aceite neutro (para freír la cebolla)",
+     "pt": "Óleo neutro (para fritar a cebola)",
+     "pcm": "Vegetable oil (to fry onion)",
+     "hi": "रिफाइंड तेल (प्याज़ तलने के लिए)"
+    }
+   },
+   {
+    "key": "ghee",
+    "name": "Ghee",
+    "amount": 3,
+    "unit": "tbsp",
+    "aisle": "dairy",
+    "pantryId": "india-ghee",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 360,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 40
+    },
+    "cost": {
+     "uk": 0.4,
+     "us": 0.9,
+     "ng": 600,
+     "gh": 6
+    },
+    "nameTranslations": {
+     "fr": "Ghee",
+     "es": "Ghee",
+     "pt": "Ghee",
+     "pcm": "Ghee",
+     "hi": "घी"
+    }
+   },
+   {
+    "key": "ginger-garlic-paste",
+    "name": "Ginger-garlic paste",
+    "amount": 2,
+    "unit": "tbsp",
+    "aisle": "pantry",
+    "pantryId": "india-ginger-garlic-paste",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 40,
+     "protein": 1.2,
+     "carbs": 8,
+     "fat": 0.4
+    },
+    "cost": {
+     "uk": 0.3,
+     "us": 0.6,
+     "ng": 400,
+     "gh": 4
+    },
+    "nameTranslations": {
+     "fr": "Pâte ail-gingembre",
+     "es": "Pasta de ajo y jengibre",
+     "pt": "Pasta de alho e gengibre",
+     "pcm": "Ginger-garlic paste",
+     "hi": "अदरक-लहसुन पेस्ट"
+    }
+   },
+   {
+    "key": "kashmiri-chilli",
+    "name": "Kashmiri chilli powder",
+    "amount": 2,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-kashmiri-chilli-powder",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 15,
+     "protein": 0.6,
+     "carbs": 2.8,
+     "fat": 0.8
+    },
+    "cost": {
+     "uk": 0.08,
+     "us": 0.2,
+     "ng": 130,
+     "gh": 1.2
+    },
+    "nameTranslations": {
+     "fr": "Piment du Cachemire en poudre",
+     "es": "Chile de Cachemira en polvo",
+     "pt": "Pimenta da Caxemira em pó",
+     "pcm": "Kashmiri pepper powder",
+     "hi": "कश्मीरी लाल मिर्च"
+    }
+   },
+   {
+    "key": "turmeric",
+    "name": "Ground turmeric",
+    "amount": 0.5,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-turmeric",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 4,
+     "protein": 0.1,
+     "carbs": 0.7,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.02,
+     "us": 0.05,
+     "ng": 30,
+     "gh": 0.3
+    },
+    "nameTranslations": {
+     "fr": "Curcuma",
+     "es": "Cúrcuma",
+     "pt": "Açafrão-da-terra",
+     "pcm": "Turmeric",
+     "hi": "हल्दी"
+    }
+   },
+   {
+    "key": "biryani-masala",
+    "name": "Biryani masala (or garam masala)",
+    "amount": 2,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-biryani-masala",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 14,
+     "protein": 0.6,
+     "carbs": 2.5,
+     "fat": 0.6
+    },
+    "cost": {
+     "uk": 0.15,
+     "us": 0.4,
+     "ng": 300,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Épices à biryani",
+     "es": "Especias para biryani",
+     "pt": "Tempero para biryani",
+     "pcm": "Biryani spice",
+     "hi": "बिरयानी मसाला"
+    }
+   },
+   {
+    "key": "mint",
+    "name": "Fresh mint leaves",
+    "amount": 1,
+    "unit": "handful",
+    "aisle": "produce",
+    "pantryId": "india-mint",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 9,
+     "protein": 0.5,
+     "carbs": 1.7,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.35,
+     "us": 0.7,
+     "ng": 200,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Feuilles de menthe fraîche",
+     "es": "Hojas de hierbabuena",
+     "pt": "Folhas de hortelã",
+     "pcm": "Mint leaf",
+     "hi": "पुदीने की पत्तियाँ"
+    }
+   },
+   {
+    "key": "coriander",
+    "name": "Fresh coriander leaves",
+    "amount": 1,
+    "unit": "handful",
+    "aisle": "produce",
+    "pantryId": "india-fresh-coriander",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 5,
+     "protein": 0.4,
+     "carbs": 0.7,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.35,
+     "us": 0.4,
+     "ng": 300,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Coriandre fraîche",
+     "es": "Cilantro fresco",
+     "pt": "Coentro fresco",
+     "pcm": "Fresh coriander",
+     "hi": "हरा धनिया"
+    }
+   },
+   {
+    "key": "green-chilli",
+    "name": "Green chillies, slit",
+    "amount": 4,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "india-green-chilli",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 6,
+     "protein": 0.4,
+     "carbs": 1.4,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.2,
+     "us": 0.3,
+     "ng": 120,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Piments verts, fendus",
+     "es": "Chiles verdes, abiertos",
+     "pt": "Pimentas verdes, abertas",
+     "pcm": "Green pepper (slit)",
+     "hi": "हरी मिर्च, चीरी हुई"
+    }
+   },
+   {
+    "key": "lemon-juice",
+    "name": "Lemon juice",
+    "amount": 2,
+    "unit": "tbsp",
+    "aisle": "produce",
+    "pantryId": "india-lemon",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 7,
+     "protein": 0.1,
+     "carbs": 2,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.3,
+     "us": 0.4,
+     "ng": 200,
+     "gh": 3
+    },
+    "nameTranslations": {
+     "fr": "Jus de citron",
+     "es": "Zumo de limón",
+     "pt": "Sumo de limão",
+     "pcm": "Lemon juice",
+     "hi": "नींबू का रस"
+    }
+   },
+   {
+    "key": "saffron",
+    "name": "Saffron strands",
+    "amount": 0.25,
+    "unit": "g",
+    "aisle": "spices",
+    "pantryId": "india-saffron",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 1,
+     "protein": 0,
+     "carbs": 0.2,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 1.5,
+     "us": 5.0,
+     "ng": 1500,
+     "gh": 8
+    },
+    "nameTranslations": {
+     "fr": "Pistils de safran",
+     "es": "Hebras de azafrán",
+     "pt": "Estames de açafrão",
+     "pcm": "Saffron",
+     "hi": "केसर के धागे"
+    }
+   },
+   {
+    "key": "milk",
+    "name": "Warm milk",
+    "amount": 60,
+    "unit": "ml",
+    "aisle": "dairy",
+    "pantryId": "india-milk",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 38,
+     "protein": 2,
+     "carbs": 3,
+     "fat": 2
+    },
+    "cost": {
+     "uk": 0.05,
+     "us": 0.1,
+     "ng": 150,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Lait tiède",
+     "es": "Leche tibia",
+     "pt": "Leite morno",
+     "pcm": "Warm milk",
+     "hi": "गुनगुना दूध"
+    }
+   },
+   {
+    "key": "bay-leaf",
+    "name": "Indian bay leaves",
+    "amount": 2,
+    "unit": "piece",
+    "aisle": "spices",
+    "pantryId": "india-bay-leaf",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 1,
+     "protein": 0,
+     "carbs": 0.2,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.05,
+     "us": 0.15,
+     "ng": 50,
+     "gh": 0.5
+    },
+    "nameTranslations": {
+     "fr": "Feuilles de laurier indien",
+     "es": "Hojas de laurel indio",
+     "pt": "Folhas de louro indiano",
+     "pcm": "Bay leaf",
+     "hi": "तेज पत्ता"
+    }
+   },
+   {
+    "key": "green-cardamom",
+    "name": "Green cardamom pods",
+    "amount": 6,
+    "unit": "piece",
+    "aisle": "spices",
+    "pantryId": "india-green-cardamom",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 8,
+     "protein": 0.3,
+     "carbs": 2,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.15,
+     "us": 0.35,
+     "ng": 250,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Gousses de cardamome verte",
+     "es": "Vainas de cardamomo verde",
+     "pt": "Vagens de cardamomo verde",
+     "pcm": "Green cardamom",
+     "hi": "हरी इलायची"
+    }
+   },
+   {
+    "key": "cloves",
+    "name": "Cloves",
+    "amount": 6,
+    "unit": "piece",
+    "aisle": "spices",
+    "pantryId": "india-cloves",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 6,
+     "protein": 0.1,
+     "carbs": 1.2,
+     "fat": 0.3
+    },
+    "cost": {
+     "uk": 0.05,
+     "us": 0.15,
+     "ng": 50,
+     "gh": 0.5
+    },
+    "nameTranslations": {
+     "fr": "Clous de girofle",
+     "es": "Clavos de olor",
+     "pt": "Cravinhos",
+     "pcm": "Clove",
+     "hi": "लौंग"
+    }
+   },
+   {
+    "key": "cinnamon",
+    "name": "Cinnamon sticks (5 cm)",
+    "amount": 2,
+    "unit": "piece",
+    "aisle": "spices",
+    "pantryId": "india-cinnamon-cassia",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 10,
+     "protein": 0.2,
+     "carbs": 3.2,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.2,
+     "us": 0.4,
+     "ng": 200,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Bâtons de cannelle (5 cm)",
+     "es": "Ramas de canela (5 cm)",
+     "pt": "Paus de canela (5 cm)",
+     "pcm": "Cinnamon stick",
+     "hi": "दालचीनी"
+    }
+   },
+   {
+    "key": "black-cardamom",
+    "name": "Black cardamom pod",
+    "amount": 1,
+    "unit": "piece",
+    "aisle": "spices",
+    "pantryId": "india-black-cardamom",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 2,
+     "protein": 0,
+     "carbs": 0.4,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.05,
+     "us": 0.2,
+     "ng": 100,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Cardamome noire",
+     "es": "Cardamomo negro",
+     "pt": "Cardamomo preto",
+     "pcm": "Black cardamom",
+     "hi": "बड़ी इलायची"
+    }
+   },
+   {
+    "key": "cumin-seeds",
+    "name": "Cumin seeds (shahi jeera if you have it)",
+    "amount": 1,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-cumin-seeds",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 8,
+     "protein": 0.4,
+     "carbs": 0.9,
+     "fat": 0.5
+    },
+    "cost": {
+     "uk": 0.03,
+     "us": 0.1,
+     "ng": 50,
+     "gh": 0.4
+    },
+    "nameTranslations": {
+     "fr": "Graines de cumin",
+     "es": "Semillas de comino",
+     "pt": "Sementes de cominho",
+     "pcm": "Cumin seed",
+     "hi": "जीरा (शाही जीरा)"
+    }
+   },
+   {
+    "key": "salt",
+    "name": "Salt (1½ tsp marinade + 2 tbsp for the rice water)",
+    "amount": 3,
+    "unit": "tbsp",
+    "aisle": "spices",
+    "pantryId": "india-salt",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.05,
+     "us": 0.08,
+     "ng": 80,
+     "gh": 0.5
+    },
+    "nameTranslations": {
+     "fr": "Sel",
+     "es": "Sal",
+     "pt": "Sal",
+     "pcm": "Salt",
+     "hi": "नमक"
+    }
+   },
+   {
+    "key": "kewra-water",
+    "name": "Kewra water",
+    "amount": 0.5,
+    "unit": "tsp",
+    "aisle": "pantry",
+    "pantryId": "india-kewra-water",
+    "gPerCup": null,
+    "optional": true,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.05,
+     "us": 0.1,
+     "ng": 100,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Eau de kewra",
+     "es": "Agua de kewra",
+     "pt": "Água de kewra",
+     "pcm": "Kewra water",
+     "hi": "केवड़ा जल"
+    }
+   }
+  ],
+  "steps": [
+   {
+    "instruction": "Rinse the basmati in a bowl of cold water 4–5 times, swirling gently with your fingers, until the water runs almost clear. Cover with fresh water and leave to soak for 30 minutes.",
+    "chefInstruction": "Wash rice 5 times. Soak 30 min.",
+    "timerSec": 1800,
+    "tip": "Soaked grains cook evenly and grow long instead of breaking.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Rincez le basmati 4 à 5 fois à l'eau froide en remuant doucement du bout des doigts, jusqu'à ce que l'eau soit presque claire. Couvrez d'eau fraîche et laissez tremper 30 minutes.",
+      "chefInstruction": "Laver le riz 5 fois. Tremper 30 min.",
+      "tip": "Les grains trempés cuisent uniformément et s'allongent au lieu de casser.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Lava el basmati en agua fría 4–5 veces, removiendo suavemente con los dedos, hasta que el agua salga casi clara. Cúbrelo con agua limpia y déjalo en remojo 30 minutos.",
+      "chefInstruction": "Lavar el arroz 5 veces. Remojo 30 min.",
+      "tip": "El grano remojado se cuece parejo y se alarga en vez de romperse.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Lave o basmati em água fria 4–5 vezes, mexendo suavemente com os dedos, até a água sair quase limpa. Cubra com água fresca e deixe de molho 30 minutos.",
+      "chefInstruction": "Lavar o arroz 5 vezes. Demolhar 30 min.",
+      "tip": "O grão demolhado coze por igual e alonga em vez de partir.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Wash di basmati for cold water 4–5 times, dey turn am softly with your finger, until di water almost clear. Pour fresh water cover am, make e soak for 30 minutes.",
+      "chefInstruction": "Wash rice 5 times. Soak 30 min.",
+      "tip": "Rice wey soak go cook even and grow long, e no go break.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "बासमती को ठंडे पानी में 4–5 बार उँगलियों से हल्के हाथ से धोएँ, जब तक पानी लगभग साफ़ न हो जाए। ताज़े पानी में 30 मिनट भिगो दें।",
+      "chefInstruction": "चावल 5 बार धोएँ। 30 मिनट भिगोएँ।",
+      "tip": "भीगे चावल बराबर पकते हैं और टूटने के बजाय लंबे होते हैं।",
+      "alerts": []
+     }
+    },
+    "order": 1
+   },
+   {
+    "instruction": "Meanwhile make the birista (fried onions): heat the oil in a deep pan over medium-high heat and fry the sliced onions, stirring often, for 15–18 minutes until deep golden brown. Lift out onto kitchen paper — they crisp up as they cool. Keep the onion-flavoured oil.",
+    "chefInstruction": "Fry onions in oil 15–18 min to deep golden. Drain. Keep the oil.",
+    "timerSec": 1080,
+    "tip": "Pull them out a shade lighter than you want — they keep darkening off the heat.",
+    "alerts": [
+     {
+      "atSec": 600,
+      "message": "Stir constantly now — the onions brown fast from here"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Pendant ce temps, préparez le birista (oignons frits) : chauffez l'huile dans une casserole profonde à feu moyen-vif et faites frire les oignons 15 à 18 minutes en remuant souvent, jusqu'à ce qu'ils soient bien dorés. Égouttez sur du papier absorbant. Gardez l'huile parfumée.",
+      "chefInstruction": "Frire les oignons 15–18 min, bien dorés. Égoutter. Garder l'huile.",
+      "tip": "Sortez-les un ton plus clair que voulu : ils continuent de foncer hors du feu.",
+      "alerts": [
+       "Remuez sans arrêt maintenant : les oignons dorent vite à partir d'ici"
+      ]
+     },
+     "es": {
+      "instruction": "Mientras tanto, haz el birista (cebolla frita): calienta el aceite en una olla honda a fuego medio-alto y fríe la cebolla, removiendo a menudo, 15–18 minutos hasta que esté bien dorada. Escúrrela en papel de cocina. Guarda el aceite.",
+      "chefInstruction": "Freír cebolla 15–18 min, bien dorada. Escurrir. Guardar aceite.",
+      "tip": "Sácala un tono más clara de lo que quieres: sigue oscureciendo fuera del fuego.",
+      "alerts": [
+       "Remueve sin parar ahora: la cebolla se dora rápido desde aquí"
+      ]
+     },
+     "pt": {
+      "instruction": "Entretanto, faça o birista (cebola frita): aqueça o óleo numa panela funda em lume médio-alto e frite a cebola, mexendo muitas vezes, 15–18 minutos até ficar bem dourada. Escorra em papel de cozinha. Guarde o óleo.",
+      "chefInstruction": "Fritar cebola 15–18 min, bem dourada. Escorrer. Guardar óleo.",
+      "tip": "Tire-a um tom mais clara do que quer — continua a escurecer fora do lume.",
+      "alerts": [
+       "Mexa sem parar agora — a cebola doura depressa a partir daqui"
+      ]
+     },
+     "pcm": {
+      "instruction": "Meanwhile, make di birista (fried onion): heat di oil for deep pot, medium-high fire, fry di sliced onion dey stir am well for 15–18 minutes until e brown like gold. Pack am put for tissue — e go crispy as e cool. Keep di onion oil.",
+      "chefInstruction": "Fry onion 15–18 min, deep gold. Drain. Keep oil.",
+      "tip": "Comot am before e reach di colour you want — e go still dey brown.",
+      "alerts": [
+       "Dey stir am non-stop now — di onion go brown fast from here"
+      ]
+     },
+     "hi": {
+      "instruction": "इस बीच बिरिस्ता (तले प्याज़) बनाएँ: गहरे पैन में मध्यम-तेज़ आँच पर तेल गरम करें और कटे प्याज़ को 15–18 मिनट तक लगातार चलाते हुए गहरा सुनहरा तलें। किचन पेपर पर निकालें — ठंडे होकर कुरकुरे हो जाएँगे। प्याज़ वाला तेल बचा लें।",
+      "chefInstruction": "प्याज़ 15–18 मिनट गहरा सुनहरा तलें। निकालें। तेल बचाएँ।",
+      "tip": "प्याज़ को चाहे रंग से थोड़ा हल्का निकालें — आँच से हटकर भी गहरे होते रहते हैं।",
+      "alerts": [
+       "अब लगातार चलाएँ — यहाँ से प्याज़ जल्दी भूरे होते हैं"
+      ]
+     }
+    },
+    "order": 2
+   },
+   {
+    "instruction": "In a wide heavy pot, mix the chicken with the yogurt, ginger-garlic paste, Kashmiri chilli, turmeric, biryani masala, lemon juice, 1½ tsp salt, half the mint and coriander, the green chillies, half the fried onions (crushed in your hand) and 2 tbsp of the onion oil. Cover and marinate for 1 hour (or overnight in the fridge). Warm the milk, crumble in the saffron and leave it to steep.",
+    "chefInstruction": "Marinate chicken in pot: yogurt, pastes, spices, lemon, half herbs, half onions, 2 tbsp onion oil. 1 hr. Steep saffron in warm milk.",
+    "timerSec": 3600,
+    "tip": "Marinating in the cooking pot itself is the Hyderabadi kachchi way — fewer dishes, more flavour.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Dans une large cocotte épaisse, mélangez le poulet avec le yaourt, la pâte ail-gingembre, le piment, le curcuma, le biryani masala, le jus de citron, 1½ c. à c. de sel, la moitié de la menthe et de la coriandre, les piments verts, la moitié des oignons frits émiettés et 2 c. à s. d'huile d'oignon. Couvrez et laissez mariner 1 heure. Faites infuser le safran dans le lait tiède.",
+      "chefInstruction": "Mariner le poulet dans la cocotte : yaourt, pâtes, épices, citron, herbes, oignons, huile. 1 h. Safran dans le lait tiède.",
+      "tip": "Mariner dans la cocotte de cuisson, c'est la méthode kachchi de Hyderabad.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "En una olla ancha y pesada, mezcla el pollo con el yogur, la pasta de ajo y jengibre, el chile, la cúrcuma, el biryani masala, el limón, 1½ cdta de sal, la mitad de la hierbabuena y el cilantro, los chiles verdes, la mitad de la cebolla frita desmenuzada y 2 cdas del aceite de cebolla. Tapa y marina 1 hora. Pon el azafrán en la leche tibia.",
+      "chefInstruction": "Marinar el pollo en la olla: yogur, pastas, especias, limón, hierbas, cebolla, aceite. 1 h. Azafrán en leche tibia.",
+      "tip": "Marinar en la misma olla es el método kachchi de Hyderabad.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Numa panela larga e pesada, misture o frango com o iogurte, a pasta de alho e gengibre, a pimenta, o açafrão-da-terra, o biryani masala, o limão, 1½ c. chá de sal, metade da hortelã e dos coentros, as pimentas verdes, metade da cebola frita esmagada e 2 c. sopa do óleo de cebola. Tape e marine 1 hora. Ponha o açafrão no leite morno.",
+      "chefInstruction": "Marinar frango na panela: iogurte, pastas, especiarias, limão, ervas, cebola, óleo. 1 h. Açafrão no leite.",
+      "tip": "Marinar na própria panela é o método kachchi de Hyderabad.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "For one wide heavy pot, mix di chicken with yoghurt, ginger-garlic paste, Kashmiri pepper, turmeric, biryani spice, lemon juice, 1½ tsp salt, half of di mint and coriander, di green pepper, half of di fried onion (crush am for hand) and 2 tbsp of di onion oil. Cover am, marinate for 1 hour. Warm di milk, put di saffron inside make e soak.",
+      "chefInstruction": "Marinate chicken for pot with everything. 1 hr. Soak saffron for warm milk.",
+      "tip": "To marinate inside di same pot na di Hyderabad style — less plate to wash, more taste.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "एक चौड़े भारी बर्तन में चिकन को दही, अदरक-लहसुन पेस्ट, कश्मीरी मिर्च, हल्दी, बिरयानी मसाला, नींबू का रस, 1½ छोटा चम्मच नमक, आधा पुदीना और धनिया, हरी मिर्च, आधा बिरिस्ता (हाथ से मसलकर) और 2 बड़े चम्मच प्याज़ वाले तेल के साथ मिलाएँ। ढककर 1 घंटा मैरिनेट करें। गुनगुने दूध में केसर भिगो दें।",
+      "chefInstruction": "बर्तन में ही चिकन मैरिनेट करें। 1 घंटा। केसर दूध में भिगोएँ।",
+      "tip": "उसी बर्तन में मैरिनेट करना हैदराबादी कच्ची बिरयानी का तरीका है।",
+      "alerts": []
+     }
+    },
+    "order": 3
+   },
+   {
+    "instruction": "Bring 3 litres of water to a rolling boil with 2 tbsp salt, the bay leaves, cardamom, cloves, cinnamon, black cardamom and cumin seeds. Let the spices boil for a few minutes to flavour the water.",
+    "chefInstruction": "Boil 3 L water + 2 tbsp salt + whole spices.",
+    "timerSec": 600,
+    "tip": "The water should taste like the sea — it's the only chance to season the rice.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Portez 3 litres d'eau à ébullition avec 2 c. à s. de sel, le laurier, la cardamome, les clous de girofle, la cannelle, la cardamome noire et le cumin. Laissez bouillir quelques minutes pour parfumer l'eau.",
+      "chefInstruction": "Bouillir 3 L d'eau + 2 c. à s. de sel + épices entières.",
+      "tip": "L'eau doit être salée comme la mer : c'est la seule chance d'assaisonner le riz.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Lleva 3 litros de agua a ebullición fuerte con 2 cdas de sal, el laurel, el cardamomo, los clavos, la canela, el cardamomo negro y el comino. Deja hervir unos minutos para aromatizar.",
+      "chefInstruction": "Hervir 3 L agua + 2 cdas sal + especias enteras.",
+      "tip": "El agua debe saber a mar: es la única oportunidad de salar el arroz.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Leve 3 litros de água a ferver com 2 c. sopa de sal, o louro, o cardamomo, os cravinhos, a canela, o cardamomo preto e o cominho. Deixe ferver uns minutos para aromatizar.",
+      "chefInstruction": "Ferver 3 L água + 2 c. sopa sal + especiarias inteiras.",
+      "tip": "A água deve saber a mar — é a única hipótese de temperar o arroz.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Boil 3 litres water with 2 tbsp salt, bay leaf, cardamom, clove, cinnamon, black cardamom and cumin seed. Make di spice boil small to flavour di water.",
+      "chefInstruction": "Boil 3 L water + salt + whole spice.",
+      "tip": "Di water suppose taste like sea water — na only dis time you fit salt di rice.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "3 लीटर पानी में 2 बड़े चम्मच नमक, तेज पत्ता, इलायची, लौंग, दालचीनी, बड़ी इलायची और जीरा डालकर तेज़ उबाल लाएँ। मसालों को कुछ मिनट उबलने दें ताकि पानी में खुशबू आ जाए।",
+      "chefInstruction": "3 लीटर पानी + 2 बड़े चम्मच नमक + साबुत मसाले उबालें।",
+      "tip": "पानी समुद्र जैसा नमकीन होना चाहिए — चावल में नमक डालने का यही मौका है।",
+      "alerts": []
+     }
+    },
+    "order": 4
+   },
+   {
+    "instruction": "Drain the soaked rice and tip it into the boiling water. Boil uncovered for 4–5 minutes until the rice is about 70% cooked: a grain pressed between your fingers should break into 2–3 pieces with a firm white core. Drain immediately.",
+    "chefInstruction": "Add rice. Boil 4–5 min to 70%. Drain at once.",
+    "timerSec": 300,
+    "tip": "Under-cook rather than over-cook — the rice finishes in the steam.",
+    "alerts": [
+     {
+      "atSec": 180,
+      "message": "Test a grain now — it should snap with a white core"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Égouttez le riz trempé et versez-le dans l'eau bouillante. Faites bouillir à découvert 4 à 5 minutes jusqu'à ce qu'il soit cuit à 70 % : un grain écrasé entre les doigts doit se casser en 2–3 morceaux avec un cœur blanc ferme. Égouttez aussitôt.",
+      "chefInstruction": "Riz dans l'eau. 4–5 min, cuit à 70 %. Égoutter.",
+      "tip": "Mieux vaut pas assez cuit que trop : il finira à la vapeur.",
+      "alerts": [
+       "Testez un grain maintenant : il doit casser avec un cœur blanc"
+      ]
+     },
+     "es": {
+      "instruction": "Escurre el arroz y échalo al agua hirviendo. Hierve sin tapar 4–5 minutos hasta que esté al 70 %: un grano apretado entre los dedos debe partirse en 2–3 trozos con el centro blanco y firme. Escurre enseguida.",
+      "chefInstruction": "Arroz al agua. 4–5 min, al 70 %. Escurrir ya.",
+      "tip": "Mejor corto que pasado: termina de hacerse al vapor.",
+      "alerts": [
+       "Prueba un grano ahora: debe partirse con el centro blanco"
+      ]
+     },
+     "pt": {
+      "instruction": "Escorra o arroz e deite-o na água a ferver. Ferva destapado 4–5 minutos até estar 70 % cozido: um grão apertado entre os dedos deve partir em 2–3 pedaços com centro branco e firme. Escorra logo.",
+      "chefInstruction": "Arroz na água. 4–5 min, 70 %. Escorrer já.",
+      "tip": "Mais vale cru do que passado — acaba de cozer no vapor.",
+      "alerts": [
+       "Prove um grão agora — deve partir com o centro branco"
+      ]
+     },
+     "pcm": {
+      "instruction": "Drain di soaked rice, pour am inside di boiling water. Boil am without cover for 4–5 minutes until e reach like 70% done: if you press one rice for finger, e go break into 2–3 pieces with hard white middle. Drain am sharp-sharp.",
+      "chefInstruction": "Add rice. Boil 4–5 min (70%). Drain quick.",
+      "tip": "Better make e no too done — di steam go finish am.",
+      "alerts": [
+       "Test one rice now — e suppose break with white middle"
+      ]
+     },
+     "hi": {
+      "instruction": "भीगे चावल छानकर उबलते पानी में डालें। बिना ढके 4–5 मिनट उबालें जब तक चावल लगभग 70% न पक जाए: उँगलियों में दबाने पर दाना 2–3 टुकड़ों में टूटे और बीच में सफ़ेद सख़्त हिस्सा हो। तुरंत छान लें।",
+      "chefInstruction": "चावल डालें। 4–5 मिनट, 70% पकाएँ। तुरंत छानें।",
+      "tip": "ज़्यादा पकाने से कम पकाना बेहतर — बाकी भाप में पक जाएगा।",
+      "alerts": [
+       "अब एक दाना जाँचें — बीच में सफ़ेद हिस्से के साथ टूटना चाहिए"
+      ]
+     }
+    },
+    "order": 5
+   },
+   {
+    "instruction": "Spread the drained rice evenly over the marinated chicken — don't press it down. Scatter over the remaining fried onions, mint and coriander, drizzle the saffron milk in streaks, then pour over the ghee and the kewra water if using.",
+    "chefInstruction": "Layer rice over chicken. Top: onions, herbs, saffron milk, ghee, kewra.",
+    "timerSec": 0,
+    "tip": "Leave the saffron in streaks — the white-and-gold patches are the beauty of a biryani.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Étalez le riz égoutté sur le poulet mariné sans tasser. Parsemez le reste des oignons frits, de la menthe et de la coriandre, versez le lait safrané en filets, puis le ghee et l'eau de kewra si vous l'utilisez.",
+      "chefInstruction": "Riz sur le poulet. Dessus : oignons, herbes, lait safrané, ghee, kewra.",
+      "tip": "Laissez le safran en traînées : le contraste blanc et or fait la beauté du biryani.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Extiende el arroz sobre el pollo marinado sin apretarlo. Esparce el resto de la cebolla frita, la hierbabuena y el cilantro, rocía la leche de azafrán en hilos y vierte el ghee y el agua de kewra si la usas.",
+      "chefInstruction": "Arroz sobre el pollo. Encima: cebolla, hierbas, leche de azafrán, ghee, kewra.",
+      "tip": "Deja el azafrán en vetas: el blanco y dorado es la belleza del biryani.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Espalhe o arroz sobre o frango marinado sem calcar. Distribua o resto da cebola frita, a hortelã e os coentros, regue o leite de açafrão em fios e depois o ghee e a água de kewra, se usar.",
+      "chefInstruction": "Arroz sobre o frango. Por cima: cebola, ervas, leite de açafrão, ghee, kewra.",
+      "tip": "Deixe o açafrão em fios — o branco e dourado são a beleza do biryani.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Spread di drained rice on top di chicken, no press am down. Sprinkle di remaining fried onion, mint and coriander, pour di saffron milk in lines, then pour di ghee and kewra water if you get am.",
+      "chefInstruction": "Layer rice on chicken. Top with onion, herbs, saffron milk, ghee.",
+      "tip": "Make di saffron stay in lines — di white and gold colour na di beauty of biryani.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "छने हुए चावल को मैरिनेट किए चिकन के ऊपर बराबर फैलाएँ — दबाएँ नहीं। ऊपर बचा बिरिस्ता, पुदीना और धनिया डालें, केसर वाला दूध धारियों में डालें, फिर घी और (अगर हो तो) केवड़ा जल डालें।",
+      "chefInstruction": "चिकन पर चावल की परत। ऊपर बिरिस्ता, हर्ब्स, केसर दूध, घी।",
+      "tip": "केसर को धारियों में ही रहने दें — सफ़ेद और सुनहरे दाने ही बिरयानी की खूबसूरती हैं।",
+      "alerts": []
+     }
+    },
+    "order": 6
+   },
+   {
+    "instruction": "Seal the pot tightly: cover with foil and press the lid down hard (or seal the edge with a rope of dough). Cook on high heat for 5 minutes until you hear the base sizzling, then drop to the lowest heat and cook for 35 minutes. This is 'dum' — slow steaming in a sealed pot.",
+    "chefInstruction": "Seal pot. High 5 min, then lowest heat 35 min (dum).",
+    "timerSec": 2400,
+    "tip": "Put a flat tawa or heavy frying pan under the pot on the low heat so the bottom doesn't scorch.",
+    "alerts": [
+     {
+      "atSec": 300,
+      "message": "Turn the heat down to the lowest setting now and slide a tawa under the pot"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Scellez bien la cocotte : couvrez de papier aluminium et pressez le couvercle (ou scellez le bord avec un boudin de pâte). Cuisez 5 minutes à feu vif jusqu'à entendre grésiller le fond, puis 35 minutes à feu très doux. C'est le « dum » : la cuisson à l'étouffée.",
+      "chefInstruction": "Sceller. Feu vif 5 min, puis très doux 35 min (dum).",
+      "tip": "Placez une poêle épaisse sous la cocotte à feu doux pour ne pas brûler le fond.",
+      "alerts": [
+       "Baissez le feu au minimum maintenant et glissez une poêle épaisse sous la cocotte"
+      ]
+     },
+     "es": {
+      "instruction": "Sella bien la olla: cubre con papel de aluminio y presiona la tapa (o sella el borde con un cordón de masa). Cocina a fuego alto 5 minutos hasta oír chisporrotear el fondo, luego al mínimo 35 minutos. Esto es el «dum»: vapor lento en olla sellada.",
+      "chefInstruction": "Sellar. Fuego alto 5 min, luego mínimo 35 min (dum).",
+      "tip": "Pon una plancha o sartén gruesa bajo la olla a fuego bajo para que no se queme el fondo.",
+      "alerts": [
+       "Baja el fuego al mínimo ahora y pon una plancha bajo la olla"
+      ]
+     },
+     "pt": {
+      "instruction": "Sele bem a panela: cubra com papel de alumínio e pressione a tampa (ou sele a borda com um rolo de massa). Cozinhe em lume forte 5 minutos até ouvir o fundo chiar, depois no mínimo 35 minutos. É o «dum»: vapor lento em panela selada.",
+      "chefInstruction": "Selar. Lume forte 5 min, depois mínimo 35 min (dum).",
+      "tip": "Ponha uma chapa ou frigideira grossa por baixo da panela para o fundo não queimar.",
+      "alerts": [
+       "Baixe o lume ao mínimo agora e ponha uma chapa debaixo da panela"
+      ]
+     },
+     "pcm": {
+      "instruction": "Seal di pot tight: cover am with foil and press di lid down well (or use dough seal di edge). Cook am for high fire 5 minutes until you hear di bottom dey sizzle, then reduce am to lowest fire for 35 minutes. Na 'dum' be dis — slow steam inside sealed pot.",
+      "chefInstruction": "Seal pot. High 5 min, then lowest 35 min.",
+      "tip": "Put flat pan for under di pot when fire low so di bottom no go burn.",
+      "alerts": [
+       "Reduce di fire to di lowest now and put flat pan under di pot"
+      ]
+     },
+     "hi": {
+      "instruction": "बर्तन को कसकर बंद करें: फॉइल लगाकर ढक्कन ज़ोर से दबाएँ (या किनारों को आटे से सील करें)। तेज़ आँच पर 5 मिनट पकाएँ जब तक तले से चटकने की आवाज़ न आए, फिर सबसे धीमी आँच पर 35 मिनट पकाएँ। यही 'दम' है।",
+      "chefInstruction": "बर्तन सील करें। तेज़ आँच 5 मिनट, फिर धीमी आँच 35 मिनट (दम)।",
+      "tip": "धीमी आँच पर बर्तन के नीचे तवा रखें ताकि तला न जले।",
+      "alerts": [
+       "अब आँच सबसे धीमी करें और बर्तन के नीचे तवा रखें"
+      ]
+     }
+    },
+    "order": 7
+   },
+   {
+    "instruction": "Turn off the heat and leave the pot sealed and undisturbed for 10 minutes so the steam settles and the grains firm up.",
+    "chefInstruction": "Heat off. Rest sealed 10 min.",
+    "timerSec": 600,
+    "tip": "Resist peeking — every escape of steam costs you fluffiness.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Éteignez le feu et laissez la cocotte fermée 10 minutes, sans y toucher, pour que la vapeur se pose et que les grains se raffermissent.",
+      "chefInstruction": "Éteindre. Repos fermé 10 min.",
+      "tip": "Ne soulevez pas le couvercle : chaque fuite de vapeur coûte du moelleux.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Apaga el fuego y deja la olla sellada y sin tocar 10 minutos para que el vapor se asiente y el grano se afirme.",
+      "chefInstruction": "Apagar. Reposar sellado 10 min.",
+      "tip": "No mires: cada escape de vapor le quita esponjosidad.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Desligue o lume e deixe a panela selada e quieta 10 minutos para o vapor assentar e os grãos firmarem.",
+      "chefInstruction": "Desligar. Repousar selado 10 min.",
+      "tip": "Não espreite — cada fuga de vapor rouba leveza ao arroz.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Off di fire, leave di pot sealed, no touch am for 10 minutes make di steam settle and di rice firm.",
+      "chefInstruction": "Fire off. Rest 10 min, no open.",
+      "tip": "No open am to look — every steam wey comot dey spoil di fluffiness.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "आँच बंद करें और बर्तन को 10 मिनट बिना छेड़े बंद रहने दें ताकि भाप बैठ जाए और दाने सेट हो जाएँ।",
+      "chefInstruction": "आँच बंद। 10 मिनट बंद रहने दें।",
+      "tip": "झाँकें नहीं — हर बार भाप निकलने से चावल की नरमी कम होती है।",
+      "alerts": []
+     }
+    },
+    "order": 8
+   },
+   {
+    "instruction": "Open the pot at the table for the aroma. Use a wide spoon to scoop from the side, right to the bottom, so each plate gets white rice, saffron rice and masala chicken together. Serve with cool raita and salan or a simple onion salad.",
+    "chefInstruction": "Open, scoop from the side to the bottom. Serve with raita.",
+    "timerSec": 0,
+    "tip": "Never stir a biryani — scoop it, or the long grains will break.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Ouvrez la cocotte à table pour le parfum. Servez avec une grande cuillère en plongeant sur le côté jusqu'au fond, pour que chaque assiette ait riz blanc, riz safrané et poulet. Accompagnez de raïta frais et d'une salade d'oignons.",
+      "chefInstruction": "Ouvrir, servir par le côté jusqu'au fond. Avec raïta.",
+      "tip": "Ne remuez jamais un biryani : servez-le à la cuillère, sinon les grains cassent.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Abre la olla en la mesa para el aroma. Sirve con una cuchara ancha desde el lado hasta el fondo, para que cada plato tenga arroz blanco, arroz con azafrán y pollo. Acompaña con raita fresca y ensalada de cebolla.",
+      "chefInstruction": "Abrir, servir desde el lado al fondo. Con raita.",
+      "tip": "Nunca remuevas un biryani: sírvelo a cucharadas o el grano se rompe.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Abra a panela à mesa pelo aroma. Sirva com uma colher larga a partir do lado até ao fundo, para cada prato ter arroz branco, arroz de açafrão e frango. Acompanhe com raita fresca e salada de cebola.",
+      "chefInstruction": "Abrir, servir do lado até ao fundo. Com raita.",
+      "tip": "Nunca mexa um biryani — sirva às colheradas ou os grãos partem.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Open di pot for table make everybody smell am. Use wide spoon scoop from di side reach di bottom, so every plate get white rice, saffron rice and chicken together. Serve with cold raita and onion salad.",
+      "chefInstruction": "Open, scoop from side reach bottom. Serve with raita.",
+      "tip": "No stir biryani at all — just scoop am, or di long rice go break.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "खुशबू के लिए बर्तन मेज़ पर खोलें। चौड़े चम्मच से किनारे से तले तक निकालें ताकि हर प्लेट में सफ़ेद चावल, केसरिया चावल और मसालेदार चिकन एक साथ आए। ठंडे रायते और सालन या प्याज़ के सलाद के साथ परोसें।",
+      "chefInstruction": "खोलें, किनारे से तले तक निकालें। रायते के साथ परोसें।",
+      "tip": "बिरयानी को कभी चलाएँ नहीं — सिर्फ़ निकालें, वरना लंबे दाने टूट जाएँगे।",
+      "alerts": []
+     }
+    },
+    "order": 9
+   }
+  ],
+  "nutrition": {
+   "kcal": 719,
+   "protein": 34.3,
+   "carbs": 79.2,
+   "fat": 29.2
+  },
+  "translations": {
+   "fr": {
+    "title": "Biryani dum au poulet de Hyderabad",
+    "storySummary": "Venu de Perse avec les cuisiniers moghols, le biryani est devenu un art dans les cuisines des Nizams de Hyderabad et reste le plat des grandes occasions."
+   },
+   "es": {
+    "title": "Biryani dum de pollo de Hyderabad",
+    "storySummary": "Llegado de Persia con los cocineros mogoles, el biryani se volvió un arte en las cocinas de los Nizams de Hyderabad y sigue siendo el plato de las grandes ocasiones."
+   },
+   "pt": {
+    "title": "Biryani dum de frango de Hyderabad",
+    "storySummary": "Vindo da Pérsia com os cozinheiros mogóis, o biryani tornou-se arte nas cozinhas dos Nizams de Hyderabad e continua a ser o prato das grandes ocasiões."
+   },
+   "pcm": {
+    "title": "Hyderabad Chicken Dum Biryani",
+    "storySummary": "Biryani come from Persia with di Mughal cooks, and for Hyderabad royal kitchen e turn art — na di food wey dey show say today na special day."
+   },
+   "hi": {
+    "title": "हैदराबादी चिकन दम बिरयानी",
+    "storySummary": "फ़ारसी और मुग़ल रसोइयों के साथ भारत आई बिरयानी हैदराबाद के निज़ामों की रसोई में एक कला बन गई और आज भी हर खास मौके की शान है।"
+   }
+  },
+  "relatedRecipeIds": [
+   "nigeria-jollof-rice",
+   "india-tandoori-chicken",
+   "ghana-jollof-rice-ghana-style",
+   "india-butter-chicken"
+  ]
+ },
+ {
+  "id": "india-chana-masala",
+  "countryId": "india",
+  "title": "Chana Masala (Punjabi Chole)",
+  "slug": "chana-masala",
+  "emoji": "🫘",
+  "imageUrl": "",
+  "difficulty": "beginner",
+  "prepMin": 15,
+  "cookMin": 40,
+  "servings": 4,
+  "story": "Chole is the pride of Punjab — chickpeas simmered dark and tangy, eaten with puffed bhature at roadside dhabas and at every Sunday family breakfast in Delhi. Its secret ingredients are humble: a tea bag for colour and dried mango for sourness. It's cheap, vegan and tastes even better the next day.",
+  "verifiedBy": null,
+  "type": "signature",
+  "category": "stew",
+  "tags": [
+   "vegan",
+   "vegetarian",
+   "comfort",
+   "healthy",
+   "gluten-free",
+   "spicy"
+  ],
+  "spiceLevel": 2,
+  "ingredients": [
+   {
+    "key": "chickpeas",
+    "name": "Tinned chickpeas (2 × 400 g tins), drained",
+    "amount": 480,
+    "unit": "g",
+    "aisle": "pantry",
+    "pantryId": "india-kabuli-chana",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 667,
+     "protein": 34,
+     "carbs": 108,
+     "fat": 13
+    },
+    "cost": {
+     "uk": 1.1,
+     "us": 2.56,
+     "ng": 6000,
+     "gh": 50
+    },
+    "nameTranslations": {
+     "fr": "Pois chiches en conserve, égouttés",
+     "es": "Garbanzos en conserva, escurridos",
+     "pt": "Grão-de-bico em lata, escorrido",
+     "pcm": "Chickpeas (tin, drained)",
+     "hi": "उबले काबुली चने (डिब्बाबंद)"
+    }
+   },
+   {
+    "key": "tea-bag",
+    "name": "Black tea bag (for the classic dark colour)",
+    "amount": 1,
+    "unit": "piece",
+    "aisle": "drinks",
+    "pantryId": "india-assam-tea",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.03,
+     "us": 0.05,
+     "ng": 50,
+     "gh": 0.5
+    },
+    "nameTranslations": {
+     "fr": "Sachet de thé noir",
+     "es": "Bolsita de té negro",
+     "pt": "Saqueta de chá preto",
+     "pcm": "Black tea bag",
+     "hi": "चाय की थैली"
+    }
+   },
+   {
+    "key": "water",
+    "name": "Water",
+    "amount": 400,
+    "unit": "ml",
+    "aisle": "drinks",
+    "pantryId": null,
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0,
+     "us": 0,
+     "ng": 0,
+     "gh": 0
+    },
+    "nameTranslations": {
+     "fr": "Eau",
+     "es": "Agua",
+     "pt": "Água",
+     "pcm": "Water",
+     "hi": "पानी"
+    }
+   },
+   {
+    "key": "oil",
+    "name": "Neutral oil",
+    "amount": 3,
+    "unit": "tbsp",
+    "aisle": "pantry",
+    "pantryId": "india-neutral-oil",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 371,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 42
+    },
+    "cost": {
+     "uk": 0.09,
+     "us": 0.15,
+     "ng": 150,
+     "gh": 1.5
+    },
+    "nameTranslations": {
+     "fr": "Huile neutre",
+     "es": "Aceite neutro",
+     "pt": "Óleo neutro",
+     "pcm": "Vegetable oil",
+     "hi": "रिफाइंड तेल"
+    }
+   },
+   {
+    "key": "cumin-seeds",
+    "name": "Cumin seeds",
+    "amount": 1,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-cumin-seeds",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 8,
+     "protein": 0.4,
+     "carbs": 0.9,
+     "fat": 0.5
+    },
+    "cost": {
+     "uk": 0.03,
+     "us": 0.1,
+     "ng": 50,
+     "gh": 0.4
+    },
+    "nameTranslations": {
+     "fr": "Graines de cumin",
+     "es": "Semillas de comino",
+     "pt": "Sementes de cominho",
+     "pcm": "Cumin seed",
+     "hi": "जीरा"
+    }
+   },
+   {
+    "key": "bay-leaf",
+    "name": "Indian bay leaf",
+    "amount": 1,
+    "unit": "piece",
+    "aisle": "spices",
+    "pantryId": "india-bay-leaf",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.03,
+     "us": 0.08,
+     "ng": 30,
+     "gh": 0.3
+    },
+    "nameTranslations": {
+     "fr": "Feuille de laurier indien",
+     "es": "Hoja de laurel indio",
+     "pt": "Folha de louro indiana",
+     "pcm": "Bay leaf",
+     "hi": "तेज पत्ता"
+    }
+   },
+   {
+    "key": "onions",
+    "name": "Onions, finely chopped",
+    "amount": 300,
+    "unit": "g",
+    "aisle": "produce",
+    "pantryId": "india-onion",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 120,
+     "protein": 3.3,
+     "carbs": 28,
+     "fat": 0.3
+    },
+    "cost": {
+     "uk": 0.3,
+     "us": 0.75,
+     "ng": 1000,
+     "gh": 8
+    },
+    "nameTranslations": {
+     "fr": "Oignons hachés finement",
+     "es": "Cebollas picadas finas",
+     "pt": "Cebolas picadas finamente",
+     "pcm": "Onion (chopped fine)",
+     "hi": "बारीक कटे प्याज़"
+    }
+   },
+   {
+    "key": "ginger-garlic-paste",
+    "name": "Ginger-garlic paste",
+    "amount": 1,
+    "unit": "tbsp",
+    "aisle": "pantry",
+    "pantryId": "india-ginger-garlic-paste",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 20,
+     "protein": 0.6,
+     "carbs": 4,
+     "fat": 0.2
+    },
+    "cost": {
+     "uk": 0.15,
+     "us": 0.3,
+     "ng": 200,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Pâte ail-gingembre",
+     "es": "Pasta de ajo y jengibre",
+     "pt": "Pasta de alho e gengibre",
+     "pcm": "Ginger-garlic paste",
+     "hi": "अदरक-लहसुन पेस्ट"
+    }
+   },
+   {
+    "key": "green-chilli",
+    "name": "Green chillies, finely chopped",
+    "amount": 2,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "india-green-chilli",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 3,
+     "protein": 0.2,
+     "carbs": 0.7,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.1,
+     "us": 0.15,
+     "ng": 60,
+     "gh": 0.5
+    },
+    "nameTranslations": {
+     "fr": "Piments verts hachés",
+     "es": "Chiles verdes picados",
+     "pt": "Pimentas verdes picadas",
+     "pcm": "Green pepper (chopped)",
+     "hi": "बारीक कटी हरी मिर्च"
+    }
+   },
+   {
+    "key": "tomatoes",
+    "name": "Tomatoes, finely chopped",
+    "amount": 300,
+    "unit": "g",
+    "aisle": "produce",
+    "pantryId": "india-tomato",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 54,
+     "protein": 2.6,
+     "carbs": 11.7,
+     "fat": 0.6
+    },
+    "cost": {
+     "uk": 0.75,
+     "us": 1.25,
+     "ng": 1800,
+     "gh": 15
+    },
+    "nameTranslations": {
+     "fr": "Tomates hachées",
+     "es": "Tomates picados",
+     "pt": "Tomates picados",
+     "pcm": "Tomato (chopped)",
+     "hi": "बारीक कटे टमाटर"
+    }
+   },
+   {
+    "key": "kashmiri-chilli",
+    "name": "Kashmiri chilli powder",
+    "amount": 1,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-kashmiri-chilli-powder",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 8,
+     "protein": 0.3,
+     "carbs": 1.4,
+     "fat": 0.4
+    },
+    "cost": {
+     "uk": 0.04,
+     "us": 0.1,
+     "ng": 65,
+     "gh": 0.6
+    },
+    "nameTranslations": {
+     "fr": "Piment du Cachemire",
+     "es": "Chile de Cachemira",
+     "pt": "Pimenta da Caxemira",
+     "pcm": "Kashmiri pepper",
+     "hi": "कश्मीरी लाल मिर्च"
+    }
+   },
+   {
+    "key": "ground-coriander",
+    "name": "Ground coriander",
+    "amount": 2,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-ground-coriander",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 12,
+     "protein": 0.5,
+     "carbs": 2.2,
+     "fat": 0.7
+    },
+    "cost": {
+     "uk": 0.04,
+     "us": 0.1,
+     "ng": 60,
+     "gh": 0.5
+    },
+    "nameTranslations": {
+     "fr": "Coriandre moulue",
+     "es": "Cilantro molido",
+     "pt": "Coentro em pó",
+     "pcm": "Coriander powder",
+     "hi": "धनिया पाउडर"
+    }
+   },
+   {
+    "key": "turmeric",
+    "name": "Ground turmeric",
+    "amount": 0.5,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-turmeric",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 4,
+     "protein": 0.1,
+     "carbs": 0.7,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.02,
+     "us": 0.05,
+     "ng": 30,
+     "gh": 0.3
+    },
+    "nameTranslations": {
+     "fr": "Curcuma",
+     "es": "Cúrcuma",
+     "pt": "Açafrão-da-terra",
+     "pcm": "Turmeric",
+     "hi": "हल्दी"
+    }
+   },
+   {
+    "key": "chana-masala",
+    "name": "Chana masala spice mix",
+    "amount": 2,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-chana-masala-spice",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 12,
+     "protein": 0.5,
+     "carbs": 2,
+     "fat": 0.5
+    },
+    "cost": {
+     "uk": 0.1,
+     "us": 0.3,
+     "ng": 200,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Épices chana masala",
+     "es": "Especias chana masala",
+     "pt": "Tempero chana masala",
+     "pcm": "Chana masala spice",
+     "hi": "छोले मसाला"
+    }
+   },
+   {
+    "key": "amchur",
+    "name": "Amchur (dry mango powder)",
+    "amount": 1,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-amchur",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 6,
+     "protein": 0.1,
+     "carbs": 1.5,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.05,
+     "us": 0.15,
+     "ng": 80,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Poudre de mangue sèche",
+     "es": "Polvo de mango seco",
+     "pt": "Pó de manga seca",
+     "pcm": "Dry mango powder",
+     "hi": "अमचूर"
+    }
+   },
+   {
+    "key": "garam-masala",
+    "name": "Garam masala",
+    "amount": 0.5,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-garam-masala",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 3,
+     "protein": 0.1,
+     "carbs": 0.5,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.03,
+     "us": 0.07,
+     "ng": 50,
+     "gh": 0.4
+    },
+    "nameTranslations": {
+     "fr": "Garam masala",
+     "es": "Garam masala",
+     "pt": "Garam masala",
+     "pcm": "Garam masala",
+     "hi": "गरम मसाला"
+    }
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "amount": 1,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-salt",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.01,
+     "us": 0.01,
+     "ng": 15,
+     "gh": 0.1
+    },
+    "nameTranslations": {
+     "fr": "Sel",
+     "es": "Sal",
+     "pt": "Sal",
+     "pcm": "Salt",
+     "hi": "नमक"
+    }
+   },
+   {
+    "key": "ginger-julienne",
+    "name": "Fresh ginger, cut into thin matchsticks",
+    "amount": 10,
+    "unit": "g",
+    "aisle": "produce",
+    "pantryId": "india-ginger",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 8,
+     "protein": 0.2,
+     "carbs": 1.8,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.07,
+     "us": 0.1,
+     "ng": 70,
+     "gh": 0.7
+    },
+    "nameTranslations": {
+     "fr": "Gingembre en julienne",
+     "es": "Jengibre en juliana",
+     "pt": "Gengibre em juliana",
+     "pcm": "Ginger (thin strips)",
+     "hi": "अदरक के लच्छे"
+    }
+   },
+   {
+    "key": "coriander",
+    "name": "Fresh coriander, chopped",
+    "amount": 1,
+    "unit": "handful",
+    "aisle": "produce",
+    "pantryId": "india-fresh-coriander",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 2,
+     "protein": 0.2,
+     "carbs": 0.3,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.2,
+     "us": 0.25,
+     "ng": 150,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Coriandre fraîche hachée",
+     "es": "Cilantro fresco picado",
+     "pt": "Coentro fresco picado",
+     "pcm": "Fresh coriander",
+     "hi": "कटा हरा धनिया"
+    }
+   },
+   {
+    "key": "lemon",
+    "name": "Lemon, cut in wedges",
+    "amount": 0.5,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "india-lemon",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 8,
+     "protein": 0.3,
+     "carbs": 2.5,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.1,
+     "us": 0.25,
+     "ng": 100,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Citron en quartiers",
+     "es": "Limón en gajos",
+     "pt": "Limão em gomos",
+     "pcm": "Lemon (cut)",
+     "hi": "नींबू के टुकड़े"
+    }
+   }
+  ],
+  "steps": [
+   {
+    "instruction": "Drain and rinse the chickpeas. Put them in a small pan with the 400 ml water and the tea bag, bring to a boil and simmer for 10 minutes. This is the old Punjabi dhaba trick for deep, dark chole.",
+    "chefInstruction": "Simmer chickpeas + 400 ml water + tea bag 10 min.",
+    "timerSec": 600,
+    "tip": "Using dried chickpeas? Soak 250 g overnight and pressure-cook with the tea bag for 15 minutes.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Égouttez et rincez les pois chiches. Mettez-les dans une petite casserole avec 400 ml d'eau et le sachet de thé, portez à ébullition et laissez mijoter 10 minutes. C'est l'astuce des dhabas du Pendjab pour des chole bien foncés.",
+      "chefInstruction": "Pois chiches + 400 ml d'eau + thé, mijoter 10 min.",
+      "tip": "Pois chiches secs ? Faites tremper 250 g une nuit et cuisez 15 min à l'autocuiseur avec le thé.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Escurre y enjuaga los garbanzos. Ponlos en un cazo con 400 ml de agua y la bolsita de té, lleva a ebullición y cuece 10 minutos. Es el truco de los dhabas del Punyab para un chole bien oscuro.",
+      "chefInstruction": "Garbanzos + 400 ml agua + té, 10 min.",
+      "tip": "¿Garbanzos secos? Remoja 250 g toda la noche y cuécelos 15 min en olla exprés con el té.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Escorra e passe o grão por água. Ponha-o num tacho com 400 ml de água e a saqueta de chá, leve a ferver e coza 10 minutos. É o truque dos dhabas do Punjab para um chole bem escuro.",
+      "chefInstruction": "Grão + 400 ml água + chá, 10 min.",
+      "tip": "Grão seco? Demolhe 250 g de um dia para o outro e coza 15 min na panela de pressão com o chá.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Drain and rinse di chickpeas. Put dem for small pot with 400 ml water and di tea bag, boil am and simmer for 10 minutes. Na old Punjabi roadside trick be dis to make di chole dark well.",
+      "chefInstruction": "Boil chickpeas + 400 ml water + tea bag, 10 min.",
+      "tip": "If na dry chickpeas, soak 250 g overnight then pressure-cook am 15 min with di tea bag.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "चनों को छानकर धो लें। छोटे पैन में 400 मिली पानी और चाय की थैली के साथ डालें, उबाल आने पर 10 मिनट पकाएँ। गहरे रंग के छोलों का यह पुराना पंजाबी ढाबा नुस्खा है।",
+      "chefInstruction": "चने + 400 मिली पानी + चाय की थैली, 10 मिनट।",
+      "tip": "सूखे चने हों तो 250 ग्राम रात भर भिगोकर चाय की थैली के साथ कुकर में 15 मिनट पकाएँ।",
+      "alerts": []
+     }
+    },
+    "order": 1
+   },
+   {
+    "instruction": "While the chickpeas simmer, heat the oil in a heavy pan over medium heat. Add the cumin seeds and bay leaf and let them sizzle for about 1 minute until the cumin darkens a shade.",
+    "chefInstruction": "Heat oil. Cumin + bay leaf, 1 min.",
+    "timerSec": 60,
+    "tip": "Drop in one cumin seed first: if it sizzles at once, the oil is ready.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Pendant ce temps, chauffez l'huile dans une poêle épaisse à feu moyen. Ajoutez le cumin et le laurier et laissez grésiller environ 1 minute, jusqu'à ce que le cumin fonce légèrement.",
+      "chefInstruction": "Huile chaude. Cumin + laurier, 1 min.",
+      "tip": "Testez avec une graine : si elle grésille tout de suite, l'huile est prête.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Mientras, calienta el aceite en una sartén gruesa a fuego medio. Añade el comino y el laurel y deja chisporrotear 1 minuto hasta que el comino se oscurezca un poco.",
+      "chefInstruction": "Aceite caliente. Comino + laurel, 1 min.",
+      "tip": "Echa primero una semilla: si chisporrotea al instante, el aceite está listo.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Entretanto, aqueça o óleo numa frigideira grossa em lume médio. Junte o cominho e o louro e deixe chiar cerca de 1 minuto até o cominho escurecer um pouco.",
+      "chefInstruction": "Óleo quente. Cominho + louro, 1 min.",
+      "tip": "Teste com uma semente: se chiar logo, o óleo está pronto.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "As di chickpeas dey boil, heat di oil for heavy pan, medium fire. Put di cumin seed and bay leaf make dem sizzle for like 1 minute until di cumin small dark.",
+      "chefInstruction": "Hot oil. Cumin + bay leaf, 1 min.",
+      "tip": "Drop one cumin first — if e sizzle sharp-sharp, di oil don ready.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "चने पकने तक भारी पैन में मध्यम आँच पर तेल गरम करें। जीरा और तेज पत्ता डालें और लगभग 1 मिनट चटकने दें जब तक जीरा हल्का गहरा न हो जाए।",
+      "chefInstruction": "तेल गरम। जीरा + तेज पत्ता, 1 मिनट।",
+      "tip": "पहले एक दाना जीरा डालकर देखें: तुरंत चटके तो तेल तैयार है।",
+      "alerts": []
+     }
+    },
+    "order": 2
+   },
+   {
+    "instruction": "Add the onions and a pinch of salt and fry, stirring often, for about 12 minutes until deep golden brown.",
+    "chefInstruction": "Onions, 12 min to deep golden.",
+    "timerSec": 720,
+    "tip": "Properly browned onions are what make chole taste like a dhaba's, so don't rush this step.",
+    "alerts": [
+     {
+      "atSec": 420,
+      "message": "Add the green chillies and ginger-garlic paste now"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Ajoutez les oignons et une pincée de sel et faites revenir environ 12 minutes en remuant souvent, jusqu'à ce qu'ils soient bien dorés.",
+      "chefInstruction": "Oignons, 12 min, bien dorés.",
+      "tip": "Des oignons bien dorés donnent le goût des dhabas : ne vous pressez pas.",
+      "alerts": [
+       "Ajoutez les piments verts et la pâte ail-gingembre maintenant"
+      ]
+     },
+     "es": {
+      "instruction": "Añade la cebolla y una pizca de sal y sofríe, removiendo a menudo, unos 12 minutos hasta que esté bien dorada.",
+      "chefInstruction": "Cebolla, 12 min, bien dorada.",
+      "tip": "La cebolla bien dorada da el sabor de dhaba: no tengas prisa.",
+      "alerts": [
+       "Añade ahora los chiles verdes y la pasta de ajo y jengibre"
+      ]
+     },
+     "pt": {
+      "instruction": "Junte a cebola e uma pitada de sal e refogue, mexendo muitas vezes, cerca de 12 minutos até ficar bem dourada.",
+      "chefInstruction": "Cebola, 12 min, bem dourada.",
+      "tip": "Cebola bem dourada é o que dá o sabor de dhaba — não tenha pressa.",
+      "alerts": [
+       "Junte agora as pimentas verdes e a pasta de alho e gengibre"
+      ]
+     },
+     "pcm": {
+      "instruction": "Put di onion and small salt, fry am dey stir am for like 12 minutes until e brown well-well.",
+      "chefInstruction": "Onion, 12 min, deep brown.",
+      "tip": "Onion wey brown well na im give chole dat roadside taste — no rush am.",
+      "alerts": [
+       "Add di green pepper and ginger-garlic paste now"
+      ]
+     },
+     "hi": {
+      "instruction": "प्याज़ और एक चुटकी नमक डालें और लगभग 12 मिनट बार-बार चलाते हुए गहरा सुनहरा भूनें।",
+      "chefInstruction": "प्याज़ 12 मिनट गहरा सुनहरा भूनें।",
+      "tip": "अच्छे से भुने प्याज़ ही छोलों को ढाबे का स्वाद देते हैं — जल्दी न करें।",
+      "alerts": [
+       "अब हरी मिर्च और अदरक-लहसुन पेस्ट डालें"
+      ]
+     }
+    },
+    "order": 3
+   },
+   {
+    "instruction": "Add the tomatoes with the Kashmiri chilli, ground coriander and turmeric. Cook for about 8 minutes, stirring, until the tomatoes break down into a thick paste and the oil starts to separate at the edges.",
+    "chefInstruction": "Tomatoes + chilli, coriander, turmeric. 8 min till oil separates.",
+    "timerSec": 480,
+    "tip": "Splash in 2 tbsp of water if the masala starts to stick.",
+    "alerts": [
+     {
+      "atSec": 240,
+      "message": "Mash the tomatoes with the back of your spoon now"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Ajoutez les tomates avec le piment, la coriandre moulue et le curcuma. Cuisez environ 8 minutes en remuant, jusqu'à obtenir une pâte épaisse et que l'huile se sépare sur les bords.",
+      "chefInstruction": "Tomates + piment, coriandre, curcuma. 8 min, l'huile se sépare.",
+      "tip": "Ajoutez 2 c. à s. d'eau si le masala attache.",
+      "alerts": [
+       "Écrasez les tomates avec le dos de la cuillère maintenant"
+      ]
+     },
+     "es": {
+      "instruction": "Añade los tomates con el chile, el cilantro molido y la cúrcuma. Cocina unos 8 minutos, removiendo, hasta que se forme una pasta espesa y el aceite se separe por los bordes.",
+      "chefInstruction": "Tomate + chile, cilantro, cúrcuma. 8 min, hasta que el aceite se separe.",
+      "tip": "Añade 2 cdas de agua si el masala se pega.",
+      "alerts": [
+       "Aplasta los tomates con el dorso de la cuchara ahora"
+      ]
+     },
+     "pt": {
+      "instruction": "Junte os tomates com a pimenta, o coentro em pó e o açafrão-da-terra. Cozinhe cerca de 8 minutos, mexendo, até formar uma pasta grossa e o óleo se separar nas bordas.",
+      "chefInstruction": "Tomate + pimenta, coentro, açafrão. 8 min até o óleo separar.",
+      "tip": "Junte 2 c. sopa de água se o masala pegar.",
+      "alerts": [
+       "Esmague os tomates com as costas da colher agora"
+      ]
+     },
+     "pcm": {
+      "instruction": "Put di tomato with Kashmiri pepper, coriander powder and turmeric. Cook am for like 8 minutes dey stir until di tomato turn thick paste and oil begin separate for di side.",
+      "chefInstruction": "Tomato + spice. 8 min till oil separate.",
+      "tip": "If e begin stick, add 2 tbsp water.",
+      "alerts": [
+       "Mash di tomato with back of your spoon now"
+      ]
+     },
+     "hi": {
+      "instruction": "टमाटर के साथ कश्मीरी मिर्च, धनिया पाउडर और हल्दी डालें। लगभग 8 मिनट चलाते हुए पकाएँ जब तक टमाटर गाढ़े पेस्ट में न बदल जाएँ और किनारों से तेल न छूटने लगे।",
+      "chefInstruction": "टमाटर + मसाले। 8 मिनट, तेल छूटने तक।",
+      "tip": "मसाला चिपकने लगे तो 2 बड़े चम्मच पानी डालें।",
+      "alerts": [
+       "अब चम्मच के पिछले हिस्से से टमाटर मसलें"
+      ]
+     }
+    },
+    "order": 4
+   },
+   {
+    "instruction": "Remove the tea bag and tip the chickpeas and their dark cooking liquid into the masala. Add the chana masala spice and 1 tsp salt. Simmer uncovered for 15 minutes until thick and glossy.",
+    "chefInstruction": "Discard tea bag. Add chickpeas + liquid, chana masala, salt. Simmer 15 min.",
+    "timerSec": 900,
+    "tip": "Too thick? Add a splash of hot water. Too thin? Simmer a few minutes longer.",
+    "alerts": [
+     {
+      "atSec": 600,
+      "message": "Mash a ladleful of chickpeas against the side of the pan now to thicken"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Retirez le sachet de thé et versez les pois chiches avec leur liquide foncé dans le masala. Ajoutez les épices chana masala et 1 c. à c. de sel. Laissez mijoter 15 minutes à découvert jusqu'à ce que ce soit épais et brillant.",
+      "chefInstruction": "Retirer le thé. Pois chiches + liquide, épices, sel. Mijoter 15 min.",
+      "tip": "Trop épais ? Un peu d'eau chaude. Trop liquide ? Quelques minutes de plus.",
+      "alerts": [
+       "Écrasez une louche de pois chiches contre la paroi maintenant pour épaissir"
+      ]
+     },
+     "es": {
+      "instruction": "Retira la bolsita de té y vierte los garbanzos con su líquido oscuro en el masala. Añade las especias chana masala y 1 cdta de sal. Cuece sin tapar 15 minutos hasta que espese y brille.",
+      "chefInstruction": "Quitar té. Garbanzos + líquido, especias, sal. 15 min.",
+      "tip": "¿Muy espeso? Un chorrito de agua caliente. ¿Muy líquido? Unos minutos más.",
+      "alerts": [
+       "Aplasta un cucharón de garbanzos contra la olla ahora para espesar"
+      ]
+     },
+     "pt": {
+      "instruction": "Retire a saqueta de chá e junte o grão com o líquido escuro ao masala. Acrescente o tempero chana masala e 1 c. chá de sal. Coza destapado 15 minutos até engrossar e brilhar.",
+      "chefInstruction": "Tirar chá. Grão + líquido, tempero, sal. 15 min.",
+      "tip": "Grosso demais? Um pouco de água quente. Líquido? Mais uns minutos.",
+      "alerts": [
+       "Esmague uma concha de grão contra a panela agora para engrossar"
+      ]
+     },
+     "pcm": {
+      "instruction": "Remove di tea bag, pour di chickpeas plus di dark water inside di masala. Add di chana masala spice and 1 tsp salt. Simmer am open for 15 minutes until e thick and shine.",
+      "chefInstruction": "Remove tea bag. Add chickpeas + water + spice. 15 min.",
+      "tip": "If e too thick add small hot water; if e too watery, cook am small more.",
+      "alerts": [
+       "Mash one spoon of chickpeas for side of di pot now make e thick"
+      ]
+     },
+     "hi": {
+      "instruction": "चाय की थैली निकाल दें और चने उनके गहरे पानी सहित मसाले में डालें। छोले मसाला और 1 छोटा चम्मच नमक डालें। बिना ढके 15 मिनट पकाएँ जब तक गाढ़ा और चमकदार न हो जाए।",
+      "chefInstruction": "चाय की थैली निकालें। चने + पानी, छोले मसाला, नमक। 15 मिनट।",
+      "tip": "ज़्यादा गाढ़ा हो तो थोड़ा गरम पानी डालें, पतला हो तो कुछ मिनट और पकाएँ।",
+      "alerts": [
+       "अब एक कलछी चने किनारे पर मसलें ताकि ग्रेवी गाढ़ी हो"
+      ]
+     }
+    },
+    "order": 5
+   },
+   {
+    "instruction": "Stir in the amchur and garam masala, scatter over the ginger matchsticks and half the coriander, and cook for 2 more minutes.",
+    "chefInstruction": "Amchur + garam masala + ginger. 2 min.",
+    "timerSec": 120,
+    "tip": "Amchur gives the signature tang — if you don't have it, squeeze in lemon off the heat.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Incorporez l'amchur et le garam masala, parsemez de gingembre en julienne et de la moitié de la coriandre, puis cuisez encore 2 minutes.",
+      "chefInstruction": "Amchur + garam masala + gingembre. 2 min.",
+      "tip": "L'amchur apporte l'acidité typique ; à défaut, du citron hors du feu.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Añade el amchur y el garam masala, esparce el jengibre en juliana y la mitad del cilantro, y cocina 2 minutos más.",
+      "chefInstruction": "Amchur + garam masala + jengibre. 2 min.",
+      "tip": "El amchur da el toque ácido; si no tienes, limón fuera del fuego.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Junte o amchur e o garam masala, espalhe o gengibre em juliana e metade dos coentros e cozinhe mais 2 minutos.",
+      "chefInstruction": "Amchur + garam masala + gengibre. 2 min.",
+      "tip": "O amchur dá a acidez típica — sem ele, use limão fora do lume.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Stir in di amchur and garam masala, sprinkle di ginger strips and half of di coriander, cook am 2 more minutes.",
+      "chefInstruction": "Amchur + garam masala + ginger. 2 min.",
+      "tip": "Amchur na im give di sour taste — if you no get am, squeeze lemon after you off fire.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "अमचूर और गरम मसाला मिलाएँ, ऊपर अदरक के लच्छे और आधा धनिया डालें और 2 मिनट और पकाएँ।",
+      "chefInstruction": "अमचूर + गरम मसाला + अदरक। 2 मिनट।",
+      "tip": "अमचूर से खास खट्टापन आता है — न हो तो आँच बंद करके नींबू निचोड़ें।",
+      "alerts": []
+     }
+    },
+    "order": 6
+   },
+   {
+    "instruction": "Turn off the heat, cover and let the chole rest for 5 minutes so the flavours settle. Serve topped with the rest of the coriander, lemon wedges and sliced raw onion, with bhature, puris, rice or warm naan.",
+    "chefInstruction": "Rest 5 min. Garnish. Serve with bhature or rice.",
+    "timerSec": 300,
+    "tip": "Chole tastes even better the next day — make a double batch.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Éteignez le feu, couvrez et laissez reposer 5 minutes. Servez avec le reste de la coriandre, des quartiers de citron et de l'oignon cru, avec des bhature, des puris, du riz ou du naan chaud.",
+      "chefInstruction": "Repos 5 min. Garnir. Servir avec bhature ou riz.",
+      "tip": "Le chole est encore meilleur le lendemain : faites-en le double.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Apaga el fuego, tapa y deja reposar 5 minutos. Sirve con el resto del cilantro, gajos de limón y cebolla cruda, con bhature, puris, arroz o naan caliente.",
+      "chefInstruction": "Reposar 5 min. Decorar. Servir con bhature o arroz.",
+      "tip": "El chole está aún mejor al día siguiente: haz el doble.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Desligue o lume, tape e deixe repousar 5 minutos. Sirva com o resto dos coentros, gomos de limão e cebola crua, com bhature, puris, arroz ou naan quente.",
+      "chefInstruction": "Repousar 5 min. Decorar. Servir com bhature ou arroz.",
+      "tip": "O chole fica ainda melhor no dia seguinte — faça o dobro.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Off di fire, cover am, leave am rest for 5 minutes. Serve am with di remaining coriander, lemon and raw onion slice, with bhature, puri, rice or hot naan.",
+      "chefInstruction": "Rest 5 min. Garnish. Serve.",
+      "tip": "Chole sweet pass for next day — cook double.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "आँच बंद करें, ढककर 5 मिनट रहने दें। बचे धनिये, नींबू के टुकड़ों और कटे कच्चे प्याज़ के साथ भटूरे, पूरी, चावल या गरम नान के साथ परोसें।",
+      "chefInstruction": "5 मिनट ढककर रखें। सजाएँ। भटूरे या चावल के साथ परोसें।",
+      "tip": "छोले अगले दिन और भी स्वादिष्ट लगते हैं — दुगना बनाइए।",
+      "alerts": []
+     }
+    },
+    "order": 7
+   }
+  ],
+  "nutrition": {
+   "kcal": 326,
+   "protein": 10.8,
+   "carbs": 41.6,
+   "fat": 14.7
+  },
+  "translations": {
+   "fr": {
+    "title": "Chana masala (chole du Pendjab)",
+    "storySummary": "Fierté du Pendjab, ce ragoût de pois chiches foncé et acidulé se mange avec des bhature, et son secret est un simple sachet de thé."
+   },
+   "es": {
+    "title": "Chana masala (chole punyabí)",
+    "storySummary": "Orgullo del Punyab, este guiso de garbanzos oscuro y ácido se come con bhature, y su secreto es una simple bolsita de té."
+   },
+   "pt": {
+    "title": "Chana masala (chole do Punjab)",
+    "storySummary": "Orgulho do Punjab, este guisado de grão escuro e ácido come-se com bhature, e o segredo é uma simples saqueta de chá."
+   },
+   "pcm": {
+    "title": "Chana Masala (Punjabi chickpea stew)",
+    "storySummary": "Na Punjab pride — chickpeas wey dem cook dark and sour, wey dem dey chop with bhature; di secret na ordinary tea bag."
+   },
+   "hi": {
+    "title": "छोले मसाला (पंजाबी छोले)",
+    "storySummary": "पंजाब की शान — गहरे रंग के खट्टे-मसालेदार छोले, भटूरों के साथ खाए जाते हैं, और इनका राज़ है एक साधारण चाय की थैली।"
+   }
+  },
+  "relatedRecipeIds": [
+   "india-palak-paneer",
+   "india-butter-chicken",
+   "jamaica-rice-and-peas",
+   "ghana-waakye"
+  ]
+ },
+ {
+  "id": "india-palak-paneer",
+  "countryId": "india",
+  "title": "Palak Paneer",
+  "slug": "palak-paneer",
+  "emoji": "🥬",
+  "imageUrl": "",
+  "difficulty": "beginner",
+  "prepMin": 20,
+  "cookMin": 25,
+  "servings": 4,
+  "story": "Palak paneer is everyday comfort from the farmlands of Punjab, where winter brings armfuls of fresh greens and every home makes its own soft cheese. Silky spinach, a garlicky ghee tadka and pillowy cubes of paneer — it's the dish that convinces vegetable-sceptics, and it sits happily next to egusi or callaloo in any diaspora kitchen.",
+  "verifiedBy": null,
+  "type": "signature",
+  "category": "main",
+  "tags": [
+   "vegetarian",
+   "healthy",
+   "comfort",
+   "dairy",
+   "gluten-free"
+  ],
+  "spiceLevel": 1,
+  "ingredients": [
+   {
+    "key": "spinach",
+    "name": "Fresh spinach, washed, thick stalks removed",
+    "amount": 500,
+    "unit": "g",
+    "aisle": "produce",
+    "pantryId": "india-spinach",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 115,
+     "protein": 14.5,
+     "carbs": 18,
+     "fat": 2
+    },
+    "cost": {
+     "uk": 1.45,
+     "us": 3.0,
+     "ng": 2500,
+     "gh": 25
+    },
+    "nameTranslations": {
+     "fr": "Épinards frais, lavés",
+     "es": "Espinacas frescas, lavadas",
+     "pt": "Espinafres frescos, lavados",
+     "pcm": "Fresh spinach (washed)",
+     "hi": "ताज़ा पालक, धुला हुआ"
+    }
+   },
+   {
+    "key": "paneer",
+    "name": "Paneer, cut into 2 cm cubes",
+    "amount": 250,
+    "unit": "g",
+    "aisle": "dairy",
+    "pantryId": "india-paneer",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 800,
+     "protein": 47,
+     "carbs": 6,
+     "fat": 63
+    },
+    "cost": {
+     "uk": 2.45,
+     "us": 4.99,
+     "ng": 2000,
+     "gh": 25
+    },
+    "nameTranslations": {
+     "fr": "Paneer en cubes de 2 cm",
+     "es": "Paneer en dados de 2 cm",
+     "pt": "Paneer em cubos de 2 cm",
+     "pcm": "Paneer (cut in cubes)",
+     "hi": "पनीर, 2 सेमी के टुकड़े"
+    }
+   },
+   {
+    "key": "green-chilli",
+    "name": "Green chillies",
+    "amount": 2,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "india-green-chilli",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 3,
+     "protein": 0.2,
+     "carbs": 0.7,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.1,
+     "us": 0.15,
+     "ng": 60,
+     "gh": 0.5
+    },
+    "nameTranslations": {
+     "fr": "Piments verts",
+     "es": "Chiles verdes",
+     "pt": "Pimentas verdes",
+     "pcm": "Green pepper",
+     "hi": "हरी मिर्च"
+    }
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh ginger",
+    "amount": 15,
+    "unit": "g",
+    "aisle": "produce",
+    "pantryId": "india-ginger",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 12,
+     "protein": 0.3,
+     "carbs": 2.7,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.1,
+     "us": 0.15,
+     "ng": 100,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Gingembre frais",
+     "es": "Jengibre fresco",
+     "pt": "Gengibre fresco",
+     "pcm": "Fresh ginger",
+     "hi": "अदरक"
+    }
+   },
+   {
+    "key": "ghee",
+    "name": "Ghee",
+    "amount": 2,
+    "unit": "tbsp",
+    "aisle": "dairy",
+    "pantryId": "india-ghee",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 252,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 28
+    },
+    "cost": {
+     "uk": 0.25,
+     "us": 0.6,
+     "ng": 400,
+     "gh": 4
+    },
+    "nameTranslations": {
+     "fr": "Ghee",
+     "es": "Ghee",
+     "pt": "Ghee",
+     "pcm": "Ghee",
+     "hi": "घी"
+    }
+   },
+   {
+    "key": "cumin-seeds",
+    "name": "Cumin seeds",
+    "amount": 1,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-cumin-seeds",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 8,
+     "protein": 0.4,
+     "carbs": 0.9,
+     "fat": 0.5
+    },
+    "cost": {
+     "uk": 0.03,
+     "us": 0.1,
+     "ng": 50,
+     "gh": 0.4
+    },
+    "nameTranslations": {
+     "fr": "Graines de cumin",
+     "es": "Semillas de comino",
+     "pt": "Sementes de cominho",
+     "pcm": "Cumin seed",
+     "hi": "जीरा"
+    }
+   },
+   {
+    "key": "garlic",
+    "name": "Garlic cloves, thinly sliced",
+    "amount": 5,
+    "unit": "clove",
+    "aisle": "produce",
+    "pantryId": "india-garlic",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 22,
+     "protein": 1,
+     "carbs": 5,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.15,
+     "us": 0.25,
+     "ng": 150,
+     "gh": 1.5
+    },
+    "nameTranslations": {
+     "fr": "Gousses d'ail émincées",
+     "es": "Dientes de ajo laminados",
+     "pt": "Dentes de alho laminados",
+     "pcm": "Garlic (sliced)",
+     "hi": "पतले कटे लहसुन"
+    }
+   },
+   {
+    "key": "onion",
+    "name": "Onion, finely chopped",
+    "amount": 150,
+    "unit": "g",
+    "aisle": "produce",
+    "pantryId": "india-onion",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 60,
+     "protein": 1.7,
+     "carbs": 14,
+     "fat": 0.2
+    },
+    "cost": {
+     "uk": 0.15,
+     "us": 0.4,
+     "ng": 500,
+     "gh": 4
+    },
+    "nameTranslations": {
+     "fr": "Oignon haché",
+     "es": "Cebolla picada",
+     "pt": "Cebola picada",
+     "pcm": "Onion (chopped)",
+     "hi": "बारीक कटा प्याज़"
+    }
+   },
+   {
+    "key": "tomato",
+    "name": "Tomato, finely chopped",
+    "amount": 120,
+    "unit": "g",
+    "aisle": "produce",
+    "pantryId": "india-tomato",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 22,
+     "protein": 1,
+     "carbs": 4.7,
+     "fat": 0.2
+    },
+    "cost": {
+     "uk": 0.25,
+     "us": 0.45,
+     "ng": 600,
+     "gh": 5
+    },
+    "nameTranslations": {
+     "fr": "Tomate hachée",
+     "es": "Tomate picado",
+     "pt": "Tomate picado",
+     "pcm": "Tomato (chopped)",
+     "hi": "बारीक कटा टमाटर"
+    }
+   },
+   {
+    "key": "ground-coriander",
+    "name": "Ground coriander",
+    "amount": 1,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-ground-coriander",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 6,
+     "protein": 0.3,
+     "carbs": 1.1,
+     "fat": 0.4
+    },
+    "cost": {
+     "uk": 0.02,
+     "us": 0.05,
+     "ng": 30,
+     "gh": 0.3
+    },
+    "nameTranslations": {
+     "fr": "Coriandre moulue",
+     "es": "Cilantro molido",
+     "pt": "Coentro em pó",
+     "pcm": "Coriander powder",
+     "hi": "धनिया पाउडर"
+    }
+   },
+   {
+    "key": "kashmiri-chilli",
+    "name": "Kashmiri chilli powder",
+    "amount": 0.5,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-kashmiri-chilli-powder",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 4,
+     "protein": 0.2,
+     "carbs": 0.7,
+     "fat": 0.2
+    },
+    "cost": {
+     "uk": 0.02,
+     "us": 0.05,
+     "ng": 35,
+     "gh": 0.3
+    },
+    "nameTranslations": {
+     "fr": "Piment du Cachemire",
+     "es": "Chile de Cachemira",
+     "pt": "Pimenta da Caxemira",
+     "pcm": "Kashmiri pepper",
+     "hi": "कश्मीरी लाल मिर्च"
+    }
+   },
+   {
+    "key": "turmeric",
+    "name": "Ground turmeric",
+    "amount": 0.25,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-turmeric",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 2,
+     "protein": 0,
+     "carbs": 0.3,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.01,
+     "us": 0.03,
+     "ng": 15,
+     "gh": 0.2
+    },
+    "nameTranslations": {
+     "fr": "Curcuma",
+     "es": "Cúrcuma",
+     "pt": "Açafrão-da-terra",
+     "pcm": "Turmeric",
+     "hi": "हल्दी"
+    }
+   },
+   {
+    "key": "kasuri-methi",
+    "name": "Kasuri methi",
+    "amount": 1,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-kasuri-methi",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 2,
+     "protein": 0.2,
+     "carbs": 0.3,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.02,
+     "us": 0.05,
+     "ng": 35,
+     "gh": 0.3
+    },
+    "nameTranslations": {
+     "fr": "Feuilles de fenugrec séchées",
+     "es": "Hojas secas de fenogreco",
+     "pt": "Folhas secas de feno-grego",
+     "pcm": "Dry methi leaf",
+     "hi": "कसूरी मेथी"
+    }
+   },
+   {
+    "key": "garam-masala",
+    "name": "Garam masala",
+    "amount": 0.5,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-garam-masala",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 3,
+     "protein": 0.1,
+     "carbs": 0.5,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.03,
+     "us": 0.07,
+     "ng": 50,
+     "gh": 0.4
+    },
+    "nameTranslations": {
+     "fr": "Garam masala",
+     "es": "Garam masala",
+     "pt": "Garam masala",
+     "pcm": "Garam masala",
+     "hi": "गरम मसाला"
+    }
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "amount": 1,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-salt",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.01,
+     "us": 0.01,
+     "ng": 15,
+     "gh": 0.1
+    },
+    "nameTranslations": {
+     "fr": "Sel",
+     "es": "Sal",
+     "pt": "Sal",
+     "pcm": "Salt",
+     "hi": "नमक"
+    }
+   },
+   {
+    "key": "cream",
+    "name": "Double cream",
+    "amount": 3,
+    "unit": "tbsp",
+    "aisle": "dairy",
+    "pantryId": "india-double-cream",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 200,
+     "protein": 0.8,
+     "carbs": 1.2,
+     "fat": 21.6
+    },
+    "cost": {
+     "uk": 0.2,
+     "us": 0.4,
+     "ng": 500,
+     "gh": 6
+    },
+    "nameTranslations": {
+     "fr": "Crème entière",
+     "es": "Nata",
+     "pt": "Natas",
+     "pcm": "Cream",
+     "hi": "क्रीम"
+    }
+   },
+   {
+    "key": "lemon-juice",
+    "name": "Lemon juice",
+    "amount": 1,
+    "unit": "tsp",
+    "aisle": "produce",
+    "pantryId": "india-lemon",
+    "gPerCup": null,
+    "optional": true,
+    "nutrition": {
+     "kcal": 1,
+     "protein": 0,
+     "carbs": 0.3,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.05,
+     "us": 0.08,
+     "ng": 50,
+     "gh": 0.5
+    },
+    "nameTranslations": {
+     "fr": "Jus de citron",
+     "es": "Zumo de limón",
+     "pt": "Sumo de limão",
+     "pcm": "Lemon juice",
+     "hi": "नींबू का रस"
+    }
+   }
+  ],
+  "steps": [
+   {
+    "instruction": "Bring a large pan of water to a rolling boil with a pinch of salt. Push the spinach under the water and blanch for exactly 2 minutes, just until wilted and bright green.",
+    "chefInstruction": "Blanch spinach in salted boiling water, 2 min.",
+    "timerSec": 120,
+    "tip": "Set a big bowl of iced water next to the stove before you start.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Portez une grande casserole d'eau salée à forte ébullition. Plongez les épinards et blanchissez-les exactement 2 minutes, juste jusqu'à ce qu'ils soient flétris et vert vif.",
+      "chefInstruction": "Blanchir les épinards 2 min dans l'eau salée bouillante.",
+      "tip": "Préparez un grand bol d'eau glacée près du feu avant de commencer.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Lleva una olla grande de agua con sal a ebullición fuerte. Sumerge las espinacas y blanquéalas exactamente 2 minutos, solo hasta que se ablanden y estén verde brillante.",
+      "chefInstruction": "Escaldar espinacas 2 min en agua hirviendo con sal.",
+      "tip": "Ten un bol grande con agua helada junto al fuego antes de empezar.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Leve uma panela grande de água com sal a ferver bem. Mergulhe os espinafres e escalde exatamente 2 minutos, só até murcharem e ficarem verde vivo.",
+      "chefInstruction": "Escaldar espinafres 2 min em água a ferver com sal.",
+      "tip": "Tenha uma taça grande de água com gelo junto ao fogão antes de começar.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Boil big pot of water with small salt. Push di spinach enter di water, cook am for exactly 2 minutes, just until e soft and green bright.",
+      "chefInstruction": "Boil spinach for salt water, 2 min.",
+      "tip": "Before you start, put big bowl of ice water near di cooker.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "बड़े बर्तन में चुटकी भर नमक डालकर पानी तेज़ उबालें। पालक को पानी में डुबोकर ठीक 2 मिनट ब्लांच करें, बस मुरझाने और चमकीला हरा होने तक।",
+      "chefInstruction": "नमक वाले उबलते पानी में पालक 2 मिनट ब्लांच करें।",
+      "tip": "शुरू करने से पहले चूल्हे के पास बर्फ़ के पानी का बड़ा कटोरा रख लें।",
+      "alerts": []
+     }
+    },
+    "order": 1
+   },
+   {
+    "instruction": "Lift the spinach straight into iced water and leave it for 1 minute to stop the cooking, then squeeze out most of the water with your hands.",
+    "chefInstruction": "Shock in iced water 1 min. Squeeze.",
+    "timerSec": 60,
+    "tip": "This step is what keeps your palak a vivid green instead of army-khaki.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Transférez aussitôt les épinards dans l'eau glacée pendant 1 minute pour stopper la cuisson, puis pressez-les à la main pour retirer l'essentiel de l'eau.",
+      "chefInstruction": "Eau glacée 1 min. Presser.",
+      "tip": "C'est ce qui garde le palak vert vif au lieu de kaki.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Pasa las espinacas directamente al agua helada 1 minuto para cortar la cocción y luego escúrrelas con las manos.",
+      "chefInstruction": "Agua helada 1 min. Escurrir.",
+      "tip": "Este paso mantiene el palak verde vivo en lugar de caqui.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Passe os espinafres logo para a água com gelo durante 1 minuto para parar a cozedura e depois esprema com as mãos.",
+      "chefInstruction": "Água gelada 1 min. Espremer.",
+      "tip": "É este passo que mantém o palak verde vivo em vez de caqui.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Carry di spinach put am inside di ice water for 1 minute make e stop to cook, then squeeze out di water with your hand.",
+      "chefInstruction": "Ice water 1 min. Squeeze.",
+      "tip": "Na dis one go make your palak green fresh, e no go turn dull.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "पालक को तुरंत बर्फ़ के पानी में डालकर 1 मिनट रखें ताकि पकना रुक जाए, फिर हाथों से ज़्यादातर पानी निचोड़ दें।",
+      "chefInstruction": "बर्फ़ के पानी में 1 मिनट। निचोड़ें।",
+      "tip": "इसी से पालक चमकीला हरा रहता है, फीका नहीं पड़ता।",
+      "alerts": []
+     }
+    },
+    "order": 2
+   },
+   {
+    "instruction": "Blend the spinach with the green chillies, ginger and 3 tbsp cold water to a smooth, bright purée.",
+    "chefInstruction": "Blend spinach + chillies + ginger + 3 tbsp water.",
+    "timerSec": 0,
+    "tip": "Prefer it rustic? Pulse briefly and leave a little texture, as many Punjabi homes do.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Mixez les épinards avec les piments verts, le gingembre et 3 c. à s. d'eau froide jusqu'à obtenir une purée lisse et vive.",
+      "chefInstruction": "Mixer épinards + piments + gingembre + 3 c. à s. d'eau.",
+      "tip": "Vous l'aimez rustique ? Mixez brièvement pour garder un peu de texture.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Tritura las espinacas con los chiles verdes, el jengibre y 3 cdas de agua fría hasta obtener un puré liso y brillante.",
+      "chefInstruction": "Triturar espinacas + chiles + jengibre + 3 cdas agua.",
+      "tip": "¿Lo prefieres rústico? Tritura poco y deja algo de textura.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Triture os espinafres com as pimentas verdes, o gengibre e 3 c. sopa de água fria até obter um puré liso e vivo.",
+      "chefInstruction": "Triturar espinafres + pimentas + gengibre + 3 c. sopa água.",
+      "tip": "Gosta mais rústico? Triture pouco e deixe alguma textura.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Blend di spinach with green pepper, ginger and 3 tbsp cold water until e smooth and bright.",
+      "chefInstruction": "Blend spinach + pepper + ginger + water.",
+      "tip": "If you like am rough small, no blend am too much — plenty Punjabi house dey do am like dat.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "पालक को हरी मिर्च, अदरक और 3 बड़े चम्मच ठंडे पानी के साथ चिकनी, चमकीली प्यूरी में पीस लें।",
+      "chefInstruction": "पालक + मिर्च + अदरक + 3 बड़े चम्मच पानी पीसें।",
+      "tip": "देसी अंदाज़ पसंद है? हल्का दरदरा पीसें, जैसे कई पंजाबी घरों में होता है।",
+      "alerts": []
+     }
+    },
+    "order": 3
+   },
+   {
+    "instruction": "Put the paneer cubes into a bowl of hot, lightly salted water and leave them for 10 minutes. Drain well.",
+    "chefInstruction": "Soak paneer in hot salted water 10 min. Drain.",
+    "timerSec": 600,
+    "tip": "Shop-bought paneer can be rubbery; this soak makes it soft and milky, like fresh paneer from a halwai.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Mettez les cubes de paneer dans un bol d'eau chaude légèrement salée pendant 10 minutes. Égouttez bien.",
+      "chefInstruction": "Paneer dans l'eau chaude salée 10 min. Égoutter.",
+      "tip": "Le paneer du commerce peut être caoutchouteux ; ce bain le rend tendre et lacté.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Pon los dados de paneer en un bol de agua caliente con un poco de sal durante 10 minutos. Escurre bien.",
+      "chefInstruction": "Paneer en agua caliente con sal 10 min. Escurrir.",
+      "tip": "El paneer comprado puede ser gomoso; este remojo lo deja tierno y lechoso.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Ponha os cubos de paneer numa taça de água quente com um pouco de sal durante 10 minutos. Escorra bem.",
+      "chefInstruction": "Paneer em água quente com sal 10 min. Escorrer.",
+      "tip": "O paneer de compra pode ser borrachudo; este banho deixa-o macio e leitoso.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Put di paneer cubes for bowl of hot water wey get small salt, leave am for 10 minutes. Drain am well.",
+      "chefInstruction": "Soak paneer for hot salt water 10 min.",
+      "tip": "Shop paneer fit dey hard like rubber — dis soak go make am soft like fresh one.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "पनीर के टुकड़ों को हल्के नमक वाले गरम पानी में 10 मिनट रखें। अच्छी तरह छान लें।",
+      "chefInstruction": "पनीर को गरम नमकीन पानी में 10 मिनट रखें। छानें।",
+      "tip": "बाज़ार का पनीर रबर जैसा हो सकता है; इससे वह हलवाई के ताज़े पनीर जैसा नरम हो जाता है।",
+      "alerts": []
+     }
+    },
+    "order": 4
+   },
+   {
+    "instruction": "Heat the ghee in a pan over medium heat. Add the cumin seeds and let them crackle, then add the sliced garlic and fry until just golden. Add the onion and cook for about 6 minutes until soft and lightly golden.",
+    "chefInstruction": "Ghee, cumin, garlic till golden, then onion 6 min.",
+    "timerSec": 480,
+    "tip": "Golden garlic, not brown — burnt garlic turns the whole dish bitter.",
+    "alerts": [
+     {
+      "atSec": 120,
+      "message": "Add the onions now"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Chauffez le ghee à feu moyen. Ajoutez le cumin et laissez crépiter, puis l'ail émincé jusqu'à ce qu'il soit juste doré. Ajoutez l'oignon et cuisez environ 6 minutes jusqu'à ce qu'il soit tendre et légèrement doré.",
+      "chefInstruction": "Ghee, cumin, ail doré, puis oignon 6 min.",
+      "tip": "Ail doré, pas brun : l'ail brûlé rend tout le plat amer.",
+      "alerts": [
+       "Ajoutez les oignons maintenant"
+      ]
+     },
+     "es": {
+      "instruction": "Calienta el ghee a fuego medio. Añade el comino y deja que crepite, luego el ajo laminado hasta que esté apenas dorado. Añade la cebolla y cocina unos 6 minutos hasta que esté tierna y algo dorada.",
+      "chefInstruction": "Ghee, comino, ajo dorado, luego cebolla 6 min.",
+      "tip": "Ajo dorado, no marrón: el ajo quemado amarga todo el plato.",
+      "alerts": [
+       "Añade la cebolla ahora"
+      ]
+     },
+     "pt": {
+      "instruction": "Aqueça o ghee em lume médio. Junte o cominho e deixe estalar, depois o alho laminado até ficar só dourado. Junte a cebola e cozinhe cerca de 6 minutos até ficar macia e levemente dourada.",
+      "chefInstruction": "Ghee, cominho, alho dourado, depois cebola 6 min.",
+      "tip": "Alho dourado, não castanho — alho queimado amarga o prato todo.",
+      "alerts": [
+       "Junte a cebola agora"
+      ]
+     },
+     "pcm": {
+      "instruction": "Heat di ghee for medium fire. Put di cumin make e crack, then put di sliced garlic fry am until e just turn gold. Add di onion, cook am for like 6 minutes until e soft and small brown.",
+      "chefInstruction": "Ghee, cumin, garlic, then onion 6 min.",
+      "tip": "Make di garlic gold, no make am burn — burnt garlic go make everything bitter.",
+      "alerts": [
+       "Add di onion now"
+      ]
+     },
+     "hi": {
+      "instruction": "मध्यम आँच पर घी गरम करें। जीरा डालकर चटकने दें, फिर कटा लहसुन डालकर हल्का सुनहरा होने तक भूनें। प्याज़ डालें और लगभग 6 मिनट नरम और हल्का सुनहरा होने तक पकाएँ।",
+      "chefInstruction": "घी, जीरा, लहसुन सुनहरा, फिर प्याज़ 6 मिनट।",
+      "tip": "लहसुन सुनहरा हो, भूरा नहीं — जला लहसुन पूरी सब्ज़ी कड़वी कर देता है।",
+      "alerts": [
+       "अब प्याज़ डालें"
+      ]
+     }
+    },
+    "order": 5
+   },
+   {
+    "instruction": "Add the tomato, ground coriander, Kashmiri chilli and turmeric and cook for 5 minutes, stirring, until the tomato is soft and jammy.",
+    "chefInstruction": "Tomato + spices, 5 min till jammy.",
+    "timerSec": 300,
+    "tip": "If the spices stick, a splash of the spinach water helps.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Ajoutez la tomate, la coriandre moulue, le piment et le curcuma et cuisez 5 minutes en remuant, jusqu'à ce que la tomate soit fondante.",
+      "chefInstruction": "Tomate + épices, 5 min.",
+      "tip": "Si les épices attachent, un peu d'eau aide.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Añade el tomate, el cilantro molido, el chile y la cúrcuma y cocina 5 minutos, removiendo, hasta que el tomate quede meloso.",
+      "chefInstruction": "Tomate + especias, 5 min.",
+      "tip": "Si las especias se pegan, un chorrito de agua ayuda.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Junte o tomate, o coentro em pó, a pimenta e o açafrão-da-terra e cozinhe 5 minutos, mexendo, até o tomate ficar macio.",
+      "chefInstruction": "Tomate + especiarias, 5 min.",
+      "tip": "Se as especiarias pegarem, um pouco de água ajuda.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Put di tomato, coriander powder, Kashmiri pepper and turmeric, cook am for 5 minutes dey stir until di tomato soft like jam.",
+      "chefInstruction": "Tomato + spice, 5 min.",
+      "tip": "If di spice dey stick, add small water.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "टमाटर, धनिया पाउडर, कश्मीरी मिर्च और हल्दी डालें और 5 मिनट चलाते हुए पकाएँ जब तक टमाटर गल न जाए।",
+      "chefInstruction": "टमाटर + मसाले, 5 मिनट।",
+      "tip": "मसाले चिपकें तो थोड़ा पानी डालें।",
+      "alerts": []
+     }
+    },
+    "order": 6
+   },
+   {
+    "instruction": "Pour in the spinach purée and 1 tsp salt and simmer gently for 5 minutes. Don't cook it longer than this or the colour will dull.",
+    "chefInstruction": "Add spinach purée + salt. Simmer 5 min only.",
+    "timerSec": 300,
+    "tip": "Add a few tablespoons of water if the sauce is too thick to coat the paneer.",
+    "alerts": [
+     {
+      "atSec": 180,
+      "message": "Crush in the kasuri methi now"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Versez la purée d'épinards et 1 c. à c. de sel et laissez mijoter doucement 5 minutes. Pas plus, sinon la couleur ternit.",
+      "chefInstruction": "Purée d'épinards + sel. Mijoter 5 min seulement.",
+      "tip": "Ajoutez un peu d'eau si la sauce est trop épaisse pour enrober le paneer.",
+      "alerts": [
+       "Ajoutez le kasuri methi écrasé maintenant"
+      ]
+     },
+     "es": {
+      "instruction": "Vierte el puré de espinacas y 1 cdta de sal y cuece suavemente 5 minutos. No más, o el color se apagará.",
+      "chefInstruction": "Puré de espinacas + sal. Solo 5 min.",
+      "tip": "Añade unas cucharadas de agua si la salsa está demasiado espesa.",
+      "alerts": [
+       "Añade el kasuri methi desmenuzado ahora"
+      ]
+     },
+     "pt": {
+      "instruction": "Junte o puré de espinafres e 1 c. chá de sal e coza suavemente 5 minutos. Não mais, ou a cor fica baça.",
+      "chefInstruction": "Puré de espinafres + sal. Só 5 min.",
+      "tip": "Junte umas colheres de água se o molho estiver grosso demais.",
+      "alerts": [
+       "Junte o kasuri methi esmagado agora"
+      ]
+     },
+     "pcm": {
+      "instruction": "Pour di spinach purée and 1 tsp salt, simmer am small for 5 minutes. No cook am pass dis one or di colour go dull.",
+      "chefInstruction": "Add spinach + salt. Only 5 min.",
+      "tip": "If e too thick, add small water.",
+      "alerts": [
+       "Crush di kasuri methi put am now"
+      ]
+     },
+     "hi": {
+      "instruction": "पालक प्यूरी और 1 छोटा चम्मच नमक डालें और धीमी आँच पर 5 मिनट पकाएँ। इससे ज़्यादा न पकाएँ वरना रंग फीका हो जाएगा।",
+      "chefInstruction": "पालक प्यूरी + नमक। सिर्फ़ 5 मिनट।",
+      "tip": "ग्रेवी बहुत गाढ़ी हो तो कुछ चम्मच पानी डालें।",
+      "alerts": [
+       "अब कसूरी मेथी मसलकर डालें"
+      ]
+     }
+    },
+    "order": 7
+   },
+   {
+    "instruction": "Fold in the paneer, the cream and the garam masala and warm through for 2 minutes. Taste, add the lemon juice if you like, and serve hot with rotis or jeera rice.",
+    "chefInstruction": "Paneer + cream + garam masala, 2 min. Serve.",
+    "timerSec": 120,
+    "tip": "For a vegan version, swap paneer for firm tofu and cream for coconut milk.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Incorporez délicatement le paneer, la crème et le garam masala et réchauffez 2 minutes. Goûtez, ajoutez le citron si vous le souhaitez, et servez chaud avec des rotis ou du riz au cumin.",
+      "chefInstruction": "Paneer + crème + garam masala, 2 min. Servir.",
+      "tip": "Version vegan : tofu ferme et lait de coco.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Incorpora el paneer, la nata y el garam masala y calienta 2 minutos. Prueba, añade el limón si quieres y sirve caliente con rotis o arroz con comino.",
+      "chefInstruction": "Paneer + nata + garam masala, 2 min. Servir.",
+      "tip": "Versión vegana: tofu firme y leche de coco.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Envolva o paneer, as natas e o garam masala e aqueça 2 minutos. Prove, junte o limão se quiser e sirva quente com rotis ou arroz de cominho.",
+      "chefInstruction": "Paneer + natas + garam masala, 2 min. Servir.",
+      "tip": "Versão vegana: tofu firme e leite de coco.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Fold in di paneer, cream and garam masala, warm am for 2 minutes. Taste am, add lemon if you like, serve am hot with roti or jeera rice.",
+      "chefInstruction": "Paneer + cream + garam masala, 2 min. Serve.",
+      "tip": "If you no dey chop dairy, use firm tofu and coconut milk.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "पनीर, क्रीम और गरम मसाला हल्के हाथ से मिलाएँ और 2 मिनट गरम करें। चखें, चाहें तो नींबू का रस डालें और रोटी या जीरा राइस के साथ गरमागरम परोसें।",
+      "chefInstruction": "पनीर + क्रीम + गरम मसाला, 2 मिनट। परोसें।",
+      "tip": "वीगन संस्करण के लिए पनीर की जगह टोफू और क्रीम की जगह नारियल का दूध लें।",
+      "alerts": []
+     }
+    },
+    "order": 8
+   }
+  ],
+  "nutrition": {
+   "kcal": 378,
+   "protein": 16.9,
+   "carbs": 14.1,
+   "fat": 29.1
+  },
+  "translations": {
+   "fr": {
+    "title": "Palak paneer (épinards au fromage indien)",
+    "storySummary": "Plat réconfortant du Pendjab : des épinards soyeux, un tadka à l'ail au ghee et des cubes moelleux de paneer."
+   },
+   "es": {
+    "title": "Palak paneer (espinacas con queso indio)",
+    "storySummary": "Plato reconfortante del Punyab: espinacas sedosas, un tadka de ajo en ghee y tiernos dados de paneer."
+   },
+   "pt": {
+    "title": "Palak paneer (espinafres com queijo indiano)",
+    "storySummary": "Conforto do dia a dia no Punjab: espinafres sedosos, um tadka de alho em ghee e cubos macios de paneer."
+   },
+   "pcm": {
+    "title": "Palak Paneer (spinach and paneer)",
+    "storySummary": "Everyday comfort food from Punjab — smooth spinach, garlic fried for ghee and soft paneer cheese."
+   },
+   "hi": {
+    "title": "पालक पनीर",
+    "storySummary": "पंजाब के खेतों से रोज़ का सुकून भरा खाना — मुलायम पालक, लहसुन-घी का तड़का और नरम पनीर।"
+   }
+  },
+  "relatedRecipeIds": [
+   "india-chana-masala",
+   "india-butter-chicken",
+   "nigeria-egusi-soup",
+   "jamaica-ackee-saltfish"
+  ]
+ },
+ {
+  "id": "india-tandoori-chicken",
+  "countryId": "india",
+  "title": "Tandoori Chicken",
+  "slug": "tandoori-chicken",
+  "emoji": "🍗",
+  "imageUrl": "",
+  "difficulty": "intermediate",
+  "prepMin": 30,
+  "cookMin": 35,
+  "servings": 4,
+  "story": "Tandoori chicken comes from the clay ovens of Punjab and the North-West Frontier, and was made famous by Delhi restaurants after 1947, when Punjabi cooks brought their tandoors with them. A double marinade of lemon and spiced yogurt, a blast of fierce heat and a whisper of charcoal smoke — it's India's answer to suya and jerk, and just as made for sharing.",
+  "verifiedBy": null,
+  "type": "signature",
+  "category": "main",
+  "tags": [
+   "chicken",
+   "grill",
+   "spicy",
+   "gluten-free",
+   "party",
+   "healthy"
+  ],
+  "spiceLevel": 3,
+  "ingredients": [
+   {
+    "key": "chicken-legs",
+    "name": "Whole chicken legs, skinned (about 4)",
+    "amount": 1200,
+    "unit": "g",
+    "aisle": "meat",
+    "pantryId": "india-chicken-legs",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 1200,
+     "protein": 170,
+     "carbs": 0,
+     "fat": 55
+    },
+    "cost": {
+     "uk": 4.2,
+     "us": 5.04,
+     "ng": 7800,
+     "gh": 84
+    },
+    "nameTranslations": {
+     "fr": "Cuisses de poulet entières, sans peau",
+     "es": "Muslos enteros de pollo, sin piel",
+     "pt": "Pernas de frango inteiras, sem pele",
+     "pcm": "Chicken leg (no skin)",
+     "hi": "चिकन लेग, बिना खाल"
+    }
+   },
+   {
+    "key": "lemon-juice",
+    "name": "Lemon juice",
+    "amount": 2,
+    "unit": "tbsp",
+    "aisle": "produce",
+    "pantryId": "india-lemon",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 7,
+     "protein": 0.1,
+     "carbs": 2,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.3,
+     "us": 0.4,
+     "ng": 200,
+     "gh": 3
+    },
+    "nameTranslations": {
+     "fr": "Jus de citron",
+     "es": "Zumo de limón",
+     "pt": "Sumo de limão",
+     "pcm": "Lemon juice",
+     "hi": "नींबू का रस"
+    }
+   },
+   {
+    "key": "salt",
+    "name": "Salt",
+    "amount": 1.5,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-salt",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.01,
+     "us": 0.02,
+     "ng": 20,
+     "gh": 0.2
+    },
+    "nameTranslations": {
+     "fr": "Sel",
+     "es": "Sal",
+     "pt": "Sal",
+     "pcm": "Salt",
+     "hi": "नमक"
+    }
+   },
+   {
+    "key": "kashmiri-chilli",
+    "name": "Kashmiri chilli powder (1 tsp first marinade + 1 tbsp second)",
+    "amount": 4,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-kashmiri-chilli-powder",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 30,
+     "protein": 1.2,
+     "carbs": 5.6,
+     "fat": 1.6
+    },
+    "cost": {
+     "uk": 0.16,
+     "us": 0.4,
+     "ng": 260,
+     "gh": 2.4
+    },
+    "nameTranslations": {
+     "fr": "Piment du Cachemire",
+     "es": "Chile de Cachemira",
+     "pt": "Pimenta da Caxemira",
+     "pcm": "Kashmiri pepper",
+     "hi": "कश्मीरी लाल मिर्च"
+    }
+   },
+   {
+    "key": "yogurt",
+    "name": "Thick Greek-style yogurt",
+    "amount": 200,
+    "unit": "g",
+    "aisle": "dairy",
+    "pantryId": "india-yogurt",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 194,
+     "protein": 18,
+     "carbs": 8,
+     "fat": 10
+    },
+    "cost": {
+     "uk": 0.5,
+     "us": 1.2,
+     "ng": 1200,
+     "gh": 12
+    },
+    "nameTranslations": {
+     "fr": "Yaourt épais à la grecque",
+     "es": "Yogur griego espeso",
+     "pt": "Iogurte grego espesso",
+     "pcm": "Thick yoghurt",
+     "hi": "गाढ़ा दही (हंग कर्ड)"
+    }
+   },
+   {
+    "key": "ginger-garlic-paste",
+    "name": "Ginger-garlic paste",
+    "amount": 2,
+    "unit": "tbsp",
+    "aisle": "pantry",
+    "pantryId": "india-ginger-garlic-paste",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 40,
+     "protein": 1.2,
+     "carbs": 8,
+     "fat": 0.4
+    },
+    "cost": {
+     "uk": 0.3,
+     "us": 0.6,
+     "ng": 400,
+     "gh": 4
+    },
+    "nameTranslations": {
+     "fr": "Pâte ail-gingembre",
+     "es": "Pasta de ajo y jengibre",
+     "pt": "Pasta de alho e gengibre",
+     "pcm": "Ginger-garlic paste",
+     "hi": "अदरक-लहसुन पेस्ट"
+    }
+   },
+   {
+    "key": "tandoori-masala",
+    "name": "Tandoori masala",
+    "amount": 1,
+    "unit": "tbsp",
+    "aisle": "spices",
+    "pantryId": "india-tandoori-masala",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 20,
+     "protein": 0.8,
+     "carbs": 3.5,
+     "fat": 0.7
+    },
+    "cost": {
+     "uk": 0.15,
+     "us": 0.45,
+     "ng": 300,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Épices tandoori",
+     "es": "Especias tandoori",
+     "pt": "Tempero tandoori",
+     "pcm": "Tandoori spice",
+     "hi": "तंदूरी मसाला"
+    }
+   },
+   {
+    "key": "ground-cumin",
+    "name": "Ground cumin",
+    "amount": 1,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-ground-cumin",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 8,
+     "protein": 0.4,
+     "carbs": 0.9,
+     "fat": 0.5
+    },
+    "cost": {
+     "uk": 0.03,
+     "us": 0.08,
+     "ng": 50,
+     "gh": 0.4
+    },
+    "nameTranslations": {
+     "fr": "Cumin moulu",
+     "es": "Comino molido",
+     "pt": "Cominho em pó",
+     "pcm": "Cumin powder",
+     "hi": "जीरा पाउडर"
+    }
+   },
+   {
+    "key": "ground-coriander",
+    "name": "Ground coriander",
+    "amount": 1,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-ground-coriander",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 6,
+     "protein": 0.3,
+     "carbs": 1.1,
+     "fat": 0.4
+    },
+    "cost": {
+     "uk": 0.02,
+     "us": 0.05,
+     "ng": 30,
+     "gh": 0.3
+    },
+    "nameTranslations": {
+     "fr": "Coriandre moulue",
+     "es": "Cilantro molido",
+     "pt": "Coentro em pó",
+     "pcm": "Coriander powder",
+     "hi": "धनिया पाउडर"
+    }
+   },
+   {
+    "key": "garam-masala",
+    "name": "Garam masala",
+    "amount": 1,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-garam-masala",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 7,
+     "protein": 0.3,
+     "carbs": 1,
+     "fat": 0.3
+    },
+    "cost": {
+     "uk": 0.05,
+     "us": 0.13,
+     "ng": 100,
+     "gh": 0.7
+    },
+    "nameTranslations": {
+     "fr": "Garam masala",
+     "es": "Garam masala",
+     "pt": "Garam masala",
+     "pcm": "Garam masala",
+     "hi": "गरम मसाला"
+    }
+   },
+   {
+    "key": "turmeric",
+    "name": "Ground turmeric",
+    "amount": 0.25,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-turmeric",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 2,
+     "protein": 0,
+     "carbs": 0.3,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.01,
+     "us": 0.03,
+     "ng": 15,
+     "gh": 0.2
+    },
+    "nameTranslations": {
+     "fr": "Curcuma",
+     "es": "Cúrcuma",
+     "pt": "Açafrão-da-terra",
+     "pcm": "Turmeric",
+     "hi": "हल्दी"
+    }
+   },
+   {
+    "key": "kasuri-methi",
+    "name": "Kasuri methi",
+    "amount": 1,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-kasuri-methi",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 2,
+     "protein": 0.2,
+     "carbs": 0.3,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.02,
+     "us": 0.05,
+     "ng": 35,
+     "gh": 0.3
+    },
+    "nameTranslations": {
+     "fr": "Feuilles de fenugrec séchées",
+     "es": "Hojas secas de fenogreco",
+     "pt": "Folhas secas de feno-grego",
+     "pcm": "Dry methi leaf",
+     "hi": "कसूरी मेथी"
+    }
+   },
+   {
+    "key": "mustard-oil",
+    "name": "Mustard oil",
+    "amount": 2,
+    "unit": "tbsp",
+    "aisle": "pantry",
+    "pantryId": "india-mustard-oil",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 248,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 28
+    },
+    "cost": {
+     "uk": 0.15,
+     "us": 0.2,
+     "ng": 300,
+     "gh": 3
+    },
+    "nameTranslations": {
+     "fr": "Huile de moutarde",
+     "es": "Aceite de mostaza",
+     "pt": "Óleo de mostarda",
+     "pcm": "Mustard oil",
+     "hi": "सरसों का तेल"
+    }
+   },
+   {
+    "key": "ghee",
+    "name": "Melted ghee or butter, for basting",
+    "amount": 2,
+    "unit": "tbsp",
+    "aisle": "dairy",
+    "pantryId": "india-ghee",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 252,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 28
+    },
+    "cost": {
+     "uk": 0.25,
+     "us": 0.6,
+     "ng": 400,
+     "gh": 4
+    },
+    "nameTranslations": {
+     "fr": "Ghee ou beurre fondu",
+     "es": "Ghee o mantequilla derretida",
+     "pt": "Ghee ou manteiga derretida",
+     "pcm": "Melted ghee or butter",
+     "hi": "पिघला घी या मक्खन"
+    }
+   },
+   {
+    "key": "chaat-masala",
+    "name": "Chaat masala, to finish",
+    "amount": 1,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "india-chaat-masala",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 3,
+     "protein": 0.1,
+     "carbs": 0.5,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.03,
+     "us": 0.08,
+     "ng": 50,
+     "gh": 0.5
+    },
+    "nameTranslations": {
+     "fr": "Chaat masala",
+     "es": "Chaat masala",
+     "pt": "Chaat masala",
+     "pcm": "Chaat masala",
+     "hi": "चाट मसाला"
+    }
+   },
+   {
+    "key": "red-onion",
+    "name": "Red onion, sliced into rings",
+    "amount": 1,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "india-onion",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 44,
+     "protein": 1.2,
+     "carbs": 10,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.2,
+     "us": 0.5,
+     "ng": 300,
+     "gh": 3
+    },
+    "nameTranslations": {
+     "fr": "Oignon rouge en rondelles",
+     "es": "Cebolla morada en aros",
+     "pt": "Cebola roxa em rodelas",
+     "pcm": "Red onion (rings)",
+     "hi": "प्याज़ के छल्ले"
+    }
+   },
+   {
+    "key": "lemon",
+    "name": "Lemon, cut in wedges",
+    "amount": 1,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "india-lemon",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 17,
+     "protein": 0.6,
+     "carbs": 5.4,
+     "fat": 0.2
+    },
+    "cost": {
+     "uk": 0.2,
+     "us": 0.5,
+     "ng": 200,
+     "gh": 2
+    },
+    "nameTranslations": {
+     "fr": "Citron en quartiers",
+     "es": "Limón en gajos",
+     "pt": "Limão em gomos",
+     "pcm": "Lemon (cut)",
+     "hi": "नींबू के टुकड़े"
+    }
+   }
+  ],
+  "steps": [
+   {
+    "instruction": "Pat the skinned chicken legs dry. With a sharp knife, make 3 deep slashes on each side of every leg, right down to the bone.",
+    "chefInstruction": "Dry chicken. Slash 3 deep cuts each side.",
+    "timerSec": 0,
+    "tip": "Deep slashes let the marinade reach the bone and help the thick parts cook evenly.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Séchez les cuisses de poulet sans peau. Avec un couteau bien aiguisé, faites 3 entailles profondes de chaque côté, jusqu'à l'os.",
+      "chefInstruction": "Sécher le poulet. 3 entailles profondes par face.",
+      "tip": "Des entailles profondes laissent la marinade atteindre l'os et assurent une cuisson uniforme.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Seca los muslos de pollo sin piel. Con un cuchillo afilado, haz 3 cortes profundos por cada lado, hasta el hueso.",
+      "chefInstruction": "Secar el pollo. 3 cortes profundos por lado.",
+      "tip": "Los cortes profundos llevan el adobo hasta el hueso y la cocción es pareja.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Seque as pernas de frango sem pele. Com uma faca afiada, faça 3 golpes fundos de cada lado, até ao osso.",
+      "chefInstruction": "Secar o frango. 3 golpes fundos por lado.",
+      "tip": "Golpes fundos levam a marinada até ao osso e a cozedura fica uniforme.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Dry di chicken legs wey you don remove skin. Use sharp knife cut 3 deep lines for each side, reach di bone.",
+      "chefInstruction": "Dry chicken. Cut 3 deep lines each side.",
+      "tip": "Deep cut go make di marinade enter reach bone and e go cook even.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "बिना खाल के चिकन लेग को सुखा लें। तेज़ चाकू से हर टुकड़े पर दोनों तरफ़ हड्डी तक 3 गहरे चीरे लगाएँ।",
+      "chefInstruction": "चिकन सुखाएँ। हर तरफ़ 3 गहरे चीरे।",
+      "tip": "गहरे चीरों से मसाला हड्डी तक पहुँचता है और मोटे हिस्से बराबर पकते हैं।",
+      "alerts": []
+     }
+    },
+    "order": 1
+   },
+   {
+    "instruction": "First marinade: rub the chicken all over, and into the slashes, with the lemon juice, 1 tsp salt and 1 tsp Kashmiri chilli. Leave for 20 minutes.",
+    "chefInstruction": "Rub with lemon, 1 tsp salt, 1 tsp chilli. 20 min.",
+    "timerSec": 1200,
+    "tip": "The acid opens up the meat so the yogurt marinade can sink in.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Première marinade : frottez tout le poulet, y compris les entailles, avec le jus de citron, 1 c. à c. de sel et 1 c. à c. de piment. Laissez reposer 20 minutes.",
+      "chefInstruction": "Citron, 1 c. à c. sel, 1 c. à c. piment. 20 min.",
+      "tip": "L'acidité ouvre la viande pour que la marinade au yaourt pénètre.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Primer adobo: frota todo el pollo, también dentro de los cortes, con el zumo de limón, 1 cdta de sal y 1 cdta de chile. Deja 20 minutos.",
+      "chefInstruction": "Limón, 1 cdta sal, 1 cdta chile. 20 min.",
+      "tip": "El ácido abre la carne para que penetre el adobo de yogur.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Primeira marinada: esfregue todo o frango, também nos golpes, com o sumo de limão, 1 c. chá de sal e 1 c. chá de pimenta. Deixe 20 minutos.",
+      "chefInstruction": "Limão, 1 c. chá sal, 1 c. chá pimenta. 20 min.",
+      "tip": "O ácido abre a carne para a marinada de iogurte entrar.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "First marinade: rub di chicken everywhere, even inside di cuts, with lemon juice, 1 tsp salt and 1 tsp Kashmiri pepper. Leave am for 20 minutes.",
+      "chefInstruction": "Rub lemon, salt, pepper. 20 min.",
+      "tip": "Di lemon go open di meat make di yoghurt marinade fit enter.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "पहला मैरिनेड: चिकन पर और चीरों के अंदर नींबू का रस, 1 छोटा चम्मच नमक और 1 छोटा चम्मच कश्मीरी मिर्च अच्छी तरह मलें। 20 मिनट रखें।",
+      "chefInstruction": "नींबू, 1 छोटा चम्मच नमक, 1 छोटा चम्मच मिर्च मलें। 20 मिनट।",
+      "tip": "खटास मांस को खोलती है ताकि दही वाला मसाला अंदर तक जाए।",
+      "alerts": []
+     }
+    },
+    "order": 2
+   },
+   {
+    "instruction": "Meanwhile, heat the mustard oil in a small pan until it just starts to smoke, then take it off the heat and let it cool for 5 minutes.",
+    "chefInstruction": "Heat mustard oil to smoking. Cool 5 min.",
+    "timerSec": 300,
+    "tip": "Smoking mustard oil mellows its raw pungency — this is how North Indian cooks always use it.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Pendant ce temps, chauffez l'huile de moutarde dans une petite casserole jusqu'à ce qu'elle commence à fumer, puis retirez du feu et laissez refroidir 5 minutes.",
+      "chefInstruction": "Chauffer l'huile de moutarde jusqu'à fumée. Refroidir 5 min.",
+      "tip": "Faire fumer l'huile adoucit son piquant cru, comme en Inde du Nord.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Mientras, calienta el aceite de mostaza en un cazo hasta que empiece a humear, retíralo del fuego y deja enfriar 5 minutos.",
+      "chefInstruction": "Calentar aceite de mostaza hasta humear. Enfriar 5 min.",
+      "tip": "Humearlo suaviza su picor crudo, como hacen en el norte de la India.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Entretanto, aqueça o óleo de mostarda num tacho até começar a fumegar, retire do lume e deixe arrefecer 5 minutos.",
+      "chefInstruction": "Aquecer óleo de mostarda até fumegar. Arrefecer 5 min.",
+      "tip": "Fumegar o óleo suaviza o picante cru, como no norte da Índia.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Meanwhile, heat di mustard oil for small pot until e begin smoke small, then comot am from fire make e cool for 5 minutes.",
+      "chefInstruction": "Heat mustard oil till e smoke. Cool 5 min.",
+      "tip": "To smoke di mustard oil dey make di sharp taste calm down.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "इस बीच छोटे पैन में सरसों का तेल धुआँ उठने तक गरम करें, फिर आँच से उतारकर 5 मिनट ठंडा होने दें।",
+      "chefInstruction": "सरसों का तेल धुआँ उठने तक गरम करें। 5 मिनट ठंडा करें।",
+      "tip": "धुआँ उठने तक गरम करने से सरसों का कच्चापन चला जाता है — उत्तर भारत में यही तरीका है।",
+      "alerts": []
+     }
+    },
+    "order": 3
+   },
+   {
+    "instruction": "Second marinade: whisk the yogurt with the ginger-garlic paste, 1 tbsp Kashmiri chilli, tandoori masala, cumin, coriander, garam masala, turmeric, crushed kasuri methi, ½ tsp salt and the cooled mustard oil. Coat the chicken thickly, cover and refrigerate for at least 4 hours.",
+    "chefInstruction": "Whisk yogurt + pastes + spices + mustard oil. Coat chicken. Fridge 4 h+.",
+    "timerSec": 14400,
+    "tip": "Overnight (up to 24 hours) gives the most tender, deeply flavoured result.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Deuxième marinade : fouettez le yaourt avec la pâte ail-gingembre, 1 c. à s. de piment, les épices tandoori, le cumin, la coriandre, le garam masala, le curcuma, le kasuri methi écrasé, ½ c. à c. de sel et l'huile de moutarde refroidie. Enrobez généreusement le poulet, couvrez et réfrigérez au moins 4 heures.",
+      "chefInstruction": "Yaourt + pâtes + épices + huile de moutarde. Enrober. Frigo 4 h+.",
+      "tip": "Une nuit (jusqu'à 24 h) donne le résultat le plus tendre et parfumé.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Segundo adobo: bate el yogur con la pasta de ajo y jengibre, 1 cda de chile, las especias tandoori, el comino, el cilantro, el garam masala, la cúrcuma, el kasuri methi desmenuzado, ½ cdta de sal y el aceite de mostaza frío. Cubre bien el pollo, tapa y refrigera al menos 4 horas.",
+      "chefInstruction": "Yogur + pastas + especias + aceite de mostaza. Cubrir. Nevera 4 h+.",
+      "tip": "Toda la noche (hasta 24 h) da el resultado más tierno y sabroso.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Segunda marinada: bata o iogurte com a pasta de alho e gengibre, 1 c. sopa de pimenta, o tempero tandoori, o cominho, o coentro, o garam masala, o açafrão-da-terra, o kasuri methi esmagado, ½ c. chá de sal e o óleo de mostarda frio. Cubra bem o frango, tape e leve ao frigorífico pelo menos 4 horas.",
+      "chefInstruction": "Iogurte + pastas + especiarias + óleo de mostarda. Cobrir. Frigorífico 4 h+.",
+      "tip": "De um dia para o outro (até 24 h) fica mais tenro e saboroso.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Second marinade: whisk di yoghurt with ginger-garlic paste, 1 tbsp Kashmiri pepper, tandoori spice, cumin, coriander, garam masala, turmeric, crushed kasuri methi, ½ tsp salt and di cool mustard oil. Rub am thick for di chicken, cover am, put am for fridge at least 4 hours.",
+      "chefInstruction": "Mix yoghurt + spice + mustard oil. Coat chicken. Fridge 4 hrs+.",
+      "tip": "If you leave am overnight (reach 24 hours), e go soft and sweet pass.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "दूसरा मैरिनेड: दही में अदरक-लहसुन पेस्ट, 1 बड़ा चम्मच कश्मीरी मिर्च, तंदूरी मसाला, जीरा, धनिया, गरम मसाला, हल्दी, मसली हुई कसूरी मेथी, ½ छोटा चम्मच नमक और ठंडा सरसों का तेल फेंटें। चिकन पर मोटी परत लगाएँ, ढककर कम से कम 4 घंटे फ्रिज में रखें।",
+      "chefInstruction": "दही + पेस्ट + मसाले + सरसों तेल फेंटें। चिकन पर लगाएँ। 4 घंटे+ फ्रिज में।",
+      "tip": "रात भर (24 घंटे तक) रखने से चिकन सबसे नरम और स्वादिष्ट बनता है।",
+      "alerts": []
+     }
+    },
+    "order": 4
+   },
+   {
+    "instruction": "Take the chicken out of the fridge. Heat the oven to its highest setting — at least 240°C (220°C fan) — with a wire rack set over a foil-lined tray on the top shelf. Let it heat for 15 minutes.",
+    "chefInstruction": "Chicken out of fridge. Oven 240°C, rack over tray, 15 min.",
+    "timerSec": 900,
+    "tip": "Cooking on a rack lets hot air reach all sides, the closest a home oven gets to a tandoor.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Sortez le poulet du réfrigérateur. Préchauffez le four au maximum — au moins 240 °C (220 °C chaleur tournante) — avec une grille posée sur une plaque recouverte d'aluminium en haut du four. Laissez chauffer 15 minutes.",
+      "chefInstruction": "Sortir le poulet. Four 240 °C, grille sur plaque, 15 min.",
+      "tip": "La grille laisse l'air chaud circuler : c'est ce qui se rapproche le plus d'un tandoor.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Saca el pollo de la nevera. Calienta el horno al máximo — al menos 240 °C (220 °C con ventilador) — con una rejilla sobre una bandeja forrada de aluminio en la parte alta. Deja calentar 15 minutos.",
+      "chefInstruction": "Sacar pollo. Horno 240 °C, rejilla sobre bandeja, 15 min.",
+      "tip": "La rejilla deja pasar el aire caliente: lo más parecido a un tandoor en casa.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Tire o frango do frigorífico. Aqueça o forno no máximo — pelo menos 240 °C (220 °C ventilado) — com uma grelha sobre um tabuleiro forrado a alumínio na prateleira de cima. Deixe aquecer 15 minutos.",
+      "chefInstruction": "Tirar frango. Forno 240 °C, grelha sobre tabuleiro, 15 min.",
+      "tip": "A grelha deixa o ar quente circular — o mais perto de um tandoor em casa.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Bring di chicken out from fridge. Heat oven reach di highest — at least 240°C (220°C fan) — with wire rack on top tray wey you cover with foil, for di top shelf. Make e heat for 15 minutes.",
+      "chefInstruction": "Chicken out. Oven 240°C, rack on tray, 15 min.",
+      "tip": "Rack dey make hot air reach all side — na di closest thing to tandoor for house.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "चिकन फ्रिज से निकालें। ओवन को सबसे ज़्यादा तापमान — कम से कम 240°C (220°C फ़ैन) — पर गरम करें, ऊपर वाले खाने में फॉइल लगी ट्रे पर जाली रखें। 15 मिनट गरम होने दें।",
+      "chefInstruction": "चिकन बाहर निकालें। ओवन 240°C, ट्रे पर जाली, 15 मिनट।",
+      "tip": "जाली पर पकाने से गरम हवा हर तरफ़ पहुँचती है — घर में तंदूर के सबसे करीब।",
+      "alerts": []
+     }
+    },
+    "order": 5
+   },
+   {
+    "instruction": "Arrange the chicken on the rack, leaving space between pieces. Roast for 15 minutes.",
+    "chefInstruction": "Chicken on rack. Roast 15 min.",
+    "timerSec": 900,
+    "tip": "Shake off excess marinade first — too thick a coat steams instead of chars.",
+    "alerts": [
+     {
+      "atSec": 450,
+      "message": "Rotate the tray front-to-back now"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Disposez le poulet sur la grille en laissant de l'espace entre les morceaux. Rôtissez 15 minutes.",
+      "chefInstruction": "Poulet sur la grille. Rôtir 15 min.",
+      "tip": "Secouez l'excès de marinade : trop épaisse, elle cuit à la vapeur au lieu de griller.",
+      "alerts": [
+       "Tournez la plaque de l'avant vers l'arrière maintenant"
+      ]
+     },
+     "es": {
+      "instruction": "Coloca el pollo en la rejilla, con espacio entre las piezas. Asa 15 minutos.",
+      "chefInstruction": "Pollo en la rejilla. Asar 15 min.",
+      "tip": "Sacude el exceso de adobo: demasiado grueso se cuece al vapor en vez de tostarse.",
+      "alerts": [
+       "Gira la bandeja ahora"
+      ]
+     },
+     "pt": {
+      "instruction": "Disponha o frango na grelha, com espaço entre as peças. Asse 15 minutos.",
+      "chefInstruction": "Frango na grelha. Assar 15 min.",
+      "tip": "Sacuda o excesso de marinada — camada grossa coze a vapor em vez de tostar.",
+      "alerts": [
+       "Rode o tabuleiro agora"
+      ]
+     },
+     "pcm": {
+      "instruction": "Arrange di chicken for di rack, leave space between dem. Roast am for 15 minutes.",
+      "chefInstruction": "Chicken on rack. Roast 15 min.",
+      "tip": "Shake off extra marinade — if e too thick, e go steam instead of burn small.",
+      "alerts": [
+       "Turn di tray round now"
+      ]
+     },
+     "hi": {
+      "instruction": "चिकन को जाली पर टुकड़ों के बीच जगह छोड़कर रखें। 15 मिनट रोस्ट करें।",
+      "chefInstruction": "चिकन जाली पर। 15 मिनट रोस्ट करें।",
+      "tip": "अतिरिक्त मसाला झाड़ दें — बहुत मोटी परत भुनने के बजाय भाप में पकती है।",
+      "alerts": [
+       "अब ट्रे को आगे-पीछे घुमा दें"
+      ]
+     }
+    },
+    "order": 6
+   },
+   {
+    "instruction": "Brush the chicken generously with melted ghee, turn the pieces over, brush again and roast for another 10 minutes.",
+    "chefInstruction": "Baste with ghee, turn, baste. Roast 10 min.",
+    "timerSec": 600,
+    "tip": "This basting is called 'makhan lagana' — it keeps the meat juicy and helps the char.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Badigeonnez généreusement le poulet de ghee fondu, retournez les morceaux, badigeonnez à nouveau et rôtissez encore 10 minutes.",
+      "chefInstruction": "Badigeonner de ghee, retourner, badigeonner. 10 min.",
+      "tip": "Ce badigeonnage garde la viande juteuse et aide à griller.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Pinta el pollo con abundante ghee derretido, dale la vuelta, vuelve a pintar y asa 10 minutos más.",
+      "chefInstruction": "Pintar con ghee, voltear, pintar. 10 min.",
+      "tip": "Pintar con ghee mantiene la carne jugosa y ayuda a tostar.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Pincele o frango com bastante ghee derretido, vire as peças, pincele de novo e asse mais 10 minutos.",
+      "chefInstruction": "Pincelar com ghee, virar, pincelar. 10 min.",
+      "tip": "Pincelar com ghee mantém a carne suculenta e ajuda a tostar.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Rub plenty melted ghee for di chicken, turn am, rub again, roast am another 10 minutes.",
+      "chefInstruction": "Rub ghee, turn, rub. Roast 10 min.",
+      "tip": "Dis ghee rubbing dey keep di meat juicy and help am burn nice.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "चिकन पर पिघला घी अच्छी तरह लगाएँ, टुकड़े पलटें, फिर से लगाएँ और 10 मिनट और रोस्ट करें।",
+      "chefInstruction": "घी लगाएँ, पलटें, फिर लगाएँ। 10 मिनट।",
+      "tip": "इसे 'मक्खन लगाना' कहते हैं — मांस रसीला रहता है और अच्छे से भुनता है।",
+      "alerts": []
+     }
+    },
+    "order": 7
+   },
+   {
+    "instruction": "Switch the oven to grill (broiler) on high and cook for 3–4 minutes until the edges are charred in spots. Check the thickest part reads 75°C, or that the juices run clear.",
+    "chefInstruction": "Grill high 3–4 min to char. Check 75°C.",
+    "timerSec": 240,
+    "tip": "Stay by the oven — the line between charred and burnt is about 30 seconds.",
+    "alerts": [
+     {
+      "atSec": 120,
+      "message": "Check now — pull it out if the edges are already blackened"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Passez le four en mode gril à puissance maximale et cuisez 3 à 4 minutes jusqu'à ce que les bords soient grillés par endroits. Vérifiez 75 °C au cœur, ou que le jus soit clair.",
+      "chefInstruction": "Gril fort 3–4 min. Vérifier 75 °C.",
+      "tip": "Restez près du four : entre grillé et brûlé, il y a 30 secondes.",
+      "alerts": [
+       "Vérifiez maintenant : sortez-le si les bords sont déjà noircis"
+      ]
+     },
+     "es": {
+      "instruction": "Pon el horno en grill al máximo y cocina 3–4 minutos hasta que los bordes estén tostados en algunos puntos. Comprueba 75 °C en la parte más gruesa o que el jugo salga claro.",
+      "chefInstruction": "Grill fuerte 3–4 min. Comprobar 75 °C.",
+      "tip": "No te alejes: entre tostado y quemado hay unos 30 segundos.",
+      "alerts": [
+       "Comprueba ahora: sácalo si los bordes ya están negros"
+      ]
+     },
+     "pt": {
+      "instruction": "Mude o forno para grill no máximo e cozinhe 3–4 minutos até as bordas tostarem em alguns pontos. Confirme 75 °C na parte mais grossa ou que o suco sai claro.",
+      "chefInstruction": "Grill forte 3–4 min. Confirmar 75 °C.",
+      "tip": "Fique junto ao forno — entre tostado e queimado vão 30 segundos.",
+      "alerts": [
+       "Verifique agora — tire se as bordas já estiverem negras"
+      ]
+     },
+     "pcm": {
+      "instruction": "Change di oven to grill for high, cook am 3–4 minutes until di edge burn small for some places. Check say di thickest part reach 75°C or di juice clear.",
+      "chefInstruction": "Grill high 3–4 min. Check 75°C.",
+      "tip": "Stay near di oven — between nice burn and spoil na like 30 seconds.",
+      "alerts": [
+       "Check am now — comot am if di edge don black"
+      ]
+     },
+     "hi": {
+      "instruction": "ओवन को ग्रिल मोड पर तेज़ करें और 3–4 मिनट पकाएँ जब तक किनारे जगह-जगह से भुन न जाएँ। सबसे मोटे हिस्से में 75°C या साफ़ रस निकलना जाँचें।",
+      "chefInstruction": "तेज़ ग्रिल पर 3–4 मिनट। 75°C जाँचें।",
+      "tip": "ओवन के पास ही रहें — भुने और जले के बीच बस 30 सेकंड का फ़र्क है।",
+      "alerts": [
+       "अब जाँचें — किनारे काले हो गए हों तो निकाल लें"
+      ]
+     }
+    },
+    "order": 8
+   },
+   {
+    "instruction": "Optional smoky finish (dhungar): put the chicken in a large pot, set a small steel bowl in the middle, add a red-hot piece of charcoal, drizzle a few drops of ghee on it and cover tightly for 2 minutes.",
+    "chefInstruction": "Optional: coal smoke with ghee, covered 2 min.",
+    "timerSec": 120,
+    "tip": "Heat the charcoal on a gas flame with tongs; open a window and keep children away.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Finition fumée facultative (dhungar) : mettez le poulet dans une grande cocotte, posez au centre un petit bol en inox avec un morceau de charbon incandescent, versez quelques gouttes de ghee dessus et couvrez hermétiquement 2 minutes.",
+      "chefInstruction": "Facultatif : fumage au charbon et ghee, couvert 2 min.",
+      "tip": "Chauffez le charbon sur la flamme du gaz avec une pince ; aérez et éloignez les enfants.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Toque ahumado opcional (dhungar): pon el pollo en una olla grande, coloca en el centro un cuenco de acero con un carbón al rojo, echa unas gotas de ghee encima y tapa bien 2 minutos.",
+      "chefInstruction": "Opcional: ahumar con carbón y ghee, tapado 2 min.",
+      "tip": "Calienta el carbón en el fuego de gas con pinzas; ventila y aleja a los niños.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Toque fumado opcional (dhungar): ponha o frango numa panela grande, coloque ao centro uma taça de inox com um carvão em brasa, deite umas gotas de ghee e tape bem 2 minutos.",
+      "chefInstruction": "Opcional: fumar com carvão e ghee, tapado 2 min.",
+      "tip": "Aqueça o carvão na chama do gás com uma pinça; areje e afaste as crianças.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "If you want smoky taste (dhungar): put di chicken for big pot, put small steel bowl for middle, put one red-hot charcoal inside, drop small ghee on top and cover am tight for 2 minutes.",
+      "chefInstruction": "Optional: charcoal smoke with ghee, cover 2 min.",
+      "tip": "Heat di charcoal for gas fire with tong; open window and keep pikin far.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "वैकल्पिक धुँगार: चिकन को बड़े बर्तन में रखें, बीच में छोटी स्टील की कटोरी रखें, उसमें दहकता कोयला रखें, उस पर कुछ बूँद घी डालें और 2 मिनट कसकर ढक दें।",
+      "chefInstruction": "वैकल्पिक: कोयले और घी का धुँगार, 2 मिनट ढककर।",
+      "tip": "कोयला चिमटे से गैस पर गरम करें; खिड़की खोलें और बच्चों को दूर रखें।",
+      "alerts": []
+     }
+    },
+    "order": 9
+   },
+   {
+    "instruction": "Sprinkle the chicken with chaat masala and serve straight away with onion rings, lemon wedges and green mint chutney.",
+    "chefInstruction": "Chaat masala. Serve with onions, lemon, mint chutney.",
+    "timerSec": 0,
+    "tip": "Leftovers make the best butter chicken the next day.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Saupoudrez de chaat masala et servez aussitôt avec des rondelles d'oignon, des quartiers de citron et un chutney vert à la menthe.",
+      "chefInstruction": "Chaat masala. Servir avec oignons, citron, chutney menthe.",
+      "tip": "Les restes font le meilleur poulet au beurre le lendemain.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Espolvorea chaat masala y sirve enseguida con aros de cebolla, gajos de limón y chutney verde de hierbabuena.",
+      "chefInstruction": "Chaat masala. Servir con cebolla, limón, chutney de menta.",
+      "tip": "Las sobras hacen el mejor pollo a la mantequilla al día siguiente.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Polvilhe com chaat masala e sirva logo com rodelas de cebola, gomos de limão e chutney verde de hortelã.",
+      "chefInstruction": "Chaat masala. Servir com cebola, limão, chutney de hortelã.",
+      "tip": "As sobras dão o melhor frango com manteiga no dia seguinte.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Sprinkle chaat masala for di chicken, serve am sharp-sharp with onion rings, lemon and green mint chutney.",
+      "chefInstruction": "Chaat masala. Serve with onion, lemon, mint chutney.",
+      "tip": "Di one wey remain go make better butter chicken tomorrow.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "चिकन पर चाट मसाला छिड़कें और तुरंत प्याज़ के छल्लों, नींबू और हरी पुदीना चटनी के साथ परोसें।",
+      "chefInstruction": "चाट मसाला छिड़कें। प्याज़, नींबू, पुदीना चटनी के साथ परोसें।",
+      "tip": "बचे हुए तंदूरी चिकन से अगले दिन सबसे बढ़िया बटर चिकन बनता है।",
+      "alerts": []
+     }
+    },
+    "order": 10
+   }
+  ],
+  "nutrition": {
+   "kcal": 520,
+   "protein": 48.6,
+   "carbs": 11.7,
+   "fat": 31.3
+  },
+  "translations": {
+   "fr": {
+    "title": "Poulet tandoori",
+    "storySummary": "Né dans les fours en argile du Pendjab, ce poulet doublement mariné au citron et au yaourt épicé est rôti à feu vif puis fumé au charbon."
+   },
+   "es": {
+    "title": "Pollo tandoori",
+    "storySummary": "Nacido en los hornos de barro del Punyab, este pollo con doble adobo de limón y yogur especiado se asa a fuego intenso y se ahúma con carbón."
+   },
+   "pt": {
+    "title": "Frango tandoori",
+    "storySummary": "Nascido nos fornos de barro do Punjab, este frango com dupla marinada de limão e iogurte especiado é assado a fogo forte e fumado a carvão."
+   },
+   "pcm": {
+    "title": "Tandoori Chicken",
+    "storySummary": "E come from Punjab clay oven — chicken wey dem marinate two times with lemon and spicy yoghurt, roast for hot fire, like India own suya."
+   },
+   "hi": {
+    "title": "तंदूरी चिकन",
+    "storySummary": "पंजाब के मिट्टी के तंदूरों से आया यह चिकन नींबू और मसालेदार दही में दो बार मैरिनेट होकर तेज़ आँच पर भुनता है और कोयले के धुएँ से महकता है।"
+   }
+  },
+  "relatedRecipeIds": [
+   "india-butter-chicken",
+   "nigeria-suya",
+   "jamaica-jerk-chicken",
+   "turkey-adana-kebab"
+  ]
+ }
+]

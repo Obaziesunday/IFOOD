@@ -1,0 +1,33 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Content: readable by everyone, edited only from the console / admin SDK.
+    match /countries/{id} { allow read: if true; }
+    match /recipes/{id}   { allow read: if true; }
+    match /drinks/{id}    { allow read: if true; }
+    match /pantry/{id}    { allow read: if true; }
+    match /trending/{id}  { allow read: if true; }
+
+    // "Request this dish" / votes. Users can create or bump votes, not delete.
+    match /requested_dishes/{id} {
+      allow read: if true;
+      allow create, update: if request.auth != null
+        && request.resource.data.dishName is string
+        && request.resource.data.dishName.size() <= 80;
+    }
+    match /suggested_videos/{id} {
+      allow create: if request.auth != null
+        && request.resource.data.youtubeUrl is string
+        && request.resource.data.youtubeUrl.matches('https?://(www\\.)?(youtube\\.com|youtu\\.be)/.*');
+    }
+
+    // Per-user data.
+    match /plans/{id} {
+      allow read, write: if request.auth != null && id.matches(request.auth.uid + '_.*');
+    }
+    match /cook_sessions/{id} {
+      allow read: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow create, update: if request.auth != null && request.resource.data.userId == request.auth.uid;
+    }
+  }
+}

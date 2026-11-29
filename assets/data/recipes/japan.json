@@ -1,0 +1,4181 @@
+[
+  {
+    "id": "japan-tonkotsu-ramen",
+    "countryId": "japan",
+    "title": "Tonkotsu Ramen",
+    "slug": "tonkotsu-ramen",
+    "emoji": "🍜",
+    "imageUrl": "",
+    "difficulty": "chef",
+    "prepMin": 40,
+    "cookMin": 390,
+    "servings": 4,
+    "story": "Tonkotsu was born in the late 1930s-40s around Kurume and Hakata in Fukuoka, where yatai street stalls boiled pork bones so hard the broth turned milky white. It is a slow, steamy, all-day labour of love, and in Japan a good bowl is something people will queue for in the rain. This home version keeps the soul of it - a rolling boil, chashu pork and soy-marinated eggs - in an ordinary kitchen.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "soup",
+    "tags": [
+      "pork",
+      "soup",
+      "comfort",
+      "impressive"
+    ],
+    "spiceLevel": 1,
+    "ingredients": [
+      {
+        "key": "pork-bones",
+        "name": "Pork trotters & neck bones",
+        "amount": 2500,
+        "unit": "g",
+        "aisle": "meat",
+        "pantryId": "japan-tonkotsu-bones",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 800,
+          "protein": 60,
+          "carbs": 0,
+          "fat": 70
+        },
+        "cost": {
+          "uk": 7,
+          "us": 10,
+          "ng": 8500,
+          "gh": 115
+        },
+        "nameTranslations": {
+          "fr": "Pieds et os de cou de porc",
+          "es": "Manitas y huesos de cuello de cerdo",
+          "pt": "Pés e ossos de pescoço de porco",
+          "pcm": "Pig leg and neck bone",
+          "hi": "सूअर के पैर और गर्दन की हड्डियाँ"
+        }
+      },
+      {
+        "key": "onion",
+        "name": "Onion",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 60,
+          "protein": 1.6,
+          "carbs": 14,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.4,
+          "ng": 250,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Oignon",
+          "es": "Cebolla",
+          "pt": "Cebola",
+          "pcm": "Onion",
+          "hi": "प्याज़"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic",
+        "amount": 10,
+        "unit": "clove",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 45,
+          "protein": 2,
+          "carbs": 10,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.5,
+          "ng": 300,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Ail",
+          "es": "Ajo",
+          "pt": "Alho",
+          "pcm": "Garlic",
+          "hi": "लहसुन"
+        }
+      },
+      {
+        "key": "ginger",
+        "name": "Fresh ginger",
+        "amount": 40,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 32,
+          "protein": 0.7,
+          "carbs": 7,
+          "fat": 0.3
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.4,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Gingembre frais",
+          "es": "Jengibre fresco",
+          "pt": "Gengibre fresco",
+          "pcm": "Fresh ginger",
+          "hi": "ताज़ा अदरक"
+        }
+      },
+      {
+        "key": "leek",
+        "name": "Leek (green tops)",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 30,
+          "protein": 1,
+          "carbs": 7,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.6,
+          "us": 1,
+          "ng": 800,
+          "gh": 8
+        },
+        "nameTranslations": {
+          "fr": "Poireau (vert)",
+          "es": "Puerro (parte verde)",
+          "pt": "Alho-poró (parte verde)",
+          "pcm": "Leek (the green top)",
+          "hi": "लीक (हरा भाग)"
+        }
+      },
+      {
+        "key": "pork-belly",
+        "name": "Pork belly, skin off, rolled",
+        "amount": 400,
+        "unit": "g",
+        "aisle": "meat",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 2070,
+          "protein": 38,
+          "carbs": 0,
+          "fat": 212
+        },
+        "cost": {
+          "uk": 4,
+          "us": 5.6,
+          "ng": 3600,
+          "gh": 56
+        },
+        "nameTranslations": {
+          "fr": "Poitrine de porc",
+          "es": "Panceta de cerdo",
+          "pt": "Barriga de porco",
+          "pcm": "Pork belle meat",
+          "hi": "सूअर का पेट वाला मांस"
+        }
+      },
+      {
+        "key": "soy-sauce",
+        "name": "Japanese soy sauce",
+        "amount": 150,
+        "unit": "ml",
+        "aisle": "pantry",
+        "pantryId": "japan-soy-sauce",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 80,
+          "protein": 12,
+          "carbs": 7,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.9,
+          "us": 1.1,
+          "ng": 1500,
+          "gh": 18
+        },
+        "nameTranslations": {
+          "fr": "Sauce soja japonaise",
+          "es": "Salsa de soja japonesa",
+          "pt": "Molho de soja japonês",
+          "pcm": "Soy sauce",
+          "hi": "जापानी सोया सॉस"
+        }
+      },
+      {
+        "key": "mirin",
+        "name": "Mirin",
+        "amount": 100,
+        "unit": "ml",
+        "aisle": "pantry",
+        "pantryId": "japan-mirin",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 240,
+          "protein": 0.3,
+          "carbs": 43,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.9,
+          "us": 1.2,
+          "ng": 1500,
+          "gh": 18
+        },
+        "nameTranslations": {
+          "fr": "Mirin",
+          "es": "Mirin",
+          "pt": "Mirin",
+          "pcm": "Mirin (sweet rice wine)",
+          "hi": "मिरिन"
+        }
+      },
+      {
+        "key": "sake",
+        "name": "Cooking sake",
+        "amount": 100,
+        "unit": "ml",
+        "aisle": "pantry",
+        "pantryId": "japan-cooking-sake",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 130,
+          "protein": 0.5,
+          "carbs": 5,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 1.2,
+          "us": 1.5,
+          "ng": 900,
+          "gh": 10
+        },
+        "nameTranslations": {
+          "fr": "Saké de cuisine",
+          "es": "Sake para cocinar",
+          "pt": "Saquê culinário",
+          "pcm": "Cooking sake",
+          "hi": "कुकिंग साके"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "Sugar",
+        "amount": 30,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": 200,
+        "optional": false,
+        "nutrition": {
+          "kcal": 116,
+          "protein": 0,
+          "carbs": 30,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.05,
+          "ng": 60,
+          "gh": 0.6
+        },
+        "nameTranslations": {
+          "fr": "Sucre",
+          "es": "Azúcar",
+          "pt": "Açúcar",
+          "pcm": "Sugar",
+          "hi": "चीनी"
+        }
+      },
+      {
+        "key": "eggs",
+        "name": "Eggs",
+        "amount": 4,
+        "unit": "piece",
+        "aisle": "dairy",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 286,
+          "protein": 25,
+          "carbs": 1.5,
+          "fat": 20
+        },
+        "cost": {
+          "uk": 1,
+          "us": 1.5,
+          "ng": 600,
+          "gh": 8
+        },
+        "nameTranslations": {
+          "fr": "Œufs",
+          "es": "Huevos",
+          "pt": "Ovos",
+          "pcm": "Egg",
+          "hi": "अंडे"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "Fine sea salt",
+        "amount": 2,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.02,
+          "us": 0.02,
+          "ng": 20,
+          "gh": 0.2
+        },
+        "nameTranslations": {
+          "fr": "Sel fin",
+          "es": "Sal fina",
+          "pt": "Sal fino",
+          "pcm": "Salt",
+          "hi": "नमक"
+        }
+      },
+      {
+        "key": "noodles",
+        "name": "Fresh ramen noodles",
+        "amount": 520,
+        "unit": "g",
+        "aisle": "frozen",
+        "pantryId": "japan-ramen-noodles",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1508,
+          "protein": 52,
+          "carbs": 286,
+          "fat": 10
+        },
+        "cost": {
+          "uk": 3,
+          "us": 5,
+          "ng": 1200,
+          "gh": 20
+        },
+        "nameTranslations": {
+          "fr": "Nouilles ramen fraîches",
+          "es": "Fideos ramen frescos",
+          "pt": "Macarrão para lámen fresco",
+          "pcm": "Ramen noodles",
+          "hi": "ताज़ा रामेन नूडल्स"
+        }
+      },
+      {
+        "key": "menma",
+        "name": "Menma (seasoned bamboo shoots)",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "japan-menma",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 30,
+          "protein": 2,
+          "carbs": 5,
+          "fat": 0.5
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 1,
+          "ng": 800,
+          "gh": 10
+        },
+        "nameTranslations": {
+          "fr": "Menma (pousses de bambou)",
+          "es": "Menma (brotes de bambú)",
+          "pt": "Menma (broto de bambu)",
+          "pcm": "Bamboo shoot (menma)",
+          "hi": "मेन्मा (बांस के अंकुर)"
+        }
+      },
+      {
+        "key": "spring-onions",
+        "name": "Spring onions",
+        "amount": 4,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 20,
+          "protein": 1,
+          "carbs": 4.5,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 0.8,
+          "ng": 200,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Oignons nouveaux",
+          "es": "Cebolletas",
+          "pt": "Cebolinha",
+          "pcm": "Spring onion",
+          "hi": "हरा प्याज़"
+        }
+      },
+      {
+        "key": "nori",
+        "name": "Nori sheets",
+        "amount": 2,
+        "unit": "piece",
+        "aisle": "pantry",
+        "pantryId": "japan-nori",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 10,
+          "protein": 1.5,
+          "carbs": 1,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.65,
+          "us": 0.9,
+          "ng": 800,
+          "gh": 11
+        },
+        "nameTranslations": {
+          "fr": "Feuilles de nori",
+          "es": "Hojas de nori",
+          "pt": "Folhas de nori",
+          "pcm": "Nori (sea-weed sheet)",
+          "hi": "नोरी शीट"
+        }
+      },
+      {
+        "key": "sesame",
+        "name": "Toasted sesame seeds",
+        "amount": 1,
+        "unit": "tbsp",
+        "aisle": "spices",
+        "pantryId": "japan-sesame-seeds",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 52,
+          "protein": 1.6,
+          "carbs": 2,
+          "fat": 4.5
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Graines de sésame grillées",
+          "es": "Sésamo tostado",
+          "pt": "Gergelim torrado",
+          "pcm": "Roasted beniseed",
+          "hi": "भुने तिल"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Put the trotters and neck bones in your biggest pot, cover with cold water and bring to a hard boil. Boil for 10 minutes - lots of grey scum will rise. This blanching is what keeps the final broth clean, not murky.",
+        "chefInstruction": "Blanch bones in cold water to boil, 10 min.",
+        "timerSec": 600,
+        "tip": "Ask the butcher to split the trotters; the marrow and collagen come out much faster.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mettez les pieds et les os dans votre plus grande marmite, couvrez d'eau froide et portez à forte ébullition. Faites bouillir 10 minutes : beaucoup d'écume grise va monter. Ce blanchiment garde le bouillon propre.",
+            "chefInstruction": "Blanchir les os 10 min.",
+            "tip": "Demandez au boucher de fendre les pieds : le collagène sort bien plus vite.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Pon las manitas y los huesos en tu olla más grande, cúbrelos con agua fría y lleva a hervor fuerte. Hierve 10 minutos: subirá mucha espuma gris. Este blanqueado mantiene el caldo limpio.",
+            "chefInstruction": "Blanquear huesos 10 min.",
+            "tip": "Pide al carnicero que parta las manitas; el colágeno sale mucho más rápido.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Coloque os pés e os ossos na sua maior panela, cubra com água fria e leve a fervura forte. Ferva por 10 minutos: vai subir muita espuma cinza. Esse branqueamento deixa o caldo limpo.",
+            "chefInstruction": "Branquear ossos 10 min.",
+            "tip": "Peça ao açougueiro para partir os pés; o colágeno sai bem mais rápido.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Put the pig leg and bone for your biggest pot, cover am with cold water, make e boil well well. Boil am 10 minutes - plenty grey foam go rise. Dis first boil na wetin go make the soup clean.",
+            "chefInstruction": "Boil bone 10 min, throw water.",
+            "tip": "Tell butcher make e split the pig leg; the sweetness go comot quick.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "पैरों और हड्डियों को सबसे बड़े बर्तन में रखें, ठंडे पानी से ढकें और तेज़ उबाल लाएँ। 10 मिनट उबालें - बहुत सा भूरा झाग ऊपर आएगा। यह ब्लांचिंग शोरबे को साफ़ रखती है।",
+            "chefInstruction": "हड्डियाँ 10 मिनट ब्लांच करें।",
+            "tip": "कसाई से पैर बीच से कटवा लें; कोलेजन जल्दी निकलता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Drain everything into the sink. Rinse each bone under cold running water, scrubbing off any dark bits and blood, then scrub the pot clean too.",
+        "chefInstruction": "Drain, scrub bones and pot clean.",
+        "timerSec": 0,
+        "tip": "A chopstick helps push out dark marrow clots from the neck bones.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Égouttez tout dans l'évier. Rincez chaque os sous l'eau froide en frottant les parties sombres et le sang, puis lavez aussi la marmite.",
+            "chefInstruction": "Égoutter, frotter os et marmite.",
+            "tip": "Une baguette aide à retirer les caillots sombres des os du cou.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Escurre todo en el fregadero. Enjuaga cada hueso con agua fría, frotando las partes oscuras y la sangre, y lava también la olla.",
+            "chefInstruction": "Escurrir, limpiar huesos y olla.",
+            "tip": "Un palillo ayuda a sacar los coágulos oscuros de los huesos del cuello.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Escorra tudo na pia. Lave cada osso em água fria corrente, esfregando as partes escuras e o sangue, e lave bem a panela também.",
+            "chefInstruction": "Escorrer, limpar ossos e panela.",
+            "tip": "Um hashi ajuda a tirar os coágulos escuros dos ossos do pescoço.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Pour everything for sink. Wash each bone for cold water, scrub comot the black-black and blood, then wash the pot clean too.",
+            "chefInstruction": "Drain, wash bone and pot.",
+            "tip": "Use chopstick or small stick push out the dark blood wey dey inside bone.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "सब कुछ सिंक में छान दें। हर हड्डी को ठंडे बहते पानी में धोएँ, काले हिस्से और खून रगड़कर हटाएँ, फिर बर्तन भी साफ़ करें।",
+            "chefInstruction": "छानें, हड्डियाँ और बर्तन साफ़ करें।",
+            "tip": "गर्दन की हड्डियों से काले थक्के निकालने में चॉपस्टिक मदद करती है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Return the bones to the clean pot with 4 litres of fresh water. Bring to a rolling boil and keep it boiling hard, lid off, for 6 hours. The violent boil is what emulsifies fat and collagen into that creamy white tonkotsu. Top up with boiling water whenever the bones poke out.",
+        "chefInstruction": "Bones + 4 l water, hard rolling boil 6 h, lid off. Top up.",
+        "timerSec": 21600,
+        "tip": "Short on time? A pressure cooker on high for 90 minutes gets you about 80% of the way there.",
+        "alerts": [
+          {
+            "atSec": 3600,
+            "message": "Top up with boiling water so the bones stay covered"
+          },
+          {
+            "atSec": 10800,
+            "message": "Add the halved onion, garlic and ginger now"
+          },
+          {
+            "atSec": 18000,
+            "message": "Add the leek tops now and top up the water"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Remettez les os dans la marmite propre avec 4 litres d'eau. Portez à gros bouillon et laissez bouillir fort, sans couvercle, pendant 6 heures. C'est l'ébullition vive qui émulsionne gras et collagène en un bouillon blanc et crémeux. Rajoutez de l'eau bouillante dès que les os dépassent.",
+            "chefInstruction": "Os + 4 l d'eau, gros bouillon 6 h, sans couvercle.",
+            "tip": "Pressé ? Une cocotte-minute 90 minutes donne environ 80 % du résultat.",
+            "alerts": [
+              "Rajoutez de l'eau bouillante pour couvrir les os",
+              "Ajoutez maintenant l'oignon, l'ail et le gingembre",
+              "Ajoutez maintenant le vert de poireau et de l'eau"
+            ]
+          },
+          "es": {
+            "instruction": "Vuelve a poner los huesos en la olla limpia con 4 litros de agua. Lleva a hervor fuerte y mantenlo así, sin tapa, 6 horas. El hervor violento emulsiona grasa y colágeno en un caldo blanco y cremoso. Añade agua hirviendo cuando asomen los huesos.",
+            "chefInstruction": "Huesos + 4 l agua, hervor fuerte 6 h, sin tapa.",
+            "tip": "¿Poco tiempo? Una olla a presión 90 minutos te da casi el 80 % del resultado.",
+            "alerts": [
+              "Añade agua hirviendo para cubrir los huesos",
+              "Añade ahora la cebolla, el ajo y el jengibre",
+              "Añade ahora el puerro y más agua"
+            ]
+          },
+          "pt": {
+            "instruction": "Volte os ossos à panela limpa com 4 litros de água. Leve a fervura forte e mantenha assim, sem tampa, por 6 horas. É a fervura intensa que emulsiona gordura e colágeno no caldo branco e cremoso. Complete com água fervente sempre que os ossos aparecerem.",
+            "chefInstruction": "Ossos + 4 l água, fervura forte 6 h, sem tampa.",
+            "tip": "Sem tempo? Panela de pressão por 90 minutos chega a uns 80% do resultado.",
+            "alerts": [
+              "Complete com água fervente para cobrir os ossos",
+              "Adicione agora a cebola, o alho e o gengibre",
+              "Adicione agora o alho-poró e complete a água"
+            ]
+          },
+          "pcm": {
+            "instruction": "Put the bone back for the clean pot with 4 litres fresh water. Make e boil strong strong, no cover am, for 6 hours. Na that hard boiling dey turn the fat and bone sweetness to the white creamy soup. Anytime bone show for top, add hot water.",
+            "chefInstruction": "Bone + 4 l water, boil hard 6 hours, no cover.",
+            "tip": "No get time? Pressure pot for 90 minutes go give you almost the same thing.",
+            "alerts": [
+              "Add hot water make e cover the bone",
+              "Put the onion, garlic and ginger now",
+              "Put the leek now and add water"
+            ]
+          },
+          "hi": {
+            "instruction": "हड्डियों को साफ़ बर्तन में 4 लीटर ताज़े पानी के साथ वापस रखें। तेज़ उबाल पर, बिना ढक्कन, 6 घंटे उबालें। यही तेज़ उबाल चर्बी और कोलेजन को मलाईदार सफ़ेद शोरबे में बदलता है। जब भी हड्डियाँ ऊपर दिखें, उबलता पानी डालें।",
+            "chefInstruction": "हड्डियाँ + 4 लीटर पानी, 6 घंटे तेज़ उबाल।",
+            "tip": "समय कम है? प्रेशर कुकर में 90 मिनट से लगभग 80% नतीजा मिल जाता है।",
+            "alerts": [
+              "हड्डियाँ ढकने तक उबलता पानी डालें",
+              "अब आधा कटा प्याज़, लहसुन और अदरक डालें",
+              "अब लीक का हरा भाग डालें और पानी भरें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Meanwhile make the chashu pork: tie the belly into a tight roll with string. Brown it all over in a dry pan for 8 minutes, then put it in a small pan with the soy sauce, mirin, sake, sugar and 300 ml water. Cover with a lid slightly ajar and simmer gently for 2 hours.",
+        "chefInstruction": "Tie belly, brown 8 min, simmer in soy-mirin-sake-sugar + 300 ml water 2 h.",
+        "timerSec": 7200,
+        "tip": "Keep the braising liquid - it becomes your egg marinade and your tare (ramen seasoning).",
+        "alerts": [
+          {
+            "atSec": 3600,
+            "message": "Turn the pork over in the liquid"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Pendant ce temps, préparez le chashu : roulez et ficelez la poitrine. Dorez-la 8 minutes dans une poêle sèche, puis mettez-la dans une petite casserole avec la sauce soja, le mirin, le saké, le sucre et 300 ml d'eau. Couvercle entrouvert, mijotez doucement 2 heures.",
+            "chefInstruction": "Ficeler, dorer 8 min, mijoter 2 h dans soja-mirin-saké.",
+            "tip": "Gardez le jus de cuisson : il sert de marinade aux œufs et de tare.",
+            "alerts": [
+              "Retournez le porc dans le jus"
+            ]
+          },
+          "es": {
+            "instruction": "Mientras tanto haz el chashu: enrolla la panceta y átala con hilo. Dórala 8 minutos en una sartén seca y ponla en un cazo con la soja, el mirin, el sake, el azúcar y 300 ml de agua. Con la tapa entreabierta, cuece suave 2 horas.",
+            "chefInstruction": "Atar panceta, dorar 8 min, guisar 2 h en soja-mirin-sake.",
+            "tip": "Guarda el líquido: será la marinada de los huevos y tu tare.",
+            "alerts": [
+              "Dale la vuelta al cerdo en el líquido"
+            ]
+          },
+          "pt": {
+            "instruction": "Enquanto isso, faça o chashu: enrole a barriga e amarre com barbante. Doure por 8 minutos numa frigideira seca e coloque numa panela pequena com o shoyu, o mirin, o saquê, o açúcar e 300 ml de água. Com a tampa entreaberta, cozinhe em fogo baixo por 2 horas.",
+            "chefInstruction": "Amarrar, dourar 8 min, cozinhar 2 h em shoyu-mirin-saquê.",
+            "tip": "Guarde o caldo do cozimento: vira marinada dos ovos e o seu tare.",
+            "alerts": [
+              "Vire a carne de porco no caldo"
+            ]
+          },
+          "pcm": {
+            "instruction": "As the soup dey boil, make the chashu pork: roll the belle meat tight, tie am with rope. Fry am dry for pan 8 minutes make all side brown, then put am for small pot with soy sauce, mirin, sake, sugar and 300 ml water. Cover am small, cook am soft for 2 hours.",
+            "chefInstruction": "Tie pork, brown 8 min, cook inside soy-mirin 2 hours.",
+            "tip": "No throw the pork water - na im you go use soak egg and season the soup.",
+            "alerts": [
+              "Turn the pork for the pot now"
+            ]
+          },
+          "hi": {
+            "instruction": "इस बीच चाशू पोर्क बनाएँ: पेट वाले मांस को कसकर रोल करें और धागे से बाँधें। सूखे पैन में 8 मिनट हर तरफ़ से भूनें, फिर छोटे बर्तन में सोया सॉस, मिरिन, साके, चीनी और 300 मिली पानी के साथ रखें। ढक्कन थोड़ा खुला रखकर 2 घंटे धीमी आँच पर पकाएँ।",
+            "chefInstruction": "रोल बाँधें, 8 मिनट भूनें, सोया-मिरिन में 2 घंटे पकाएँ।",
+            "tip": "पकाने का रस बचाकर रखें - यही अंडों का मैरिनेड और टारे बनेगा।",
+            "alerts": [
+              "मांस को रस में पलट दें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Make the ramen eggs: lower the fridge-cold eggs into boiling water and cook for exactly 6 minutes 30 seconds. Move them straight into iced water, peel, then sit them in a bowl with 150 ml of the cooled pork braising liquid for at least 4 hours.",
+        "chefInstruction": "Eggs: boil 6:30, ice bath, peel, marinate in braising liquid 4 h+.",
+        "timerSec": 390,
+        "tip": "Prick the round end with a pin first - the shells slip off much more easily.",
+        "alerts": [
+          {
+            "atSec": 330,
+            "message": "Get the bowl of iced water ready"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Œufs à ramen : plongez les œufs sortis du frigo dans l'eau bouillante, 6 minutes 30 exactement. Passez-les directement dans l'eau glacée, écalez-les, puis laissez-les au moins 4 heures dans 150 ml de jus de porc refroidi.",
+            "chefInstruction": "Œufs : 6 min 30, eau glacée, écaler, mariner 4 h.",
+            "tip": "Piquez le côté arrondi avec une épingle : la coquille part plus facilement.",
+            "alerts": [
+              "Préparez le bol d'eau glacée"
+            ]
+          },
+          "es": {
+            "instruction": "Huevos de ramen: mete los huevos fríos de nevera en agua hirviendo y cuécelos exactamente 6 minutos 30 segundos. Pásalos a agua con hielo, pélalos y déjalos al menos 4 horas en 150 ml del líquido del cerdo ya frío.",
+            "chefInstruction": "Huevos: 6:30, agua helada, pelar, marinar 4 h.",
+            "tip": "Pincha el lado redondo con un alfiler: se pelan mucho mejor.",
+            "alerts": [
+              "Prepara el bol de agua con hielo"
+            ]
+          },
+          "pt": {
+            "instruction": "Ovos de lámen: coloque os ovos gelados na água fervente e cozinhe exatamente 6 minutos e 30 segundos. Passe direto para água com gelo, descasque e deixe pelo menos 4 horas em 150 ml do caldo do porco já frio.",
+            "chefInstruction": "Ovos: 6:30, água gelada, descascar, marinar 4 h.",
+            "tip": "Fure a ponta arredondada com um alfinete: a casca sai bem mais fácil.",
+            "alerts": [
+              "Prepare a tigela de água com gelo"
+            ]
+          },
+          "pcm": {
+            "instruction": "Ramen egg: put the cold egg for boiling water, cook am exactly 6 minutes 30 seconds. Carry am go ice water sharp sharp, peel am, then soak am for 150 ml of the cold pork water for at least 4 hours.",
+            "chefInstruction": "Egg: boil 6:30, ice water, peel, soak 4 hours.",
+            "tip": "Use pin make small hole for the round side - the shell go comot easy.",
+            "alerts": [
+              "Prepare the ice water bowl now"
+            ]
+          },
+          "hi": {
+            "instruction": "रामेन अंडे: फ्रिज के ठंडे अंडों को उबलते पानी में डालें और ठीक 6 मिनट 30 सेकंड पकाएँ। तुरंत बर्फ़ के पानी में डालें, छीलें, फिर ठंडे पोर्क रस के 150 मिली में कम से कम 4 घंटे रखें।",
+            "chefInstruction": "अंडे: 6:30 उबालें, बर्फ़ का पानी, छीलें, 4 घंटे मैरिनेट।",
+            "tip": "गोल सिरे में पिन से छेद करें - छिलका आसानी से उतरता है।",
+            "alerts": [
+              "बर्फ़ के पानी का कटोरा तैयार रखें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 6,
+        "instruction": "When the broth has boiled for 6 hours it should be opaque and milky, about 2 litres. Strain it through a fine sieve, pressing gently on the bones. If it tastes thin, boil it hard for another 15 minutes to reduce. Season lightly with the salt.",
+        "chefInstruction": "Strain broth (~2 l). Reduce 15 min if thin. Salt lightly.",
+        "timerSec": 900,
+        "tip": "Broth tastes under-seasoned on its own - the tare in the bowl does the real seasoning.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Après 6 heures, le bouillon doit être opaque et laiteux, environ 2 litres. Filtrez-le au chinois en pressant doucement les os. S'il manque de corps, faites-le réduire à gros bouillon 15 minutes. Salez légèrement.",
+            "chefInstruction": "Filtrer (~2 l). Réduire 15 min si besoin. Saler.",
+            "tip": "Seul, le bouillon paraît fade : c'est la tare dans le bol qui assaisonne.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Tras 6 horas el caldo debe estar opaco y lechoso, unos 2 litros. Cuélalo con un colador fino presionando suave los huesos. Si sabe aguado, hiérvelo fuerte 15 minutos más para reducir. Sala un poco.",
+            "chefInstruction": "Colar (~2 l). Reducir 15 min si hace falta. Salar.",
+            "tip": "El caldo solo parece soso: el tare del bol es lo que sazona.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Depois de 6 horas o caldo deve estar opaco e leitoso, uns 2 litros. Coe numa peneira fina pressionando levemente os ossos. Se estiver ralo, ferva forte mais 15 minutos para reduzir. Tempere com um pouco de sal.",
+            "chefInstruction": "Coar (~2 l). Reduzir 15 min se ralo. Salgar.",
+            "tip": "O caldo sozinho parece sem sal: quem tempera é o tare na tigela.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "After 6 hours the soup suppose don white like milk, about 2 litres. Sieve am, press the bone small. If e taste like water, boil am hard another 15 minutes make e thick. Add small salt.",
+            "chefInstruction": "Sieve soup. Boil 15 min more if e light. Small salt.",
+            "tip": "The soup alone go taste somehow - na the tare for bowl go season am proper.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "6 घंटे बाद शोरबा अपारदर्शी और दूधिया होना चाहिए, लगभग 2 लीटर। बारीक छलनी से छानें, हड्डियों को हल्का दबाएँ। अगर पतला लगे तो 15 मिनट और तेज़ उबालकर गाढ़ा करें। हल्का नमक डालें।",
+            "chefInstruction": "शोरबा छानें। पतला हो तो 15 मिनट और उबालें।",
+            "tip": "शोरबा अकेले फीका लगता है - असली स्वाद कटोरे का टारे देता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 7,
+        "instruction": "Lift out the chashu, let it cool for 10 minutes, then remove the string and slice into 5 mm rounds. Mix 8 tablespoons of the braising liquid as your tare and slice the spring onions and cut the nori into rectangles.",
+        "chefInstruction": "Rest chashu 10 min, slice 5 mm. Tare = 8 tbsp braising liquid. Slice toppings.",
+        "timerSec": 600,
+        "tip": "Blowtorch or grill the chashu slices for 30 seconds for a smoky edge.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Sortez le chashu, laissez-le refroidir 10 minutes, retirez la ficelle et coupez des tranches de 5 mm. Gardez 8 cuillères à soupe de jus comme tare, émincez les oignons nouveaux et coupez le nori en rectangles.",
+            "chefInstruction": "Reposer 10 min, trancher 5 mm. Tare = 8 c. à s. de jus.",
+            "tip": "Passez les tranches au chalumeau ou au gril 30 secondes pour un goût fumé.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Saca el chashu, déjalo enfriar 10 minutos, quita el hilo y córtalo en rodajas de 5 mm. Reserva 8 cucharadas del líquido como tare, pica las cebolletas y corta el nori en rectángulos.",
+            "chefInstruction": "Reposar 10 min, cortar 5 mm. Tare = 8 cdas de líquido.",
+            "tip": "Pasa las rodajas por soplete o grill 30 segundos para un toque ahumado.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Retire o chashu, deixe esfriar 10 minutos, tire o barbante e corte rodelas de 5 mm. Separe 8 colheres de sopa do caldo como tare, fatie a cebolinha e corte o nori em retângulos.",
+            "chefInstruction": "Descansar 10 min, fatiar 5 mm. Tare = 8 colheres de caldo.",
+            "tip": "Passe as fatias no maçarico ou grelha por 30 segundos para um toque defumado.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Comot the chashu, make e cool 10 minutes, cut the rope, slice am round round 5 mm. Keep 8 spoon of the pork water as tare, slice spring onion, cut nori small small.",
+            "chefInstruction": "Cool pork 10 min, slice. Tare = 8 spoon pork water.",
+            "tip": "Put the slice for grill 30 seconds make e get smoky taste.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "चाशू निकालें, 10 मिनट ठंडा होने दें, धागा हटाएँ और 5 मिमी के गोल टुकड़े काटें। 8 बड़े चम्मच पकाने का रस टारे के रूप में रखें, हरा प्याज़ काटें और नोरी के आयताकार टुकड़े काटें।",
+            "chefInstruction": "10 मिनट ठंडा करें, 5 मिमी काटें। टारे = 8 बड़े चम्मच रस।",
+            "tip": "धुएँदार स्वाद के लिए टुकड़ों को 30 सेकंड ग्रिल करें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 8,
+        "instruction": "Bring a separate large pan of unsalted water to a rolling boil and put 4 bowls in a warm oven. Cook the noodles for 90 seconds to 2 minutes (check the packet) and drain them very well, shaking off all the water.",
+        "chefInstruction": "Boil noodles 2 min in separate pot. Drain hard. Warm bowls.",
+        "timerSec": 120,
+        "tip": "Never cook the noodles in the broth - the starch makes it gluey.",
+        "alerts": [
+          {
+            "atSec": 90,
+            "message": "Taste a noodle - it should still have bite"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Portez une autre grande casserole d'eau non salée à ébullition et mettez 4 bols au four tiède. Cuisez les nouilles 90 secondes à 2 minutes (voir paquet) et égouttez-les très bien.",
+            "chefInstruction": "Nouilles 2 min dans une autre eau. Bien égoutter.",
+            "tip": "Ne cuisez jamais les nouilles dans le bouillon : l'amidon le rend pâteux.",
+            "alerts": [
+              "Goûtez une nouille : elle doit rester ferme"
+            ]
+          },
+          "es": {
+            "instruction": "Hierve otra olla grande de agua sin sal y calienta 4 boles en el horno. Cuece los fideos de 90 segundos a 2 minutos (mira el paquete) y escúrrelos muy bien.",
+            "chefInstruction": "Fideos 2 min en otra olla. Escurrir bien.",
+            "tip": "Nunca cuezas los fideos en el caldo: el almidón lo espesa.",
+            "alerts": [
+              "Prueba un fideo: debe seguir firme"
+            ]
+          },
+          "pt": {
+            "instruction": "Ferva outra panela grande de água sem sal e aqueça 4 tigelas no forno. Cozinhe o macarrão de 90 segundos a 2 minutos (veja a embalagem) e escorra muito bem.",
+            "chefInstruction": "Macarrão 2 min em outra panela. Escorrer bem.",
+            "tip": "Nunca cozinhe o macarrão no caldo: o amido deixa tudo grudento.",
+            "alerts": [
+              "Prove um fio: deve estar firme"
+            ]
+          },
+          "pcm": {
+            "instruction": "Boil another big pot of water wey no get salt, put 4 bowl for warm oven. Cook the noodles 90 seconds reach 2 minutes, drain am well well.",
+            "chefInstruction": "Noodles 2 min for another pot. Drain well.",
+            "tip": "No cook noodles inside the soup - e go make am thick like pap.",
+            "alerts": [
+              "Taste one noodle - e still suppose get small strength"
+            ]
+          },
+          "hi": {
+            "instruction": "अलग बड़े बर्तन में बिना नमक का पानी उबालें और 4 कटोरे गुनगुने ओवन में रखें। नूडल्स 90 सेकंड से 2 मिनट पकाएँ (पैकेट देखें) और पानी अच्छी तरह झाड़ दें।",
+            "chefInstruction": "नूडल्स अलग बर्तन में 2 मिनट। अच्छे से छानें।",
+            "tip": "नूडल्स शोरबे में कभी न पकाएँ - स्टार्च उसे चिपचिपा बना देता है।",
+            "alerts": [
+              "एक नूडल चखें - थोड़ा कड़ापन रहना चाहिए"
+            ]
+          }
+        }
+      },
+      {
+        "order": 9,
+        "instruction": "Assemble fast: 2 tablespoons of tare in each hot bowl, then 400 ml of piping-hot broth, stir. Add the noodles and fold them neatly, then top with chashu, a halved egg, menma, spring onion, nori and sesame. Eat straight away, slurping is encouraged.",
+        "chefInstruction": "Bowl: 2 tbsp tare + 400 ml broth, noodles, chashu, egg, menma, onion, nori, sesame. Serve now.",
+        "timerSec": 0,
+        "tip": "Extra broth freezes well for a month - next time, ramen night is 15 minutes.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Montez vite : 2 cuillères à soupe de tare dans chaque bol chaud, puis 400 ml de bouillon brûlant, mélangez. Ajoutez les nouilles, puis chashu, demi-œuf, menma, oignon nouveau, nori et sésame. Mangez tout de suite, aspirer bruyamment est permis.",
+            "chefInstruction": "Bol : 2 c. à s. tare + 400 ml bouillon, nouilles, garnitures.",
+            "tip": "Le bouillon restant se congèle un mois : la prochaine fois, ramen en 15 minutes.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Monta rápido: 2 cucharadas de tare en cada bol caliente, luego 400 ml de caldo hirviendo y remueve. Añade los fideos y cubre con chashu, medio huevo, menma, cebolleta, nori y sésamo. Come enseguida; sorber está permitido.",
+            "chefInstruction": "Bol: 2 cdas tare + 400 ml caldo, fideos, toppings.",
+            "tip": "El caldo sobrante se congela un mes: el próximo ramen, en 15 minutos.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Monte rápido: 2 colheres de sopa de tare em cada tigela quente, depois 400 ml de caldo bem quente e misture. Junte o macarrão e cubra com chashu, meio ovo, menma, cebolinha, nori e gergelim. Coma na hora; sorver fazendo barulho é permitido.",
+            "chefInstruction": "Tigela: 2 colheres tare + 400 ml caldo, macarrão, coberturas.",
+            "tip": "O caldo que sobrar congela por um mês: o próximo lámen sai em 15 minutos.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Arrange am quick: 2 spoon tare for each hot bowl, then 400 ml hot soup, stir. Put the noodles, then chashu, half egg, menma, spring onion, nori and sesame. Chop am sharp sharp - to suck noodles with noise na correct.",
+            "chefInstruction": "Bowl: 2 spoon tare + 400 ml soup, noodles, toppings. Chop now.",
+            "tip": "Remaining soup fit stay for freezer one month - next ramen na 15 minutes.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "जल्दी सजाएँ: हर गरम कटोरे में 2 बड़े चम्मच टारे, फिर 400 मिली खौलता शोरबा, मिलाएँ। नूडल्स डालें, ऊपर चाशू, आधा अंडा, मेन्मा, हरा प्याज़, नोरी और तिल। तुरंत खाएँ - सुड़ककर खाना यहाँ ठीक है।",
+            "chefInstruction": "कटोरा: 2 चम्मच टारे + 400 मिली शोरबा, नूडल्स, टॉपिंग।",
+            "tip": "बचा शोरबा एक महीने फ्रीज़ हो सकता है - अगली बार रामेन 15 मिनट में।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 1377,
+      "protein": 49.8,
+      "carbs": 105.8,
+      "fat": 79.5
+    },
+    "translations": {
+      "fr": {
+        "title": "Ramen tonkotsu",
+        "storySummary": "Né à Kurume et Hakata (Fukuoka), ce bouillon d'os de porc bouilli des heures devient blanc et crémeux."
+      },
+      "es": {
+        "title": "Ramen tonkotsu",
+        "storySummary": "Nacido en Kurume y Hakata (Fukuoka), un caldo de huesos de cerdo hervido durante horas hasta volverse blanco y cremoso."
+      },
+      "pt": {
+        "title": "Lámen tonkotsu",
+        "storySummary": "Nascido em Kurume e Hakata (Fukuoka), um caldo de ossos de porco fervido por horas até ficar branco e cremoso."
+      },
+      "pcm": {
+        "title": "Tonkotsu Ramen",
+        "storySummary": "Dis pig-bone soup from Fukuoka, Japan, dey boil for hours till e white like milk - na sweet noodle soup."
+      },
+      "hi": {
+        "title": "टोंकोत्सु रामेन",
+        "storySummary": "फ़ुकुओका के कुरुमे और हकाता से आया, घंटों उबले सूअर की हड्डियों का दूधिया, मलाईदार शोरबा।"
+      }
+    },
+    "relatedRecipeIds": [
+      "japan-gyoza",
+      "nigeria-pepper-soup",
+      "mexico-pozole"
+    ]
+  },
+  {
+    "id": "japan-sushi-rolls",
+    "countryId": "japan",
+    "title": "Sushi Rolls (Maki)",
+    "slug": "sushi-rolls",
+    "emoji": "🍣",
+    "imageUrl": "",
+    "difficulty": "intermediate",
+    "prepMin": 50,
+    "cookMin": 25,
+    "servings": 4,
+    "story": "Sushi began as fish preserved in fermenting rice, and by the Edo period Tokyo street stalls were selling quick vinegared-rice sushi as fast food. Rolled maki-zushi, wrapped in crisp nori, became a home favourite for picnics, school trips and festivals. Rolling them together at the table is half the fun.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "main",
+    "tags": [
+      "fish",
+      "seafood",
+      "rice",
+      "party",
+      "healthy"
+    ],
+    "spiceLevel": 0,
+    "ingredients": [
+      {
+        "key": "sushi-rice",
+        "name": "Sushi rice (Japanese short-grain)",
+        "amount": 450,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "japan-sushi-rice",
+        "gPerCup": 200,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1620,
+          "protein": 29,
+          "carbs": 360,
+          "fat": 2.5
+        },
+        "cost": {
+          "uk": 2.25,
+          "us": 4,
+          "ng": 2700,
+          "gh": 36
+        },
+        "nameTranslations": {
+          "fr": "Riz à sushi",
+          "es": "Arroz para sushi",
+          "pt": "Arroz para sushi",
+          "pcm": "Sushi rice",
+          "hi": "सुशी चावल"
+        }
+      },
+      {
+        "key": "rice-vinegar",
+        "name": "Rice vinegar",
+        "amount": 75,
+        "unit": "ml",
+        "aisle": "pantry",
+        "pantryId": "japan-rice-vinegar",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 14,
+          "protein": 0,
+          "carbs": 0.6,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.5,
+          "ng": 600,
+          "gh": 4
+        },
+        "nameTranslations": {
+          "fr": "Vinaigre de riz",
+          "es": "Vinagre de arroz",
+          "pt": "Vinagre de arroz",
+          "pcm": "Rice vinegar",
+          "hi": "राइस विनेगर"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "Sugar",
+        "amount": 30,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": 200,
+        "optional": false,
+        "nutrition": {
+          "kcal": 116,
+          "protein": 0,
+          "carbs": 30,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.05,
+          "ng": 60,
+          "gh": 0.6
+        },
+        "nameTranslations": {
+          "fr": "Sucre",
+          "es": "Azúcar",
+          "pt": "Açúcar",
+          "pcm": "Sugar",
+          "hi": "चीनी"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "Fine sea salt",
+        "amount": 8,
+        "unit": "g",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.02,
+          "us": 0.02,
+          "ng": 20,
+          "gh": 0.2
+        },
+        "nameTranslations": {
+          "fr": "Sel fin",
+          "es": "Sal fina",
+          "pt": "Sal fino",
+          "pcm": "Salt",
+          "hi": "नमक"
+        }
+      },
+      {
+        "key": "nori",
+        "name": "Nori sheets",
+        "amount": 6,
+        "unit": "piece",
+        "aisle": "pantry",
+        "pantryId": "japan-nori",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 30,
+          "protein": 4.5,
+          "carbs": 3,
+          "fat": 0.3
+        },
+        "cost": {
+          "uk": 2,
+          "us": 2.7,
+          "ng": 2400,
+          "gh": 33
+        },
+        "nameTranslations": {
+          "fr": "Feuilles de nori",
+          "es": "Hojas de nori",
+          "pt": "Folhas de nori",
+          "pcm": "Nori (sea-weed sheet)",
+          "hi": "नोरी शीट"
+        }
+      },
+      {
+        "key": "salmon",
+        "name": "Sushi-grade salmon fillet, skinless",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "fish",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 520,
+          "protein": 50,
+          "carbs": 0,
+          "fat": 34
+        },
+        "cost": {
+          "uk": 6,
+          "us": 9,
+          "ng": 9000,
+          "gh": 90
+        },
+        "nameTranslations": {
+          "fr": "Filet de saumon qualité sushi",
+          "es": "Salmón apto para sushi",
+          "pt": "Salmão próprio para sushi",
+          "pcm": "Salmon fish (sushi quality)",
+          "hi": "सुशी-ग्रेड सैल्मन फ़िले"
+        }
+      },
+      {
+        "key": "cucumber",
+        "name": "Cucumber",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 45,
+          "protein": 2,
+          "carbs": 11,
+          "fat": 0.3
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 0.8,
+          "ng": 300,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Concombre",
+          "es": "Pepino",
+          "pt": "Pepino",
+          "pcm": "Cucumber",
+          "hi": "खीरा"
+        }
+      },
+      {
+        "key": "avocado",
+        "name": "Ripe avocado",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 240,
+          "protein": 3,
+          "carbs": 13,
+          "fat": 22
+        },
+        "cost": {
+          "uk": 0.8,
+          "us": 1.5,
+          "ng": 700,
+          "gh": 5
+        },
+        "nameTranslations": {
+          "fr": "Avocat mûr",
+          "es": "Aguacate maduro",
+          "pt": "Abacate maduro",
+          "pcm": "Ripe avocado (pear)",
+          "hi": "पका एवोकाडो"
+        }
+      },
+      {
+        "key": "sesame",
+        "name": "Toasted sesame seeds",
+        "amount": 1,
+        "unit": "tbsp",
+        "aisle": "spices",
+        "pantryId": "japan-sesame-seeds",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 52,
+          "protein": 1.6,
+          "carbs": 2,
+          "fat": 4.5
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Graines de sésame grillées",
+          "es": "Sésamo tostado",
+          "pt": "Gergelim torrado",
+          "pcm": "Roasted beniseed",
+          "hi": "भुने तिल"
+        }
+      },
+      {
+        "key": "soy-sauce",
+        "name": "Japanese soy sauce, to serve",
+        "amount": 60,
+        "unit": "ml",
+        "aisle": "pantry",
+        "pantryId": "japan-soy-sauce",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 32,
+          "protein": 5,
+          "carbs": 3,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.4,
+          "us": 0.45,
+          "ng": 600,
+          "gh": 7
+        },
+        "nameTranslations": {
+          "fr": "Sauce soja japonaise",
+          "es": "Salsa de soja japonesa",
+          "pt": "Molho de soja japonês",
+          "pcm": "Soy sauce",
+          "hi": "जापानी सोया सॉस"
+        }
+      },
+      {
+        "key": "ginger",
+        "name": "Pickled sushi ginger (gari)",
+        "amount": 40,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "japan-pickled-ginger",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 20,
+          "protein": 0,
+          "carbs": 5,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 1,
+          "ng": 500,
+          "gh": 6
+        },
+        "nameTranslations": {
+          "fr": "Gingembre mariné",
+          "es": "Jengibre encurtido",
+          "pt": "Gengibre em conserva",
+          "pcm": "Pickled ginger",
+          "hi": "अचारी अदरक (गारी)"
+        }
+      },
+      {
+        "key": "wasabi",
+        "name": "Wasabi paste",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "pantry",
+        "pantryId": "japan-wasabi",
+        "gPerCup": null,
+        "optional": true,
+        "nutrition": {
+          "kcal": 10,
+          "protein": 0,
+          "carbs": 2,
+          "fat": 0.3
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.2,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Pâte de wasabi",
+          "es": "Pasta de wasabi",
+          "pt": "Pasta de wasabi",
+          "pcm": "Wasabi paste",
+          "hi": "वसाबी पेस्ट"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Put the rice in a bowl, cover with cold water, swirl with your hand and pour off the cloudy water. Repeat 4-5 times until the water runs almost clear, then drain and leave the rice to soak in 500 ml fresh water for 30 minutes.",
+        "chefInstruction": "Rinse rice 4-5x till clear. Soak in 500 ml water 30 min.",
+        "timerSec": 1800,
+        "tip": "Rinse gently - rubbing too hard breaks the grains.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mettez le riz dans un saladier, couvrez d'eau froide, remuez à la main et jetez l'eau trouble. Répétez 4-5 fois jusqu'à ce que l'eau soit presque claire, puis laissez tremper dans 500 ml d'eau fraîche 30 minutes.",
+            "chefInstruction": "Rincer 4-5 fois. Tremper dans 500 ml 30 min.",
+            "tip": "Rincez doucement : frotter trop fort casse les grains.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Pon el arroz en un bol, cúbrelo con agua fría, remueve con la mano y tira el agua turbia. Repite 4-5 veces hasta que salga casi clara; luego déjalo en remojo en 500 ml de agua limpia 30 minutos.",
+            "chefInstruction": "Lavar 4-5 veces. Remojar en 500 ml 30 min.",
+            "tip": "Lava con suavidad: frotar fuerte rompe los granos.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Coloque o arroz numa tigela, cubra com água fria, mexa com a mão e descarte a água turva. Repita 4-5 vezes até a água sair quase limpa; depois deixe de molho em 500 ml de água fresca por 30 minutos.",
+            "chefInstruction": "Lavar 4-5 vezes. Molho em 500 ml 30 min.",
+            "tip": "Lave com delicadeza: esfregar forte quebra os grãos.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Put the rice for bowl, pour cold water, turn am with hand, throw the cloudy water. Do am 4-5 times till the water almost clear, then soak the rice for 500 ml clean water 30 minutes.",
+            "chefInstruction": "Wash rice 4-5 times. Soak 500 ml water 30 min.",
+            "tip": "Wash am gently - if you rub am too hard the rice go break.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "चावल को कटोरे में ठंडे पानी से ढकें, हाथ से घुमाएँ और धुंधला पानी फेंक दें। 4-5 बार दोहराएँ जब तक पानी लगभग साफ़ न हो, फिर 500 मिली ताज़े पानी में 30 मिनट भिगोएँ।",
+            "chefInstruction": "4-5 बार धोएँ। 500 मिली पानी में 30 मिनट भिगोएँ।",
+            "tip": "धीरे धोएँ - ज़ोर से रगड़ने पर दाने टूटते हैं।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Tip the rice and its soaking water into a heavy pan with a tight lid. Bring to the boil over medium-high heat, then turn the heat to its lowest and cook covered for 12 minutes. Turn the heat off and leave it, lid on, to steam for 10 more minutes.",
+        "chefInstruction": "Boil, lid on, lowest heat 12 min. Off heat, rest 10 min, lid on.",
+        "timerSec": 1320,
+        "tip": "Don't lift the lid at all - the steam is doing the cooking. A rice cooker works perfectly too.",
+        "alerts": [
+          {
+            "atSec": 720,
+            "message": "Turn the heat off now - keep the lid on and let it rest"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Versez le riz et son eau dans une casserole à fond épais avec un couvercle hermétique. Portez à ébullition à feu moyen-vif, puis feu au minimum, couvert, 12 minutes. Éteignez et laissez reposer 10 minutes à couvert.",
+            "chefInstruction": "Bouillir, feu minimum 12 min. Repos 10 min couvert.",
+            "tip": "Ne soulevez jamais le couvercle. Un cuiseur à riz fonctionne parfaitement.",
+            "alerts": [
+              "Éteignez le feu maintenant, gardez le couvercle"
+            ]
+          },
+          "es": {
+            "instruction": "Pasa el arroz con su agua a una olla de fondo grueso con tapa ajustada. Lleva a hervor a fuego medio-alto, baja al mínimo y cuece tapado 12 minutos. Apaga y deja reposar tapado 10 minutos más.",
+            "chefInstruction": "Hervir, mínimo 12 min. Reposar 10 min tapado.",
+            "tip": "No levantes la tapa. Una arrocera funciona perfecto.",
+            "alerts": [
+              "Apaga el fuego ahora, deja la tapa puesta"
+            ]
+          },
+          "pt": {
+            "instruction": "Passe o arroz com a água para uma panela grossa com tampa bem justa. Ferva em fogo médio-alto, abaixe para o mínimo e cozinhe tampado por 12 minutos. Desligue e deixe descansar tampado mais 10 minutos.",
+            "chefInstruction": "Ferver, fogo mínimo 12 min. Descansar 10 min tampado.",
+            "tip": "Não levante a tampa. Panela elétrica de arroz funciona perfeitamente.",
+            "alerts": [
+              "Desligue o fogo agora, mantenha a tampa"
+            ]
+          },
+          "pcm": {
+            "instruction": "Pour the rice and the water for strong pot wey get tight cover. Make e boil for medium-high fire, then reduce fire to the lowest, cover am, cook 12 minutes. Off the fire, leave am covered 10 more minutes.",
+            "chefInstruction": "Boil, lowest fire 12 min. Off, rest 10 min.",
+            "tip": "No open the cover at all - na the steam dey cook am. Rice cooker fit do am too.",
+            "alerts": [
+              "Off the fire now - no open the cover"
+            ]
+          },
+          "hi": {
+            "instruction": "चावल और भिगोने का पानी भारी तले वाले बर्तन में डालें जिसका ढक्कन कसकर बंद हो। मध्यम-तेज़ आँच पर उबाल लाएँ, फिर सबसे धीमी आँच पर ढककर 12 मिनट पकाएँ। आँच बंद करें और ढक्कन लगाकर 10 मिनट और रहने दें।",
+            "chefInstruction": "उबालें, धीमी आँच 12 मिनट। बंद करके 10 मिनट रखें।",
+            "tip": "ढक्कन बिल्कुल न उठाएँ। राइस कुकर भी बढ़िया काम करता है।",
+            "alerts": [
+              "अब आँच बंद करें - ढक्कन लगा रहने दें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "While the rice cooks, make sushi vinegar: warm the rice vinegar, sugar and salt in a small pan over low heat for 2 minutes, stirring until dissolved. Do not let it boil.",
+        "chefInstruction": "Warm vinegar, sugar, salt 2 min till dissolved. No boil.",
+        "timerSec": 120,
+        "tip": "Make a double batch - it keeps for months in a jar.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Pendant la cuisson, préparez le vinaigre à sushi : chauffez doucement vinaigre de riz, sucre et sel 2 minutes en remuant jusqu'à dissolution. Sans faire bouillir.",
+            "chefInstruction": "Chauffer vinaigre, sucre, sel 2 min. Sans bouillir.",
+            "tip": "Faites-en le double : il se garde des mois en bocal.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Mientras se cuece el arroz, haz el vinagre de sushi: calienta el vinagre, el azúcar y la sal a fuego bajo 2 minutos, removiendo hasta disolver. Sin hervir.",
+            "chefInstruction": "Calentar vinagre, azúcar, sal 2 min. Sin hervir.",
+            "tip": "Haz el doble: se conserva meses en un frasco.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Enquanto o arroz cozinha, prepare o vinagre de sushi: aqueça o vinagre, o açúcar e o sal em fogo baixo por 2 minutos, mexendo até dissolver. Não deixe ferver.",
+            "chefInstruction": "Aquecer vinagre, açúcar, sal 2 min. Sem ferver.",
+            "tip": "Faça o dobro: dura meses num pote.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "As rice dey cook, make sushi vinegar: warm the rice vinegar, sugar and salt for small fire 2 minutes, stir till e melt. No let am boil.",
+            "chefInstruction": "Warm vinegar, sugar, salt 2 min. No boil.",
+            "tip": "Make double - e fit stay for bottle for months.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "चावल पकते समय सुशी विनेगर बनाएँ: राइस विनेगर, चीनी और नमक को धीमी आँच पर 2 मिनट गर्म करें, घुलने तक चलाएँ। उबलने न दें।",
+            "chefInstruction": "विनेगर, चीनी, नमक 2 मिनट गर्म करें। उबालें नहीं।",
+            "tip": "दोगुना बना लें - जार में महीनों चलता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Tip the hot rice into a wide bowl (wood is traditional). Pour the vinegar over a spatula so it spreads, then use slicing, cutting strokes to fold it through while fanning the rice to cool it to body temperature, about 10 minutes.",
+        "chefInstruction": "Rice into wide bowl, add vinegar, cut-fold while fanning ~10 min.",
+        "timerSec": 600,
+        "tip": "Fanning makes the rice glossy, not just cool. A piece of cardboard works as a fan.",
+        "alerts": [
+          {
+            "atSec": 300,
+            "message": "Cover the rice with a damp tea towel once it stops steaming"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Versez le riz chaud dans un grand saladier large (le bois est traditionnel). Versez le vinaigre sur une spatule pour bien le répartir, puis mélangez par gestes tranchants tout en éventant le riz pour l'amener à température du corps, environ 10 minutes.",
+            "chefInstruction": "Riz + vinaigre, mélanger en tranchant et éventer ~10 min.",
+            "tip": "Éventer rend le riz brillant. Un carton fait un bon éventail.",
+            "alerts": [
+              "Couvrez le riz d'un torchon humide quand il ne fume plus"
+            ]
+          },
+          "es": {
+            "instruction": "Pasa el arroz caliente a un bol ancho (de madera es lo tradicional). Vierte el vinagre sobre una espátula para repartirlo y mezcla con cortes mientras abanicas el arroz hasta temperatura corporal, unos 10 minutos.",
+            "chefInstruction": "Arroz + vinagre, mezclar cortando y abanicar ~10 min.",
+            "tip": "Abanicar le da brillo al arroz. Un cartón sirve de abanico.",
+            "alerts": [
+              "Cubre el arroz con un paño húmedo cuando deje de humear"
+            ]
+          },
+          "pt": {
+            "instruction": "Passe o arroz quente para uma tigela larga (de madeira é o tradicional). Despeje o vinagre sobre uma espátula para espalhar e misture com movimentos de corte enquanto abana o arroz até a temperatura do corpo, uns 10 minutos.",
+            "chefInstruction": "Arroz + vinagre, misturar cortando e abanar ~10 min.",
+            "tip": "Abanar deixa o arroz brilhante. Um papelão serve de leque.",
+            "alerts": [
+              "Cubra o arroz com um pano úmido quando parar de soltar vapor"
+            ]
+          },
+          "pcm": {
+            "instruction": "Pour the hot rice for wide bowl. Pour the vinegar on top spoon make e spread, then use the spoon dey cut-cut and turn am as you dey fan am till e cool reach body heat, about 10 minutes.",
+            "chefInstruction": "Rice + vinegar, cut-turn and fan 10 min.",
+            "tip": "Fanning dey make the rice shine. Use cardboard as fan.",
+            "alerts": [
+              "Cover the rice with wet cloth when steam don stop"
+            ]
+          },
+          "hi": {
+            "instruction": "गरम चावल को चौड़े कटोरे में डालें (लकड़ी का पारंपरिक है)। विनेगर को स्पैचुला पर डालें ताकि फैल जाए, फिर काटने जैसी हल्की चाल से मिलाते हुए पंखा करें जब तक चावल शरीर के तापमान तक ठंडा न हो, लगभग 10 मिनट।",
+            "chefInstruction": "चावल + विनेगर, काटते हुए मिलाएँ और 10 मिनट पंखा करें।",
+            "tip": "पंखा करने से चावल में चमक आती है। गत्ते का टुकड़ा पंखे का काम करता है।",
+            "alerts": [
+              "भाप बंद होने पर चावल को गीले कपड़े से ढकें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Prepare the fillings: cut the salmon into 1 cm-thick finger strips, cut the cucumber lengthways into thin batons (skip the watery seeds) and slice the avocado into long strips.",
+        "chefInstruction": "Salmon 1 cm strips, cucumber batons (no seeds), avocado strips.",
+        "timerSec": 0,
+        "tip": "Only use fish sold as sushi-grade or previously frozen; otherwise make cooked rolls with tinned tuna and Kewpie mayo.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Préparez la garniture : coupez le saumon en bâtonnets de 1 cm, le concombre en fins bâtonnets dans la longueur (sans les pépins) et l'avocat en longues lamelles.",
+            "chefInstruction": "Saumon 1 cm, concombre sans pépins, avocat en lamelles.",
+            "tip": "N'utilisez que du poisson qualité sushi ou déjà congelé ; sinon, thon en boîte et mayonnaise Kewpie.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Prepara el relleno: corta el salmón en tiras de 1 cm, el pepino en bastones finos a lo largo (sin las semillas) y el aguacate en tiras largas.",
+            "chefInstruction": "Salmón 1 cm, pepino sin semillas, aguacate en tiras.",
+            "tip": "Usa solo pescado apto para sushi o congelado antes; si no, atún en lata con mayonesa Kewpie.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Prepare o recheio: corte o salmão em tiras de 1 cm, o pepino em palitos finos no sentido do comprimento (sem as sementes) e o abacate em tiras longas.",
+            "chefInstruction": "Salmão 1 cm, pepino sem sementes, abacate em tiras.",
+            "tip": "Use só peixe próprio para sushi ou já congelado; senão, atum em lata com maionese Kewpie.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Prepare wetin go inside: cut salmon long long 1 cm thick, cut cucumber thin long (comot the watery seed), slice avocado long.",
+            "chefInstruction": "Salmon 1 cm strip, cucumber, avocado.",
+            "tip": "Use only fish wey dem sell for sushi or wey don freeze before; if not, use tin tuna with Kewpie mayo.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "भरावन तैयार करें: सैल्मन को 1 सेमी मोटी पट्टियों में, खीरे को लंबाई में पतली डंडियों में (पानी वाले बीज हटाकर) और एवोकाडो को लंबी स्लाइस में काटें।",
+            "chefInstruction": "सैल्मन 1 सेमी पट्टी, खीरा बिना बीज, एवोकाडो स्लाइस।",
+            "tip": "सिर्फ़ सुशी-ग्रेड या पहले जमी मछली लें; वरना डिब्बाबंद टूना और क्यूपी मेयो से रोल बनाएँ।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 6,
+        "instruction": "Place a nori sheet shiny side down on a bamboo mat. Wet your hands in vinegared water and spread about 130 g of rice evenly over it, leaving a 2 cm strip bare at the top. Lay a line of filling across the middle, then lift the mat and roll tightly away from you, pressing gently. Repeat to make 6 rolls.",
+        "chefInstruction": "Nori shiny-side down, 130 g rice, 2 cm bare at top, filling, roll tight. Make 6.",
+        "timerSec": 0,
+        "tip": "Too much rice is the number-one beginner mistake - you should just see the nori through it.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Posez une feuille de nori, face brillante dessous, sur une natte en bambou. Mouillez vos mains d'eau vinaigrée et étalez environ 130 g de riz en laissant 2 cm libres en haut. Disposez la garniture au milieu, puis roulez en serrant. Faites 6 rouleaux.",
+            "chefInstruction": "Nori, 130 g de riz, 2 cm libres, garniture, rouler serré. 6 rouleaux.",
+            "tip": "Trop de riz est l'erreur n°1 : on doit presque voir le nori à travers.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Pon una hoja de nori, cara brillante abajo, sobre una esterilla de bambú. Mójate las manos en agua con vinagre y extiende unos 130 g de arroz dejando 2 cm libres arriba. Coloca el relleno en el centro y enrolla apretando. Haz 6 rollos.",
+            "chefInstruction": "Nori, 130 g arroz, 2 cm libres, relleno, enrollar firme. 6 rollos.",
+            "tip": "Demasiado arroz es el error número uno: casi debes ver el nori.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Coloque uma folha de nori, lado brilhante para baixo, sobre a esteira de bambu. Molhe as mãos em água com vinagre e espalhe uns 130 g de arroz, deixando 2 cm livres em cima. Ponha o recheio no meio e enrole firme. Faça 6 rolos.",
+            "chefInstruction": "Nori, 130 g arroz, 2 cm livres, recheio, enrolar firme. 6 rolos.",
+            "tip": "Arroz demais é o erro número um: dá quase para ver o nori.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Put one nori sheet for bamboo mat, the shiny side face down. Wet your hand with vinegar water, spread about 130 g rice flat, leave 2 cm empty for top. Line the filling for middle, then use the mat roll am tight. Do 6 rolls.",
+            "chefInstruction": "Nori, 130 g rice, filling, roll tight. 6 rolls.",
+            "tip": "Too much rice na the first mistake - the rice suppose thin.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "बाँस की चटाई पर नोरी शीट चमकदार तरफ़ नीचे रखें। हाथ विनेगर वाले पानी से गीले करें और लगभग 130 ग्राम चावल समान फैलाएँ, ऊपर 2 सेमी खाली छोड़ें। बीच में भरावन रखें, फिर चटाई से कसकर रोल करें। 6 रोल बनाएँ।",
+            "chefInstruction": "नोरी, 130 ग्राम चावल, भरावन, कसकर रोल। 6 रोल।",
+            "tip": "ज़्यादा चावल सबसे आम गलती है - चावल की परत पतली रखें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 7,
+        "instruction": "Rest each roll seam-side down for 5 minutes so the nori seals. Then, with a very sharp knife wiped with a damp cloth between every cut, slice each roll in half and each half into 4 pieces.",
+        "chefInstruction": "Rest seam-down 5 min. Wet sharp knife, cut each roll into 8.",
+        "timerSec": 300,
+        "tip": "Use a sawing motion, not pressure, so the rolls stay round.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Laissez reposer chaque rouleau 5 minutes sur la jointure pour que le nori colle. Puis, avec un couteau très aiguisé essuyé avec un linge humide entre chaque coupe, coupez chaque rouleau en 8.",
+            "chefInstruction": "Reposer 5 min. Couteau humide, 8 morceaux par rouleau.",
+            "tip": "Coupez en sciant, sans appuyer, pour garder les rouleaux ronds.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Deja reposar cada rollo 5 minutos con la unión abajo para que el nori selle. Luego, con un cuchillo muy afilado que limpias con un paño húmedo entre corte y corte, corta cada rollo en 8.",
+            "chefInstruction": "Reposar 5 min. Cuchillo húmedo, 8 piezas por rollo.",
+            "tip": "Corta serrando, sin presionar, para que queden redondos.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Deixe cada rolo descansar 5 minutos com a emenda para baixo para o nori selar. Depois, com uma faca bem afiada limpa num pano úmido entre cada corte, corte cada rolo em 8.",
+            "chefInstruction": "Descansar 5 min. Faca úmida, 8 pedaços por rolo.",
+            "tip": "Corte serrando, sem pressionar, para os rolos ficarem redondos.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Make each roll rest 5 minutes with the join face down so the nori go hold. Then use very sharp knife wey you dey clean with wet cloth after every cut, cut each roll to 8.",
+            "chefInstruction": "Rest 5 min. Wet knife, cut each roll 8.",
+            "tip": "Saw am small small, no press am, so the roll go remain round.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "हर रोल को जोड़ नीचे करके 5 मिनट रखें ताकि नोरी चिपक जाए। फिर बहुत तेज़ चाकू से, हर कट के बीच गीले कपड़े से पोंछते हुए, हर रोल के 8 टुकड़े करें।",
+            "chefInstruction": "5 मिनट रखें। गीले चाकू से हर रोल के 8 टुकड़े।",
+            "tip": "दबाएँ नहीं, आरी की तरह काटें ताकि रोल गोल रहें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 8,
+        "instruction": "Arrange on a board, sprinkle with sesame seeds and serve with soy sauce, pickled ginger and a little wasabi. Dip the fish side, not the rice, into the soy.",
+        "chefInstruction": "Plate, sesame on top. Serve with soy, gari, wasabi.",
+        "timerSec": 0,
+        "tip": "Eat the ginger between pieces to refresh your palate, not on top of the sushi.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Disposez sur une planche, parsemez de sésame et servez avec sauce soja, gingembre mariné et un peu de wasabi. Trempez le côté poisson, pas le riz, dans la sauce.",
+            "chefInstruction": "Dresser, sésame. Servir avec soja, gingembre, wasabi.",
+            "tip": "Le gingembre se mange entre deux bouchées pour rafraîchir la bouche.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Coloca en una tabla, espolvorea sésamo y sirve con soja, jengibre encurtido y un poco de wasabi. Moja el lado del pescado, no el arroz, en la soja.",
+            "chefInstruction": "Emplatar, sésamo. Servir con soja, jengibre, wasabi.",
+            "tip": "El jengibre se come entre piezas para limpiar el paladar.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Arrume numa tábua, polvilhe gergelim e sirva com shoyu, gengibre em conserva e um pouco de wasabi. Molhe o lado do peixe, não o arroz, no shoyu.",
+            "chefInstruction": "Montar, gergelim. Servir com shoyu, gengibre, wasabi.",
+            "tip": "Coma o gengibre entre as peças para limpar o paladar.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Arrange am for board, sprinkle sesame for top, serve with soy sauce, pickled ginger and small wasabi. Dip the fish side for soy, no be the rice side.",
+            "chefInstruction": "Arrange, sesame. Serve with soy, ginger, wasabi.",
+            "tip": "Chop the ginger between pieces to clean your mouth, no put am on top sushi.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "बोर्ड पर सजाएँ, तिल छिड़कें और सोया सॉस, अचारी अदरक और थोड़े वसाबी के साथ परोसें। सोया में मछली वाली तरफ़ डुबोएँ, चावल नहीं।",
+            "chefInstruction": "सजाएँ, तिल डालें। सोया, अदरक, वसाबी के साथ परोसें।",
+            "tip": "अदरक टुकड़ों के बीच खाएँ ताकि मुँह का स्वाद ताज़ा हो।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 675,
+      "protein": 23.8,
+      "carbs": 107.4,
+      "fat": 16.0
+    },
+    "translations": {
+      "fr": {
+        "title": "Makis (rouleaux de sushi)",
+        "storySummary": "Né de la conservation du poisson dans le riz, le maki roulé dans le nori est devenu le favori des pique-niques et des fêtes au Japon."
+      },
+      "es": {
+        "title": "Rollos de sushi (maki)",
+        "storySummary": "Nacido de conservar pescado en arroz, el maki envuelto en nori es el favorito de picnics y fiestas en Japón."
+      },
+      "pt": {
+        "title": "Sushi enrolado (maki)",
+        "storySummary": "Nascido da conservação do peixe no arroz, o maki enrolado em nori virou o favorito de piqueniques e festas no Japão."
+      },
+      "pcm": {
+        "title": "Sushi Rolls (Maki)",
+        "storySummary": "Japanese people dey roll vinegar rice and fish inside nori - na party and picnic food wey everybody like."
+      },
+      "hi": {
+        "title": "सुशी रोल (माकी)",
+        "storySummary": "चावल में मछली संरक्षित करने से शुरू हुआ, नोरी में लिपटा माकी जापान में पिकनिक और त्योहारों का पसंदीदा है।"
+      }
+    },
+    "relatedRecipeIds": [
+      "japan-miso-soup",
+      "japan-gyoza",
+      "mexico-guacamole-chips"
+    ]
+  },
+  {
+    "id": "japan-chicken-katsu-curry",
+    "countryId": "japan",
+    "title": "Chicken Katsu Curry",
+    "slug": "chicken-katsu-curry",
+    "emoji": "🍛",
+    "imageUrl": "",
+    "difficulty": "intermediate",
+    "prepMin": 25,
+    "cookMin": 50,
+    "servings": 4,
+    "story": "Curry arrived in Japan in the late 1800s via the British navy and became kare raisu, a mild, sweet, gravy-like curry thickened with a roux. Topping it with a crunchy panko cutlet - katsu - turned it into a canteen and family-table classic. In Japan it is the dinner kids ask for by name.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "main",
+    "tags": [
+      "chicken",
+      "fried",
+      "comfort",
+      "rice"
+    ],
+    "spiceLevel": 1,
+    "ingredients": [
+      {
+        "key": "rice",
+        "name": "Japanese short-grain rice",
+        "amount": 400,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "japan-sushi-rice",
+        "gPerCup": 200,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1440,
+          "protein": 26,
+          "carbs": 320,
+          "fat": 2.2
+        },
+        "cost": {
+          "uk": 2,
+          "us": 3.5,
+          "ng": 2400,
+          "gh": 32
+        },
+        "nameTranslations": {
+          "fr": "Riz japonais à grain court",
+          "es": "Arroz japonés de grano corto",
+          "pt": "Arroz japonês de grão curto",
+          "pcm": "Japanese short rice",
+          "hi": "जापानी छोटे दाने वाला चावल"
+        }
+      },
+      {
+        "key": "chicken",
+        "name": "Boneless chicken thighs, skinless",
+        "amount": 600,
+        "unit": "g",
+        "aisle": "meat",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1060,
+          "protein": 120,
+          "carbs": 0,
+          "fat": 60
+        },
+        "cost": {
+          "uk": 4.5,
+          "us": 6,
+          "ng": 4500,
+          "gh": 60
+        },
+        "nameTranslations": {
+          "fr": "Hauts de cuisse de poulet désossés",
+          "es": "Contramuslos de pollo deshuesados",
+          "pt": "Sobrecoxas de frango desossadas",
+          "pcm": "Chicken thigh (no bone)",
+          "hi": "बिना हड्डी की चिकन जांघ"
+        }
+      },
+      {
+        "key": "flour",
+        "name": "Plain flour",
+        "amount": 50,
+        "unit": "g",
+        "aisle": "bakery",
+        "pantryId": null,
+        "gPerCup": 120,
+        "optional": false,
+        "nutrition": {
+          "kcal": 182,
+          "protein": 5,
+          "carbs": 38,
+          "fat": 0.5
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.08,
+          "ng": 100,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Farine",
+          "es": "Harina de trigo",
+          "pt": "Farinha de trigo",
+          "pcm": "Flour",
+          "hi": "मैदा"
+        }
+      },
+      {
+        "key": "eggs",
+        "name": "Eggs, beaten",
+        "amount": 2,
+        "unit": "piece",
+        "aisle": "dairy",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 143,
+          "protein": 12.5,
+          "carbs": 0.7,
+          "fat": 10
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 0.75,
+          "ng": 300,
+          "gh": 4
+        },
+        "nameTranslations": {
+          "fr": "Œufs battus",
+          "es": "Huevos batidos",
+          "pt": "Ovos batidos",
+          "pcm": "Egg (beat am)",
+          "hi": "फेंटे हुए अंडे"
+        }
+      },
+      {
+        "key": "panko",
+        "name": "Panko breadcrumbs",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "bakery",
+        "pantryId": "japan-panko",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 390,
+          "protein": 13,
+          "carbs": 72,
+          "fat": 4
+        },
+        "cost": {
+          "uk": 0.8,
+          "us": 1.5,
+          "ng": 500,
+          "gh": 6
+        },
+        "nameTranslations": {
+          "fr": "Chapelure panko",
+          "es": "Pan rallado panko",
+          "pt": "Farinha panko",
+          "pcm": "Panko bread crumb",
+          "hi": "पैंको ब्रेडक्रम्ब"
+        }
+      },
+      {
+        "key": "frying-oil",
+        "name": "Vegetable oil for shallow frying (about 60 ml is absorbed)",
+        "amount": 500,
+        "unit": "ml",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 530,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 60
+        },
+        "cost": {
+          "uk": 1,
+          "us": 1.5,
+          "ng": 1500,
+          "gh": 15
+        },
+        "nameTranslations": {
+          "fr": "Huile végétale pour friture",
+          "es": "Aceite vegetal para freír",
+          "pt": "Óleo vegetal para fritar",
+          "pcm": "Vegetable oil for frying",
+          "hi": "तलने के लिए वनस्पति तेल"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "Vegetable oil",
+        "amount": 1,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 120,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 14
+        },
+        "cost": {
+          "uk": 0.03,
+          "us": 0.05,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Huile végétale",
+          "es": "Aceite vegetal",
+          "pt": "Óleo vegetal",
+          "pcm": "Vegetable oil",
+          "hi": "वनस्पति तेल"
+        }
+      },
+      {
+        "key": "onion",
+        "name": "Onions, thinly sliced",
+        "amount": 2,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 120,
+          "protein": 3,
+          "carbs": 28,
+          "fat": 0.3
+        },
+        "cost": {
+          "uk": 0.4,
+          "us": 0.8,
+          "ng": 500,
+          "gh": 4
+        },
+        "nameTranslations": {
+          "fr": "Oignons émincés",
+          "es": "Cebollas en juliana",
+          "pt": "Cebolas fatiadas",
+          "pcm": "Onion (slice am thin)",
+          "hi": "पतले कटे प्याज़"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic, grated",
+        "amount": 2,
+        "unit": "clove",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 9,
+          "protein": 0.4,
+          "carbs": 2,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Ail râpé",
+          "es": "Ajo rallado",
+          "pt": "Alho ralado",
+          "pcm": "Garlic (grate am)",
+          "hi": "कसा हुआ लहसुन"
+        }
+      },
+      {
+        "key": "ginger",
+        "name": "Fresh ginger, grated",
+        "amount": 10,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 8,
+          "protein": 0.2,
+          "carbs": 1.8,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Gingembre râpé",
+          "es": "Jengibre rallado",
+          "pt": "Gengibre ralado",
+          "pcm": "Ginger (grate am)",
+          "hi": "कसा हुआ अदरक"
+        }
+      },
+      {
+        "key": "carrot",
+        "name": "Carrots, in chunks",
+        "amount": 2,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 82,
+          "protein": 2,
+          "carbs": 19,
+          "fat": 0.5
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.5,
+          "ng": 300,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Carottes en morceaux",
+          "es": "Zanahorias en trozos",
+          "pt": "Cenouras em pedaços",
+          "pcm": "Carrot (cut am big)",
+          "hi": "गाजर के टुकड़े"
+        }
+      },
+      {
+        "key": "potato",
+        "name": "Potatoes, in chunks",
+        "amount": 2,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 270,
+          "protein": 7,
+          "carbs": 61,
+          "fat": 0.3
+        },
+        "cost": {
+          "uk": 0.4,
+          "us": 0.7,
+          "ng": 500,
+          "gh": 5
+        },
+        "nameTranslations": {
+          "fr": "Pommes de terre en morceaux",
+          "es": "Patatas en trozos",
+          "pt": "Batatas em pedaços",
+          "pcm": "Irish potato (cut am)",
+          "hi": "आलू के टुकड़े"
+        }
+      },
+      {
+        "key": "curry-roux",
+        "name": "Japanese curry roux (half a 230 g box)",
+        "amount": 115,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "japan-curry-roux",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 590,
+          "protein": 7,
+          "carbs": 52,
+          "fat": 39
+        },
+        "cost": {
+          "uk": 1.5,
+          "us": 1.8,
+          "ng": 1500,
+          "gh": 18
+        },
+        "nameTranslations": {
+          "fr": "Roux de curry japonais",
+          "es": "Roux de curry japonés",
+          "pt": "Roux de curry japonês",
+          "pcm": "Japanese curry block",
+          "hi": "जापानी करी रू"
+        }
+      },
+      {
+        "key": "apple",
+        "name": "Apple, grated",
+        "amount": 0.5,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 42,
+          "protein": 0.2,
+          "carbs": 11,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.3,
+          "ng": 300,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Pomme râpée",
+          "es": "Manzana rallada",
+          "pt": "Maçã ralada",
+          "pcm": "Apple (grate am)",
+          "hi": "कसा हुआ सेब"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "Salt",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.02,
+          "us": 0.02,
+          "ng": 20,
+          "gh": 0.2
+        },
+        "nameTranslations": {
+          "fr": "Sel",
+          "es": "Sal",
+          "pt": "Sal",
+          "pcm": "Salt",
+          "hi": "नमक"
+        }
+      },
+      {
+        "key": "pepper",
+        "name": "Black pepper, ground",
+        "amount": 0.5,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 3,
+          "protein": 0.1,
+          "carbs": 0.7,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.05,
+          "ng": 30,
+          "gh": 0.3
+        },
+        "nameTranslations": {
+          "fr": "Poivre noir moulu",
+          "es": "Pimienta negra molida",
+          "pt": "Pimenta-do-reino moída",
+          "pcm": "Black pepper",
+          "hi": "पिसी काली मिर्च"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Rinse the rice in cold water 4-5 times until it runs nearly clear. Put it in a heavy pan with 480 ml water, bring to the boil, then cover and cook on the lowest heat for 12 minutes. Turn the heat off and rest, lid on, for 10 minutes.",
+        "chefInstruction": "Rinse rice, 480 ml water, boil, lowest heat 12 min, rest 10 min.",
+        "timerSec": 1320,
+        "tip": "Start the rice first - it holds happily with the lid on while you fry.",
+        "alerts": [
+          {
+            "atSec": 720,
+            "message": "Turn the rice off now - keep the lid on"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Rincez le riz 4-5 fois à l'eau froide jusqu'à ce qu'elle soit presque claire. Mettez-le dans une casserole épaisse avec 480 ml d'eau, portez à ébullition, couvrez et cuisez à feu minimum 12 minutes. Éteignez et laissez reposer couvert 10 minutes.",
+            "chefInstruction": "Rincer, 480 ml d'eau, 12 min feu doux, repos 10 min.",
+            "tip": "Lancez le riz en premier : il attend bien couvert pendant la friture.",
+            "alerts": [
+              "Éteignez le riz maintenant, gardez le couvercle"
+            ]
+          },
+          "es": {
+            "instruction": "Lava el arroz 4-5 veces con agua fría hasta que salga casi clara. Ponlo en una olla gruesa con 480 ml de agua, hierve, tapa y cuece a fuego mínimo 12 minutos. Apaga y deja reposar tapado 10 minutos.",
+            "chefInstruction": "Lavar, 480 ml agua, 12 min mínimo, reposar 10 min.",
+            "tip": "Empieza por el arroz: aguanta tapado mientras fríes.",
+            "alerts": [
+              "Apaga el arroz ahora, deja la tapa"
+            ]
+          },
+          "pt": {
+            "instruction": "Lave o arroz 4-5 vezes em água fria até sair quase limpa. Coloque numa panela grossa com 480 ml de água, ferva, tampe e cozinhe no fogo mínimo por 12 minutos. Desligue e deixe descansar tampado por 10 minutos.",
+            "chefInstruction": "Lavar, 480 ml água, 12 min fogo mínimo, descansar 10 min.",
+            "tip": "Comece pelo arroz: ele espera tampado enquanto você frita.",
+            "alerts": [
+              "Desligue o arroz agora, mantenha a tampa"
+            ]
+          },
+          "pcm": {
+            "instruction": "Wash the rice for cold water 4-5 times till the water almost clear. Put am for strong pot with 480 ml water, make e boil, cover am, cook for the lowest fire 12 minutes. Off fire, leave am covered 10 minutes.",
+            "chefInstruction": "Wash rice, 480 ml water, low fire 12 min, rest 10.",
+            "tip": "Start the rice first - e go wait for you, covered, as you dey fry.",
+            "alerts": [
+              "Off the rice fire now - no open am"
+            ]
+          },
+          "hi": {
+            "instruction": "चावल को ठंडे पानी में 4-5 बार धोएँ जब तक पानी लगभग साफ़ न हो। भारी बर्तन में 480 मिली पानी के साथ उबालें, फिर ढककर सबसे धीमी आँच पर 12 मिनट पकाएँ। आँच बंद करके ढक्कन लगाए 10 मिनट रखें।",
+            "chefInstruction": "चावल धोएँ, 480 मिली पानी, धीमी आँच 12 मिनट, 10 मिनट आराम।",
+            "tip": "पहले चावल चढ़ाएँ - तलने तक ढका हुआ ठीक रहता है।",
+            "alerts": [
+              "अब चावल की आँच बंद करें - ढक्कन लगा रहने दें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Heat 1 tbsp oil in a saucepan over medium heat and cook the sliced onions, stirring often, for 10 minutes until soft and light golden.",
+        "chefInstruction": "Oil, onions, medium heat 10 min till golden.",
+        "timerSec": 600,
+        "tip": "Patience here gives the curry its sweetness - don't rush the onions.",
+        "alerts": [
+          {
+            "atSec": 480,
+            "message": "Add the grated garlic and ginger now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Chauffez 1 c. à soupe d'huile à feu moyen et faites cuire les oignons en remuant souvent 10 minutes, jusqu'à ce qu'ils soient tendres et dorés.",
+            "chefInstruction": "Huile, oignons, 10 min jusqu'à dorés.",
+            "tip": "La patience ici donne au curry sa douceur.",
+            "alerts": [
+              "Ajoutez maintenant l'ail et le gingembre râpés"
+            ]
+          },
+          "es": {
+            "instruction": "Calienta 1 cucharada de aceite a fuego medio y cocina la cebolla, removiendo a menudo, 10 minutos hasta que esté blanda y dorada.",
+            "chefInstruction": "Aceite, cebolla, 10 min hasta dorar.",
+            "tip": "La paciencia aquí da dulzor al curry.",
+            "alerts": [
+              "Añade ahora el ajo y el jengibre rallados"
+            ]
+          },
+          "pt": {
+            "instruction": "Aqueça 1 colher de sopa de óleo em fogo médio e cozinhe a cebola, mexendo sempre, por 10 minutos até ficar macia e dourada.",
+            "chefInstruction": "Óleo, cebola, 10 min até dourar.",
+            "tip": "Paciência aqui dá doçura ao curry.",
+            "alerts": [
+              "Adicione agora o alho e o gengibre ralados"
+            ]
+          },
+          "pcm": {
+            "instruction": "Heat 1 spoon oil for pot, medium fire, fry the onion dey stir am, 10 minutes till e soft and small gold colour.",
+            "chefInstruction": "Oil, onion, 10 min till gold.",
+            "tip": "Take your time for the onion - na im dey give the curry sweetness.",
+            "alerts": [
+              "Put the garlic and ginger now"
+            ]
+          },
+          "hi": {
+            "instruction": "सॉसपैन में 1 बड़ा चम्मच तेल मध्यम आँच पर गरम करें और प्याज़ को बार-बार चलाते हुए 10 मिनट पकाएँ जब तक नरम और हल्का सुनहरा न हो।",
+            "chefInstruction": "तेल, प्याज़, 10 मिनट सुनहरा होने तक।",
+            "tip": "प्याज़ में जल्दी न करें - करी की मिठास यहीं से आती है।",
+            "alerts": [
+              "अब कसा हुआ लहसुन और अदरक डालें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Add the carrots and potatoes, stir for a minute, then pour in 700 ml water. Bring to the boil, skim off any foam, and simmer with a lid on for 15 minutes until the potatoes are just tender.",
+        "chefInstruction": "Carrot, potato, 700 ml water. Boil, skim, simmer covered 15 min.",
+        "timerSec": 900,
+        "tip": "Cut the vegetables into similar 3 cm chunks so they cook evenly.",
+        "alerts": [
+          {
+            "atSec": 120,
+            "message": "Skim the foam off the top"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Ajoutez carottes et pommes de terre, remuez une minute, puis versez 700 ml d'eau. Portez à ébullition, écumez et laissez mijoter à couvert 15 minutes jusqu'à ce que les pommes de terre soient tendres.",
+            "chefInstruction": "Carottes, pommes de terre, 700 ml d'eau. Mijoter 15 min.",
+            "tip": "Coupez les légumes en morceaux de 3 cm pour une cuisson égale.",
+            "alerts": [
+              "Écumez la surface"
+            ]
+          },
+          "es": {
+            "instruction": "Añade zanahoria y patata, remueve un minuto y vierte 700 ml de agua. Lleva a hervor, desespuma y cuece tapado 15 minutos hasta que la patata esté tierna.",
+            "chefInstruction": "Zanahoria, patata, 700 ml agua. Cocer 15 min.",
+            "tip": "Corta las verduras en trozos de 3 cm para que se hagan igual.",
+            "alerts": [
+              "Retira la espuma de la superficie"
+            ]
+          },
+          "pt": {
+            "instruction": "Junte cenoura e batata, mexa por um minuto e despeje 700 ml de água. Ferva, retire a espuma e cozinhe tampado por 15 minutos até a batata ficar macia.",
+            "chefInstruction": "Cenoura, batata, 700 ml água. Cozinhar 15 min.",
+            "tip": "Corte os legumes em pedaços de 3 cm para cozinharem por igual.",
+            "alerts": [
+              "Retire a espuma da superfície"
+            ]
+          },
+          "pcm": {
+            "instruction": "Put carrot and potato, stir one minute, then pour 700 ml water. Make e boil, remove the foam, cover am, cook 15 minutes till the potato soft.",
+            "chefInstruction": "Carrot, potato, 700 ml water. Cook 15 min.",
+            "tip": "Cut all the vegetables the same size, like 3 cm, make dem cook together.",
+            "alerts": [
+              "Remove the foam for top now"
+            ]
+          },
+          "hi": {
+            "instruction": "गाजर और आलू डालें, एक मिनट चलाएँ, फिर 700 मिली पानी डालें। उबाल आने पर झाग हटाएँ और ढककर 15 मिनट पकाएँ जब तक आलू नरम न हो।",
+            "chefInstruction": "गाजर, आलू, 700 मिली पानी। ढककर 15 मिनट।",
+            "tip": "सब्ज़ियाँ एक जैसे 3 सेमी टुकड़ों में काटें।",
+            "alerts": [
+              "ऊपर का झाग हटा दें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Turn the heat off, break the curry roux into the pan and stir until it melts completely. Add the grated apple, then return to a low heat and simmer for 10 minutes, stirring, until thick and glossy.",
+        "chefInstruction": "Heat off, melt in roux. Add apple. Low simmer 10 min, stirring.",
+        "timerSec": 600,
+        "tip": "Adding roux off the heat stops lumps. Too thick? Loosen with a splash of water.",
+        "alerts": [
+          {
+            "atSec": 300,
+            "message": "Stir the bottom so the curry doesn't catch"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Coupez le feu, cassez le roux dans la casserole et remuez jusqu'à ce qu'il fonde. Ajoutez la pomme râpée, remettez à feu doux et mijotez 10 minutes en remuant, jusqu'à ce que ce soit épais et brillant.",
+            "chefInstruction": "Feu coupé, fondre le roux. Pomme. Mijoter 10 min.",
+            "tip": "Ajouter le roux hors du feu évite les grumeaux. Trop épais ? Un peu d'eau.",
+            "alerts": [
+              "Raclez le fond pour que ça n'attache pas"
+            ]
+          },
+          "es": {
+            "instruction": "Apaga el fuego, desmenuza el roux en la olla y remueve hasta que se funda. Añade la manzana rallada, vuelve a fuego bajo y cuece 10 minutos removiendo, hasta que espese y brille.",
+            "chefInstruction": "Fuego apagado, fundir roux. Manzana. Cocer 10 min.",
+            "tip": "Añadir el roux sin fuego evita grumos. ¿Muy espeso? Un chorrito de agua.",
+            "alerts": [
+              "Remueve el fondo para que no se pegue"
+            ]
+          },
+          "pt": {
+            "instruction": "Desligue o fogo, quebre o roux na panela e mexa até derreter. Junte a maçã ralada, volte ao fogo baixo e cozinhe 10 minutos mexendo, até engrossar e brilhar.",
+            "chefInstruction": "Fogo desligado, derreter roux. Maçã. Cozinhar 10 min.",
+            "tip": "Juntar o roux sem fogo evita grumos. Muito grosso? Um pouco de água.",
+            "alerts": [
+              "Mexa o fundo para não grudar"
+            ]
+          },
+          "pcm": {
+            "instruction": "Off the fire, break the curry block put inside, stir till e melt finish. Add the grated apple, put am back for low fire, cook 10 minutes dey stir, till e thick and shine.",
+            "chefInstruction": "Off fire, melt curry block. Apple. Low fire 10 min.",
+            "tip": "If you put the block when fire off, e no go get lump. If e too thick, add small water.",
+            "alerts": [
+              "Stir the bottom make e no burn"
+            ]
+          },
+          "hi": {
+            "instruction": "आँच बंद करें, करी रू तोड़कर डालें और पूरी तरह पिघलने तक चलाएँ। कसा हुआ सेब डालें, फिर धीमी आँच पर 10 मिनट चलाते हुए पकाएँ जब तक गाढ़ा और चमकदार न हो।",
+            "chefInstruction": "आँच बंद, रू पिघलाएँ। सेब डालें। 10 मिनट धीमी आँच।",
+            "tip": "आँच बंद करके रू डालने से गुठलियाँ नहीं बनतीं। ज़्यादा गाढ़ा हो तो थोड़ा पानी डालें।",
+            "alerts": [
+              "नीचे से चलाएँ ताकि करी न लगे"
+            ]
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Lay the chicken thighs between cling film and gently bash them to an even 1.5 cm thickness. Season both sides with the salt and pepper.",
+        "chefInstruction": "Flatten chicken to 1.5 cm. Salt and pepper.",
+        "timerSec": 0,
+        "tip": "Even thickness means the coating and the meat finish cooking at the same time.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Placez les hauts de cuisse entre deux films alimentaires et aplatissez-les à 1,5 cm. Salez et poivrez des deux côtés.",
+            "chefInstruction": "Aplatir à 1,5 cm. Saler, poivrer.",
+            "tip": "Une épaisseur égale : panure et viande cuisent en même temps.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Pon los contramuslos entre film y aplánalos a 1,5 cm. Salpimienta por ambos lados.",
+            "chefInstruction": "Aplanar a 1,5 cm. Salpimentar.",
+            "tip": "Grosor parejo: el rebozado y la carne se hacen a la vez.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Coloque as sobrecoxas entre filme plástico e bata até ficarem com 1,5 cm. Tempere com sal e pimenta dos dois lados.",
+            "chefInstruction": "Achatar a 1,5 cm. Sal e pimenta.",
+            "tip": "Espessura igual: empanado e carne ficam prontos juntos.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Put the chicken between nylon, beat am small small till e flat reach 1.5 cm. Put salt and pepper both side.",
+            "chefInstruction": "Flatten chicken 1.5 cm. Salt, pepper.",
+            "tip": "If the chicken thick the same everywhere, outside and inside go done together.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "चिकन को क्लिंग फ़िल्म के बीच रखकर हल्के से 1.5 सेमी मोटाई तक चपटा करें। दोनों तरफ़ नमक और काली मिर्च लगाएँ।",
+            "chefInstruction": "चिकन 1.5 सेमी चपटा करें। नमक, मिर्च।",
+            "tip": "एक जैसी मोटाई से परत और मांस साथ पकते हैं।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 6,
+        "instruction": "Set up three plates: flour, beaten egg and panko. Coat each piece in flour, dip in egg, then press firmly into the panko on both sides. Rest the breaded chicken in the fridge for 10 minutes so the crumb sets.",
+        "chefInstruction": "Flour, egg, panko. Press firmly. Chill 10 min.",
+        "timerSec": 600,
+        "tip": "Keep one hand dry for flour and panko, one wet for egg - no crumb-glove fingers.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Préparez trois assiettes : farine, œuf battu, panko. Farinez chaque morceau, trempez-le dans l'œuf puis pressez-le dans le panko des deux côtés. Laissez reposer 10 minutes au frigo pour fixer la panure.",
+            "chefInstruction": "Farine, œuf, panko. Presser. Frigo 10 min.",
+            "tip": "Une main sèche pour farine et panko, une main mouillée pour l'œuf.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Prepara tres platos: harina, huevo batido y panko. Pasa cada pieza por harina, huevo y aprieta en el panko por ambos lados. Deja reposar en la nevera 10 minutos para fijar el rebozado.",
+            "chefInstruction": "Harina, huevo, panko. Apretar. Nevera 10 min.",
+            "tip": "Una mano seca para harina y panko, otra mojada para el huevo.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Monte três pratos: farinha, ovo batido e panko. Passe cada pedaço na farinha, no ovo e pressione no panko dos dois lados. Deixe na geladeira 10 minutos para o empanado firmar.",
+            "chefInstruction": "Farinha, ovo, panko. Pressionar. Geladeira 10 min.",
+            "tip": "Uma mão seca para farinha e panko, outra molhada para o ovo.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Arrange three plate: flour, beaten egg, panko. Roll each chicken for flour, dip am for egg, then press am well for panko both side. Put am for fridge 10 minutes make the crumb hold.",
+            "chefInstruction": "Flour, egg, panko. Press well. Fridge 10 min.",
+            "tip": "Use one hand for dry things, the other one for egg - so your finger no go thick with crumb.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "तीन प्लेट रखें: मैदा, फेंटा अंडा और पैंको। हर टुकड़े को मैदे में लपेटें, अंडे में डुबोएँ, फिर दोनों तरफ़ पैंको में कसकर दबाएँ। परत जमने के लिए 10 मिनट फ्रिज में रखें।",
+            "chefInstruction": "मैदा, अंडा, पैंको। दबाएँ। 10 मिनट फ्रिज।",
+            "tip": "एक हाथ सूखी चीज़ों के लिए, दूसरा अंडे के लिए रखें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 7,
+        "instruction": "Heat about 2 cm of oil in a deep frying pan to 170°C (a panko crumb should sizzle steadily, not burn). Fry the chicken, two pieces at a time, for 3 minutes per side until deep golden and cooked through (75°C inside).",
+        "chefInstruction": "Oil 2 cm at 170°C. Fry 3 min per side, two at a time.",
+        "timerSec": 360,
+        "tip": "Don't crowd the pan - the oil temperature drops and the katsu goes greasy.",
+        "alerts": [
+          {
+            "atSec": 180,
+            "message": "Flip the chicken now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Chauffez environ 2 cm d'huile à 170 °C (une miette de panko doit grésiller sans brûler). Faites frire le poulet, deux morceaux à la fois, 3 minutes par face jusqu'à ce qu'il soit bien doré et cuit (75 °C à cœur).",
+            "chefInstruction": "Huile 170 °C. 3 min par face, deux à la fois.",
+            "tip": "Ne surchargez pas la poêle : l'huile refroidit et le katsu devient gras.",
+            "alerts": [
+              "Retournez le poulet maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Calienta unos 2 cm de aceite a 170 °C (una miga de panko debe chisporrotear sin quemarse). Fríe el pollo de dos en dos, 3 minutos por lado, hasta que esté bien dorado y hecho (75 °C dentro).",
+            "chefInstruction": "Aceite 170 °C. 3 min por lado, de dos en dos.",
+            "tip": "No llenes la sartén: baja la temperatura y el katsu queda aceitoso.",
+            "alerts": [
+              "Da la vuelta al pollo ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Aqueça uns 2 cm de óleo a 170 °C (um farelo de panko deve chiar sem queimar). Frite o frango, dois pedaços de cada vez, 3 minutos de cada lado até dourar bem e cozinhar (75 °C por dentro).",
+            "chefInstruction": "Óleo 170 °C. 3 min por lado, dois de cada vez.",
+            "tip": "Não lote a frigideira: o óleo esfria e o katsu fica oleoso.",
+            "alerts": [
+              "Vire o frango agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Heat oil about 2 cm deep for frying pan reach 170°C (one panko crumb go dey sizzle steady, no burn). Fry the chicken two by two, 3 minutes each side till e gold well and done inside.",
+            "chefInstruction": "Oil 170°C. Fry 3 min each side, two at a time.",
+            "tip": "No full the pan - the oil go cool and the katsu go soak oil.",
+            "alerts": [
+              "Turn the chicken now"
+            ]
+          },
+          "hi": {
+            "instruction": "गहरे पैन में लगभग 2 सेमी तेल 170°C तक गरम करें (पैंको का एक दाना लगातार सिज़ल करे, जले नहीं)। चिकन को दो-दो करके हर तरफ़ 3 मिनट तलें जब तक गहरा सुनहरा और अंदर तक पक न जाए (75°C)।",
+            "chefInstruction": "तेल 170°C। हर तरफ़ 3 मिनट, दो-दो करके।",
+            "tip": "पैन में भीड़ न करें - तेल ठंडा होकर कात्सु चिकना हो जाता है।",
+            "alerts": [
+              "अब चिकन पलट दें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 8,
+        "instruction": "Drain the katsu on a wire rack (not kitchen paper, which steams the bottom) for 3 minutes, then slice into 2 cm strips.",
+        "chefInstruction": "Drain on rack 3 min. Slice 2 cm strips.",
+        "timerSec": 180,
+        "tip": "Resting keeps the juices in and the crumb shatteringly crisp.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Égouttez le katsu sur une grille (pas sur du papier, qui ramollit le dessous) 3 minutes, puis coupez en lanières de 2 cm.",
+            "chefInstruction": "Égoutter sur grille 3 min. Lanières de 2 cm.",
+            "tip": "Le repos garde le jus à l'intérieur et la panure croustillante.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Escurre el katsu sobre una rejilla (no en papel, que humedece la base) 3 minutos y córtalo en tiras de 2 cm.",
+            "chefInstruction": "Escurrir en rejilla 3 min. Tiras de 2 cm.",
+            "tip": "El reposo mantiene los jugos y el rebozado crujiente.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Escorra o katsu numa grade (não em papel, que amolece a base) por 3 minutos e corte em tiras de 2 cm.",
+            "chefInstruction": "Escorrer na grade 3 min. Tiras de 2 cm.",
+            "tip": "O descanso mantém o suco dentro e o empanado crocante.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Put the katsu for wire rack 3 minutes (no be tissue paper, e go make the bottom soft), then cut am 2 cm strip.",
+            "chefInstruction": "Rack 3 min. Cut 2 cm.",
+            "tip": "If you rest am, the juice go stay inside and the outside go crispy.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "कात्सु को जाली पर 3 मिनट रखें (किचन पेपर पर नहीं, नीचे से नरम हो जाता है), फिर 2 सेमी पट्टियों में काटें।",
+            "chefInstruction": "जाली पर 3 मिनट। 2 सेमी पट्टियाँ।",
+            "tip": "आराम देने से रस अंदर और परत कुरकुरी रहती है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 9,
+        "instruction": "Pack a mound of rice on one side of each plate, ladle the hot curry sauce beside it, and lay the sliced katsu half over the rice and half over the curry. Serve at once.",
+        "chefInstruction": "Rice one side, curry beside, katsu across both. Serve.",
+        "timerSec": 0,
+        "tip": "Leftover curry tastes even better the next day - Japanese families swear by 'day-two curry'.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Moulez un dôme de riz d'un côté de chaque assiette, versez la sauce curry chaude à côté et posez le katsu tranché à cheval sur les deux. Servez aussitôt.",
+            "chefInstruction": "Riz, curry à côté, katsu par-dessus. Servir.",
+            "tip": "Le curry est encore meilleur le lendemain : les familles japonaises le jurent.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Pon un montón de arroz a un lado de cada plato, la salsa de curry caliente al lado y el katsu en tiras medio sobre el arroz y medio sobre el curry. Sirve enseguida.",
+            "chefInstruction": "Arroz, curry al lado, katsu encima. Servir.",
+            "tip": "El curry sobrante está aún mejor al día siguiente: las familias japonesas lo juran.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Faça um monte de arroz de um lado de cada prato, coloque o molho de curry quente ao lado e o katsu fatiado metade sobre o arroz, metade sobre o curry. Sirva já.",
+            "chefInstruction": "Arroz, curry ao lado, katsu por cima. Servir.",
+            "tip": "O curry que sobra fica ainda melhor no dia seguinte, juram as famílias japonesas.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Put rice for one side of plate, pour the hot curry for beside am, lay the katsu across the two. Serve am sharp sharp.",
+            "chefInstruction": "Rice, curry, katsu on top. Serve.",
+            "tip": "Remaining curry dey sweet pass the next day - Japanese people call am 'day-two curry'.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "हर प्लेट के एक तरफ़ चावल का ढेर रखें, बगल में गरम करी डालें और कटा कात्सु आधा चावल पर, आधा करी पर रखें। तुरंत परोसें।",
+            "chefInstruction": "चावल, बगल में करी, ऊपर कात्सु। परोसें।",
+            "tip": "बची करी अगले दिन और स्वादिष्ट लगती है - जापानी परिवार 'दूसरे दिन की करी' पसंद करते हैं।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 1247,
+      "protein": 49.1,
+      "carbs": 151.6,
+      "fat": 47.7
+    },
+    "translations": {
+      "fr": {
+        "title": "Curry katsu au poulet",
+        "storySummary": "Arrivé au Japon via la marine britannique, le curry doux et onctueux couronné d'une escalope panée est un classique familial."
+      },
+      "es": {
+        "title": "Curry katsu de pollo",
+        "storySummary": "Llegado a Japón con la marina británica, el curry suave coronado con pollo empanado es un clásico familiar."
+      },
+      "pt": {
+        "title": "Curry katsu de frango",
+        "storySummary": "Chegou ao Japão pela marinha britânica; o curry suave com frango empanado virou clássico das famílias."
+      },
+      "pcm": {
+        "title": "Chicken Katsu Curry",
+        "storySummary": "Japanese soft sweet curry with crunchy fried chicken on top - na the food wey pikin dem for Japan dey beg for."
+      },
+      "hi": {
+        "title": "चिकन कात्सु करी",
+        "storySummary": "ब्रिटिश नौसेना के ज़रिए जापान पहुँची हल्की मीठी करी, कुरकुरे पैंको चिकन के साथ - एक पारिवारिक पसंदीदा।"
+      }
+    },
+    "relatedRecipeIds": [
+      "india-butter-chicken",
+      "uk-chicken-tikka-masala",
+      "japan-miso-soup"
+    ]
+  },
+  {
+    "id": "japan-gyoza",
+    "countryId": "japan",
+    "title": "Pan-fried Gyoza",
+    "slug": "gyoza",
+    "emoji": "🥟",
+    "imageUrl": "",
+    "difficulty": "intermediate",
+    "prepMin": 45,
+    "cookMin": 25,
+    "servings": 4,
+    "story": "Gyoza came home with Japanese soldiers and settlers returning from Manchuria after World War II, adapted from Chinese jiaozi with thinner skins, more garlic and that famous crispy-bottomed pan-fry. Utsunomiya and Hamamatsu still compete for the title of Japan's gyoza capital. Folding them together around the kitchen table is a weekend ritual in many homes.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "snack",
+    "tags": [
+      "pork",
+      "fried",
+      "party",
+      "street-food"
+    ],
+    "spiceLevel": 0,
+    "ingredients": [
+      {
+        "key": "wrappers",
+        "name": "Round gyoza wrappers",
+        "amount": 30,
+        "unit": "piece",
+        "aisle": "frozen",
+        "pantryId": "japan-gyoza-wrappers",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 520,
+          "protein": 17,
+          "carbs": 105,
+          "fat": 2
+        },
+        "cost": {
+          "uk": 2,
+          "us": 3.5,
+          "ng": 600,
+          "gh": 8
+        },
+        "nameTranslations": {
+          "fr": "Feuilles à gyoza rondes",
+          "es": "Obleas redondas para gyoza",
+          "pt": "Massas redondas para guioza",
+          "pcm": "Round gyoza skin",
+          "hi": "गोल ग्योज़ा रैपर"
+        }
+      },
+      {
+        "key": "pork-mince",
+        "name": "Pork mince (around 20% fat)",
+        "amount": 300,
+        "unit": "g",
+        "aisle": "meat",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 780,
+          "protein": 52,
+          "carbs": 0,
+          "fat": 63
+        },
+        "cost": {
+          "uk": 2.4,
+          "us": 3.5,
+          "ng": 3000,
+          "gh": 40
+        },
+        "nameTranslations": {
+          "fr": "Porc haché",
+          "es": "Carne picada de cerdo",
+          "pt": "Carne de porco moída",
+          "pcm": "Minced pork",
+          "hi": "सूअर का कीमा"
+        }
+      },
+      {
+        "key": "cabbage",
+        "name": "Napa (Chinese) cabbage, finely chopped",
+        "amount": 200,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 32,
+          "protein": 2.4,
+          "carbs": 6.4,
+          "fat": 0.4
+        },
+        "cost": {
+          "uk": 0.8,
+          "us": 1.5,
+          "ng": 700,
+          "gh": 8
+        },
+        "nameTranslations": {
+          "fr": "Chou chinois haché",
+          "es": "Col china picada",
+          "pt": "Acelga chinesa picada",
+          "pcm": "Chinese cabbage (chop am fine)",
+          "hi": "बारीक कटी चाइनीज़ पत्तागोभी"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "Salt",
+        "amount": 0.5,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.01,
+          "us": 0.01,
+          "ng": 10,
+          "gh": 0.1
+        },
+        "nameTranslations": {
+          "fr": "Sel",
+          "es": "Sal",
+          "pt": "Sal",
+          "pcm": "Salt",
+          "hi": "नमक"
+        }
+      },
+      {
+        "key": "chives",
+        "name": "Garlic chives (nira) or spring onions, finely sliced",
+        "amount": 4,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 20,
+          "protein": 1,
+          "carbs": 4.5,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 0.8,
+          "ng": 200,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Ciboulette chinoise ou oignons nouveaux",
+          "es": "Cebollino chino o cebolletas",
+          "pt": "Nirá ou cebolinha",
+          "pcm": "Spring onion (slice am fine)",
+          "hi": "लहसुन की पत्ती या हरा प्याज़"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic, grated",
+        "amount": 2,
+        "unit": "clove",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 9,
+          "protein": 0.4,
+          "carbs": 2,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Ail râpé",
+          "es": "Ajo rallado",
+          "pt": "Alho ralado",
+          "pcm": "Garlic (grate am)",
+          "hi": "कसा हुआ लहसुन"
+        }
+      },
+      {
+        "key": "ginger",
+        "name": "Fresh ginger, grated",
+        "amount": 10,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 8,
+          "protein": 0.2,
+          "carbs": 1.8,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Gingembre râpé",
+          "es": "Jengibre rallado",
+          "pt": "Gengibre ralado",
+          "pcm": "Ginger (grate am)",
+          "hi": "कसा हुआ अदरक"
+        }
+      },
+      {
+        "key": "soy-sauce",
+        "name": "Japanese soy sauce (filling 1 tbsp + dip 3 tbsp)",
+        "amount": 60,
+        "unit": "ml",
+        "aisle": "pantry",
+        "pantryId": "japan-soy-sauce",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 32,
+          "protein": 4.8,
+          "carbs": 2.7,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.4,
+          "us": 0.45,
+          "ng": 600,
+          "gh": 7
+        },
+        "nameTranslations": {
+          "fr": "Sauce soja japonaise",
+          "es": "Salsa de soja japonesa",
+          "pt": "Molho de soja japonês",
+          "pcm": "Soy sauce",
+          "hi": "जापानी सोया सॉस"
+        }
+      },
+      {
+        "key": "sake",
+        "name": "Cooking sake",
+        "amount": 1,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": "japan-cooking-sake",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 20,
+          "protein": 0,
+          "carbs": 0.8,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.15,
+          "us": 0.2,
+          "ng": 100,
+          "gh": 1.5
+        },
+        "nameTranslations": {
+          "fr": "Saké de cuisine",
+          "es": "Sake para cocinar",
+          "pt": "Saquê culinário",
+          "pcm": "Cooking sake",
+          "hi": "कुकिंग साके"
+        }
+      },
+      {
+        "key": "sesame-oil",
+        "name": "Toasted sesame oil (1 tbsp filling + 1 tsp pan)",
+        "amount": 20,
+        "unit": "ml",
+        "aisle": "pantry",
+        "pantryId": "japan-sesame-oil",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 160,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 18
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.3,
+          "ng": 250,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Huile de sésame grillé",
+          "es": "Aceite de sésamo tostado",
+          "pt": "Óleo de gergelim torrado",
+          "pcm": "Sesame oil",
+          "hi": "भुने तिल का तेल"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "Sugar",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 16,
+          "protein": 0,
+          "carbs": 4,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.01,
+          "us": 0.01,
+          "ng": 10,
+          "gh": 0.1
+        },
+        "nameTranslations": {
+          "fr": "Sucre",
+          "es": "Azúcar",
+          "pt": "Açúcar",
+          "pcm": "Sugar",
+          "hi": "चीनी"
+        }
+      },
+      {
+        "key": "starch",
+        "name": "Potato starch or cornflour",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 10,
+          "protein": 0,
+          "carbs": 2.5,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.02,
+          "us": 0.02,
+          "ng": 20,
+          "gh": 0.2
+        },
+        "nameTranslations": {
+          "fr": "Fécule de pomme de terre",
+          "es": "Fécula de patata",
+          "pt": "Fécula de batata",
+          "pcm": "Corn starch",
+          "hi": "आलू स्टार्च या कॉर्नफ्लोर"
+        }
+      },
+      {
+        "key": "white-pepper",
+        "name": "White pepper",
+        "amount": 1,
+        "unit": "pinch",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.02,
+          "us": 0.02,
+          "ng": 20,
+          "gh": 0.2
+        },
+        "nameTranslations": {
+          "fr": "Poivre blanc",
+          "es": "Pimienta blanca",
+          "pt": "Pimenta-branca",
+          "pcm": "White pepper",
+          "hi": "सफ़ेद मिर्च"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "Vegetable oil for the pan",
+        "amount": 2,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 240,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 27
+        },
+        "cost": {
+          "uk": 0.06,
+          "us": 0.1,
+          "ng": 100,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Huile végétale",
+          "es": "Aceite vegetal",
+          "pt": "Óleo vegetal",
+          "pcm": "Vegetable oil",
+          "hi": "वनस्पति तेल"
+        }
+      },
+      {
+        "key": "rice-vinegar",
+        "name": "Rice vinegar (for the dip)",
+        "amount": 3,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": "japan-rice-vinegar",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 8,
+          "protein": 0,
+          "carbs": 0.3,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.15,
+          "us": 0.25,
+          "ng": 300,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Vinaigre de riz",
+          "es": "Vinagre de arroz",
+          "pt": "Vinagre de arroz",
+          "pcm": "Rice vinegar",
+          "hi": "राइस विनेगर"
+        }
+      },
+      {
+        "key": "chilli-oil",
+        "name": "Chilli oil (rayu)",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": true,
+        "nutrition": {
+          "kcal": 40,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 4.5
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.15,
+          "ng": 100,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Huile pimentée (rayu)",
+          "es": "Aceite de chile (rayu)",
+          "pt": "Óleo de pimenta (rayu)",
+          "pcm": "Pepper oil",
+          "hi": "मिर्च का तेल (रायु)"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Toss the finely chopped cabbage with the salt in a bowl and leave for 10 minutes. Then squeeze it hard in your fists (or in a clean tea towel) to get rid of as much water as you can.",
+        "chefInstruction": "Salt cabbage, rest 10 min, squeeze dry.",
+        "timerSec": 600,
+        "tip": "Wet cabbage makes soggy gyoza that tear - really squeeze it.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mélangez le chou haché avec le sel et laissez 10 minutes. Puis pressez-le fort dans vos poings (ou dans un torchon) pour enlever le plus d'eau possible.",
+            "chefInstruction": "Saler le chou, 10 min, bien presser.",
+            "tip": "Un chou mouillé donne des gyoza détrempés qui se déchirent.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Mezcla la col picada con la sal y deja 10 minutos. Luego exprímela fuerte con los puños (o en un paño) para sacar toda el agua posible.",
+            "chefInstruction": "Salar la col, 10 min, exprimir.",
+            "tip": "La col mojada hace gyoza blandos que se rompen.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Misture a acelga chinesa picada com o sal e deixe 10 minutos. Depois esprema com força nas mãos (ou num pano) para tirar o máximo de água.",
+            "chefInstruction": "Salgar a acelga, 10 min, espremer.",
+            "tip": "Acelga molhada faz guiozas moles que rasgam.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Mix the chopped cabbage with salt, leave am 10 minutes. Then squeeze am well well with your hand (or inside clean cloth) make all the water comot.",
+            "chefInstruction": "Salt cabbage, 10 min, squeeze dry.",
+            "tip": "If cabbage wet, the gyoza go soft and tear - squeeze am proper.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "बारीक कटी पत्तागोभी में नमक मिलाकर 10 मिनट छोड़ दें। फिर मुट्ठी में (या साफ़ कपड़े में) कसकर निचोड़ें ताकि ज़्यादा से ज़्यादा पानी निकल जाए।",
+            "chefInstruction": "पत्तागोभी में नमक, 10 मिनट, निचोड़ें।",
+            "tip": "गीली पत्तागोभी से ग्योज़ा फटते हैं - अच्छी तरह निचोड़ें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "In a bowl combine the pork, squeezed cabbage, chives, garlic, ginger, 1 tbsp soy sauce, sake, 1 tbsp sesame oil, sugar, starch and white pepper. Mix with your hand, stirring in one direction, for 2 minutes until the filling turns sticky and pale.",
+        "chefInstruction": "Mix filling one direction 2 min till sticky.",
+        "timerSec": 120,
+        "tip": "The sticky stage traps juice inside - that's the soupy bite good gyoza have.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Dans un saladier, mélangez porc, chou pressé, ciboulette, ail, gingembre, 1 c. à soupe de soja, saké, 1 c. à soupe d'huile de sésame, sucre, fécule et poivre blanc. Mélangez à la main, toujours dans le même sens, 2 minutes jusqu'à ce que ce soit collant.",
+            "chefInstruction": "Mélanger dans un sens 2 min jusqu'à collant.",
+            "tip": "Le stade collant retient le jus : c'est la bouchée juteuse des bons gyoza.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "En un bol junta el cerdo, la col exprimida, el cebollino, el ajo, el jengibre, 1 cucharada de soja, el sake, 1 cucharada de aceite de sésamo, el azúcar, la fécula y la pimienta blanca. Mezcla con la mano en un solo sentido 2 minutos hasta que quede pegajoso.",
+            "chefInstruction": "Mezclar en un sentido 2 min hasta que pegue.",
+            "tip": "La textura pegajosa atrapa el jugo dentro.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Numa tigela junte o porco, a acelga espremida, o nirá, o alho, o gengibre, 1 colher de sopa de shoyu, o saquê, 1 colher de sopa de óleo de gergelim, o açúcar, a fécula e a pimenta-branca. Misture com a mão, sempre no mesmo sentido, 2 minutos até ficar pegajoso.",
+            "chefInstruction": "Misturar num sentido 2 min até grudar.",
+            "tip": "O ponto pegajoso prende o suco dentro.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "For bowl mix the pork, the squeezed cabbage, spring onion, garlic, ginger, 1 spoon soy, sake, 1 spoon sesame oil, sugar, starch and white pepper. Use hand mix am one direction for 2 minutes till e dey stick.",
+            "chefInstruction": "Mix one direction 2 min till e stick.",
+            "tip": "When e stick, the juice go stay inside - na im make gyoza sweet.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "कटोरे में कीमा, निचोड़ी पत्तागोभी, हरा प्याज़, लहसुन, अदरक, 1 बड़ा चम्मच सोया, साके, 1 बड़ा चम्मच तिल का तेल, चीनी, स्टार्च और सफ़ेद मिर्च मिलाएँ। हाथ से एक ही दिशा में 2 मिनट मिलाएँ जब तक चिपचिपा न हो जाए।",
+            "chefInstruction": "एक दिशा में 2 मिनट मिलाएँ।",
+            "tip": "चिपचिपापन रस को अंदर रोकता है - यही रसीले ग्योज़ा का राज़ है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Cover the bowl and chill the filling for 15 minutes - it firms up and becomes much easier to fold.",
+        "chefInstruction": "Chill filling 15 min.",
+        "timerSec": 900,
+        "tip": "Use this time to set out wrappers, a small bowl of water and a floured tray.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Couvrez et réfrigérez la farce 15 minutes : elle se raffermit et se plie bien plus facilement.",
+            "chefInstruction": "Farce au frigo 15 min.",
+            "tip": "Profitez-en pour préparer feuilles, bol d'eau et plateau fariné.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Tapa y enfría el relleno 15 minutos: se endurece y es mucho más fácil de cerrar.",
+            "chefInstruction": "Relleno a la nevera 15 min.",
+            "tip": "Aprovecha para preparar obleas, un bol de agua y una bandeja enharinada.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Cubra e leve o recheio à geladeira por 15 minutos: fica firme e muito mais fácil de fechar.",
+            "chefInstruction": "Recheio na geladeira 15 min.",
+            "tip": "Aproveite para separar massas, uma tigelinha de água e uma bandeja enfarinhada.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Cover the bowl, put the filling for fridge 15 minutes - e go strong small and easy to fold.",
+            "chefInstruction": "Fridge filling 15 min.",
+            "tip": "Use the time arrange the wrappers, small bowl of water and tray with flour.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "कटोरा ढककर भरावन को 15 मिनट फ्रिज में रखें - यह सख़्त होकर मोड़ने में आसान हो जाता है।",
+            "chefInstruction": "भरावन 15 मिनट फ्रिज में।",
+            "tip": "इस बीच रैपर, पानी का छोटा कटोरा और मैदा छिड़की ट्रे तैयार करें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Hold a wrapper in your palm, put a heaped teaspoon of filling in the centre and wet half the edge with water. Fold in half and pinch the middle, then make 3 small pleats on each side, pressing every pleat onto the flat back edge. Sit each gyoza on the floured tray so it has a flat bottom. Make about 30.",
+        "chefInstruction": "1 heaped tsp filling, wet edge, fold, 3 pleats each side. Flat base. ~30.",
+        "timerSec": 0,
+        "tip": "Don't overfill - a neat half-moon cooks better than a fat one that bursts.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Tenez une feuille dans la paume, mettez une bonne cuillère à café de farce au centre et mouillez la moitié du bord. Pliez en deux, pincez le milieu, puis faites 3 petits plis de chaque côté en les pressant sur le bord arrière. Posez chaque gyoza bien à plat sur le plateau fariné. Faites-en environ 30.",
+            "chefInstruction": "1 c. à café de farce, mouiller, plier, 3 plis par côté. ~30.",
+            "tip": "Ne remplissez pas trop : une demi-lune nette cuit mieux qu'un gyoza qui éclate.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Sostén una oblea en la palma, pon una cucharadita colmada de relleno en el centro y moja la mitad del borde. Dobla por la mitad, pellizca el centro y haz 3 pliegues a cada lado, presionándolos contra el borde trasero. Asienta cada gyoza en la bandeja enharinada con base plana. Haz unos 30.",
+            "chefInstruction": "1 cdta de relleno, mojar, doblar, 3 pliegues por lado. ~30.",
+            "tip": "No los llenes de más: una media luna limpia se cocina mejor.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Segure a massa na palma da mão, coloque uma colher de chá cheia de recheio no centro e molhe metade da borda. Dobre ao meio, aperte o centro e faça 3 preguinhas de cada lado, pressionando contra a borda de trás. Apoie cada guioza na bandeja enfarinhada com a base reta. Faça uns 30.",
+            "chefInstruction": "1 colher de chá de recheio, molhar, dobrar, 3 pregas de cada lado. ~30.",
+            "tip": "Não encha demais: uma meia-lua certinha cozinha melhor.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Hold one wrapper for your palm, put one full teaspoon filling for middle, wet half of the edge with water. Fold am half, pinch the middle, then make 3 small fold each side, press am well. Sit each gyoza for the flour tray make the bottom flat. Make about 30.",
+            "chefInstruction": "1 tsp filling, wet edge, fold, 3 pleat each side. 30 pieces.",
+            "tip": "No full am too much - small neat one dey cook better pass the fat one wey go burst.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "रैपर हथेली पर रखें, बीच में एक भरा छोटा चम्मच भरावन रखें और आधे किनारे को पानी से गीला करें। आधा मोड़ें, बीच से दबाएँ, फिर हर तरफ़ 3 छोटी चुन्नटें बनाकर पीछे के किनारे पर दबाएँ। हर ग्योज़ा को मैदे वाली ट्रे पर सीधा बिठाएँ। लगभग 30 बनाएँ।",
+            "chefInstruction": "1 चम्मच भरावन, किनारा गीला, मोड़ें, हर तरफ़ 3 चुन्नट। ~30।",
+            "tip": "ज़्यादा न भरें - साफ़ अर्धचंद्र फटने वाले मोटे ग्योज़ा से बेहतर पकता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Heat 1 tbsp vegetable oil in a large non-stick frying pan with a lid over medium heat. Arrange 15 gyoza flat-side down in a tight circle and fry for 2 minutes until the bottoms are golden.",
+        "chefInstruction": "1 tbsp oil, 15 gyoza flat-side down, fry 2 min till golden.",
+        "timerSec": 120,
+        "tip": "Cook in two batches of 15 and keep the first batch warm in a low oven.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Chauffez 1 c. à soupe d'huile dans une grande poêle antiadhésive avec couvercle, à feu moyen. Disposez 15 gyoza côté plat en bas, bien serrés, et faites dorer 2 minutes.",
+            "chefInstruction": "1 c. à s. d'huile, 15 gyoza, dorer 2 min.",
+            "tip": "Cuisez en deux fournées et gardez la première au chaud au four doux.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Calienta 1 cucharada de aceite en una sartén antiadherente grande con tapa a fuego medio. Coloca 15 gyoza con la base plana abajo, bien juntos, y fríe 2 minutos hasta dorar la base.",
+            "chefInstruction": "1 cda aceite, 15 gyoza, dorar 2 min.",
+            "tip": "Hazlos en dos tandas y mantén la primera caliente en el horno.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Aqueça 1 colher de sopa de óleo numa frigideira antiaderente grande com tampa, em fogo médio. Arrume 15 guiozas com a base reta para baixo, bem juntinhas, e frite 2 minutos até dourar.",
+            "chefInstruction": "1 colher óleo, 15 guiozas, dourar 2 min.",
+            "tip": "Faça em duas levas e mantenha a primeira aquecida no forno baixo.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Heat 1 spoon oil for big non-stick pan wey get cover, medium fire. Arrange 15 gyoza flat side down, close close, fry 2 minutes till the bottom gold.",
+            "chefInstruction": "1 spoon oil, 15 gyoza, fry 2 min.",
+            "tip": "Do am two times, 15 each, keep the first ones warm for low oven.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "ढक्कन वाले बड़े नॉन-स्टिक पैन में 1 बड़ा चम्मच तेल मध्यम आँच पर गरम करें। 15 ग्योज़ा सपाट तरफ़ नीचे पास-पास रखें और 2 मिनट तलें जब तक तली सुनहरी न हो।",
+            "chefInstruction": "1 चम्मच तेल, 15 ग्योज़ा, 2 मिनट तलें।",
+            "tip": "15-15 की दो बार में पकाएँ, पहली खेप धीमे ओवन में गरम रखें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 6,
+        "instruction": "Pour 50 ml water into the pan (it will spit - stand back) and immediately put the lid on. Steam for 4 minutes until the wrappers turn translucent and the water has almost gone.",
+        "chefInstruction": "50 ml water, lid on at once, steam 4 min.",
+        "timerSec": 240,
+        "tip": "Use a glass lid if you have one so you can watch the water disappear.",
+        "alerts": [
+          {
+            "atSec": 180,
+            "message": "Check the pan - the water should be nearly gone"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Versez 50 ml d'eau dans la poêle (ça éclabousse, reculez) et couvrez immédiatement. Laissez cuire à la vapeur 4 minutes, jusqu'à ce que la pâte devienne translucide et que l'eau soit presque évaporée.",
+            "chefInstruction": "50 ml d'eau, couvrir, vapeur 4 min.",
+            "tip": "Un couvercle en verre permet de voir l'eau disparaître.",
+            "alerts": [
+              "Vérifiez : l'eau doit être presque évaporée"
+            ]
+          },
+          "es": {
+            "instruction": "Vierte 50 ml de agua en la sartén (salpica, apártate) y tapa enseguida. Cuece al vapor 4 minutos hasta que la masa esté translúcida y el agua casi se haya evaporado.",
+            "chefInstruction": "50 ml agua, tapar, vapor 4 min.",
+            "tip": "Con una tapa de cristal ves cómo desaparece el agua.",
+            "alerts": [
+              "Revisa: el agua casi debe haberse ido"
+            ]
+          },
+          "pt": {
+            "instruction": "Despeje 50 ml de água na frigideira (vai espirrar, afaste-se) e tampe na hora. Cozinhe no vapor por 4 minutos até a massa ficar translúcida e a água quase secar.",
+            "chefInstruction": "50 ml água, tampar, vapor 4 min.",
+            "tip": "Uma tampa de vidro deixa ver a água sumir.",
+            "alerts": [
+              "Confira: a água deve estar quase seca"
+            ]
+          },
+          "pcm": {
+            "instruction": "Pour 50 ml water inside the pan (e go splash - stand back) and cover am quick. Steam am 4 minutes till the wrapper clear like glass and the water almost dry.",
+            "chefInstruction": "50 ml water, cover now, steam 4 min.",
+            "tip": "If you get glass cover, use am so you go see the water dey dry.",
+            "alerts": [
+              "Check am - the water suppose don almost dry"
+            ]
+          },
+          "hi": {
+            "instruction": "पैन में 50 मिली पानी डालें (छींटे पड़ेंगे - पीछे हटें) और तुरंत ढक्कन लगाएँ। 4 मिनट भाप में पकाएँ जब तक रैपर पारदर्शी न हो जाएँ और पानी लगभग सूख न जाए।",
+            "chefInstruction": "50 मिली पानी, तुरंत ढकें, 4 मिनट भाप।",
+            "tip": "काँच का ढक्कन हो तो पानी सूखता दिखता है।",
+            "alerts": [
+              "पैन देखें - पानी लगभग सूख जाना चाहिए"
+            ]
+          }
+        }
+      },
+      {
+        "order": 7,
+        "instruction": "Take the lid off, drizzle 1/2 tsp sesame oil around the edge of the pan and fry uncovered for 90 seconds more until the bottoms are crisp again and release easily.",
+        "chefInstruction": "Lid off, 1/2 tsp sesame oil round edge, fry 90 sec till crisp.",
+        "timerSec": 90,
+        "tip": "Shake the pan - when the gyoza slide as one, they're ready.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Retirez le couvercle, versez 1/2 c. à café d'huile de sésame sur le pourtour et faites frire 90 secondes à découvert jusqu'à ce que le dessous redevienne croustillant.",
+            "chefInstruction": "Découvrir, 1/2 c. à café d'huile de sésame, 90 s.",
+            "tip": "Secouez la poêle : quand les gyoza glissent d'un bloc, c'est prêt.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Destapa, echa 1/2 cucharadita de aceite de sésamo por el borde de la sartén y fríe destapado 90 segundos hasta que la base vuelva a estar crujiente.",
+            "chefInstruction": "Destapar, 1/2 cdta aceite de sésamo, 90 s.",
+            "tip": "Mueve la sartén: cuando se deslicen juntos, están listos.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Tire a tampa, regue 1/2 colher de chá de óleo de gergelim pela borda e frite destampado por mais 90 segundos até a base ficar crocante de novo.",
+            "chefInstruction": "Destampar, 1/2 colher de chá de óleo de gergelim, 90 s.",
+            "tip": "Balance a frigideira: quando deslizarem juntas, estão prontas.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Open the cover, pour 1/2 teaspoon sesame oil round the pan edge, fry am open 90 seconds more till the bottom crispy again.",
+            "chefInstruction": "Open, small sesame oil, fry 90 sec.",
+            "tip": "Shake the pan - when all the gyoza dey slide together, e don ready.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "ढक्कन हटाएँ, पैन के किनारे पर 1/2 छोटा चम्मच तिल का तेल डालें और 90 सेकंड बिना ढके तलें जब तक तली फिर कुरकुरी न हो जाए।",
+            "chefInstruction": "ढक्कन हटाएँ, 1/2 चम्मच तिल तेल, 90 सेकंड।",
+            "tip": "पैन हिलाएँ - जब सारे ग्योज़ा एक साथ फिसलें, तैयार हैं।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 8,
+        "instruction": "Mix the remaining 3 tbsp soy sauce with the rice vinegar and chilli oil for the dip. Put a plate over the pan and confidently flip it so the golden bottoms face up. Repeat with the second batch and serve hot.",
+        "chefInstruction": "Dip: soy + vinegar + chilli oil. Flip onto plate. Repeat batch 2.",
+        "timerSec": 0,
+        "tip": "Freeze extra uncooked gyoza on the tray, then bag them - cook from frozen, adding 2 minutes to the steaming.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mélangez les 3 c. à soupe de soja restantes avec le vinaigre de riz et l'huile pimentée pour la sauce. Posez une assiette sur la poêle et retournez d'un coup franc pour que les fonds dorés soient au-dessus. Recommencez avec la deuxième fournée et servez chaud.",
+            "chefInstruction": "Sauce : soja + vinaigre + huile pimentée. Retourner. 2e fournée.",
+            "tip": "Congelez les gyoza crus sur le plateau puis en sachet ; cuisez-les surgelés en ajoutant 2 minutes de vapeur.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Mezcla las 3 cucharadas restantes de soja con el vinagre de arroz y el aceite de chile para la salsa. Pon un plato sobre la sartén y dale la vuelta con decisión para que la base dorada quede arriba. Repite con la segunda tanda y sirve caliente.",
+            "chefInstruction": "Salsa: soja + vinagre + aceite de chile. Voltear. 2.ª tanda.",
+            "tip": "Congela los gyoza crudos en la bandeja y luego en bolsa; cocínalos congelados añadiendo 2 minutos de vapor.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Misture as 3 colheres de sopa restantes de shoyu com o vinagre de arroz e o óleo de pimenta para o molho. Coloque um prato sobre a frigideira e vire com firmeza para a base dourada ficar para cima. Repita com a segunda leva e sirva quente.",
+            "chefInstruction": "Molho: shoyu + vinagre + óleo de pimenta. Virar. 2ª leva.",
+            "tip": "Congele as guiozas cruas na bandeja e depois em saco; cozinhe congeladas com 2 minutos a mais de vapor.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Mix the remaining 3 spoon soy with the rice vinegar and pepper oil for dipping. Put plate on top the pan, turn am upside down with confidence so the gold bottom face up. Do the second batch, serve am hot.",
+            "chefInstruction": "Dip: soy + vinegar + pepper oil. Flip. Do batch 2.",
+            "tip": "Freeze extra raw gyoza for tray, then nylon - cook am from freezer, add 2 minutes to the steaming.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "डिप के लिए बचा 3 बड़ा चम्मच सोया, राइस विनेगर और मिर्च का तेल मिलाएँ। पैन पर प्लेट रखकर आत्मविश्वास से पलटें ताकि सुनहरी तली ऊपर आए। दूसरी खेप भी ऐसे ही बनाएँ और गरम परोसें।",
+            "chefInstruction": "डिप: सोया + विनेगर + मिर्च तेल। पलटें। दूसरी खेप।",
+            "tip": "बचे कच्चे ग्योज़ा ट्रे पर जमाकर थैली में रखें - जमे हुए ही पकाएँ, भाप में 2 मिनट ज़्यादा।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 474,
+      "protein": 19.5,
+      "carbs": 32.5,
+      "fat": 28.8
+    },
+    "translations": {
+      "fr": {
+        "title": "Gyoza poêlés",
+        "storySummary": "Adaptés des jiaozi chinois après la guerre, ces raviolis au porc à la base croustillante sont un rituel familial japonais."
+      },
+      "es": {
+        "title": "Gyoza a la plancha",
+        "storySummary": "Adaptados de los jiaozi chinos tras la guerra, estas empanadillas de cerdo con base crujiente son un ritual familiar japonés."
+      },
+      "pt": {
+        "title": "Guioza na frigideira",
+        "storySummary": "Adaptadas dos jiaozi chineses no pós-guerra, essas guiozas de porco com base crocante são um ritual familiar japonês."
+      },
+      "pcm": {
+        "title": "Pan-fried Gyoza",
+        "storySummary": "Small pork dumpling wey Japanese people learn from China, fry am till the bottom crispy - na family weekend food."
+      },
+      "hi": {
+        "title": "पैन-फ्राइड ग्योज़ा",
+        "storySummary": "युद्ध के बाद चीनी जियाओज़ी से अपनाए गए, कुरकुरी तली वाले पोर्क डम्पलिंग - जापानी घरों की सप्ताहांत परंपरा।"
+      }
+    },
+    "relatedRecipeIds": [
+      "japan-tonkotsu-ramen",
+      "turkey-lahmacun",
+      "japan-sushi-rolls"
+    ]
+  },
+  {
+    "id": "japan-miso-soup",
+    "countryId": "japan",
+    "title": "Miso Soup",
+    "slug": "miso-soup",
+    "emoji": "🥣",
+    "imageUrl": "",
+    "difficulty": "beginner",
+    "prepMin": 35,
+    "cookMin": 20,
+    "servings": 4,
+    "story": "Miso soup has been part of the everyday Japanese meal for centuries - rice, soup and pickles is the backbone of home cooking. Every family has its own miso blend and favourite fillings, and many Japanese people say a bowl of their mother's miso soup is the taste of home. Making dashi from scratch takes 20 minutes and changes everything.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "soup",
+    "tags": [
+      "soup",
+      "healthy",
+      "fish",
+      "gluten-free"
+    ],
+    "spiceLevel": 0,
+    "ingredients": [
+      {
+        "key": "kombu",
+        "name": "Kombu (dried kelp), one 10 cm piece",
+        "amount": 10,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "japan-kombu",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 15,
+          "protein": 0.6,
+          "carbs": 3,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.4,
+          "us": 0.75,
+          "ng": 450,
+          "gh": 5
+        },
+        "nameTranslations": {
+          "fr": "Kombu (algue séchée)",
+          "es": "Alga kombu",
+          "pt": "Alga kombu",
+          "pcm": "Kombu (dry sea-weed)",
+          "hi": "कोम्बु (सूखा समुद्री शैवाल)"
+        }
+      },
+      {
+        "key": "katsuobushi",
+        "name": "Katsuobushi (bonito flakes)",
+        "amount": 15,
+        "unit": "g",
+        "aisle": "fish",
+        "pantryId": "japan-katsuobushi",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 52,
+          "protein": 11.5,
+          "carbs": 0,
+          "fat": 0.4
+        },
+        "cost": {
+          "uk": 1.2,
+          "us": 1.8,
+          "ng": 600,
+          "gh": 8
+        },
+        "nameTranslations": {
+          "fr": "Flocons de bonite",
+          "es": "Copos de bonito",
+          "pt": "Flocos de bonito",
+          "pcm": "Bonito flakes",
+          "hi": "कात्सुओबुशी (बोनिटो फ्लेक्स)"
+        }
+      },
+      {
+        "key": "miso",
+        "name": "White miso paste",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "japan-white-miso",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 120,
+          "protein": 7.5,
+          "carbs": 16,
+          "fat": 3.6
+        },
+        "cost": {
+          "uk": 0.6,
+          "us": 1,
+          "ng": 1300,
+          "gh": 16
+        },
+        "nameTranslations": {
+          "fr": "Pâte de miso blanc",
+          "es": "Pasta de miso blanco",
+          "pt": "Pasta de missô branco",
+          "pcm": "White miso paste",
+          "hi": "सफ़ेद मिसो पेस्ट"
+        }
+      },
+      {
+        "key": "tofu",
+        "name": "Silken tofu, in 1.5 cm cubes",
+        "amount": 200,
+        "unit": "g",
+        "aisle": "dairy",
+        "pantryId": "japan-silken-tofu",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 110,
+          "protein": 10,
+          "carbs": 4,
+          "fat": 5.4
+        },
+        "cost": {
+          "uk": 0.9,
+          "us": 1,
+          "ng": 500,
+          "gh": 8
+        },
+        "nameTranslations": {
+          "fr": "Tofu soyeux",
+          "es": "Tofu sedoso",
+          "pt": "Tofu macio",
+          "pcm": "Soft tofu",
+          "hi": "सिल्कन टोफू"
+        }
+      },
+      {
+        "key": "wakame",
+        "name": "Dried wakame seaweed",
+        "amount": 4,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "japan-wakame",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 6,
+          "protein": 0.6,
+          "carbs": 1.6,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.5,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Wakamé séché",
+          "es": "Wakame seco",
+          "pt": "Wakame seco",
+          "pcm": "Dry wakame sea-weed",
+          "hi": "सूखा वाकामे"
+        }
+      },
+      {
+        "key": "spring-onions",
+        "name": "Spring onions, finely sliced",
+        "amount": 2,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 10,
+          "protein": 0.5,
+          "carbs": 2.2,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.25,
+          "us": 0.4,
+          "ng": 100,
+          "gh": 1.5
+        },
+        "nameTranslations": {
+          "fr": "Oignons nouveaux émincés",
+          "es": "Cebolletas picadas",
+          "pt": "Cebolinha picada",
+          "pcm": "Spring onion (slice am)",
+          "hi": "बारीक कटा हरा प्याज़"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Wipe the kombu with a damp cloth (don't wash off the white powder - that's flavour). Put it in a saucepan with 1 litre of cold water and leave to soak for 30 minutes.",
+        "chefInstruction": "Wipe kombu, soak in 1 l cold water 30 min.",
+        "timerSec": 1800,
+        "tip": "Even better: soak it in the fridge overnight for the sweetest dashi.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Essuyez le kombu avec un linge humide (ne lavez pas la poudre blanche, c'est du goût). Mettez-le dans une casserole avec 1 litre d'eau froide et laissez tremper 30 minutes.",
+            "chefInstruction": "Essuyer le kombu, tremper dans 1 l d'eau froide 30 min.",
+            "tip": "Encore mieux : une nuit au frigo pour un dashi plus doux.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Limpia el kombu con un paño húmedo (no laves el polvo blanco: es sabor). Ponlo en un cazo con 1 litro de agua fría y deja en remojo 30 minutos.",
+            "chefInstruction": "Limpiar kombu, remojar en 1 l agua fría 30 min.",
+            "tip": "Mejor aún: remójalo toda la noche en la nevera.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Limpe o kombu com um pano úmido (não lave o pó branco: é sabor). Coloque numa panela com 1 litro de água fria e deixe de molho por 30 minutos.",
+            "chefInstruction": "Limpar kombu, molho em 1 l água fria 30 min.",
+            "tip": "Melhor ainda: deixe de molho na geladeira durante a noite.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Clean the kombu with wet cloth (no wash the white powder - na the taste be dat). Put am for pot with 1 litre cold water, leave am soak 30 minutes.",
+            "chefInstruction": "Clean kombu, soak for 1 l cold water 30 min.",
+            "tip": "Even better: soak am for fridge overnight, e go sweet pass.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "कोम्बु को गीले कपड़े से पोंछें (सफ़ेद पाउडर न धोएँ - वही स्वाद है)। सॉसपैन में 1 लीटर ठंडे पानी के साथ रखें और 30 मिनट भिगोएँ।",
+            "chefInstruction": "कोम्बु पोंछें, 1 लीटर ठंडे पानी में 30 मिनट भिगोएँ।",
+            "tip": "और बेहतर: रात भर फ्रिज में भिगोएँ, दाशी ज़्यादा मीठा बनेगा।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Put the pan over medium-low heat and warm it slowly for about 10 minutes. Remove the kombu just before the water boils, when tiny bubbles cling to the sides.",
+        "chefInstruction": "Medium-low ~10 min. Remove kombu just before boiling.",
+        "timerSec": 600,
+        "tip": "Boiling kombu makes the dashi slimy and bitter - pull it out early rather than late.",
+        "alerts": [
+          {
+            "atSec": 480,
+            "message": "Watch for tiny bubbles - remove the kombu now if it's close to boiling"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mettez la casserole sur feu moyen-doux et chauffez lentement environ 10 minutes. Retirez le kombu juste avant l'ébullition, quand de petites bulles apparaissent sur les bords.",
+            "chefInstruction": "Feu moyen-doux ~10 min. Retirer le kombu avant ébullition.",
+            "tip": "Le kombu bouilli rend le dashi visqueux et amer.",
+            "alerts": [
+              "Surveillez les petites bulles : retirez le kombu maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Pon el cazo a fuego medio-bajo y calienta despacio unos 10 minutos. Saca el kombu justo antes de que hierva, cuando aparezcan burbujitas en los bordes.",
+            "chefInstruction": "Fuego medio-bajo ~10 min. Sacar kombu antes de hervir.",
+            "tip": "Si hierve, el kombu deja el dashi viscoso y amargo.",
+            "alerts": [
+              "Mira las burbujitas: saca el kombu ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Leve a panela ao fogo médio-baixo e aqueça devagar por uns 10 minutos. Retire o kombu logo antes de ferver, quando aparecerem bolhinhas nas bordas.",
+            "chefInstruction": "Fogo médio-baixo ~10 min. Retirar kombu antes de ferver.",
+            "tip": "Kombu fervido deixa o dashi viscoso e amargo.",
+            "alerts": [
+              "Olhe as bolhinhas: retire o kombu agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Put the pot for medium-low fire, warm am slow for about 10 minutes. Remove the kombu just before the water boil, when small small bubble dey stick for side.",
+            "chefInstruction": "Low fire 10 min. Remove kombu before boil.",
+            "tip": "If kombu boil, the soup go slimy and bitter - remove am early.",
+            "alerts": [
+              "Look the small bubbles - remove the kombu now"
+            ]
+          },
+          "hi": {
+            "instruction": "बर्तन को मध्यम-धीमी आँच पर रखकर लगभग 10 मिनट धीरे गरम करें। उबाल आने से ठीक पहले, जब किनारों पर छोटे बुलबुले दिखें, कोम्बु निकाल लें।",
+            "chefInstruction": "मध्यम-धीमी आँच ~10 मिनट। उबाल से पहले कोम्बु निकालें।",
+            "tip": "उबला कोम्बु दाशी को चिपचिपा और कड़वा बनाता है।",
+            "alerts": [
+              "छोटे बुलबुले देखें - अब कोम्बु निकाल लें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Bring the water to a boil, scatter in the katsuobushi and turn the heat off straight away. Let the flakes steep until they sink, about 3 minutes.",
+        "chefInstruction": "Boil, add katsuobushi, heat off, steep 3 min.",
+        "timerSec": 180,
+        "tip": "Short on time? 1 tsp dashi granules in 800 ml hot water replaces steps 1-4.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Portez à ébullition, ajoutez la katsuobushi et coupez aussitôt le feu. Laissez infuser jusqu'à ce que les flocons coulent, environ 3 minutes.",
+            "chefInstruction": "Bouillir, katsuobushi, éteindre, infuser 3 min.",
+            "tip": "Pressé ? 1 c. à café de dashi instantané dans 800 ml d'eau chaude remplace les étapes 1 à 4.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Lleva a hervor, echa el katsuobushi y apaga el fuego enseguida. Deja infusionar hasta que los copos se hundan, unos 3 minutos.",
+            "chefInstruction": "Hervir, katsuobushi, apagar, infusionar 3 min.",
+            "tip": "¿Con prisa? 1 cucharadita de dashi instantáneo en 800 ml de agua caliente sustituye los pasos 1-4.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Ferva, espalhe o katsuobushi e desligue o fogo na hora. Deixe em infusão até os flocos afundarem, uns 3 minutos.",
+            "chefInstruction": "Ferver, katsuobushi, desligar, infusão 3 min.",
+            "tip": "Com pressa? 1 colher de chá de dashi instantâneo em 800 ml de água quente substitui os passos 1-4.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Make the water boil, pour the katsuobushi inside, off the fire sharp sharp. Leave am till the flakes sink, about 3 minutes.",
+            "chefInstruction": "Boil, add bonito, off fire, wait 3 min.",
+            "tip": "No time? 1 teaspoon dashi powder for 800 ml hot water fit replace steps 1-4.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "पानी उबालें, कात्सुओबुशी डालें और तुरंत आँच बंद करें। फ्लेक्स के डूबने तक, लगभग 3 मिनट, छोड़ दें।",
+            "chefInstruction": "उबालें, कात्सुओबुशी डालें, आँच बंद, 3 मिनट।",
+            "tip": "समय कम? 800 मिली गरम पानी में 1 छोटा चम्मच दाशी पाउडर, चरण 1-4 की जगह।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Line a sieve with a paper towel and strain the dashi into a clean pan. Let it drip through - don't squeeze the flakes or the broth turns cloudy and fishy. You should have about 800 ml of golden dashi.",
+        "chefInstruction": "Strain through paper-lined sieve. No squeezing. ~800 ml.",
+        "timerSec": 0,
+        "tip": "Save the kombu and flakes - simmered with soy and sugar they make furikake for rice.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Tapissez une passoire d'essuie-tout et filtrez le dashi dans une casserole propre. Laissez égoutter sans presser les flocons, sinon le bouillon devient trouble. Vous obtenez environ 800 ml de dashi doré.",
+            "chefInstruction": "Filtrer sur papier, sans presser. ~800 ml.",
+            "tip": "Gardez kombu et flocons : mijotés avec soja et sucre, ils donnent un furikake pour le riz.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Forra un colador con papel de cocina y cuela el dashi a un cazo limpio. Deja que gotee sin apretar los copos o se enturbiará. Tendrás unos 800 ml de dashi dorado.",
+            "chefInstruction": "Colar con papel, sin apretar. ~800 ml.",
+            "tip": "Guarda el kombu y los copos: cocidos con soja y azúcar son furikake para el arroz.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Forre uma peneira com papel-toalha e coe o dashi numa panela limpa. Deixe escorrer sem espremer os flocos, ou o caldo fica turvo. Você terá uns 800 ml de dashi dourado.",
+            "chefInstruction": "Coar com papel, sem espremer. ~800 ml.",
+            "tip": "Guarde kombu e flocos: cozidos com shoyu e açúcar viram furikake para o arroz.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Put tissue paper inside sieve, pour the dashi through am into clean pot. Make e drip by itself - no squeeze the flakes, if not the soup go cloudy. E go remain about 800 ml gold dashi.",
+            "chefInstruction": "Sieve with paper, no squeeze. 800 ml.",
+            "tip": "Keep the kombu and flakes - cook am with soy and sugar, e go be rice topping.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "छलनी में पेपर टॉवल बिछाकर दाशी को साफ़ बर्तन में छानें। अपने आप टपकने दें - फ्लेक्स न निचोड़ें वरना शोरबा धुंधला हो जाएगा। लगभग 800 मिली सुनहरा दाशी मिलेगा।",
+            "chefInstruction": "पेपर वाली छलनी से छानें, निचोड़ें नहीं। ~800 मिली।",
+            "tip": "कोम्बु और फ्लेक्स बचाएँ - सोया और चीनी के साथ पकाकर चावल का फ़ुरिकाके बनता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Meanwhile, soak the dried wakame in a bowl of cold water for 5 minutes, then drain and squeeze lightly.",
+        "chefInstruction": "Soak wakame 5 min, drain.",
+        "timerSec": 300,
+        "tip": "Wakame grows about ten times its size - 4 g really is enough for four bowls.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Pendant ce temps, faites tremper le wakamé 5 minutes dans l'eau froide, puis égouttez et pressez légèrement.",
+            "chefInstruction": "Tremper le wakamé 5 min, égoutter.",
+            "tip": "Le wakamé gonfle environ dix fois : 4 g suffisent pour quatre bols.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Mientras tanto, remoja el wakame en agua fría 5 minutos, escúrrelo y apriétalo un poco.",
+            "chefInstruction": "Remojar wakame 5 min, escurrir.",
+            "tip": "El wakame crece unas diez veces: 4 g bastan para cuatro boles.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Enquanto isso, deixe o wakame de molho em água fria por 5 minutos, escorra e esprema levemente.",
+            "chefInstruction": "Molho do wakame 5 min, escorrer.",
+            "tip": "O wakame cresce umas dez vezes: 4 g bastam para quatro tigelas.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "As e dey go, soak the dry wakame for cold water 5 minutes, drain am, squeeze am small.",
+            "chefInstruction": "Soak wakame 5 min, drain.",
+            "tip": "Wakame dey swell like ten times - 4 g don do for four bowls.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "इस बीच सूखे वाकामे को ठंडे पानी में 5 मिनट भिगोएँ, फिर छानकर हल्का निचोड़ें।",
+            "chefInstruction": "वाकामे 5 मिनट भिगोएँ, छानें।",
+            "tip": "वाकामे लगभग दस गुना फूलता है - चार कटोरों के लिए 4 ग्राम काफ़ी है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 6,
+        "instruction": "Put the dashi back over low heat and add the tofu cubes. Warm gently for 2 minutes, without letting it boil.",
+        "chefInstruction": "Dashi on low, add tofu, warm 2 min.",
+        "timerSec": 120,
+        "tip": "Cut silken tofu in your palm with a blunt knife, then slide it in - it's that soft.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Remettez le dashi sur feu doux et ajoutez les cubes de tofu. Réchauffez doucement 2 minutes sans faire bouillir.",
+            "chefInstruction": "Dashi à feu doux, tofu, 2 min.",
+            "tip": "Coupez le tofu soyeux dans la paume avec un couteau, puis faites-le glisser.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Vuelve a poner el dashi a fuego bajo y añade el tofu en dados. Calienta suave 2 minutos sin que hierva.",
+            "chefInstruction": "Dashi a fuego bajo, tofu, 2 min.",
+            "tip": "Corta el tofu sedoso en la palma de la mano y deslízalo dentro.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Volte o dashi ao fogo baixo e junte os cubos de tofu. Aqueça devagar por 2 minutos, sem ferver.",
+            "chefInstruction": "Dashi em fogo baixo, tofu, 2 min.",
+            "tip": "Corte o tofu macio na palma da mão e deslize para a panela.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Put the dashi back for low fire, add the tofu cubes. Warm am soft for 2 minutes, no let am boil.",
+            "chefInstruction": "Dashi low fire, add tofu, 2 min.",
+            "tip": "Cut the soft tofu for your palm, slide am inside - e soft well well.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "दाशी को धीमी आँच पर वापस रखें और टोफू के टुकड़े डालें। बिना उबाले 2 मिनट हल्का गरम करें।",
+            "chefInstruction": "धीमी आँच पर दाशी, टोफू, 2 मिनट।",
+            "tip": "सिल्कन टोफू को हथेली पर काटकर धीरे से सरका दें - यह बहुत नरम होता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 7,
+        "instruction": "Turn the heat off. Put the miso in a ladle or small sieve, lower it into the soup and stir with chopsticks until it dissolves completely. Taste, and add a little more miso if you like it stronger.",
+        "chefInstruction": "Heat off. Dissolve miso in ladle into soup. Taste.",
+        "timerSec": 0,
+        "tip": "Never boil miso soup after adding the miso - it kills the aroma and the good bacteria.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Coupez le feu. Mettez le miso dans une louche ou une petite passoire, plongez-la dans la soupe et délayez aux baguettes jusqu'à dissolution complète. Goûtez et ajoutez un peu de miso si besoin.",
+            "chefInstruction": "Feu coupé. Délayer le miso dans une louche. Goûter.",
+            "tip": "Ne faites jamais bouillir la soupe après le miso : il perd son arôme.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Apaga el fuego. Pon el miso en un cucharón o colador pequeño, sumérgelo en la sopa y disuelve con palillos. Prueba y añade más miso si lo quieres más intenso.",
+            "chefInstruction": "Apagar. Disolver el miso en un cucharón. Probar.",
+            "tip": "Nunca hiervas la sopa después del miso: pierde aroma.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Desligue o fogo. Coloque o missô numa concha ou peneirinha, mergulhe na sopa e dissolva com hashis. Prove e junte mais missô se quiser mais forte.",
+            "chefInstruction": "Desligar. Dissolver missô na concha. Provar.",
+            "tip": "Nunca ferva a sopa depois do missô: perde o aroma.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Off the fire. Put the miso for ladle or small sieve, put am inside the soup, use chopstick stir till e melt finish. Taste am, add more miso if you want am strong.",
+            "chefInstruction": "Off fire. Melt miso inside. Taste.",
+            "tip": "No ever boil the soup after you don put miso - e go spoil the sweet smell.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "आँच बंद करें। मिसो को करछी या छोटी छलनी में रखकर सूप में डुबोएँ और चॉपस्टिक से पूरी तरह घुलने तक चलाएँ। चखें, तेज़ स्वाद चाहिए तो थोड़ा और मिसो डालें।",
+            "chefInstruction": "आँच बंद। करछी में मिसो घोलें। चखें।",
+            "tip": "मिसो डालने के बाद सूप कभी न उबालें - खुशबू खत्म हो जाती है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 8,
+        "instruction": "Divide the wakame between four bowls, ladle in the soup with the tofu and scatter over the spring onions. Serve right away, drinking straight from the bowl.",
+        "chefInstruction": "Wakame in bowls, add soup, top with spring onion. Serve.",
+        "timerSec": 0,
+        "tip": "In Japan miso soup is sipped from the bowl, with chopsticks for the tofu and seaweed.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Répartissez le wakamé dans quatre bols, versez la soupe avec le tofu et parsemez d'oignons nouveaux. Servez aussitôt et buvez directement au bol.",
+            "chefInstruction": "Wakamé dans les bols, soupe, oignons nouveaux. Servir.",
+            "tip": "Au Japon, on boit la soupe au bol et on prend tofu et algue aux baguettes.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Reparte el wakame en cuatro boles, sirve la sopa con el tofu y espolvorea la cebolleta. Sirve enseguida y bebe directamente del bol.",
+            "chefInstruction": "Wakame en boles, sopa, cebolleta. Servir.",
+            "tip": "En Japón la sopa se bebe del bol, con palillos para el tofu y el alga.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Divida o wakame em quatro tigelas, sirva a sopa com o tofu e espalhe a cebolinha. Sirva na hora, bebendo direto da tigela.",
+            "chefInstruction": "Wakame nas tigelas, sopa, cebolinha. Servir.",
+            "tip": "No Japão a sopa é bebida da tigela, com hashis para o tofu e a alga.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Share the wakame for four bowls, pour the soup with tofu, sprinkle spring onion on top. Serve am now, drink am straight from the bowl.",
+            "chefInstruction": "Wakame for bowl, soup, spring onion. Serve.",
+            "tip": "For Japan dem dey drink miso soup from bowl, use chopstick pick the tofu and sea-weed.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "वाकामे को चार कटोरों में बाँटें, टोफू के साथ सूप डालें और ऊपर हरा प्याज़ छिड़कें। तुरंत परोसें, सीधे कटोरे से पिएँ।",
+            "chefInstruction": "कटोरों में वाकामे, सूप, हरा प्याज़। परोसें।",
+            "tip": "जापान में मिसो सूप कटोरे से पिया जाता है, टोफू और शैवाल चॉपस्टिक से।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 78,
+      "protein": 7.7,
+      "carbs": 6.7,
+      "fat": 2.4
+    },
+    "translations": {
+      "fr": {
+        "title": "Soupe miso",
+        "storySummary": "Pilier du repas japonais depuis des siècles, la soupe miso au dashi maison a le goût de la maison."
+      },
+      "es": {
+        "title": "Sopa de miso",
+        "storySummary": "Pilar de la comida japonesa durante siglos, la sopa de miso con dashi casero sabe a hogar."
+      },
+      "pt": {
+        "title": "Sopa de missô",
+        "storySummary": "Base da refeição japonesa há séculos, a sopa de missô com dashi caseiro tem gosto de casa."
+      },
+      "pcm": {
+        "title": "Miso Soup",
+        "storySummary": "Japanese people don dey drink dis soup every day for hundreds of years - na the taste of mama kitchen."
+      },
+      "hi": {
+        "title": "मिसो सूप",
+        "storySummary": "सदियों से जापानी भोजन का आधार, घर के दाशी वाला मिसो सूप घर जैसा स्वाद देता है।"
+      }
+    },
+    "relatedRecipeIds": [
+      "japan-sushi-rolls",
+      "japan-chicken-katsu-curry",
+      "turkey-menemen"
+    ]
+  }
+]

@@ -1,0 +1,64 @@
+import 'package:flutter/foundation.dart';
+
+import '../data/content_repository.dart';
+import '../models/country.dart';
+import '../models/recipe.dart';
+import '../models/pantry.dart';
+
+/// Holds the repository plus small caches (countries, recipes by id, pantry items).
+class ContentProvider extends ChangeNotifier {
+  ContentProvider(this.repo);
+  final ContentRepository repo;
+
+  List<Country> countries = const [];
+  final Map<String, Recipe> _recipes = {};
+  final Map<String, PantryItem?> _pantry = {};
+
+  Future<void> init() async {
+    countries = await repo.countries();
+    notifyListeners();
+  }
+
+  Country? country(String? id) {
+    for (final c in countries) {
+      if (c.id == id) return c;
+    }
+    return null;
+  }
+
+  Recipe? cached(String id) => _recipes[id];
+
+  void remember(Iterable<Recipe> rs) {
+    for (final r in rs) {
+      _recipes[r.id] = r;
+    }
+  }
+
+  Future<Recipe?> recipe(String id) async {
+    if (_recipes.containsKey(id)) return _recipes[id];
+    final r = await repo.recipe(id);
+    if (r != null) _recipes[id] = r;
+    return r;
+  }
+
+  Future<List<Recipe>> recipes(List<String> ids) async {
+    final out = <Recipe>[];
+    for (final id in ids) {
+      final r = await recipe(id);
+      if (r != null) out.add(r);
+    }
+    return out;
+  }
+
+  Future<Map<String, PantryItem>> pantryFor(Recipe r) async {
+    final out = <String, PantryItem>{};
+    for (final ing in r.ingredients) {
+      final id = ing.pantryId;
+      if (id == null) continue;
+      if (!_pantry.containsKey(id)) _pantry[id] = await repo.pantryItem(id);
+      final p = _pantry[id];
+      if (p != null) out[id] = p;
+    }
+    return out;
+  }
+}

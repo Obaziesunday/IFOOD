@@ -1,0 +1,4319 @@
+[
+  {
+    "id": "jamaica-jerk-chicken",
+    "countryId": "jamaica",
+    "title": "Jerk Chicken",
+    "slug": "jerk-chicken",
+    "emoji": "🍗",
+    "imageUrl": "",
+    "difficulty": "intermediate",
+    "prepMin": 25,
+    "cookMin": 45,
+    "servings": 4,
+    "story": "Jerk began with the Maroons, Africans who escaped slavery into Jamaica's Blue Mountains and cooked wild hog in pits over pimento wood so the smoke would not give them away. Today the smell of jerk drifts from oil-drum grills on Boston Bay and roadside stalls all over the island, and in London and New York it is the taste of every carnival and family cook-up. The fire, the pimento and the scotch bonnet heat are the heart of it.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "main",
+    "tags": [
+      "spicy",
+      "chicken",
+      "grill",
+      "party",
+      "gluten-free"
+    ],
+    "spiceLevel": 4,
+    "ingredients": [
+      {
+        "key": "chicken",
+        "name": "Chicken leg quarters (skin on, bone in)",
+        "amount": 1.2,
+        "unit": "kg",
+        "aisle": "meat",
+        "pantryId": "jamaica-chicken-legs",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 2100,
+          "protein": 170,
+          "carbs": 0,
+          "fat": 150
+        },
+        "cost": {
+          "uk": 4.5,
+          "us": 6.0,
+          "ng": 7000,
+          "gh": 90
+        },
+        "nameTranslations": {
+          "fr": "Cuisses de poulet",
+          "es": "Cuartos de pollo",
+          "pt": "Coxas de frango",
+          "pcm": "Chicken leg",
+          "hi": "चिकन लेग"
+        }
+      },
+      {
+        "key": "scallion",
+        "name": "Scallion (spring onion), roughly chopped",
+        "amount": 1,
+        "unit": "bunch",
+        "aisle": "produce",
+        "pantryId": "jamaica-scallion",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 32,
+          "protein": 1.8,
+          "carbs": 7,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.6,
+          "us": 0.7,
+          "ng": 300,
+          "gh": 4
+        },
+        "nameTranslations": {
+          "fr": "Oignon vert",
+          "es": "Cebollín",
+          "pt": "Cebolinha",
+          "pcm": "Spring onion",
+          "hi": "हरा प्याज़"
+        }
+      },
+      {
+        "key": "scotch-bonnet",
+        "name": "Scotch bonnet peppers, stems removed",
+        "amount": 3,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "jamaica-scotch-bonnet",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 12,
+          "protein": 0.6,
+          "carbs": 2.7,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.6,
+          "us": 0.45,
+          "ng": 300,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Piment scotch bonnet",
+          "es": "Chile scotch bonnet",
+          "pt": "Pimenta scotch bonnet",
+          "pcm": "Ata rodo",
+          "hi": "स्कॉच बोनट मिर्च"
+        }
+      },
+      {
+        "key": "onion",
+        "name": "Onion, quartered",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "jamaica-onion",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 60,
+          "protein": 1.6,
+          "carbs": 14,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.15,
+          "us": 0.6,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Oignon",
+          "es": "Cebolla",
+          "pt": "Cebola",
+          "pcm": "Onion",
+          "hi": "प्याज़"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic",
+        "amount": 6,
+        "unit": "clove",
+        "aisle": "produce",
+        "pantryId": "jamaica-garlic",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 27,
+          "protein": 1.2,
+          "carbs": 6,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.3,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Ail",
+          "es": "Ajo",
+          "pt": "Alho",
+          "pcm": "Garlic",
+          "hi": "लहसुन"
+        }
+      },
+      {
+        "key": "ginger",
+        "name": "Fresh ginger, sliced",
+        "amount": 20,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": "jamaica-ginger",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 16,
+          "protein": 0.4,
+          "carbs": 3.6,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.3,
+          "ng": 100,
+          "gh": 1.5
+        },
+        "nameTranslations": {
+          "fr": "Gingembre frais",
+          "es": "Jengibre fresco",
+          "pt": "Gengibre fresco",
+          "pcm": "Ginger",
+          "hi": "अदरक"
+        }
+      },
+      {
+        "key": "thyme",
+        "name": "Fresh thyme",
+        "amount": 8,
+        "unit": "sprig",
+        "aisle": "produce",
+        "pantryId": "jamaica-fresh-thyme",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 5,
+          "protein": 0.2,
+          "carbs": 1,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 1.0,
+          "ng": 200,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Thym frais",
+          "es": "Tomillo fresco",
+          "pt": "Tomilho fresco",
+          "pcm": "Fresh thyme",
+          "hi": "ताज़ा थाइम"
+        }
+      },
+      {
+        "key": "pimento",
+        "name": "Pimento berries (whole allspice), toasted and crushed",
+        "amount": 1,
+        "unit": "tbsp",
+        "aisle": "spices",
+        "pantryId": "jamaica-pimento-berries",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 18,
+          "protein": 0.4,
+          "carbs": 5,
+          "fat": 0.6
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.5,
+          "ng": 300,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Baies de piment de la Jamaïque",
+          "es": "Pimienta de Jamaica en grano",
+          "pt": "Pimenta-da-jamaica em grão",
+          "pcm": "Pimento seed",
+          "hi": "साबुत ऑलस्पाइस"
+        }
+      },
+      {
+        "key": "nutmeg",
+        "name": "Freshly grated nutmeg",
+        "amount": 0.5,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": "jamaica-nutmeg",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 6,
+          "protein": 0.1,
+          "carbs": 0.5,
+          "fat": 0.4
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.2,
+          "ng": 50,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Noix de muscade",
+          "es": "Nuez moscada",
+          "pt": "Noz-moscada",
+          "pcm": "Nutmeg",
+          "hi": "जायफल"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "Brown sugar",
+        "amount": 2,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": "jamaica-brown-sugar",
+        "gPerCup": 220,
+        "optional": false,
+        "nutrition": {
+          "kcal": 95,
+          "protein": 0,
+          "carbs": 25,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.1,
+          "ng": 100,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Sucre roux",
+          "es": "Azúcar moreno",
+          "pt": "Açúcar mascavo",
+          "pcm": "Brown sugar",
+          "hi": "ब्राउन शुगर"
+        }
+      },
+      {
+        "key": "soy",
+        "name": "Soy sauce",
+        "amount": 3,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": "jamaica-soy-sauce",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 25,
+          "protein": 3.6,
+          "carbs": 2.4,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.2,
+          "ng": 300,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Sauce soja",
+          "es": "Salsa de soja",
+          "pt": "Molho de soja",
+          "pcm": "Soy sauce",
+          "hi": "सोया सॉस"
+        }
+      },
+      {
+        "key": "lime",
+        "name": "Lime, juiced",
+        "amount": 2,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "jamaica-lime",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 20,
+          "protein": 0.4,
+          "carbs": 7,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 0.6,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Citron vert",
+          "es": "Lima",
+          "pt": "Limão",
+          "pcm": "Lime",
+          "hi": "नींबू"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "Vegetable oil",
+        "amount": 3,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": "jamaica-vegetable-oil",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 360,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 40
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.2,
+          "ng": 150,
+          "gh": 1.5
+        },
+        "nameTranslations": {
+          "fr": "Huile végétale",
+          "es": "Aceite vegetal",
+          "pt": "Óleo vegetal",
+          "pcm": "Oil",
+          "hi": "वनस्पति तेल"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "Salt",
+        "amount": 2,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": "jamaica-salt",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.02,
+          "us": 0.03,
+          "ng": 20,
+          "gh": 0.2
+        },
+        "nameTranslations": {
+          "fr": "Sel",
+          "es": "Sal",
+          "pt": "Sal",
+          "pcm": "Salt",
+          "hi": "नमक"
+        }
+      },
+      {
+        "key": "black-pepper",
+        "name": "Black pepper",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": "jamaica-black-pepper",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 6,
+          "protein": 0.2,
+          "carbs": 1.5,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Poivre noir",
+          "es": "Pimienta negra",
+          "pt": "Pimenta-do-reino",
+          "pcm": "Black pepper",
+          "hi": "काली मिर्च"
+        }
+      },
+      {
+        "key": "pimento-wood",
+        "name": "Pimento wood chips or extra pimento berries, soaked (for smoke)",
+        "amount": 1,
+        "unit": "handful",
+        "aisle": "spices",
+        "pantryId": "jamaica-pimento-wood",
+        "gPerCup": null,
+        "optional": true,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 1.0,
+          "us": 1.2,
+          "ng": 500,
+          "gh": 5
+        },
+        "nameTranslations": {
+          "fr": "Copeaux de bois de piment",
+          "es": "Astillas de pimienta de Jamaica",
+          "pt": "Lascas de pimenta-da-jamaica",
+          "pcm": "Pimento wood",
+          "hi": "ऑलस्पाइस लकड़ी के टुकड़े"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Put the scallion, scotch bonnets, onion, garlic, ginger, thyme leaves, crushed pimento, nutmeg, brown sugar, soy sauce, lime juice, oil, salt and black pepper into a blender. Blend to a thick, rough paste. Wear gloves or wash your hands well afterwards — scotch bonnet burns.",
+        "chefInstruction": "Blend all marinade ingredients to a rough paste.",
+        "timerSec": 0,
+        "tip": "For less heat, take the seeds and white ribs out of two of the peppers but keep their flesh for flavour.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mettez l'oignon vert, les piments scotch bonnet, l'oignon, l'ail, le gingembre, les feuilles de thym, le piment de la Jamaïque écrasé, la muscade, le sucre roux, la sauce soja, le jus de citron vert, l'huile, le sel et le poivre dans un mixeur. Mixez en une pâte épaisse et grossière. Portez des gants ou lavez-vous bien les mains : le scotch bonnet brûle.",
+            "chefInstruction": "Mixer la marinade en pâte grossière.",
+            "tip": "Pour moins de piquant, retirez les graines et les nervures blanches de deux piments, mais gardez leur chair pour le goût.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Pon el cebollín, los chiles scotch bonnet, la cebolla, el ajo, el jengibre, las hojas de tomillo, la pimienta de Jamaica machacada, la nuez moscada, el azúcar moreno, la salsa de soja, el jugo de lima, el aceite, la sal y la pimienta negra en la licuadora. Licúa hasta obtener una pasta espesa y rústica. Usa guantes o lávate bien las manos: el scotch bonnet quema.",
+            "chefInstruction": "Licuar la marinada en pasta rústica.",
+            "tip": "Para menos picor, quita las semillas y venas blancas de dos chiles, pero conserva la carne para el sabor.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Coloque a cebolinha, as pimentas scotch bonnet, a cebola, o alho, o gengibre, as folhas de tomilho, a pimenta-da-jamaica esmagada, a noz-moscada, o açúcar mascavo, o molho de soja, o suco de limão, o óleo, o sal e a pimenta-do-reino no liquidificador. Bata até virar uma pasta grossa e rústica. Use luvas ou lave bem as mãos: a scotch bonnet queima.",
+            "chefInstruction": "Bater a marinada em pasta rústica.",
+            "tip": "Para menos ardor, tire as sementes e as partes brancas de duas pimentas, mas mantenha a polpa pelo sabor.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Put di spring onion, ata rodo, onion, garlic, ginger, thyme leaf, pimento wey you don crush, nutmeg, brown sugar, soy sauce, lime juice, oil, salt and black pepper for blender. Blend am make e thick small, no let am smooth finish. Wear glove or wash hand well well after — dat pepper dey burn o.",
+            "chefInstruction": "Blend all di marinade make e rough.",
+            "tip": "If you no want am too hot, comot seed and white part for two pepper but keep di flesh for di sweet taste.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "हरा प्याज़, स्कॉच बोनट मिर्च, प्याज़, लहसुन, अदरक, थाइम की पत्तियाँ, कुटा हुआ ऑलस्पाइस, जायफल, ब्राउन शुगर, सोया सॉस, नींबू का रस, तेल, नमक और काली मिर्च को ब्लेंडर में डालें। गाढ़ा, दरदरा पेस्ट बना लें। दस्ताने पहनें या बाद में हाथ अच्छी तरह धोएँ — स्कॉच बोनट जलन करती है।",
+            "chefInstruction": "सारी मैरिनेड सामग्री दरदरी पीस लें।",
+            "tip": "कम तीखापन चाहिए तो दो मिर्चों के बीज और सफ़ेद हिस्सा निकाल दें, पर गूदा स्वाद के लिए रखें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Pat the chicken dry. Cut two or three deep slashes into each piece, right down to the bone. Rub the marinade all over, pushing it into the cuts and under the skin. Keep about 4 tablespoons of marinade back in a jar for basting.",
+        "chefInstruction": "Slash chicken to the bone, rub in marinade, reserve 4 tbsp.",
+        "timerSec": 0,
+        "tip": "Getting the paste under the skin is what makes the meat taste of jerk all the way through, not just on top.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Séchez le poulet. Faites deux ou trois entailles profondes jusqu'à l'os dans chaque morceau. Frottez la marinade partout, en la poussant dans les entailles et sous la peau. Gardez environ 4 cuillères à soupe de marinade dans un bocal pour badigeonner.",
+            "chefInstruction": "Entailler jusqu'à l'os, masser la marinade, garder 4 c. à s.",
+            "tip": "Mettre la pâte sous la peau donne le goût jerk jusqu'au cœur de la viande.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Seca el pollo. Haz dos o tres cortes profundos hasta el hueso en cada pieza. Frota la marinada por todas partes, metiéndola en los cortes y bajo la piel. Guarda unas 4 cucharadas de marinada en un frasco para pincelar.",
+            "chefInstruction": "Cortar hasta el hueso, frotar marinada, reservar 4 cdas.",
+            "tip": "Meter la pasta bajo la piel hace que la carne sepa a jerk por dentro, no solo por fuera.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Seque o frango. Faça dois ou três cortes profundos até o osso em cada pedaço. Esfregue a marinada por toda parte, empurrando nos cortes e sob a pele. Reserve cerca de 4 colheres de sopa de marinada num pote para pincelar.",
+            "chefInstruction": "Cortar até o osso, esfregar marinada, reservar 4 c. sopa.",
+            "tip": "Colocar a pasta sob a pele faz a carne ter sabor de jerk por inteiro.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Dry di chicken with towel. Cut two or three deep line for each piece reach di bone. Rub di marinade everywhere, push am inside di cut and under di skin. Keep like 4 big spoon of marinade for jar for later.",
+            "chefInstruction": "Cut chicken reach bone, rub marinade, keep 4 spoon.",
+            "tip": "When di paste enter under di skin, di whole meat go taste of jerk, no be only outside.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "चिकन को सुखा लें। हर टुकड़े में हड्डी तक दो-तीन गहरे चीरे लगाएँ। मैरिनेड को चारों ओर मलें, चीरों में और खाल के नीचे भरें। लगभग 4 बड़े चम्मच मैरिनेड बेस्टिंग के लिए एक जार में अलग रखें।",
+            "chefInstruction": "हड्डी तक चीरा, मैरिनेड मलें, 4 चम्मच बचाएँ।",
+            "tip": "पेस्ट खाल के नीचे जाने से जर्क का स्वाद मांस के अंदर तक आता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Cover and refrigerate for at least 4 hours — overnight is best, up to 24 hours. Halfway through, turn the pieces so they sit evenly in the marinade.",
+        "chefInstruction": "Marinate 4 h minimum, ideally overnight.",
+        "timerSec": 14400,
+        "tip": "Take the chicken out of the fridge 30 minutes before cooking so it cooks evenly.",
+        "alerts": [
+          {
+            "atSec": 7200,
+            "message": "Turn the chicken in the marinade now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Couvrez et laissez au réfrigérateur au moins 4 heures — idéalement toute la nuit, jusqu'à 24 heures. À mi-temps, retournez les morceaux pour qu'ils baignent bien dans la marinade.",
+            "chefInstruction": "Mariner 4 h minimum, idéalement une nuit.",
+            "tip": "Sortez le poulet du frigo 30 minutes avant la cuisson pour une cuisson régulière.",
+            "alerts": [
+              "Retournez le poulet dans la marinade maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Tapa y refrigera al menos 4 horas; lo ideal es toda la noche, hasta 24 horas. A mitad de tiempo, da vuelta a las piezas para que se impregnen por igual.",
+            "chefInstruction": "Marinar mínimo 4 h, mejor toda la noche.",
+            "tip": "Saca el pollo de la nevera 30 minutos antes de cocinar para que se haga parejo.",
+            "alerts": [
+              "Da vuelta al pollo en la marinada ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Cubra e leve à geladeira por pelo menos 4 horas — o ideal é a noite toda, até 24 horas. Na metade do tempo, vire os pedaços para marinarem por igual.",
+            "chefInstruction": "Marinar no mínimo 4 h, melhor de um dia pro outro.",
+            "tip": "Tire o frango da geladeira 30 minutos antes de cozinhar para assar por igual.",
+            "alerts": [
+              "Vire o frango na marinada agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Cover am put for fridge at least 4 hours — overnight na di best, fit reach 24 hours. When e reach half time, turn di chicken make all side soak.",
+            "chefInstruction": "Marinate 4 hours minimum, overnight better.",
+            "tip": "Bring di chicken comot fridge 30 minutes before you cook am make e cook well everywhere.",
+            "alerts": [
+              "Turn di chicken inside di marinade now"
+            ]
+          },
+          "hi": {
+            "instruction": "ढककर कम से कम 4 घंटे फ्रिज में रखें — रात भर सबसे अच्छा है, 24 घंटे तक। आधे समय पर टुकड़ों को पलट दें ताकि मैरिनेड बराबर लगे।",
+            "chefInstruction": "कम से कम 4 घंटे, बेहतर रात भर मैरिनेट करें।",
+            "tip": "पकाने से 30 मिनट पहले चिकन फ्रिज से निकालें ताकि बराबर पके।",
+            "alerts": [
+              "अब चिकन को मैरिनेड में पलटें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Set up the heat. On a charcoal grill, push the hot coals to one side so you have a hot zone and a cooler zone, and soak the pimento wood chips or berries in water. In an oven, heat to 200°C (180°C fan / 400°F) and set a rack over a foil-lined tray.",
+        "chefInstruction": "Two-zone grill or oven 200°C; soak pimento wood.",
+        "timerSec": 900,
+        "tip": "No pimento wood? Throwing a handful of soaked allspice berries on the coals gives that same sweet, peppery smoke.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Préparez la chaleur. Sur un barbecue au charbon, poussez les braises d'un côté pour avoir une zone chaude et une zone plus douce, et faites tremper les copeaux ou les baies de piment dans l'eau. Au four, chauffez à 200 °C (180 °C chaleur tournante) et posez une grille sur une plaque couverte d'alu.",
+            "chefInstruction": "Barbecue deux zones ou four 200 °C ; tremper le bois.",
+            "tip": "Pas de bois de piment ? Une poignée de baies trempées sur les braises donne la même fumée sucrée et poivrée.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Prepara el fuego. En una parrilla de carbón, empuja las brasas a un lado para tener una zona caliente y otra más suave, y remoja las astillas o bayas de pimienta de Jamaica en agua. En horno, calienta a 200 °C (180 °C con ventilador / 400 °F) y pon una rejilla sobre una bandeja con papel aluminio.",
+            "chefInstruction": "Parrilla de dos zonas u horno a 200 °C; remojar madera.",
+            "tip": "¿Sin madera de pimienta? Un puñado de bayas remojadas sobre las brasas da el mismo humo dulce y especiado.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Prepare o calor. Na churrasqueira a carvão, empurre as brasas para um lado, criando uma zona quente e outra mais branda, e deixe as lascas ou bagas de pimenta-da-jamaica de molho na água. No forno, aqueça a 200 °C e coloque uma grade sobre uma assadeira forrada com papel-alumínio.",
+            "chefInstruction": "Churrasqueira em duas zonas ou forno 200 °C; molhar a madeira.",
+            "tip": "Sem madeira de pimenta? Um punhado de bagas molhadas sobre as brasas dá a mesma fumaça doce e apimentada.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Prepare di fire. For charcoal grill, push di hot coal go one side so one side hot well and di other side cool small, and soak di pimento wood or pimento seed for water. If na oven, heat am reach 200°C and put wire rack on top tray wey get foil.",
+            "chefInstruction": "Grill with two side or oven 200°C; soak pimento wood.",
+            "tip": "No get pimento wood? Throw one handful of soaked pimento seed for di coal, e go give di same sweet smoke.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "आँच तैयार करें। कोयले की ग्रिल पर गर्म कोयले एक तरफ़ कर दें ताकि एक तेज़ और एक हल्की आँच वाला हिस्सा बने, और ऑलस्पाइस की लकड़ी या दाने पानी में भिगो दें। ओवन में 200°C पर गरम करें और फ़ॉइल लगी ट्रे पर जाली रखें।",
+            "chefInstruction": "दो-ज़ोन ग्रिल या 200°C ओवन; लकड़ी भिगोएँ।",
+            "tip": "ऑलस्पाइस लकड़ी नहीं है? भीगे ऑलस्पाइस दानों की मुट्ठी कोयलों पर डालें, वैसा ही मीठा धुआँ मिलेगा।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Lay the chicken skin side up over the cooler side of the grill (or on the oven rack). Drop the drained pimento wood or berries onto the coals, close the lid and cook for 25 minutes so the meat cooks through gently in the smoke.",
+        "chefInstruction": "Indirect heat, skin up, lid on, 25 min.",
+        "timerSec": 1500,
+        "tip": "Keep the lid shut as much as you can — every peek lets out heat and smoke.",
+        "alerts": [
+          {
+            "atSec": 720,
+            "message": "Baste the chicken with the reserved marinade now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Posez le poulet côté peau vers le haut sur la zone douce du barbecue (ou sur la grille du four). Jetez le bois ou les baies égouttés sur les braises, fermez le couvercle et cuisez 25 minutes pour que la viande cuise doucement dans la fumée.",
+            "chefInstruction": "Chaleur indirecte, peau en haut, couvercle fermé, 25 min.",
+            "tip": "Gardez le couvercle fermé au maximum : chaque coup d'œil laisse fuir chaleur et fumée.",
+            "alerts": [
+              "Badigeonnez le poulet avec la marinade réservée maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Coloca el pollo con la piel hacia arriba en la zona suave de la parrilla (o en la rejilla del horno). Echa la madera o bayas escurridas sobre las brasas, tapa y cocina 25 minutos para que la carne se haga despacio en el humo.",
+            "chefInstruction": "Calor indirecto, piel arriba, tapado, 25 min.",
+            "tip": "Mantén la tapa cerrada lo más posible: cada vistazo deja escapar calor y humo.",
+            "alerts": [
+              "Pincela el pollo con la marinada reservada ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Coloque o frango com a pele para cima na zona branda da churrasqueira (ou na grade do forno). Jogue a madeira ou bagas escorridas nas brasas, feche a tampa e cozinhe por 25 minutos para a carne cozinhar devagar na fumaça.",
+            "chefInstruction": "Calor indireto, pele para cima, tampado, 25 min.",
+            "tip": "Mantenha a tampa fechada ao máximo: cada espiada deixa escapar calor e fumaça.",
+            "alerts": [
+              "Pincele o frango com a marinada reservada agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Put di chicken, skin face up, for di cool side of di grill (or for oven rack). Throw di pimento wood or seed wey you don drain for di coal, close di cover, cook am 25 minutes make di meat cook small small inside di smoke.",
+            "chefInstruction": "Cool side, skin up, cover am, 25 minutes.",
+            "tip": "No dey open di cover anyhow — every time you look, heat and smoke dey run comot.",
+            "alerts": [
+              "Rub di marinade wey you keep on top di chicken now"
+            ]
+          },
+          "hi": {
+            "instruction": "चिकन को खाल ऊपर करके ग्रिल के हल्की आँच वाले हिस्से पर (या ओवन की जाली पर) रखें। निथारी हुई लकड़ी या दाने कोयलों पर डालें, ढक्कन बंद करें और 25 मिनट पकाएँ ताकि मांस धुएँ में धीरे-धीरे पके।",
+            "chefInstruction": "अप्रत्यक्ष आँच, खाल ऊपर, ढककर 25 मिनट।",
+            "tip": "ढक्कन जितना हो सके बंद रखें — हर बार खोलने से गर्मी और धुआँ निकल जाता है।",
+            "alerts": [
+              "अब बचाया हुआ मैरिनेड चिकन पर लगाएँ"
+            ]
+          }
+        }
+      },
+      {
+        "order": 6,
+        "instruction": "Move the chicken over the hot side of the grill (or turn the oven up to 230°C / 450°F). Cook for about 15 minutes more, turning, until the skin is charred in spots and the juices run clear. The thickest part should read 75°C (165°F).",
+        "chefInstruction": "Direct heat 15 min, turn, char; 75°C inside.",
+        "timerSec": 900,
+        "tip": "Those blackened edges are what you want — jerk should look a little rough and smoky, not neat.",
+        "alerts": [
+          {
+            "atSec": 420,
+            "message": "Turn the pieces and baste again now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Déplacez le poulet sur la zone chaude du barbecue (ou montez le four à 230 °C). Cuisez encore environ 15 minutes en retournant, jusqu'à ce que la peau soit noircie par endroits et que le jus soit clair. La partie la plus épaisse doit atteindre 75 °C.",
+            "chefInstruction": "Chaleur directe 15 min, retourner, griller ; 75 °C à cœur.",
+            "tip": "Ces bords noircis sont recherchés : le jerk doit avoir l'air rustique et fumé, pas parfait.",
+            "alerts": [
+              "Retournez les morceaux et badigeonnez de nouveau maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Pasa el pollo a la zona caliente de la parrilla (o sube el horno a 230 °C / 450 °F). Cocina unos 15 minutos más, girando, hasta que la piel tenga partes tostadas y los jugos salgan claros. La parte más gruesa debe marcar 75 °C (165 °F).",
+            "chefInstruction": "Calor directo 15 min, girar, tostar; 75 °C dentro.",
+            "tip": "Esos bordes ennegrecidos son lo que buscas: el jerk debe verse rústico y ahumado, no perfecto.",
+            "alerts": [
+              "Da vuelta a las piezas y pincela otra vez ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Passe o frango para a zona quente da churrasqueira (ou aumente o forno para 230 °C). Cozinhe mais uns 15 minutos, virando, até a pele ficar tostada em partes e o suco sair claro. A parte mais grossa deve marcar 75 °C.",
+            "chefInstruction": "Calor direto 15 min, virar, tostar; 75 °C por dentro.",
+            "tip": "Essas bordas escurecidas são o objetivo: jerk deve parecer rústico e defumado, não certinho.",
+            "alerts": [
+              "Vire os pedaços e pincele de novo agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Move di chicken go di hot side of di grill (or raise oven reach 230°C). Cook am like 15 minutes more, dey turn am, until di skin black for some place and di water wey dey comot clear. Di thickest part suppose reach 75°C.",
+            "chefInstruction": "Hot side 15 minutes, turn am, make e char; 75°C inside.",
+            "tip": "Dat black edge na wetin you want — jerk suppose look rough and smoky, no be fine fine.",
+            "alerts": [
+              "Turn di chicken and rub marinade again now"
+            ]
+          },
+          "hi": {
+            "instruction": "चिकन को ग्रिल के तेज़ आँच वाले हिस्से पर रखें (या ओवन 230°C कर दें)। लगभग 15 मिनट और पलटते हुए पकाएँ, जब तक खाल कहीं-कहीं काली न हो जाए और रस साफ़ न निकले। सबसे मोटे हिस्से का तापमान 75°C होना चाहिए।",
+            "chefInstruction": "तेज़ आँच 15 मिनट, पलटें, भूनें; अंदर 75°C।",
+            "tip": "ये काले किनारे ही चाहिए — जर्क थोड़ा खुरदुरा और धुएँदार दिखना चाहिए।",
+            "alerts": [
+              "अब टुकड़े पलटें और फिर से मैरिनेड लगाएँ"
+            ]
+          }
+        }
+      },
+      {
+        "order": 7,
+        "instruction": "Move the chicken to a board, cover loosely with foil and let it rest for 10 minutes so the juices settle back into the meat.",
+        "chefInstruction": "Rest under foil 10 min.",
+        "timerSec": 600,
+        "tip": "Use the resting time to warm hard dough bread or fry festival.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Posez le poulet sur une planche, couvrez légèrement d'aluminium et laissez reposer 10 minutes pour que les jus se répartissent dans la viande.",
+            "chefInstruction": "Repos sous alu 10 min.",
+            "tip": "Profitez du repos pour réchauffer le pain hard dough ou frire des festivals.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Pasa el pollo a una tabla, cúbrelo con papel aluminio sin apretar y deja reposar 10 minutos para que los jugos vuelvan a la carne.",
+            "chefInstruction": "Reposar bajo aluminio 10 min.",
+            "tip": "Aprovecha el reposo para calentar el pan hard dough o freír festivals.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Passe o frango para uma tábua, cubra frouxamente com papel-alumínio e deixe descansar 10 minutos para os sucos voltarem à carne.",
+            "chefInstruction": "Descansar sob alumínio 10 min.",
+            "tip": "Aproveite o descanso para aquecer o pão hard dough ou fritar festivals.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Carry di chicken put for board, cover am small with foil, make e rest 10 minutes so di juice go settle back inside di meat.",
+            "chefInstruction": "Rest am under foil 10 minutes.",
+            "tip": "Use dis time warm hard dough bread or fry festival.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "चिकन को बोर्ड पर रखें, फ़ॉइल से हल्का ढकें और 10 मिनट आराम दें ताकि रस मांस में वापस बैठ जाए।",
+            "chefInstruction": "फ़ॉइल के नीचे 10 मिनट आराम।",
+            "tip": "इस समय में हार्ड डो ब्रेड गरम करें या फ़ेस्टिवल तलें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 8,
+        "instruction": "Chop each piece into two or three chunks with a heavy knife or cleaver, the way the jerk men do at the roadside. Serve hot with hard dough bread or festival, extra pepper sauce and a cold drink.",
+        "chefInstruction": "Chop into chunks; serve with festival or hard dough bread.",
+        "timerSec": 0,
+        "tip": "Leftover jerk chicken is brilliant shredded into fried rice or a sandwich the next day.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Coupez chaque morceau en deux ou trois avec un gros couteau ou un couperet, comme le font les vendeurs de jerk au bord de la route. Servez chaud avec du pain hard dough ou des festivals, de la sauce piquante et une boisson fraîche.",
+            "chefInstruction": "Découper en morceaux ; servir avec festival ou pain.",
+            "tip": "Les restes de poulet jerk sont délicieux effilochés dans un riz sauté ou un sandwich le lendemain.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Corta cada pieza en dos o tres trozos con un cuchillo pesado o un hacha de cocina, como hacen los vendedores de jerk en la carretera. Sirve caliente con pan hard dough o festival, más salsa picante y una bebida fría.",
+            "chefInstruction": "Trocear; servir con festival o pan hard dough.",
+            "tip": "El jerk sobrante queda genial desmenuzado en arroz frito o en un sándwich al día siguiente.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Corte cada pedaço em dois ou três com uma faca pesada ou cutelo, como fazem os vendedores de jerk na beira da estrada. Sirva quente com pão hard dough ou festival, mais molho de pimenta e uma bebida gelada.",
+            "chefInstruction": "Cortar em pedaços; servir com festival ou pão.",
+            "tip": "Sobras de frango jerk ficam ótimas desfiadas num arroz frito ou sanduíche no dia seguinte.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Use big knife or cleaver chop each piece into two or three, like how di jerk man dem dey do for roadside. Serve am hot with hard dough bread or festival, extra pepper sauce and cold drink.",
+            "chefInstruction": "Chop am; serve with festival or hard dough bread.",
+            "tip": "Leftover jerk chicken sweet well well if you scatter am inside fried rice or sandwich next day.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "भारी चाकू या क्लीवर से हर टुकड़े को दो-तीन हिस्सों में काटें, जैसे सड़क किनारे जर्क बेचने वाले करते हैं। हार्ड डो ब्रेड या फ़ेस्टिवल, अतिरिक्त पेपर सॉस और ठंडे पेय के साथ गरम परोसें।",
+            "chefInstruction": "टुकड़ों में काटें; फ़ेस्टिवल या ब्रेड के साथ परोसें।",
+            "tip": "बचा हुआ जर्क चिकन अगले दिन फ्राइड राइस या सैंडविच में बढ़िया लगता है।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 690,
+      "protein": 44,
+      "carbs": 17,
+      "fat": 48
+    },
+    "translations": {
+      "fr": {
+        "title": "Poulet jerk",
+        "storySummary": "Né chez les Marrons des Blue Mountains, le poulet jerk fumé au bois de piment et relevé au scotch bonnet est l'âme des grillades jamaïcaines."
+      },
+      "es": {
+        "title": "Pollo jerk",
+        "storySummary": "Nacido entre los cimarrones de las Blue Mountains, el pollo jerk ahumado con madera de pimienta y picante de scotch bonnet es el alma de la parrilla jamaicana."
+      },
+      "pt": {
+        "title": "Frango jerk",
+        "storySummary": "Criado pelos quilombolas maroons das Blue Mountains, o frango jerk defumado com madeira de pimenta e ardido de scotch bonnet é a alma do churrasco jamaicano."
+      },
+      "pcm": {
+        "title": "Jerk Chicken",
+        "storySummary": "Di Maroon people for Blue Mountains na dem start jerk — chicken wey dem smoke with pimento wood and scotch bonnet, na di heart of Jamaican grill."
+      },
+      "hi": {
+        "title": "जर्क चिकन",
+        "storySummary": "ब्लू माउंटेन्स के मरून लोगों से शुरू हुआ, ऑलस्पाइस की लकड़ी के धुएँ और स्कॉच बोनट के तीखेपन वाला जर्क चिकन जमैकन ग्रिल की आत्मा है।"
+      }
+    },
+    "relatedRecipeIds": [
+      "jamaica-rice-and-peas",
+      "nigeria-suya",
+      "mexico-birria-tacos"
+    ]
+  },
+  {
+    "id": "jamaica-curry-goat",
+    "countryId": "jamaica",
+    "title": "Curry Goat",
+    "slug": "curry-goat",
+    "emoji": "🍛",
+    "imageUrl": "",
+    "difficulty": "intermediate",
+    "prepMin": 20,
+    "cookMin": 150,
+    "servings": 6,
+    "story": "Curry came to Jamaica with Indian indentured workers in the 1840s, and Jamaicans made it their own with goat, pimento, thyme and scotch bonnet. No wedding, nine-night or Sunday gathering is complete without a big pot of curry goat bubbling in the yard. Abroad, it is the dish aunties are asked to bring to every party.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "stew",
+    "tags": [
+      "spicy",
+      "goat",
+      "comfort",
+      "party",
+      "gluten-free"
+    ],
+    "spiceLevel": 3,
+    "ingredients": [
+      {
+        "key": "goat",
+        "name": "Goat meat, bone in, cut into 4 cm pieces",
+        "amount": 1.5,
+        "unit": "kg",
+        "aisle": "meat",
+        "pantryId": "jamaica-goat-meat",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1150,
+          "protein": 216,
+          "carbs": 0,
+          "fat": 24
+        },
+        "cost": {
+          "uk": 13.5,
+          "us": 13.5,
+          "ng": 9000,
+          "gh": 135
+        },
+        "nameTranslations": {
+          "fr": "Viande de chèvre",
+          "es": "Carne de chivo",
+          "pt": "Carne de cabra",
+          "pcm": "Goat meat",
+          "hi": "बकरे का मांस"
+        }
+      },
+      {
+        "key": "curry",
+        "name": "Jamaican curry powder",
+        "amount": 4,
+        "unit": "tbsp",
+        "aisle": "spices",
+        "pantryId": "jamaica-curry-powder",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 90,
+          "protein": 4,
+          "carbs": 16,
+          "fat": 4
+        },
+        "cost": {
+          "uk": 0.6,
+          "us": 0.9,
+          "ng": 500,
+          "gh": 6
+        },
+        "nameTranslations": {
+          "fr": "Poudre de curry jamaïcaine",
+          "es": "Curry jamaicano en polvo",
+          "pt": "Caril jamaicano",
+          "pcm": "Jamaican curry",
+          "hi": "जमैकन करी पाउडर"
+        }
+      },
+      {
+        "key": "allpurpose",
+        "name": "All-purpose seasoning",
+        "amount": 1,
+        "unit": "tbsp",
+        "aisle": "spices",
+        "pantryId": "jamaica-all-purpose-seasoning",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 10,
+          "protein": 0.3,
+          "carbs": 2,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.3,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Assaisonnement tout usage",
+          "es": "Sazonador multiuso",
+          "pt": "Tempero completo",
+          "pcm": "All purpose seasoning",
+          "hi": "ऑल-पर्पस मसाला"
+        }
+      },
+      {
+        "key": "onion",
+        "name": "Onions, sliced",
+        "amount": 2,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "jamaica-onion",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 120,
+          "protein": 3.2,
+          "carbs": 28,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 1.2,
+          "ng": 400,
+          "gh": 4
+        },
+        "nameTranslations": {
+          "fr": "Oignon",
+          "es": "Cebolla",
+          "pt": "Cebola",
+          "pcm": "Onion",
+          "hi": "प्याज़"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic, crushed",
+        "amount": 6,
+        "unit": "clove",
+        "aisle": "produce",
+        "pantryId": "jamaica-garlic",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 27,
+          "protein": 1.2,
+          "carbs": 6,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.3,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Ail",
+          "es": "Ajo",
+          "pt": "Alho",
+          "pcm": "Garlic",
+          "hi": "लहसुन"
+        }
+      },
+      {
+        "key": "scallion",
+        "name": "Scallion, chopped",
+        "amount": 4,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "jamaica-scallion",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 16,
+          "protein": 0.9,
+          "carbs": 3.5,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.35,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Oignon vert",
+          "es": "Cebollín",
+          "pt": "Cebolinha",
+          "pcm": "Spring onion",
+          "hi": "हरा प्याज़"
+        }
+      },
+      {
+        "key": "scotch-bonnet",
+        "name": "Scotch bonnet pepper (whole)",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "jamaica-scotch-bonnet",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 4,
+          "protein": 0.2,
+          "carbs": 0.9,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.15,
+          "ng": 100,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Piment scotch bonnet",
+          "es": "Chile scotch bonnet",
+          "pt": "Pimenta scotch bonnet",
+          "pcm": "Ata rodo",
+          "hi": "स्कॉच बोनट मिर्च"
+        }
+      },
+      {
+        "key": "thyme",
+        "name": "Fresh thyme",
+        "amount": 6,
+        "unit": "sprig",
+        "aisle": "produce",
+        "pantryId": "jamaica-fresh-thyme",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 4,
+          "protein": 0.1,
+          "carbs": 0.8,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.4,
+          "us": 0.8,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Thym frais",
+          "es": "Tomillo fresco",
+          "pt": "Tomilho fresco",
+          "pcm": "Fresh thyme",
+          "hi": "ताज़ा थाइम"
+        }
+      },
+      {
+        "key": "pimento",
+        "name": "Pimento berries (whole allspice)",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": "jamaica-pimento-berries",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 6,
+          "protein": 0.1,
+          "carbs": 1.7,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.2,
+          "ng": 100,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Baies de piment de la Jamaïque",
+          "es": "Pimienta de Jamaica en grano",
+          "pt": "Pimenta-da-jamaica em grão",
+          "pcm": "Pimento seed",
+          "hi": "साबुत ऑलस्पाइस"
+        }
+      },
+      {
+        "key": "ginger",
+        "name": "Fresh ginger, grated",
+        "amount": 15,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": "jamaica-ginger",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 12,
+          "protein": 0.3,
+          "carbs": 2.7,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.15,
+          "us": 0.2,
+          "ng": 80,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Gingembre frais",
+          "es": "Jengibre fresco",
+          "pt": "Gengibre fresco",
+          "pcm": "Ginger",
+          "hi": "अदरक"
+        }
+      },
+      {
+        "key": "potato",
+        "name": "Potatoes, peeled and cut into chunks",
+        "amount": 450,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 350,
+          "protein": 9,
+          "carbs": 78,
+          "fat": 0.4
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 0.9,
+          "ng": 900,
+          "gh": 10
+        },
+        "nameTranslations": {
+          "fr": "Pommes de terre",
+          "es": "Papas",
+          "pt": "Batatas",
+          "pcm": "Irish potato",
+          "hi": "आलू"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "Vegetable oil",
+        "amount": 3,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": "jamaica-vegetable-oil",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 360,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 40
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.2,
+          "ng": 150,
+          "gh": 1.5
+        },
+        "nameTranslations": {
+          "fr": "Huile végétale",
+          "es": "Aceite vegetal",
+          "pt": "Óleo vegetal",
+          "pcm": "Oil",
+          "hi": "वनस्पति तेल"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "Salt",
+        "amount": 1.5,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": "jamaica-salt",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.02,
+          "us": 0.03,
+          "ng": 20,
+          "gh": 0.2
+        },
+        "nameTranslations": {
+          "fr": "Sel",
+          "es": "Sal",
+          "pt": "Sal",
+          "pcm": "Salt",
+          "hi": "नमक"
+        }
+      },
+      {
+        "key": "black-pepper",
+        "name": "Black pepper",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": "jamaica-black-pepper",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 6,
+          "protein": 0.2,
+          "carbs": 1.5,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Poivre noir",
+          "es": "Pimienta negra",
+          "pt": "Pimenta-do-reino",
+          "pcm": "Black pepper",
+          "hi": "काली मिर्च"
+        }
+      },
+      {
+        "key": "water",
+        "name": "Hot water",
+        "amount": 750,
+        "unit": "ml",
+        "aisle": "drinks",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0,
+          "us": 0,
+          "ng": 0,
+          "gh": 0
+        },
+        "nameTranslations": {
+          "fr": "Eau",
+          "es": "Agua",
+          "pt": "Água",
+          "pcm": "Water",
+          "hi": "पानी"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Rinse the goat pieces in cold water with a squeeze of lime or a splash of vinegar, then drain well. Put them in a large bowl with 2 tbsp of the curry powder, the all-purpose seasoning, salt, black pepper, onion, garlic, scallion, thyme, pimento and ginger. Massage everything in with your hands.",
+        "chefInstruction": "Wash goat; season with 2 tbsp curry and all aromatics.",
+        "timerSec": 0,
+        "tip": "Ask the butcher to chop the goat small with the bone in — the bone and marrow make the gravy rich.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Rincez les morceaux de chèvre à l'eau froide avec un filet de citron vert ou de vinaigre, puis égouttez bien. Mettez-les dans un grand saladier avec 2 c. à s. de curry, l'assaisonnement tout usage, le sel, le poivre, l'oignon, l'ail, l'oignon vert, le thym, le piment de la Jamaïque et le gingembre. Massez le tout avec les mains.",
+            "chefInstruction": "Laver la chèvre ; assaisonner avec 2 c. à s. de curry et les aromates.",
+            "tip": "Demandez au boucher de couper la chèvre en petits morceaux avec l'os : l'os et la moelle rendent la sauce riche.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Enjuaga los trozos de chivo en agua fría con un chorrito de lima o vinagre y escurre bien. Ponlos en un bol grande con 2 cdas del curry, el sazonador multiuso, la sal, la pimienta negra, la cebolla, el ajo, el cebollín, el tomillo, la pimienta de Jamaica y el jengibre. Masajea todo con las manos.",
+            "chefInstruction": "Lavar el chivo; sazonar con 2 cdas de curry y aromáticos.",
+            "tip": "Pide al carnicero que corte el chivo en trozos pequeños con hueso: el hueso y el tuétano hacen la salsa rica.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Lave os pedaços de cabra em água fria com um pouco de limão ou vinagre e escorra bem. Coloque numa tigela grande com 2 c. sopa do caril, o tempero completo, o sal, a pimenta-do-reino, a cebola, o alho, a cebolinha, o tomilho, a pimenta-da-jamaica e o gengibre. Massageie tudo com as mãos.",
+            "chefInstruction": "Lavar a cabra; temperar com 2 c. sopa de caril e aromáticos.",
+            "tip": "Peça ao açougueiro para cortar a cabra em pedaços pequenos com osso: o osso e o tutano deixam o molho encorpado.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Wash di goat meat for cold water with small lime or vinegar, then drain am well. Put am for big bowl with 2 big spoon of di curry, all-purpose seasoning, salt, black pepper, onion, garlic, spring onion, thyme, pimento and ginger. Use your hand rub everything enter.",
+            "chefInstruction": "Wash goat; season am with 2 spoon curry and all di spice.",
+            "tip": "Tell di butcher make e cut di goat small with di bone — na di bone and marrow dey make di sauce rich.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "बकरे के टुकड़ों को ठंडे पानी में थोड़ा नींबू या सिरका डालकर धोएँ और अच्छी तरह निथारें। एक बड़े कटोरे में 2 बड़े चम्मच करी पाउडर, ऑल-पर्पस मसाला, नमक, काली मिर्च, प्याज़, लहसुन, हरा प्याज़, थाइम, ऑलस्पाइस और अदरक के साथ डालें। हाथों से सब अच्छी तरह मलें।",
+            "chefInstruction": "मांस धोएँ; 2 चम्मच करी और सारे मसाले लगाएँ।",
+            "tip": "कसाई से हड्डी सहित छोटे टुकड़े कटवाएँ — हड्डी और मज्जा से ग्रेवी गाढ़ी बनती है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Cover and leave to marinate in the fridge for at least 1 hour. Overnight gives the deepest flavour.",
+        "chefInstruction": "Marinate 1 h minimum (overnight best).",
+        "timerSec": 3600,
+        "tip": "If marinating overnight, take the bowl out 30 minutes before cooking.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Couvrez et laissez mariner au réfrigérateur au moins 1 heure. Une nuit donne la saveur la plus profonde.",
+            "chefInstruction": "Mariner 1 h minimum (une nuit, c'est mieux).",
+            "tip": "Si vous marinez une nuit, sortez le saladier 30 minutes avant la cuisson.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Tapa y deja marinar en la nevera al menos 1 hora. Toda la noche da el sabor más profundo.",
+            "chefInstruction": "Marinar mínimo 1 h (mejor toda la noche).",
+            "tip": "Si marinas toda la noche, saca el bol 30 minutos antes de cocinar.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Cubra e deixe marinar na geladeira por pelo menos 1 hora. De um dia para o outro dá o sabor mais profundo.",
+            "chefInstruction": "Marinar no mínimo 1 h (melhor de um dia pro outro).",
+            "tip": "Se marinar de um dia para o outro, tire a tigela 30 minutos antes de cozinhar.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Cover am, put for fridge make e marinate at least 1 hour. Overnight go give di deepest taste.",
+            "chefInstruction": "Marinate 1 hour minimum (overnight better).",
+            "tip": "If you leave am overnight, bring di bowl comot 30 minutes before you cook.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "ढककर कम से कम 1 घंटे फ्रिज में मैरिनेट होने दें। रात भर रखने से सबसे गहरा स्वाद आता है।",
+            "chefInstruction": "कम से कम 1 घंटा मैरिनेट (रात भर बेहतर)।",
+            "tip": "रात भर रखा हो तो पकाने से 30 मिनट पहले कटोरा बाहर निकालें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Heat the oil in a heavy pot over medium heat. Add the remaining 2 tbsp curry powder and stir for about 2 minutes until it darkens a shade and smells toasty. Jamaicans call this 'burning' the curry — it takes away the raw, powdery taste.",
+        "chefInstruction": "Burn 2 tbsp curry in oil, 2 min.",
+        "timerSec": 120,
+        "tip": "Keep stirring and lower the heat if it starts to smoke hard — scorched curry turns bitter.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Chauffez l'huile dans une cocotte épaisse à feu moyen. Ajoutez les 2 c. à s. de curry restantes et remuez environ 2 minutes jusqu'à ce qu'il fonce un peu et sente le grillé. Les Jamaïcains appellent cela « brûler » le curry : cela enlève le goût cru de poudre.",
+            "chefInstruction": "« Brûler » 2 c. à s. de curry dans l'huile, 2 min.",
+            "tip": "Remuez sans arrêt et baissez le feu si ça fume trop : un curry brûlé devient amer.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Calienta el aceite en una olla pesada a fuego medio. Añade las 2 cdas de curry restantes y remueve unos 2 minutos hasta que se oscurezca un tono y huela tostado. Los jamaicanos lo llaman «quemar» el curry: quita el sabor crudo a polvo.",
+            "chefInstruction": "«Quemar» 2 cdas de curry en aceite, 2 min.",
+            "tip": "Remueve sin parar y baja el fuego si humea mucho: el curry quemado se vuelve amargo.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Aqueça o óleo numa panela pesada em fogo médio. Junte as 2 c. sopa restantes de caril e mexa por uns 2 minutos até escurecer um tom e cheirar a tostado. Os jamaicanos chamam isso de «queimar» o caril: tira o gosto cru de pó.",
+            "chefInstruction": "«Queimar» 2 c. sopa de caril no óleo, 2 min.",
+            "tip": "Mexa sempre e abaixe o fogo se soltar muita fumaça: caril queimado fica amargo.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Heat di oil for heavy pot for medium fire. Add di remaining 2 spoon curry, stir am like 2 minutes until e dark small and dey smell like roast. Jamaican people dey call am 'burn' di curry — e dey remove di raw powder taste.",
+            "chefInstruction": "Burn 2 spoon curry for oil, 2 minutes.",
+            "tip": "Dey stir am and reduce fire if e dey smoke too much — burnt curry go bitter.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "भारी बर्तन में मध्यम आँच पर तेल गरम करें। बचा हुआ 2 बड़े चम्मच करी पाउडर डालें और लगभग 2 मिनट चलाएँ जब तक रंग थोड़ा गहरा और खुशबू भुनी हुई न हो जाए। जमैकन इसे करी को 'जलाना' कहते हैं — इससे कच्चा स्वाद चला जाता है।",
+            "chefInstruction": "तेल में 2 चम्मच करी 2 मिनट भूनें।",
+            "tip": "लगातार चलाएँ और धुआँ ज़्यादा हो तो आँच कम करें — जली करी कड़वी हो जाती है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Lift the goat out of the marinade, shaking off the onion and herbs (keep them in the bowl). Add the meat to the pot and turn it in the curried oil for about 10 minutes until every side is coated and lightly browned.",
+        "chefInstruction": "Brown goat in curry oil 10 min; keep aromatics aside.",
+        "timerSec": 600,
+        "tip": "Brown in two batches if your pot is small, or the meat will stew instead of browning.",
+        "alerts": [
+          {
+            "atSec": 300,
+            "message": "Turn the meat now so every side browns"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Sortez la chèvre de la marinade en secouant l'oignon et les herbes (gardez-les dans le saladier). Mettez la viande dans la cocotte et retournez-la dans l'huile au curry environ 10 minutes, jusqu'à ce qu'elle soit enrobée et légèrement dorée.",
+            "chefInstruction": "Dorer la chèvre 10 min ; garder les aromates.",
+            "tip": "Faites dorer en deux fois si la cocotte est petite, sinon la viande bout au lieu de dorer.",
+            "alerts": [
+              "Retournez la viande maintenant pour dorer chaque face"
+            ]
+          },
+          "es": {
+            "instruction": "Saca el chivo de la marinada, sacudiendo la cebolla y hierbas (déjalas en el bol). Pon la carne en la olla y dale vueltas en el aceite con curry unos 10 minutos hasta que esté cubierta y ligeramente dorada.",
+            "chefInstruction": "Dorar el chivo 10 min; reservar aromáticos.",
+            "tip": "Dora en dos tandas si la olla es pequeña, o la carne se cocerá en vez de dorarse.",
+            "alerts": [
+              "Da vuelta a la carne ahora para dorar todos los lados"
+            ]
+          },
+          "pt": {
+            "instruction": "Retire a cabra da marinada, sacudindo a cebola e as ervas (deixe-as na tigela). Coloque a carne na panela e vire no óleo com caril por uns 10 minutos até ficar envolvida e levemente dourada.",
+            "chefInstruction": "Dourar a cabra 10 min; reservar aromáticos.",
+            "tip": "Doure em duas levas se a panela for pequena, senão a carne cozinha em vez de dourar.",
+            "alerts": [
+              "Vire a carne agora para dourar todos os lados"
+            ]
+          },
+          "pcm": {
+            "instruction": "Comot di goat meat from di marinade, shake di onion and leaf comot (leave dem for bowl). Put di meat for pot, dey turn am inside di curry oil like 10 minutes until every side don get colour.",
+            "chefInstruction": "Brown goat for curry oil 10 minutes; keep di spice for side.",
+            "tip": "If your pot small, fry am two times, if not di meat go boil instead of brown.",
+            "alerts": [
+              "Turn di meat now make every side brown"
+            ]
+          },
+          "hi": {
+            "instruction": "बकरे के मांस को मैरिनेड से निकालें, प्याज़ और पत्तियाँ झाड़ दें (उन्हें कटोरे में रखें)। मांस को बर्तन में डालें और करी वाले तेल में लगभग 10 मिनट तक पलटते रहें, जब तक हर तरफ़ हल्का भूरा न हो जाए।",
+            "chefInstruction": "करी तेल में मांस 10 मिनट भूनें; मसाले अलग रखें।",
+            "tip": "बर्तन छोटा हो तो दो बार में भूनें, वरना मांस भुनने की बजाय उबलेगा।",
+            "alerts": [
+              "अब मांस पलटें ताकि हर तरफ़ भूरा हो"
+            ]
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Tip in the onion, garlic, scallion and herbs from the bowl and stir for 2 minutes. Pour in the 750 ml hot water, drop in the whole scotch bonnet, bring to the boil, then cover and simmer on low for 1½ hours until the goat is nearly tender.",
+        "chefInstruction": "Add aromatics + 750 ml water + whole pepper; cover, simmer 1½ h.",
+        "timerSec": 5400,
+        "tip": "Keep the scotch bonnet whole and unburst: it perfumes the pot without blowing your head off.",
+        "alerts": [
+          {
+            "atSec": 2700,
+            "message": "Check the water now — add 125 ml hot water if it looks dry"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Ajoutez l'oignon, l'ail, l'oignon vert et les herbes du saladier et remuez 2 minutes. Versez les 750 ml d'eau chaude, ajoutez le scotch bonnet entier, portez à ébullition, puis couvrez et laissez mijoter à feu doux 1 h 30 jusqu'à ce que la chèvre soit presque tendre.",
+            "chefInstruction": "Aromates + 750 ml d'eau + piment entier ; couvrir, mijoter 1 h 30.",
+            "tip": "Gardez le scotch bonnet entier et intact : il parfume sans incendier la bouche.",
+            "alerts": [
+              "Vérifiez l'eau maintenant : ajoutez 125 ml d'eau chaude si c'est sec"
+            ]
+          },
+          "es": {
+            "instruction": "Añade la cebolla, el ajo, el cebollín y las hierbas del bol y remueve 2 minutos. Vierte los 750 ml de agua caliente, mete el scotch bonnet entero, lleva a ebullición, tapa y cuece a fuego bajo 1 hora y media hasta que el chivo esté casi tierno.",
+            "chefInstruction": "Aromáticos + 750 ml de agua + chile entero; tapar, 1 h 30.",
+            "tip": "Deja el scotch bonnet entero y sin romper: perfuma la olla sin quemarte la boca.",
+            "alerts": [
+              "Revisa el agua ahora: añade 125 ml de agua caliente si se ve seco"
+            ]
+          },
+          "pt": {
+            "instruction": "Junte a cebola, o alho, a cebolinha e as ervas da tigela e mexa por 2 minutos. Despeje os 750 ml de água quente, coloque a scotch bonnet inteira, deixe ferver, depois tampe e cozinhe em fogo baixo por 1 hora e meia até a cabra ficar quase macia.",
+            "chefInstruction": "Aromáticos + 750 ml de água + pimenta inteira; tampar, 1 h 30.",
+            "tip": "Mantenha a scotch bonnet inteira e sem estourar: perfuma sem incendiar.",
+            "alerts": [
+              "Verifique a água agora: junte 125 ml de água quente se estiver seco"
+            ]
+          },
+          "pcm": {
+            "instruction": "Pour di onion, garlic, spring onion and leaf from di bowl, stir am 2 minutes. Pour 750 ml hot water, drop di whole scotch bonnet inside, make e boil, then cover am, cook for low fire 1 hour 30 minutes until di goat almost soft.",
+            "chefInstruction": "Add spice + 750 ml water + whole pepper; cover, cook 1½ hours.",
+            "tip": "Leave di pepper whole, no burst am: e go give sweet smell without say e go scatter your head.",
+            "alerts": [
+              "Check di water now — add 125 ml hot water if e don dry"
+            ]
+          },
+          "hi": {
+            "instruction": "कटोरे से प्याज़, लहसुन, हरा प्याज़ और जड़ी-बूटियाँ डालें और 2 मिनट चलाएँ। 750 मि.ली. गरम पानी डालें, साबुत स्कॉच बोनट डालें, उबाल आने दें, फिर ढककर धीमी आँच पर 1½ घंटे पकाएँ जब तक मांस लगभग नरम न हो जाए।",
+            "chefInstruction": "मसाले + 750 मि.ली. पानी + साबुत मिर्च; ढककर 1½ घंटा।",
+            "tip": "स्कॉच बोनट साबुत रखें, फूटने न दें: यह खुशबू देती है बिना बहुत तीखा किए।",
+            "alerts": [
+              "अब पानी जाँचें — सूखा लगे तो 125 मि.ली. गरम पानी डालें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 6,
+        "instruction": "Add the potatoes, stir and cover again. Simmer for 30 minutes more until the potatoes are soft and some have broken down to thicken the gravy.",
+        "chefInstruction": "Add potatoes; simmer 30 min.",
+        "timerSec": 1800,
+        "tip": "The potatoes are there to thicken the sauce, so it is fine if a few fall apart.",
+        "alerts": [
+          {
+            "atSec": 900,
+            "message": "Stir gently now and mash a piece of potato into the gravy"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Ajoutez les pommes de terre, remuez et couvrez de nouveau. Laissez mijoter encore 30 minutes jusqu'à ce qu'elles soient tendres et que certaines se défassent pour épaissir la sauce.",
+            "chefInstruction": "Ajouter les pommes de terre ; mijoter 30 min.",
+            "tip": "Les pommes de terre servent à épaissir la sauce : tant mieux si certaines se défont.",
+            "alerts": [
+              "Remuez doucement maintenant et écrasez un morceau de pomme de terre dans la sauce"
+            ]
+          },
+          "es": {
+            "instruction": "Añade las papas, remueve y vuelve a tapar. Cuece 30 minutos más hasta que estén blandas y algunas se deshagan para espesar la salsa.",
+            "chefInstruction": "Añadir papas; cocer 30 min.",
+            "tip": "Las papas están para espesar la salsa, así que está bien si algunas se deshacen.",
+            "alerts": [
+              "Remueve suave ahora y aplasta un trozo de papa en la salsa"
+            ]
+          },
+          "pt": {
+            "instruction": "Junte as batatas, mexa e tampe de novo. Cozinhe mais 30 minutos até ficarem macias e algumas se desfazerem para engrossar o molho.",
+            "chefInstruction": "Juntar batatas; cozinhar 30 min.",
+            "tip": "As batatas servem para engrossar o molho, então tudo bem se algumas desmancharem.",
+            "alerts": [
+              "Mexa com cuidado agora e amasse um pedaço de batata no molho"
+            ]
+          },
+          "pcm": {
+            "instruction": "Add di Irish potato, stir am, cover am again. Cook am 30 minutes more until di potato soft and some don scatter make di sauce thick.",
+            "chefInstruction": "Add potato; cook 30 minutes.",
+            "tip": "Na di potato dey make di sauce thick, so no wahala if some scatter.",
+            "alerts": [
+              "Stir am softly now and mash one potato inside di sauce"
+            ]
+          },
+          "hi": {
+            "instruction": "आलू डालें, चलाएँ और फिर ढक दें। 30 मिनट और पकाएँ जब तक आलू नरम न हो जाएँ और कुछ टूटकर ग्रेवी गाढ़ी न कर दें।",
+            "chefInstruction": "आलू डालें; 30 मिनट पकाएँ।",
+            "tip": "आलू ग्रेवी गाढ़ी करने के लिए हैं, कुछ टूट जाएँ तो ठीक है।",
+            "alerts": [
+              "अब धीरे से चलाएँ और आलू का एक टुकड़ा ग्रेवी में मसल दें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 7,
+        "instruction": "Fish out the scotch bonnet and the thyme stalks. Taste and adjust the salt. If the gravy is thin, simmer uncovered for 5 minutes to reduce it until it coats the back of a spoon.",
+        "chefInstruction": "Remove pepper, season, reduce uncovered 5 min.",
+        "timerSec": 300,
+        "tip": "Want more heat? Prick the scotch bonnet with a fork and stir it round the pot for a minute before removing.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Retirez le scotch bonnet et les tiges de thym. Goûtez et rectifiez le sel. Si la sauce est trop liquide, laissez réduire à découvert 5 minutes jusqu'à ce qu'elle nappe le dos d'une cuillère.",
+            "chefInstruction": "Retirer le piment, saler, réduire 5 min.",
+            "tip": "Envie de plus de piquant ? Piquez le scotch bonnet avec une fourchette et tournez-le dans la sauce une minute avant de le retirer.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Saca el scotch bonnet y los tallos de tomillo. Prueba y ajusta la sal. Si la salsa está aguada, cuece destapado 5 minutos hasta que cubra el dorso de una cuchara.",
+            "chefInstruction": "Sacar chile, salar, reducir 5 min.",
+            "tip": "¿Quieres más picante? Pincha el chile con un tenedor y muévelo por la olla un minuto antes de sacarlo.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Retire a scotch bonnet e os talos de tomilho. Prove e acerte o sal. Se o molho estiver ralo, cozinhe destampado 5 minutos até cobrir as costas de uma colher.",
+            "chefInstruction": "Tirar pimenta, acertar sal, reduzir 5 min.",
+            "tip": "Quer mais ardor? Fure a pimenta com um garfo e passe pela panela por um minuto antes de tirar.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Comot di scotch bonnet and di thyme stick. Taste am, add salt if e need. If di sauce too light, open di pot cook am 5 minutes make e thick reach to cover spoon back.",
+            "chefInstruction": "Comot pepper, check salt, reduce 5 minutes.",
+            "tip": "You want am hotter? Use fork stab di pepper, turn am round di pot one minute before you comot am.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "स्कॉच बोनट और थाइम की डंडियाँ निकाल दें। चखें और नमक ठीक करें। ग्रेवी पतली हो तो बिना ढके 5 मिनट पकाएँ जब तक वह चम्मच की पीठ पर चिपकने न लगे।",
+            "chefInstruction": "मिर्च निकालें, नमक ठीक करें, 5 मिनट गाढ़ा करें।",
+            "tip": "और तीखा चाहिए? मिर्च को काँटे से छेदकर एक मिनट बर्तन में घुमाएँ, फिर निकालें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 8,
+        "instruction": "Turn off the heat and let the pot rest for 10 minutes. Serve with plain white rice, rice and peas or roti, with fried plantain on the side.",
+        "chefInstruction": "Rest 10 min; serve with rice or roti.",
+        "timerSec": 600,
+        "tip": "Curry goat tastes even better the next day, so it is worth making extra.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Éteignez le feu et laissez reposer 10 minutes. Servez avec du riz blanc, du riz aux pois ou des rotis, et des bananes plantain frites à côté.",
+            "chefInstruction": "Repos 10 min ; servir avec riz ou roti.",
+            "tip": "Le curry de chèvre est encore meilleur le lendemain : faites-en plus.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Apaga el fuego y deja reposar 10 minutos. Sirve con arroz blanco, arroz con frijoles o roti, y plátano frito al lado.",
+            "chefInstruction": "Reposar 10 min; servir con arroz o roti.",
+            "tip": "El curry de chivo sabe aún mejor al día siguiente, vale la pena hacer de más.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Desligue o fogo e deixe descansar 10 minutos. Sirva com arroz branco, arroz com feijão ou roti, e banana-da-terra frita ao lado.",
+            "chefInstruction": "Descansar 10 min; servir com arroz ou roti.",
+            "tip": "O caril de cabra fica ainda melhor no dia seguinte, vale fazer a mais.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Off di fire, make di pot rest 10 minutes. Serve am with white rice, rice and peas or roti, plus fried plantain for side.",
+            "chefInstruction": "Rest 10 minutes; serve with rice or roti.",
+            "tip": "Curry goat dey sweet pass for next day, so cook plenty.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "आँच बंद करें और बर्तन को 10 मिनट रहने दें। सादे चावल, राइस एंड पीज़ या रोटी के साथ, तले प्लांटेन के साथ परोसें।",
+            "chefInstruction": "10 मिनट आराम; चावल या रोटी के साथ परोसें।",
+            "tip": "करी गोट अगले दिन और भी स्वादिष्ट लगती है, ज़्यादा बनाएँ।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 360,
+      "protein": 38,
+      "carbs": 23,
+      "fat": 13
+    },
+    "translations": {
+      "fr": {
+        "title": "Curry de chèvre",
+        "storySummary": "Arrivé avec les travailleurs indiens au XIXe siècle, le curry de chèvre au piment et au thym est le plat incontournable des mariages et fêtes jamaïcaines."
+      },
+      "es": {
+        "title": "Curry de chivo",
+        "storySummary": "Llegado con los trabajadores indios en el siglo XIX, el curry de chivo con pimienta de Jamaica y tomillo es el plato de toda boda y fiesta jamaicana."
+      },
+      "pt": {
+        "title": "Caril de cabra",
+        "storySummary": "Trazido pelos trabalhadores indianos no século XIX, o caril de cabra com pimenta-da-jamaica e tomilho é o prato de todo casamento e festa jamaicana."
+      },
+      "pcm": {
+        "title": "Curry Goat",
+        "storySummary": "Curry follow Indian workers enter Jamaica for 1800s — now curry goat with pimento and thyme na di pot wey must dey every wedding and party."
+      },
+      "hi": {
+        "title": "करी गोट",
+        "storySummary": "1840 के दशक में भारतीय मज़दूरों के साथ आई करी को जमैका ने बकरे, ऑलस्पाइस और थाइम से अपना बनाया — हर शादी और जश्न की शान।"
+      }
+    },
+    "relatedRecipeIds": [
+      "india-biryani",
+      "jamaica-rice-and-peas",
+      "nigeria-pepper-soup"
+    ]
+  },
+  {
+    "id": "jamaica-ackee-saltfish",
+    "countryId": "jamaica",
+    "title": "Ackee and Saltfish",
+    "slug": "ackee-saltfish",
+    "emoji": "🍳",
+    "imageUrl": "",
+    "difficulty": "beginner",
+    "prepMin": 15,
+    "cookMin": 45,
+    "servings": 4,
+    "story": "Ackee and saltfish is Jamaica's national dish: buttery yellow ackee, a fruit that came from West Africa in the 1700s, tossed with salted cod that once arrived by ship from Canada and Scandinavia. Sunday mornings smell of it, served with fried dumplings, boiled green banana and yam. For Jamaicans abroad, that first can of ackee from the Caribbean shop tastes like going home.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "breakfast",
+    "tags": [
+      "breakfast",
+      "fish",
+      "comfort",
+      "gluten-free"
+    ],
+    "spiceLevel": 2,
+    "ingredients": [
+      {
+        "key": "saltfish",
+        "name": "Boneless saltfish (salt cod)",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "fish",
+        "pantryId": "jamaica-saltfish",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 725,
+          "protein": 157,
+          "carbs": 0,
+          "fat": 6
+        },
+        "cost": {
+          "uk": 4.5,
+          "us": 9.0,
+          "ng": 6000,
+          "gh": 30
+        },
+        "nameTranslations": {
+          "fr": "Morue salée",
+          "es": "Bacalao salado",
+          "pt": "Bacalhau",
+          "pcm": "Salt fish",
+          "hi": "नमकीन सूखी मछली"
+        }
+      },
+      {
+        "key": "ackee",
+        "name": "Canned ackee, drained",
+        "amount": 1,
+        "unit": "can",
+        "aisle": "pantry",
+        "pantryId": "jamaica-ackee",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 423,
+          "protein": 8,
+          "carbs": 2,
+          "fat": 42
+        },
+        "cost": {
+          "uk": 5.5,
+          "us": 9.98,
+          "ng": 9000,
+          "gh": 90
+        },
+        "nameTranslations": {
+          "fr": "Akée en conserve",
+          "es": "Ackee en lata",
+          "pt": "Akee em lata",
+          "pcm": "Ackee for tin",
+          "hi": "डिब्बाबंद अकी"
+        }
+      },
+      {
+        "key": "onion",
+        "name": "Onion, sliced",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "jamaica-onion",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 60,
+          "protein": 1.6,
+          "carbs": 14,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.15,
+          "us": 0.6,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Oignon",
+          "es": "Cebolla",
+          "pt": "Cebola",
+          "pcm": "Onion",
+          "hi": "प्याज़"
+        }
+      },
+      {
+        "key": "tomato",
+        "name": "Tomatoes, chopped",
+        "amount": 2,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "jamaica-tomato",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 43,
+          "protein": 2,
+          "carbs": 9.4,
+          "fat": 0.5
+        },
+        "cost": {
+          "uk": 0.4,
+          "us": 0.5,
+          "ng": 300,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Tomate",
+          "es": "Tomate",
+          "pt": "Tomate",
+          "pcm": "Tomato",
+          "hi": "टमाटर"
+        }
+      },
+      {
+        "key": "sweet-pepper",
+        "name": "Red or green sweet pepper, sliced",
+        "amount": 0.5,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "jamaica-sweet-pepper",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 15,
+          "protein": 0.5,
+          "carbs": 3.5,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.4,
+          "us": 0.6,
+          "ng": 200,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Poivron",
+          "es": "Pimiento",
+          "pt": "Pimentão",
+          "pcm": "Tatashe",
+          "hi": "शिमला मिर्च"
+        }
+      },
+      {
+        "key": "scallion",
+        "name": "Scallion, chopped",
+        "amount": 3,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "jamaica-scallion",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 12,
+          "protein": 0.7,
+          "carbs": 2.6,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.25,
+          "us": 0.3,
+          "ng": 100,
+          "gh": 1.5
+        },
+        "nameTranslations": {
+          "fr": "Oignon vert",
+          "es": "Cebollín",
+          "pt": "Cebolinha",
+          "pcm": "Spring onion",
+          "hi": "हरा प्याज़"
+        }
+      },
+      {
+        "key": "scotch-bonnet",
+        "name": "Scotch bonnet pepper, seeded and finely chopped",
+        "amount": 0.5,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "jamaica-scotch-bonnet",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 2,
+          "protein": 0.1,
+          "carbs": 0.5,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Piment scotch bonnet",
+          "es": "Chile scotch bonnet",
+          "pt": "Pimenta scotch bonnet",
+          "pcm": "Ata rodo",
+          "hi": "स्कॉच बोनट मिर्च"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic, minced",
+        "amount": 2,
+        "unit": "clove",
+        "aisle": "produce",
+        "pantryId": "jamaica-garlic",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 9,
+          "protein": 0.4,
+          "carbs": 2,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 0.7
+        },
+        "nameTranslations": {
+          "fr": "Ail",
+          "es": "Ajo",
+          "pt": "Alho",
+          "pcm": "Garlic",
+          "hi": "लहसुन"
+        }
+      },
+      {
+        "key": "thyme",
+        "name": "Fresh thyme",
+        "amount": 3,
+        "unit": "sprig",
+        "aisle": "produce",
+        "pantryId": "jamaica-fresh-thyme",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 2,
+          "protein": 0.1,
+          "carbs": 0.4,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.4,
+          "ng": 80,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Thym frais",
+          "es": "Tomillo fresco",
+          "pt": "Tomilho fresco",
+          "pcm": "Fresh thyme",
+          "hi": "ताज़ा थाइम"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "Coconut or vegetable oil",
+        "amount": 3,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": "jamaica-coconut-oil",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 360,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 40
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.4,
+          "ng": 300,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Huile de coco",
+          "es": "Aceite de coco",
+          "pt": "Óleo de coco",
+          "pcm": "Coconut oil",
+          "hi": "नारियल तेल"
+        }
+      },
+      {
+        "key": "black-pepper",
+        "name": "Black pepper",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": "jamaica-black-pepper",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 6,
+          "protein": 0.2,
+          "carbs": 1.5,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Poivre noir",
+          "es": "Pimienta negra",
+          "pt": "Pimenta-do-reino",
+          "pcm": "Black pepper",
+          "hi": "काली मिर्च"
+        }
+      },
+      {
+        "key": "butter",
+        "name": "Butter",
+        "amount": 1,
+        "unit": "tbsp",
+        "aisle": "dairy",
+        "pantryId": "jamaica-butter",
+        "gPerCup": null,
+        "optional": true,
+        "nutrition": {
+          "kcal": 100,
+          "protein": 0.1,
+          "carbs": 0,
+          "fat": 11.4
+        },
+        "cost": {
+          "uk": 0.15,
+          "us": 0.2,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Beurre",
+          "es": "Mantequilla",
+          "pt": "Manteiga",
+          "pcm": "Butter",
+          "hi": "मक्खन"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Rinse the saltfish under cold running water, put it in a pot, cover with fresh water and bring to the boil. Boil for 20 minutes to draw out the salt.",
+        "chefInstruction": "Boil saltfish 20 min.",
+        "timerSec": 1200,
+        "tip": "If you have time, soak the saltfish in cold water overnight instead and change the water once — it keeps the fish more tender.",
+        "alerts": [
+          {
+            "atSec": 600,
+            "message": "Skim the foam off the top now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Rincez la morue sous l'eau froide, mettez-la dans une casserole, couvrez d'eau fraîche et portez à ébullition. Faites bouillir 20 minutes pour retirer le sel.",
+            "chefInstruction": "Bouillir la morue 20 min.",
+            "tip": "Si vous avez le temps, faites plutôt tremper la morue une nuit dans l'eau froide en changeant l'eau une fois : elle reste plus tendre.",
+            "alerts": [
+              "Écumez la mousse maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Enjuaga el bacalao bajo el grifo de agua fría, ponlo en una olla, cúbrelo con agua limpia y lleva a ebullición. Hierve 20 minutos para quitarle la sal.",
+            "chefInstruction": "Hervir el bacalao 20 min.",
+            "tip": "Si tienes tiempo, remójalo en agua fría toda la noche cambiando el agua una vez: el pescado queda más tierno.",
+            "alerts": [
+              "Retira la espuma de la superficie ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Lave o bacalhau em água corrente fria, coloque numa panela, cubra com água limpa e leve à fervura. Ferva por 20 minutos para tirar o sal.",
+            "chefInstruction": "Ferver o bacalhau 20 min.",
+            "tip": "Se tiver tempo, deixe o bacalhau de molho em água fria de um dia para o outro, trocando a água uma vez: fica mais macio.",
+            "alerts": [
+              "Tire a espuma da superfície agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Wash di saltfish for cold running water, put am for pot, cover am with fresh water make e boil. Boil am 20 minutes make di salt comot.",
+            "chefInstruction": "Boil saltfish 20 minutes.",
+            "tip": "If you get time, soak di saltfish for cold water overnight and change di water one time — di fish go dey soft pass.",
+            "alerts": [
+              "Remove di foam wey dey top now"
+            ]
+          },
+          "hi": {
+            "instruction": "नमकीन मछली को ठंडे बहते पानी में धोएँ, बर्तन में रखें, ताज़ा पानी से ढकें और उबालें। नमक निकालने के लिए 20 मिनट उबालें।",
+            "chefInstruction": "मछली 20 मिनट उबालें।",
+            "tip": "समय हो तो मछली को रात भर ठंडे पानी में भिगोएँ और एक बार पानी बदलें — मछली ज़्यादा नरम रहती है।",
+            "alerts": [
+              "अब ऊपर का झाग हटा दें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Drain, cover with fresh water again and boil for 10 minutes more. Taste a flake: it should be pleasantly salty, not harsh. If it is still very salty, repeat once more.",
+        "chefInstruction": "Change water, boil 10 min, taste.",
+        "timerSec": 600,
+        "tip": "Saltfish brands vary a lot — always taste before you add any extra salt to the dish.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Égouttez, recouvrez d'eau fraîche et faites bouillir encore 10 minutes. Goûtez un morceau : il doit être agréablement salé, pas agressif. S'il est encore trop salé, recommencez une fois.",
+            "chefInstruction": "Changer l'eau, bouillir 10 min, goûter.",
+            "tip": "Les marques de morue varient beaucoup : goûtez toujours avant d'ajouter du sel.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Escurre, cubre otra vez con agua limpia y hierve 10 minutos más. Prueba una lasca: debe estar agradablemente salada, no fuerte. Si sigue muy salada, repite una vez más.",
+            "chefInstruction": "Cambiar agua, hervir 10 min, probar.",
+            "tip": "Las marcas de bacalao varían mucho: prueba siempre antes de añadir sal al plato.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Escorra, cubra de novo com água limpa e ferva por mais 10 minutos. Prove uma lasca: deve estar agradavelmente salgada, não forte. Se ainda estiver muito salgada, repita mais uma vez.",
+            "chefInstruction": "Trocar a água, ferver 10 min, provar.",
+            "tip": "As marcas de bacalhau variam muito: prove sempre antes de pôr mais sal no prato.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Drain am, put fresh water again, boil am 10 minutes more. Taste small: e suppose get sweet salt, no be say e go hard for mouth. If e still salt too much, do am one more time.",
+            "chefInstruction": "Change water, boil 10 minutes, taste am.",
+            "tip": "Saltfish no dey all the same — always taste before you add extra salt.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "पानी निकालें, फिर से ताज़ा पानी डालें और 10 मिनट और उबालें। एक टुकड़ा चखें: हल्का नमकीन होना चाहिए, तेज़ नहीं। अभी भी बहुत नमकीन हो तो एक बार और दोहराएँ।",
+            "chefInstruction": "पानी बदलें, 10 मिनट उबालें, चखें।",
+            "tip": "अलग-अलग ब्रांड की मछली में नमक अलग होता है — अतिरिक्त नमक डालने से पहले हमेशा चखें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Drain the saltfish and let it cool enough to handle. Pull it into small flakes with your fingers, removing any skin and bones you find.",
+        "chefInstruction": "Cool, flake, remove skin and bones.",
+        "timerSec": 0,
+        "tip": "Flake by hand rather than with a fork — your fingers will find the tiny bones.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Égouttez la morue et laissez-la tiédir. Effeuillez-la en petits morceaux avec les doigts en retirant peau et arêtes.",
+            "chefInstruction": "Tiédir, effeuiller, retirer peau et arêtes.",
+            "tip": "Effeuillez à la main plutôt qu'à la fourchette : vos doigts trouveront les petites arêtes.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Escurre el bacalao y deja que se enfríe lo suficiente para tocarlo. Desmenúzalo en lascas pequeñas con los dedos, quitando piel y espinas.",
+            "chefInstruction": "Enfriar, desmenuzar, quitar piel y espinas.",
+            "tip": "Desmenuza a mano y no con tenedor: tus dedos encontrarán las espinas pequeñas.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Escorra o bacalhau e deixe esfriar o suficiente para manusear. Desfie em lascas pequenas com os dedos, retirando pele e espinhas.",
+            "chefInstruction": "Esfriar, desfiar, tirar pele e espinhas.",
+            "tip": "Desfie com as mãos e não com garfo: os dedos encontram as espinhas pequenas.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Drain di saltfish, make e cool small. Use your finger scatter am into small pieces, comot any skin and bone wey you see.",
+            "chefInstruction": "Cool am, scatter am, comot skin and bone.",
+            "tip": "Use hand scatter am no be fork — your finger go find di small small bone.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "मछली का पानी निकालें और छूने लायक ठंडा होने दें। उंगलियों से छोटे टुकड़ों में तोड़ें, खाल और काँटे निकाल दें।",
+            "chefInstruction": "ठंडा करें, टुकड़े करें, खाल-काँटे निकालें।",
+            "tip": "काँटे की जगह हाथ से तोड़ें — उंगलियाँ छोटे काँटे पकड़ लेंगी।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Open the can of ackee and pour it very gently into a colander to drain. Do not stir or shake it — ackee is soft and breaks easily.",
+        "chefInstruction": "Drain ackee gently; don't stir.",
+        "timerSec": 0,
+        "tip": "Only ever use canned ackee or properly opened ripe ackee — unripe ackee is poisonous, which is why the tins are so useful abroad.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Ouvrez la boîte d'akée et versez-la très délicatement dans une passoire pour l'égoutter. Ne remuez pas et ne secouez pas : l'akée est fragile et se casse facilement.",
+            "chefInstruction": "Égoutter l'akée délicatement ; ne pas remuer.",
+            "tip": "Utilisez uniquement de l'akée en conserve ou des fruits mûrs bien ouverts : l'akée pas mûre est toxique, d'où l'intérêt des boîtes à l'étranger.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Abre la lata de ackee y viértela con mucho cuidado en un colador para escurrir. No la remuevas ni la agites: el ackee es blando y se rompe fácil.",
+            "chefInstruction": "Escurrir el ackee con cuidado; no remover.",
+            "tip": "Usa solo ackee enlatado o maduro y bien abierto: el ackee verde es venenoso, por eso las latas son tan útiles fuera de Jamaica.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Abra a lata de akee e despeje com muito cuidado num escorredor. Não mexa nem sacuda: o akee é macio e quebra fácil.",
+            "chefInstruction": "Escorrer o akee com cuidado; não mexer.",
+            "tip": "Use só akee em lata ou maduro bem aberto: akee verde é venenoso, por isso as latas são tão úteis fora da Jamaica.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Open di ackee tin, pour am softly softly for colander make e drain. No stir am, no shake am — ackee soft well and e dey break quick.",
+            "chefInstruction": "Drain ackee softly; no stir.",
+            "tip": "Use only tin ackee or ripe ackee wey don open well — unripe ackee get poison, na why di tin dey useful abroad.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "अकी का डिब्बा खोलें और बहुत धीरे से छलनी में डालकर पानी निकालें। न चलाएँ, न हिलाएँ — अकी नरम होती है और जल्दी टूट जाती है।",
+            "chefInstruction": "अकी धीरे से छानें; चलाएँ नहीं।",
+            "tip": "केवल डिब्बाबंद या ठीक से खुली पकी अकी इस्तेमाल करें — कच्ची अकी ज़हरीली होती है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Heat the oil in a wide frying pan over medium heat. Add the onion, garlic, scallion, thyme leaves, sweet pepper and scotch bonnet and fry for 3 minutes until soft and fragrant.",
+        "chefInstruction": "Sauté onion, garlic, scallion, thyme, peppers 3 min.",
+        "timerSec": 180,
+        "tip": "Coconut oil gives the most traditional flavour.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Chauffez l'huile dans une grande poêle à feu moyen. Ajoutez l'oignon, l'ail, l'oignon vert, les feuilles de thym, le poivron et le scotch bonnet et faites revenir 3 minutes jusqu'à ce que ce soit tendre et parfumé.",
+            "chefInstruction": "Revenir oignon, ail, oignon vert, thym, piments 3 min.",
+            "tip": "L'huile de coco donne le goût le plus traditionnel.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Calienta el aceite en una sartén amplia a fuego medio. Añade la cebolla, el ajo, el cebollín, las hojas de tomillo, el pimiento y el scotch bonnet y sofríe 3 minutos hasta que estén blandos y fragantes.",
+            "chefInstruction": "Sofreír cebolla, ajo, cebollín, tomillo, pimientos 3 min.",
+            "tip": "El aceite de coco da el sabor más tradicional.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Aqueça o óleo numa frigideira larga em fogo médio. Junte a cebola, o alho, a cebolinha, as folhas de tomilho, o pimentão e a scotch bonnet e refogue por 3 minutos até amolecer e perfumar.",
+            "chefInstruction": "Refogar cebola, alho, cebolinha, tomilho, pimentas 3 min.",
+            "tip": "Óleo de coco dá o sabor mais tradicional.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Heat di oil for wide frying pan for medium fire. Add onion, garlic, spring onion, thyme leaf, tatashe and scotch bonnet, fry am 3 minutes until e soft and dey smell nice.",
+            "chefInstruction": "Fry onion, garlic, spring onion, thyme, pepper 3 minutes.",
+            "tip": "Coconut oil dey give di most original taste.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "चौड़े पैन में मध्यम आँच पर तेल गरम करें। प्याज़, लहसुन, हरा प्याज़, थाइम की पत्तियाँ, शिमला मिर्च और स्कॉच बोनट डालें और 3 मिनट तक नरम और खुशबूदार होने तक भूनें।",
+            "chefInstruction": "प्याज़, लहसुन, हरा प्याज़, थाइम, मिर्च 3 मिनट भूनें।",
+            "tip": "नारियल तेल से सबसे पारंपरिक स्वाद आता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 6,
+        "instruction": "Add the chopped tomatoes and cook for 2 minutes until they start to soften.",
+        "chefInstruction": "Add tomatoes, 2 min.",
+        "timerSec": 120,
+        "tip": "Don't let the tomatoes collapse completely — a little texture is nice.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Ajoutez les tomates et cuisez 2 minutes jusqu'à ce qu'elles commencent à ramollir.",
+            "chefInstruction": "Ajouter les tomates, 2 min.",
+            "tip": "Ne laissez pas les tomates fondre complètement : un peu de texture, c'est bon.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Añade los tomates picados y cocina 2 minutos hasta que empiecen a ablandarse.",
+            "chefInstruction": "Añadir tomates, 2 min.",
+            "tip": "No dejes que el tomate se deshaga del todo: un poco de textura queda bien.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Junte os tomates picados e cozinhe por 2 minutos até começarem a amolecer.",
+            "chefInstruction": "Juntar tomates, 2 min.",
+            "tip": "Não deixe o tomate desmanchar por completo: um pouco de textura fica bom.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Add di tomato wey you cut, cook am 2 minutes until e begin soft.",
+            "chefInstruction": "Add tomato, 2 minutes.",
+            "tip": "No let di tomato melt finish — small texture good.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "कटे टमाटर डालें और 2 मिनट पकाएँ जब तक नरम होने न लगें।",
+            "chefInstruction": "टमाटर डालें, 2 मिनट।",
+            "tip": "टमाटर पूरी तरह न गलने दें — थोड़ी बनावट अच्छी लगती है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 7,
+        "instruction": "Stir in the flaked saltfish and black pepper and cook for 3 minutes so the fish soaks up the flavours.",
+        "chefInstruction": "Add saltfish + black pepper, 3 min.",
+        "timerSec": 180,
+        "tip": "This is the moment to taste for salt before the ackee goes in.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Incorporez la morue effeuillée et le poivre noir et cuisez 3 minutes pour que le poisson absorbe les saveurs.",
+            "chefInstruction": "Ajouter morue + poivre, 3 min.",
+            "tip": "C'est le moment de goûter le sel avant d'ajouter l'akée.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Incorpora el bacalao desmenuzado y la pimienta negra y cocina 3 minutos para que el pescado absorba los sabores.",
+            "chefInstruction": "Añadir bacalao + pimienta, 3 min.",
+            "tip": "Es el momento de probar la sal antes de añadir el ackee.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Misture o bacalhau desfiado e a pimenta-do-reino e cozinhe por 3 minutos para o peixe absorver os sabores.",
+            "chefInstruction": "Juntar bacalhau + pimenta, 3 min.",
+            "tip": "É a hora de provar o sal antes de entrar o akee.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Add di saltfish wey you scatter and black pepper, cook am 3 minutes make di fish drink all di taste.",
+            "chefInstruction": "Add saltfish + black pepper, 3 minutes.",
+            "tip": "Na now to taste salt before ackee enter.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "टुकड़े की हुई मछली और काली मिर्च मिलाएँ और 3 मिनट पकाएँ ताकि मछली स्वाद सोख ले।",
+            "chefInstruction": "मछली + काली मिर्च, 3 मिनट।",
+            "tip": "अकी डालने से पहले नमक चखने का यही समय है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 8,
+        "instruction": "Tip the ackee on top and fold it in very gently with a spatula, just two or three turns. Add the butter if using, cover the pan, turn the heat to low and let it steam for 4 minutes until the ackee is heated through.",
+        "chefInstruction": "Fold in ackee gently, cover, low heat 4 min.",
+        "timerSec": 240,
+        "tip": "Treat the ackee like scrambled egg you don't want to scramble — the less you move it, the prettier the dish.",
+        "alerts": [
+          {
+            "atSec": 120,
+            "message": "Shake the pan gently now — don't stir"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Versez l'akée par-dessus et incorporez-la très délicatement à la spatule, juste deux ou trois tours. Ajoutez le beurre si vous en utilisez, couvrez, baissez le feu et laissez étuver 4 minutes jusqu'à ce que l'akée soit chaude.",
+            "chefInstruction": "Incorporer l'akée délicatement, couvrir, feu doux 4 min.",
+            "tip": "Traitez l'akée comme des œufs que vous ne voulez pas brouiller : moins vous la touchez, plus le plat est beau.",
+            "alerts": [
+              "Secouez doucement la poêle maintenant, sans remuer"
+            ]
+          },
+          "es": {
+            "instruction": "Pon el ackee encima e intégralo con mucha suavidad con una espátula, solo dos o tres vueltas. Añade la mantequilla si la usas, tapa, baja a fuego bajo y deja que se cocine al vapor 4 minutos hasta que el ackee esté caliente.",
+            "chefInstruction": "Integrar el ackee con suavidad, tapar, fuego bajo 4 min.",
+            "tip": "Trata el ackee como huevos que no quieres revolver: cuanto menos lo muevas, más bonito queda.",
+            "alerts": [
+              "Agita la sartén suavemente ahora, sin remover"
+            ]
+          },
+          "pt": {
+            "instruction": "Coloque o akee por cima e incorpore com muito cuidado com uma espátula, só duas ou três voltas. Junte a manteiga se usar, tampe, abaixe o fogo e deixe abafar por 4 minutos até o akee aquecer.",
+            "chefInstruction": "Incorporar o akee com cuidado, tampar, fogo baixo 4 min.",
+            "tip": "Trate o akee como ovos que você não quer mexer: quanto menos mexer, mais bonito fica.",
+            "alerts": [
+              "Sacuda a frigideira com cuidado agora, sem mexer"
+            ]
+          },
+          "pcm": {
+            "instruction": "Pour di ackee for top, use spatula fold am softly, only two or three turn. Add butter if you get, cover di pan, reduce fire to low, make e steam 4 minutes until di ackee hot.",
+            "chefInstruction": "Fold ackee softly, cover, low fire 4 minutes.",
+            "tip": "Handle ackee like egg wey you no wan scatter — di less you touch am, di finer e go be.",
+            "alerts": [
+              "Shake di pan softly now — no stir am"
+            ]
+          },
+          "hi": {
+            "instruction": "अकी ऊपर डालें और स्पैचुला से बहुत धीरे, सिर्फ़ दो-तीन बार मिलाएँ। मक्खन डालना हो तो डालें, ढकें, आँच धीमी करें और 4 मिनट भाप में गरम होने दें।",
+            "chefInstruction": "अकी धीरे मिलाएँ, ढकें, धीमी आँच 4 मिनट।",
+            "tip": "अकी को ऐसे संभालें जैसे अंडा जिसे फेंटना न हो — जितना कम छुएँगे, उतना सुंदर बनेगा।",
+            "alerts": [
+              "अब पैन को धीरे से हिलाएँ — चलाएँ नहीं"
+            ]
+          }
+        }
+      },
+      {
+        "order": 9,
+        "instruction": "Serve straight away with fried dumplings, boiled green banana, yam, roast breadfruit or slices of hard dough bread.",
+        "chefInstruction": "Serve with dumplings, green banana, yam or breadfruit.",
+        "timerSec": 0,
+        "tip": "Fried ripe plantain on the side adds a lovely sweet contrast to the salty fish.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Servez aussitôt avec des dumplings frits, de la banane verte bouillie, de l'igname, du fruit à pain rôti ou des tranches de pain hard dough.",
+            "chefInstruction": "Servir avec dumplings, banane verte, igname ou fruit à pain.",
+            "tip": "Des bananes plantain mûres frites à côté apportent un joli contraste sucré.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Sirve enseguida con dumplings fritos, guineo verde hervido, ñame, fruta de pan asada o rebanadas de pan hard dough.",
+            "chefInstruction": "Servir con dumplings, guineo, ñame o fruta de pan.",
+            "tip": "Plátano maduro frito al lado da un contraste dulce delicioso con el pescado salado.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Sirva na hora com bolinhos fritos (dumplings), banana verde cozida, inhame, fruta-pão assada ou fatias de pão hard dough.",
+            "chefInstruction": "Servir com dumplings, banana verde, inhame ou fruta-pão.",
+            "tip": "Banana-da-terra madura frita ao lado dá um contraste doce ótimo com o peixe salgado.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Serve am sharp sharp with fried dumpling, boiled green banana, yam, roast breadfruit or hard dough bread.",
+            "chefInstruction": "Serve with dumpling, green banana, yam or breadfruit.",
+            "tip": "Fried dodo for side go give sweet taste wey match di salt fish.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "तुरंत तले डम्पलिंग, उबले कच्चे केले, रतालू, भुने ब्रेडफ्रूट या हार्ड डो ब्रेड के साथ परोसें।",
+            "chefInstruction": "डम्पलिंग, कच्चे केले, रतालू या ब्रेडफ्रूट के साथ परोसें।",
+            "tip": "साथ में तला पका प्लांटेन नमकीन मछली के साथ मीठा संतुलन देता है।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 440,
+      "protein": 43,
+      "carbs": 9,
+      "fat": 26
+    },
+    "translations": {
+      "fr": {
+        "title": "Akée et morue salée",
+        "storySummary": "Le plat national jamaïcain : l'akée beurrée venue d'Afrique de l'Ouest et la morue salée, servies le dimanche matin avec dumplings et banane verte."
+      },
+      "es": {
+        "title": "Ackee con bacalao",
+        "storySummary": "El plato nacional de Jamaica: ackee cremoso llegado de África occidental con bacalao salado, servido el domingo por la mañana con dumplings y guineo."
+      },
+      "pt": {
+        "title": "Akee com bacalhau",
+        "storySummary": "O prato nacional da Jamaica: akee amanteigado vindo da África Ocidental com bacalhau, servido no domingo de manhã com dumplings e banana verde."
+      },
+      "pcm": {
+        "title": "Ackee and Saltfish",
+        "storySummary": "Na Jamaica national food — soft yellow ackee wey come from West Africa with saltfish, dem dey chop am Sunday morning with dumpling and green banana."
+      },
+      "hi": {
+        "title": "अकी एंड सॉल्टफ़िश",
+        "storySummary": "जमैका का राष्ट्रीय व्यंजन: पश्चिम अफ़्रीका से आई मक्खन जैसी अकी और नमकीन मछली, रविवार सुबह डम्पलिंग और कच्चे केले के साथ।"
+      }
+    },
+    "relatedRecipeIds": [
+      "jamaica-rice-and-peas",
+      "uk-full-english",
+      "nigeria-ofada-rice-ayamase"
+    ]
+  },
+  {
+    "id": "jamaica-rice-and-peas",
+    "countryId": "jamaica",
+    "title": "Rice and Peas",
+    "slug": "rice-and-peas",
+    "emoji": "🍚",
+    "imageUrl": "",
+    "difficulty": "beginner",
+    "prepMin": 10,
+    "cookMin": 100,
+    "servings": 6,
+    "story": "In Jamaica the 'peas' are red kidney beans, and rice and peas cooked in coconut milk with thyme, scallion and a whole scotch bonnet is the Sunday dinner staple. Every family has its own way and every grandmother insists hers is the right one. The coconut and pimento perfume in the kitchen means dinner is nearly ready.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "rice",
+    "tags": [
+      "rice",
+      "vegan",
+      "vegetarian",
+      "comfort",
+      "gluten-free"
+    ],
+    "spiceLevel": 1,
+    "ingredients": [
+      {
+        "key": "beans",
+        "name": "Dried red kidney beans",
+        "amount": 200,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "jamaica-red-kidney-beans",
+        "gPerCup": 184,
+        "optional": false,
+        "nutrition": {
+          "kcal": 666,
+          "protein": 47,
+          "carbs": 120,
+          "fat": 2
+        },
+        "cost": {
+          "uk": 0.7,
+          "us": 0.8,
+          "ng": 900,
+          "gh": 10
+        },
+        "nameTranslations": {
+          "fr": "Haricots rouges secs",
+          "es": "Frijoles rojos secos",
+          "pt": "Feijão vermelho seco",
+          "pcm": "Red beans",
+          "hi": "सूखा राजमा"
+        }
+      },
+      {
+        "key": "rice",
+        "name": "Long-grain rice",
+        "amount": 400,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "jamaica-long-grain-rice",
+        "gPerCup": 185,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1460,
+          "protein": 28,
+          "carbs": 320,
+          "fat": 2.8
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 1.0,
+          "ng": 1800,
+          "gh": 12
+        },
+        "nameTranslations": {
+          "fr": "Riz long grain",
+          "es": "Arroz de grano largo",
+          "pt": "Arroz agulhinha",
+          "pcm": "Rice",
+          "hi": "लंबे दाने वाला चावल"
+        }
+      },
+      {
+        "key": "coconut-milk",
+        "name": "Coconut milk",
+        "amount": 400,
+        "unit": "ml",
+        "aisle": "pantry",
+        "pantryId": "jamaica-coconut-milk",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 790,
+          "protein": 8,
+          "carbs": 11,
+          "fat": 85
+        },
+        "cost": {
+          "uk": 1.25,
+          "us": 1.98,
+          "ng": 1500,
+          "gh": 20
+        },
+        "nameTranslations": {
+          "fr": "Lait de coco",
+          "es": "Leche de coco",
+          "pt": "Leite de coco",
+          "pcm": "Coconut milk",
+          "hi": "नारियल का दूध"
+        }
+      },
+      {
+        "key": "water",
+        "name": "Water (for the beans)",
+        "amount": 1.25,
+        "unit": "l",
+        "aisle": "drinks",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0,
+          "us": 0,
+          "ng": 0,
+          "gh": 0
+        },
+        "nameTranslations": {
+          "fr": "Eau",
+          "es": "Agua",
+          "pt": "Água",
+          "pcm": "Water",
+          "hi": "पानी"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic, crushed",
+        "amount": 3,
+        "unit": "clove",
+        "aisle": "produce",
+        "pantryId": "jamaica-garlic",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 13,
+          "protein": 0.6,
+          "carbs": 3,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.15,
+          "ng": 80,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Ail",
+          "es": "Ajo",
+          "pt": "Alho",
+          "pcm": "Garlic",
+          "hi": "लहसुन"
+        }
+      },
+      {
+        "key": "scallion",
+        "name": "Scallion, crushed",
+        "amount": 2,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "jamaica-scallion",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 10,
+          "protein": 0.5,
+          "carbs": 2,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.15,
+          "us": 0.2,
+          "ng": 80,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Oignon vert",
+          "es": "Cebollín",
+          "pt": "Cebolinha",
+          "pcm": "Spring onion",
+          "hi": "हरा प्याज़"
+        }
+      },
+      {
+        "key": "thyme",
+        "name": "Fresh thyme",
+        "amount": 4,
+        "unit": "sprig",
+        "aisle": "produce",
+        "pantryId": "jamaica-fresh-thyme",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 3,
+          "protein": 0.1,
+          "carbs": 0.5,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.25,
+          "us": 0.5,
+          "ng": 100,
+          "gh": 1.5
+        },
+        "nameTranslations": {
+          "fr": "Thym frais",
+          "es": "Tomillo fresco",
+          "pt": "Tomilho fresco",
+          "pcm": "Fresh thyme",
+          "hi": "ताज़ा थाइम"
+        }
+      },
+      {
+        "key": "pimento",
+        "name": "Pimento berries (whole allspice)",
+        "amount": 8,
+        "unit": "piece",
+        "aisle": "spices",
+        "pantryId": "jamaica-pimento-berries",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 3,
+          "protein": 0.1,
+          "carbs": 0.8,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Baies de piment de la Jamaïque",
+          "es": "Pimienta de Jamaica en grano",
+          "pt": "Pimenta-da-jamaica em grão",
+          "pcm": "Pimento seed",
+          "hi": "साबुत ऑलस्पाइस"
+        }
+      },
+      {
+        "key": "scotch-bonnet",
+        "name": "Scotch bonnet pepper (whole)",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "jamaica-scotch-bonnet",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 4,
+          "protein": 0.2,
+          "carbs": 0.9,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.15,
+          "ng": 100,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Piment scotch bonnet",
+          "es": "Chile scotch bonnet",
+          "pt": "Pimenta scotch bonnet",
+          "pcm": "Ata rodo",
+          "hi": "स्कॉच बोनट मिर्च"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "Salt",
+        "amount": 2,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": "jamaica-salt",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.02,
+          "us": 0.03,
+          "ng": 20,
+          "gh": 0.2
+        },
+        "nameTranslations": {
+          "fr": "Sel",
+          "es": "Sal",
+          "pt": "Sal",
+          "pcm": "Salt",
+          "hi": "नमक"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Rinse the dried kidney beans, cover with plenty of cold water and soak overnight (8 hours). Drain and rinse in the morning.",
+        "chefInstruction": "Soak beans overnight; drain.",
+        "timerSec": 0,
+        "tip": "In a hurry? Use two 400 g cans of kidney beans with their liquid and skip straight to step 3, cooking only 10 minutes.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Rincez les haricots rouges secs, couvrez-les de beaucoup d'eau froide et laissez tremper toute la nuit (8 heures). Égouttez et rincez le matin.",
+            "chefInstruction": "Tremper les haricots une nuit ; égoutter.",
+            "tip": "Pressé ? Prenez deux boîtes de 400 g de haricots rouges avec leur jus et passez directement à l'étape 3, 10 minutes de cuisson seulement.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Enjuaga los frijoles rojos secos, cúbrelos con bastante agua fría y déjalos en remojo toda la noche (8 horas). Escurre y enjuaga por la mañana.",
+            "chefInstruction": "Remojar los frijoles toda la noche; escurrir.",
+            "tip": "¿Con prisa? Usa dos latas de 400 g de frijoles rojos con su líquido y pasa al paso 3, cocinando solo 10 minutos.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Lave o feijão vermelho seco, cubra com bastante água fria e deixe de molho a noite toda (8 horas). Escorra e lave de manhã.",
+            "chefInstruction": "Deixar o feijão de molho a noite; escorrer.",
+            "tip": "Com pressa? Use duas latas de 400 g de feijão vermelho com o líquido e vá direto ao passo 3, cozinhando só 10 minutos.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Wash di dry red beans, cover am with plenty cold water, soak am overnight (8 hours). Drain and wash am for morning.",
+            "chefInstruction": "Soak beans overnight; drain am.",
+            "tip": "You dey hurry? Use two 400 g tin of red beans with di water inside and jump go step 3, cook am only 10 minutes.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "सूखे राजमा धोएँ, ढेर सारे ठंडे पानी में रात भर (8 घंटे) भिगोएँ। सुबह पानी निकालकर धो लें।",
+            "chefInstruction": "राजमा रात भर भिगोएँ; पानी निकालें।",
+            "tip": "जल्दी है? 400 ग्राम के दो डिब्बे राजमा पानी समेत लें और सीधे चरण 3 पर जाएँ, सिर्फ़ 10 मिनट पकाएँ।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Put the beans and garlic in a large pot with the 1.25 litres of water. Boil hard for 10 minutes, then lower the heat, cover partly and simmer for about 1 hour until the beans are soft and the water has turned deep red.",
+        "chefInstruction": "Boil beans + garlic in 1.25 l water, simmer ~1 h till soft.",
+        "timerSec": 3600,
+        "tip": "That red bean water is what colours the rice, so don't pour it away.",
+        "alerts": [
+          {
+            "atSec": 1800,
+            "message": "Top up with hot water now if the beans are poking out"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mettez les haricots et l'ail dans une grande casserole avec 1,25 litre d'eau. Faites bouillir fort 10 minutes, puis baissez le feu, couvrez à moitié et laissez mijoter environ 1 heure jusqu'à ce que les haricots soient tendres et l'eau bien rouge.",
+            "chefInstruction": "Bouillir haricots + ail dans 1,25 l, mijoter ~1 h.",
+            "tip": "Cette eau rouge colore le riz : ne la jetez pas.",
+            "alerts": [
+              "Ajoutez de l'eau chaude maintenant si les haricots dépassent"
+            ]
+          },
+          "es": {
+            "instruction": "Pon los frijoles y el ajo en una olla grande con 1,25 litros de agua. Hierve fuerte 10 minutos, luego baja el fuego, tapa a medias y cuece cerca de 1 hora hasta que estén blandos y el agua esté bien roja.",
+            "chefInstruction": "Hervir frijoles + ajo en 1,25 l, cocer ~1 h.",
+            "tip": "Esa agua roja es la que da color al arroz, no la tires.",
+            "alerts": [
+              "Añade agua caliente ahora si los frijoles asoman"
+            ]
+          },
+          "pt": {
+            "instruction": "Coloque o feijão e o alho numa panela grande com 1,25 litro de água. Ferva forte por 10 minutos, abaixe o fogo, tampe parcialmente e cozinhe cerca de 1 hora até o feijão ficar macio e a água bem vermelha.",
+            "chefInstruction": "Ferver feijão + alho em 1,25 l, cozinhar ~1 h.",
+            "tip": "Essa água vermelha é que dá cor ao arroz, não jogue fora.",
+            "alerts": [
+              "Junte água quente agora se o feijão estiver aparecendo"
+            ]
+          },
+          "pcm": {
+            "instruction": "Put di beans and garlic for big pot with 1.25 litre water. Boil am strong 10 minutes, then reduce fire, cover am half, cook am like 1 hour until di beans soft and di water red well well.",
+            "chefInstruction": "Boil beans + garlic for 1.25 l water, cook ~1 hour.",
+            "tip": "Na dat red water dey give di rice colour, no throw am away.",
+            "alerts": [
+              "Add hot water now if di beans dey show for top"
+            ]
+          },
+          "hi": {
+            "instruction": "राजमा और लहसुन को 1.25 लीटर पानी के साथ बड़े बर्तन में डालें। 10 मिनट तेज़ उबालें, फिर आँच कम करें, आधा ढकें और लगभग 1 घंटा पकाएँ जब तक राजमा नरम और पानी गहरा लाल न हो जाए।",
+            "chefInstruction": "राजमा + लहसुन 1.25 ली. पानी में ~1 घंटा पकाएँ।",
+            "tip": "यही लाल पानी चावल को रंग देता है, इसे फेंकें नहीं।",
+            "alerts": [
+              "अगर राजमा ऊपर दिख रहे हों तो अब गरम पानी डालें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Pour in the coconut milk and add the scallion, thyme, pimento berries and salt. Simmer gently for 10 minutes so the coconut and herbs flavour the liquid.",
+        "chefInstruction": "Add coconut milk, scallion, thyme, pimento, salt; simmer 10 min.",
+        "timerSec": 600,
+        "tip": "Crush the scallion with the flat of your knife before adding — it releases more flavour.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Versez le lait de coco et ajoutez l'oignon vert, le thym, les baies de piment et le sel. Laissez frémir 10 minutes pour que la coco et les herbes parfument le liquide.",
+            "chefInstruction": "Ajouter lait de coco, oignon vert, thym, piment, sel ; 10 min.",
+            "tip": "Écrasez l'oignon vert avec le plat du couteau avant de l'ajouter : il libère plus d'arôme.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Vierte la leche de coco y añade el cebollín, el tomillo, la pimienta de Jamaica y la sal. Cuece suave 10 minutos para que el coco y las hierbas perfumen el líquido.",
+            "chefInstruction": "Añadir coco, cebollín, tomillo, pimienta, sal; 10 min.",
+            "tip": "Aplasta el cebollín con la hoja del cuchillo antes de añadirlo: suelta más sabor.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Despeje o leite de coco e junte a cebolinha, o tomilho, as bagas de pimenta-da-jamaica e o sal. Cozinhe suavemente por 10 minutos para o coco e as ervas perfumarem o caldo.",
+            "chefInstruction": "Juntar coco, cebolinha, tomilho, pimenta, sal; 10 min.",
+            "tip": "Amasse a cebolinha com a lateral da faca antes de pôr: solta mais sabor.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Pour di coconut milk, add spring onion, thyme, pimento seed and salt. Cook am softly 10 minutes make di coconut and di leaf give di water sweet smell.",
+            "chefInstruction": "Add coconut milk, spring onion, thyme, pimento, salt; 10 minutes.",
+            "tip": "Use di flat side of knife press di spring onion before you add am — e go bring more taste.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "नारियल का दूध डालें और हरा प्याज़, थाइम, ऑलस्पाइस के दाने और नमक मिलाएँ। 10 मिनट धीमी आँच पर पकाएँ ताकि नारियल और जड़ी-बूटियों की खुशबू आ जाए।",
+            "chefInstruction": "नारियल दूध, हरा प्याज़, थाइम, ऑलस्पाइस, नमक; 10 मिनट।",
+            "tip": "हरे प्याज़ को चाकू की चपटी तरफ़ से कुचलकर डालें — ज़्यादा स्वाद निकलता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Rinse the rice in cold water two or three times until the water runs almost clear. Check the liquid in the pot: you need about 900 ml (beans plus liquid should come roughly 2.5 cm above the rice once it is added). Top up with hot water if needed.",
+        "chefInstruction": "Rinse rice; make liquid ~900 ml.",
+        "timerSec": 0,
+        "tip": "Too much liquid gives mushy rice — it is easier to add a splash later than to fix soggy rice.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Rincez le riz deux ou trois fois à l'eau froide jusqu'à ce que l'eau soit presque claire. Vérifiez le liquide dans la casserole : il en faut environ 900 ml (il doit dépasser le riz d'environ 2,5 cm une fois ajouté). Complétez avec de l'eau chaude si besoin.",
+            "chefInstruction": "Rincer le riz ; ajuster le liquide à ~900 ml.",
+            "tip": "Trop de liquide donne un riz pâteux : mieux vaut en rajouter un peu plus tard.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Enjuaga el arroz en agua fría dos o tres veces hasta que el agua salga casi clara. Revisa el líquido de la olla: necesitas unos 900 ml (debe cubrir el arroz unos 2,5 cm al añadirlo). Completa con agua caliente si hace falta.",
+            "chefInstruction": "Enjuagar arroz; líquido ~900 ml.",
+            "tip": "Demasiado líquido da arroz empastado: es más fácil añadir un chorrito después.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Lave o arroz em água fria duas ou três vezes até a água sair quase limpa. Confira o líquido da panela: precisa de uns 900 ml (deve ficar uns 2,5 cm acima do arroz quando entrar). Complete com água quente se precisar.",
+            "chefInstruction": "Lavar o arroz; líquido ~900 ml.",
+            "tip": "Líquido demais deixa o arroz empapado: é mais fácil pôr um pouco depois.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Wash di rice for cold water two or three times until di water almost clear. Check di water for pot: you need like 900 ml (e suppose pass di rice by like one finger joint when you pour di rice). Add hot water if e no reach.",
+            "chefInstruction": "Wash rice; make liquid ~900 ml.",
+            "tip": "Too much water go make di rice soft like pap — better to add small later.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "चावल को ठंडे पानी में दो-तीन बार धोएँ जब तक पानी लगभग साफ़ न हो जाए। बर्तन में तरल जाँचें: लगभग 900 मि.ली. चाहिए (चावल डालने पर तरल चावल से करीब 2.5 सेमी ऊपर हो)। ज़रूरत हो तो गरम पानी डालें।",
+            "chefInstruction": "चावल धोएँ; तरल ~900 मि.ली. रखें।",
+            "tip": "ज़्यादा पानी से चावल गीले होते हैं — बाद में थोड़ा डालना आसान है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Stir the rice into the pot and lay the whole scotch bonnet on top. Bring back to the boil for about 3 minutes, until the liquid has dropped to the level of the rice and you see little holes forming on the surface.",
+        "chefInstruction": "Add rice, pepper on top; boil 3 min.",
+        "timerSec": 180,
+        "tip": "Don't let the pepper burst, or the whole pot will be fiery.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Ajoutez le riz en remuant et posez le scotch bonnet entier dessus. Refaites bouillir environ 3 minutes, jusqu'à ce que le liquide arrive au niveau du riz et que de petits trous se forment à la surface.",
+            "chefInstruction": "Ajouter le riz, piment dessus ; bouillir 3 min.",
+            "tip": "Ne faites pas éclater le piment, sinon toute la casserole sera brûlante.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Añade el arroz removiendo y coloca el scotch bonnet entero encima. Vuelve a hervir unos 3 minutos, hasta que el líquido baje al nivel del arroz y se formen agujeritos en la superficie.",
+            "chefInstruction": "Añadir arroz, chile encima; hervir 3 min.",
+            "tip": "No dejes que el chile se reviente o toda la olla picará muchísimo.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Junte o arroz mexendo e coloque a scotch bonnet inteira por cima. Volte a ferver por uns 3 minutos, até o líquido baixar ao nível do arroz e aparecerem furinhos na superfície.",
+            "chefInstruction": "Juntar arroz, pimenta por cima; ferver 3 min.",
+            "tip": "Não deixe a pimenta estourar, senão a panela toda fica ardida.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Stir di rice enter di pot, put di whole scotch bonnet for top. Make e boil again like 3 minutes until di water go down reach di rice and small hole dey show for top.",
+            "chefInstruction": "Add rice, pepper for top; boil 3 minutes.",
+            "tip": "No let di pepper burst o, or di whole pot go hot like fire.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "चावल मिलाएँ और साबुत स्कॉच बोनट ऊपर रखें। लगभग 3 मिनट फिर उबालें, जब तक तरल चावल के बराबर न आ जाए और सतह पर छोटे छेद न दिखें।",
+            "chefInstruction": "चावल डालें, ऊपर मिर्च; 3 मिनट उबालें।",
+            "tip": "मिर्च को फूटने न दें, वरना पूरा बर्तन बहुत तीखा हो जाएगा।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 6,
+        "instruction": "Turn the heat to the lowest setting, cover tightly (put a sheet of foil under the lid if it is loose) and let it steam for 25 minutes without stirring.",
+        "chefInstruction": "Lowest heat, tight lid, steam 25 min, no stirring.",
+        "timerSec": 1500,
+        "tip": "Stirring now breaks the grains and makes the rice sticky — leave it alone.",
+        "alerts": [
+          {
+            "atSec": 1080,
+            "message": "Check now: if the rice is still hard and dry, sprinkle over 60 ml hot water and re-cover"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mettez le feu au minimum, couvrez hermétiquement (glissez une feuille d'alu sous le couvercle s'il ferme mal) et laissez cuire à la vapeur 25 minutes sans remuer.",
+            "chefInstruction": "Feu minimum, couvercle serré, vapeur 25 min, sans remuer.",
+            "tip": "Remuer maintenant casse les grains et rend le riz collant : laissez-le tranquille.",
+            "alerts": [
+              "Vérifiez : si le riz est encore dur et sec, arrosez de 60 ml d'eau chaude et recouvrez"
+            ]
+          },
+          "es": {
+            "instruction": "Pon el fuego al mínimo, tapa bien (pon papel aluminio bajo la tapa si no cierra bien) y deja al vapor 25 minutos sin remover.",
+            "chefInstruction": "Fuego mínimo, tapa ajustada, vapor 25 min, sin remover.",
+            "tip": "Remover ahora rompe los granos y lo vuelve pegajoso: déjalo quieto.",
+            "alerts": [
+              "Revisa ahora: si el arroz sigue duro y seco, rocía 60 ml de agua caliente y tapa"
+            ]
+          },
+          "pt": {
+            "instruction": "Coloque o fogo no mínimo, tampe bem (ponha papel-alumínio sob a tampa se estiver frouxa) e deixe cozinhar no vapor por 25 minutos sem mexer.",
+            "chefInstruction": "Fogo mínimo, tampa firme, vapor 25 min, sem mexer.",
+            "tip": "Mexer agora quebra os grãos e deixa o arroz grudento: não mexa.",
+            "alerts": [
+              "Confira agora: se o arroz ainda estiver duro e seco, regue com 60 ml de água quente e tampe"
+            ]
+          },
+          "pcm": {
+            "instruction": "Reduce di fire reach di lowest, cover am tight (put foil under di cover if e no close well) make e steam 25 minutes, no stir am.",
+            "chefInstruction": "Lowest fire, cover tight, steam 25 minutes, no stir.",
+            "tip": "If you stir am now, di rice go break and dey stick — leave am.",
+            "alerts": [
+              "Check am now: if di rice still hard and dry, sprinkle 60 ml hot water and cover back"
+            ]
+          },
+          "hi": {
+            "instruction": "आँच सबसे धीमी करें, कसकर ढकें (ढक्कन ढीला हो तो नीचे फ़ॉइल लगाएँ) और बिना चलाए 25 मिनट भाप में पकने दें।",
+            "chefInstruction": "सबसे धीमी आँच, कसा ढक्कन, 25 मिनट भाप, चलाएँ नहीं।",
+            "tip": "अभी चलाने से दाने टूटते हैं और चावल चिपचिपे होते हैं — छोड़ दें।",
+            "alerts": [
+              "अब जाँचें: चावल अभी भी सख़्त और सूखे हों तो 60 मि.ली. गरम पानी छिड़कें और ढकें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 7,
+        "instruction": "Take the pot off the heat and leave it covered for 5 minutes to finish steaming.",
+        "chefInstruction": "Off heat, rest covered 5 min.",
+        "timerSec": 300,
+        "tip": "This short rest makes the rice fluffy rather than wet.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Retirez la casserole du feu et laissez-la couverte 5 minutes pour finir la cuisson à la vapeur.",
+            "chefInstruction": "Hors du feu, repos couvert 5 min.",
+            "tip": "Ce court repos rend le riz léger plutôt que mouillé.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Retira la olla del fuego y déjala tapada 5 minutos para terminar el vapor.",
+            "chefInstruction": "Fuera del fuego, reposar tapado 5 min.",
+            "tip": "Este breve reposo deja el arroz suelto en vez de húmedo.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Tire a panela do fogo e deixe tampada por 5 minutos para terminar no vapor.",
+            "chefInstruction": "Fora do fogo, descansar tampado 5 min.",
+            "tip": "Esse descanso curto deixa o arroz soltinho em vez de molhado.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Bring di pot down from fire, leave am covered 5 minutes make e finish to steam.",
+            "chefInstruction": "Off fire, rest am covered 5 minutes.",
+            "tip": "Dis small rest go make di rice fluffy no be wet.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "बर्तन आँच से उतारें और 5 मिनट ढका रहने दें ताकि भाप से पूरा पक जाए।",
+            "chefInstruction": "आँच से उतारें, 5 मिनट ढका रखें।",
+            "tip": "यह छोटा आराम चावल को खिला-खिला बनाता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 8,
+        "instruction": "Lift out the scotch bonnet, scallion and thyme stalks. Fluff the rice gently with a fork and serve with jerk chicken, curry goat, oxtail or brown stew chicken.",
+        "chefInstruction": "Remove pepper and herbs; fluff and serve.",
+        "timerSec": 0,
+        "tip": "Save the scotch bonnet — slice a sliver onto your plate if you like extra heat.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Retirez le scotch bonnet, l'oignon vert et les tiges de thym. Aérez le riz à la fourchette et servez avec du poulet jerk, du curry de chèvre, de la queue de bœuf ou du poulet brown stew.",
+            "chefInstruction": "Retirer piment et herbes ; égrener et servir.",
+            "tip": "Gardez le scotch bonnet : coupez-en une lamelle sur votre assiette si vous aimez le piquant.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Saca el scotch bonnet, el cebollín y los tallos de tomillo. Suelta el arroz con un tenedor y sirve con pollo jerk, curry de chivo, rabo de res o pollo brown stew.",
+            "chefInstruction": "Sacar chile y hierbas; soltar y servir.",
+            "tip": "Guarda el scotch bonnet: corta una lámina para tu plato si te gusta más picante.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Retire a scotch bonnet, a cebolinha e os talos de tomilho. Solte o arroz com um garfo e sirva com frango jerk, caril de cabra, rabada ou frango brown stew.",
+            "chefInstruction": "Tirar pimenta e ervas; soltar e servir.",
+            "tip": "Guarde a scotch bonnet: fatie um pedacinho no seu prato se gostar de mais ardor.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Comot di scotch bonnet, spring onion and thyme stick. Use fork loosen di rice softly, serve am with jerk chicken, curry goat, oxtail or brown stew chicken.",
+            "chefInstruction": "Comot pepper and leaf; loosen rice and serve.",
+            "tip": "Keep di scotch bonnet — cut small put for your plate if you like am hot.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "स्कॉच बोनट, हरा प्याज़ और थाइम की डंडियाँ निकालें। काँटे से चावल हल्के से खिलाएँ और जर्क चिकन, करी गोट, ऑक्सटेल या ब्राउन स्टू चिकन के साथ परोसें।",
+            "chefInstruction": "मिर्च और पत्तियाँ निकालें; चावल खिलाकर परोसें।",
+            "tip": "स्कॉच बोनट बचाकर रखें — ज़्यादा तीखा पसंद हो तो एक पतला टुकड़ा थाली में काटें।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 490,
+      "protein": 14,
+      "carbs": 76,
+      "fat": 15
+    },
+    "translations": {
+      "fr": {
+        "title": "Riz aux pois (rice and peas)",
+        "storySummary": "Riz cuit au lait de coco avec des haricots rouges, du thym et un scotch bonnet entier : le pilier du repas jamaïcain du dimanche."
+      },
+      "es": {
+        "title": "Arroz con frijoles (rice and peas)",
+        "storySummary": "Arroz cocido en leche de coco con frijoles rojos, tomillo y un scotch bonnet entero: la base de la comida dominical jamaicana."
+      },
+      "pt": {
+        "title": "Arroz com feijão (rice and peas)",
+        "storySummary": "Arroz cozido no leite de coco com feijão vermelho, tomilho e uma scotch bonnet inteira: a base do almoço de domingo jamaicano."
+      },
+      "pcm": {
+        "title": "Rice and Peas",
+        "storySummary": "Rice wey dem cook with coconut milk, red beans, thyme and whole scotch bonnet — na di Sunday dinner wey every Jamaican house dey cook."
+      },
+      "hi": {
+        "title": "राइस एंड पीज़",
+        "storySummary": "नारियल के दूध, राजमा, थाइम और साबुत स्कॉच बोनट में पके चावल — जमैकन रविवार के खाने की जान।"
+      }
+    },
+    "relatedRecipeIds": [
+      "jamaica-jerk-chicken",
+      "jamaica-oxtail",
+      "ghana-waakye"
+    ]
+  },
+  {
+    "id": "jamaica-oxtail",
+    "countryId": "jamaica",
+    "title": "Oxtail with Butter Beans",
+    "slug": "oxtail",
+    "emoji": "🥘",
+    "imageUrl": "",
+    "difficulty": "intermediate",
+    "prepMin": 30,
+    "cookMin": 195,
+    "servings": 4,
+    "story": "Oxtail was once a cheap cut that Jamaican cooks turned into something glorious through patience: hours of slow simmering with browning, pimento and scotch bonnet until the meat falls off the bone into a glossy, dark gravy. Today it is a special-occasion dish, the one people queue for at Caribbean takeaways from Brixton to Brooklyn. The butter beans and spinners soaking up the gravy are the best part.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "stew",
+    "tags": [
+      "beef",
+      "comfort",
+      "impressive",
+      "spicy"
+    ],
+    "spiceLevel": 2,
+    "ingredients": [
+      {
+        "key": "oxtail",
+        "name": "Oxtail, cut into pieces and trimmed of excess fat",
+        "amount": 1.5,
+        "unit": "kg",
+        "aisle": "meat",
+        "pantryId": "jamaica-oxtail",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1900,
+          "protein": 140,
+          "carbs": 0,
+          "fat": 145
+        },
+        "cost": {
+          "uk": 12.0,
+          "us": 17.0,
+          "ng": 10500,
+          "gh": 180
+        },
+        "nameTranslations": {
+          "fr": "Queue de bœuf",
+          "es": "Rabo de res",
+          "pt": "Rabada",
+          "pcm": "Cow tail",
+          "hi": "ऑक्सटेल"
+        }
+      },
+      {
+        "key": "allpurpose",
+        "name": "All-purpose seasoning",
+        "amount": 2,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": "jamaica-all-purpose-seasoning",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 5,
+          "protein": 0.2,
+          "carbs": 1,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.2,
+          "ng": 100,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Assaisonnement tout usage",
+          "es": "Sazonador multiuso",
+          "pt": "Tempero completo",
+          "pcm": "All purpose seasoning",
+          "hi": "ऑल-पर्पस मसाला"
+        }
+      },
+      {
+        "key": "black-pepper",
+        "name": "Black pepper",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": "jamaica-black-pepper",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 6,
+          "protein": 0.2,
+          "carbs": 1.5,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Poivre noir",
+          "es": "Pimienta negra",
+          "pt": "Pimenta-do-reino",
+          "pcm": "Black pepper",
+          "hi": "काली मिर्च"
+        }
+      },
+      {
+        "key": "browning",
+        "name": "Browning sauce",
+        "amount": 2,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": "jamaica-browning",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 40,
+          "protein": 0,
+          "carbs": 10,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.4,
+          "ng": 300,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Caramel de cuisson (browning)",
+          "es": "Salsa browning",
+          "pt": "Molho browning",
+          "pcm": "Browning",
+          "hi": "ब्राउनिंग सॉस"
+        }
+      },
+      {
+        "key": "soy",
+        "name": "Soy sauce",
+        "amount": 2,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": "jamaica-soy-sauce",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 17,
+          "protein": 2.4,
+          "carbs": 1.6,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.15,
+          "us": 0.15,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Sauce soja",
+          "es": "Salsa de soja",
+          "pt": "Molho de soja",
+          "pcm": "Soy sauce",
+          "hi": "सोया सॉस"
+        }
+      },
+      {
+        "key": "onion",
+        "name": "Onion, chopped",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "jamaica-onion",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 60,
+          "protein": 1.6,
+          "carbs": 14,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.15,
+          "us": 0.6,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Oignon",
+          "es": "Cebolla",
+          "pt": "Cebola",
+          "pcm": "Onion",
+          "hi": "प्याज़"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic, crushed",
+        "amount": 6,
+        "unit": "clove",
+        "aisle": "produce",
+        "pantryId": "jamaica-garlic",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 27,
+          "protein": 1.2,
+          "carbs": 6,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.3,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Ail",
+          "es": "Ajo",
+          "pt": "Alho",
+          "pcm": "Garlic",
+          "hi": "लहसुन"
+        }
+      },
+      {
+        "key": "ginger",
+        "name": "Fresh ginger, grated",
+        "amount": 15,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": "jamaica-ginger",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 12,
+          "protein": 0.3,
+          "carbs": 2.7,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.15,
+          "us": 0.2,
+          "ng": 80,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Gingembre frais",
+          "es": "Jengibre fresco",
+          "pt": "Gengibre fresco",
+          "pcm": "Ginger",
+          "hi": "अदरक"
+        }
+      },
+      {
+        "key": "scallion",
+        "name": "Scallion, chopped",
+        "amount": 4,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "jamaica-scallion",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 16,
+          "protein": 0.9,
+          "carbs": 3.5,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.35,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Oignon vert",
+          "es": "Cebollín",
+          "pt": "Cebolinha",
+          "pcm": "Spring onion",
+          "hi": "हरा प्याज़"
+        }
+      },
+      {
+        "key": "thyme",
+        "name": "Fresh thyme",
+        "amount": 6,
+        "unit": "sprig",
+        "aisle": "produce",
+        "pantryId": "jamaica-fresh-thyme",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 4,
+          "protein": 0.1,
+          "carbs": 0.8,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.4,
+          "us": 0.8,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Thym frais",
+          "es": "Tomillo fresco",
+          "pt": "Tomilho fresco",
+          "pcm": "Fresh thyme",
+          "hi": "ताज़ा थाइम"
+        }
+      },
+      {
+        "key": "pimento",
+        "name": "Pimento berries (whole allspice)",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": "jamaica-pimento-berries",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 6,
+          "protein": 0.1,
+          "carbs": 1.7,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.2,
+          "ng": 100,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Baies de piment de la Jamaïque",
+          "es": "Pimienta de Jamaica en grano",
+          "pt": "Pimenta-da-jamaica em grão",
+          "pcm": "Pimento seed",
+          "hi": "साबुत ऑलस्पाइस"
+        }
+      },
+      {
+        "key": "scotch-bonnet",
+        "name": "Scotch bonnet pepper (whole)",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "jamaica-scotch-bonnet",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 4,
+          "protein": 0.2,
+          "carbs": 0.9,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.15,
+          "ng": 100,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Piment scotch bonnet",
+          "es": "Chile scotch bonnet",
+          "pt": "Pimenta scotch bonnet",
+          "pcm": "Ata rodo",
+          "hi": "स्कॉच बोनट मिर्च"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "Brown sugar",
+        "amount": 1,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": "jamaica-brown-sugar",
+        "gPerCup": 220,
+        "optional": false,
+        "nutrition": {
+          "kcal": 48,
+          "protein": 0,
+          "carbs": 12.5,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.05,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Sucre roux",
+          "es": "Azúcar moreno",
+          "pt": "Açúcar mascavo",
+          "pcm": "Brown sugar",
+          "hi": "ब्राउन शुगर"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "Vegetable oil",
+        "amount": 3,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": "jamaica-vegetable-oil",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 360,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 40
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.2,
+          "ng": 150,
+          "gh": 1.5
+        },
+        "nameTranslations": {
+          "fr": "Huile végétale",
+          "es": "Aceite vegetal",
+          "pt": "Óleo vegetal",
+          "pcm": "Oil",
+          "hi": "वनस्पति तेल"
+        }
+      },
+      {
+        "key": "ketchup",
+        "name": "Tomato ketchup",
+        "amount": 2,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": "jamaica-ketchup",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 40,
+          "protein": 0.5,
+          "carbs": 9.5,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.1,
+          "ng": 150,
+          "gh": 1.5
+        },
+        "nameTranslations": {
+          "fr": "Ketchup",
+          "es": "Kétchup",
+          "pt": "Ketchup",
+          "pcm": "Ketchup",
+          "hi": "टमाटर केचप"
+        }
+      },
+      {
+        "key": "carrots",
+        "name": "Carrots, sliced",
+        "amount": 2,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "jamaica-carrots",
+        "gPerCup": null,
+        "optional": true,
+        "nutrition": {
+          "kcal": 50,
+          "protein": 1.1,
+          "carbs": 11.5,
+          "fat": 0.3
+        },
+        "cost": {
+          "uk": 0.15,
+          "us": 0.3,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Carottes",
+          "es": "Zanahorias",
+          "pt": "Cenouras",
+          "pcm": "Carrot",
+          "hi": "गाजर"
+        }
+      },
+      {
+        "key": "butter-beans",
+        "name": "Butter beans, drained",
+        "amount": 1,
+        "unit": "can",
+        "aisle": "pantry",
+        "pantryId": "jamaica-butter-beans",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 230,
+          "protein": 15,
+          "carbs": 40,
+          "fat": 1
+        },
+        "cost": {
+          "uk": 0.55,
+          "us": 1.0,
+          "ng": 1500,
+          "gh": 15
+        },
+        "nameTranslations": {
+          "fr": "Haricots de Lima",
+          "es": "Frijoles de lima",
+          "pt": "Feijão-fava",
+          "pcm": "Butter beans",
+          "hi": "लाइमा बीन्स"
+        }
+      },
+      {
+        "key": "flour",
+        "name": "All-purpose flour (for spinners)",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "jamaica-plain-flour",
+        "gPerCup": 125,
+        "optional": false,
+        "nutrition": {
+          "kcal": 364,
+          "protein": 10,
+          "carbs": 76,
+          "fat": 1
+        },
+        "cost": {
+          "uk": 0.07,
+          "us": 0.2,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Farine tout usage",
+          "es": "Harina común",
+          "pt": "Farinha de trigo",
+          "pcm": "Flour",
+          "hi": "मैदा"
+        }
+      },
+      {
+        "key": "water",
+        "name": "Hot water",
+        "amount": 1.25,
+        "unit": "l",
+        "aisle": "drinks",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0,
+          "us": 0,
+          "ng": 0,
+          "gh": 0
+        },
+        "nameTranslations": {
+          "fr": "Eau",
+          "es": "Agua",
+          "pt": "Água",
+          "pcm": "Water",
+          "hi": "पानी"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Rinse the oxtail and pat dry. Put it in a bowl with the all-purpose seasoning, black pepper, 1 tbsp browning, soy sauce, ginger, half the garlic, half the onion, the scallion, thyme and pimento. Rub everything in well.",
+        "chefInstruction": "Season oxtail with browning, soy, aromatics.",
+        "timerSec": 0,
+        "tip": "Trim the thick white fat off the edges — oxtail releases plenty of fat as it cooks.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Rincez la queue de bœuf et séchez-la. Mettez-la dans un saladier avec l'assaisonnement tout usage, le poivre, 1 c. à s. de browning, la sauce soja, le gingembre, la moitié de l'ail et de l'oignon, l'oignon vert, le thym et le piment de la Jamaïque. Frottez bien.",
+            "chefInstruction": "Assaisonner la queue avec browning, soja, aromates.",
+            "tip": "Retirez l'épais gras blanc des bords : la queue en rend beaucoup à la cuisson.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Enjuaga el rabo y sécalo. Ponlo en un bol con el sazonador multiuso, la pimienta, 1 cda de browning, la salsa de soja, el jengibre, la mitad del ajo y de la cebolla, el cebollín, el tomillo y la pimienta de Jamaica. Frota bien.",
+            "chefInstruction": "Sazonar el rabo con browning, soja y aromáticos.",
+            "tip": "Quita la grasa blanca gruesa de los bordes: el rabo suelta mucha grasa al cocinarse.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Lave a rabada e seque. Coloque numa tigela com o tempero completo, a pimenta, 1 c. sopa de browning, o molho de soja, o gengibre, metade do alho e da cebola, a cebolinha, o tomilho e a pimenta-da-jamaica. Esfregue bem.",
+            "chefInstruction": "Temperar a rabada com browning, soja e aromáticos.",
+            "tip": "Retire a gordura branca grossa das bordas: a rabada solta muita gordura ao cozinhar.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Wash di oxtail, dry am. Put am for bowl with all-purpose seasoning, black pepper, 1 spoon browning, soy sauce, ginger, half of di garlic and onion, spring onion, thyme and pimento. Rub am well well.",
+            "chefInstruction": "Season oxtail with browning, soy and spice.",
+            "tip": "Cut di thick white fat comot — oxtail dey bring plenty oil when e dey cook.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "ऑक्सटेल धोकर सुखाएँ। कटोरे में ऑल-पर्पस मसाला, काली मिर्च, 1 बड़ा चम्मच ब्राउनिंग, सोया सॉस, अदरक, आधा लहसुन और आधा प्याज़, हरा प्याज़, थाइम और ऑलस्पाइस के साथ डालें। अच्छी तरह मलें।",
+            "chefInstruction": "ऑक्सटेल पर ब्राउनिंग, सोया और मसाले लगाएँ।",
+            "tip": "किनारों की मोटी सफ़ेद चर्बी काट दें — पकते समय ऑक्सटेल काफ़ी चर्बी छोड़ता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Cover and marinate in the fridge for at least 2 hours, or overnight for the best flavour.",
+        "chefInstruction": "Marinate 2 h (or overnight).",
+        "timerSec": 7200,
+        "tip": "Seasoning the night before is the Jamaican way, and it makes a real difference here.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Couvrez et laissez mariner au réfrigérateur au moins 2 heures, ou toute une nuit pour plus de saveur.",
+            "chefInstruction": "Mariner 2 h (ou une nuit).",
+            "tip": "Assaisonner la veille, c'est la méthode jamaïcaine, et ça change vraiment tout ici.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Tapa y marina en la nevera al menos 2 horas, o toda la noche para más sabor.",
+            "chefInstruction": "Marinar 2 h (o toda la noche).",
+            "tip": "Sazonar la noche anterior es la forma jamaicana y aquí se nota de verdad.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Cubra e deixe marinar na geladeira por pelo menos 2 horas, ou de um dia para o outro para mais sabor.",
+            "chefInstruction": "Marinar 2 h (ou a noite toda).",
+            "tip": "Temperar na noite anterior é o jeito jamaicano e faz diferença de verdade aqui.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Cover am, put for fridge make e marinate at least 2 hours, or overnight for better taste.",
+            "chefInstruction": "Marinate 2 hours (or overnight).",
+            "tip": "To season am di night before na Jamaican style, e dey make big difference.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "ढककर कम से कम 2 घंटे, या बेहतर स्वाद के लिए रात भर फ्रिज में मैरिनेट करें।",
+            "chefInstruction": "2 घंटे (या रात भर) मैरिनेट करें।",
+            "tip": "रात पहले मसाला लगाना जमैकन तरीका है, और इससे सच में फ़र्क पड़ता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Heat the oil in a heavy pot or Dutch oven over medium-high heat. Add the brown sugar and let it melt and bubble for about 2 minutes until it turns a dark amber colour, almost smoking.",
+        "chefInstruction": "Burn sugar in oil to dark amber, 2 min.",
+        "timerSec": 120,
+        "tip": "Have the oxtail right next to the stove — burnt sugar goes from perfect to bitter in seconds.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Chauffez l'huile dans une cocotte épaisse à feu moyen-vif. Ajoutez le sucre roux et laissez-le fondre et bouillonner environ 2 minutes jusqu'à une couleur ambre foncé, presque fumante.",
+            "chefInstruction": "Caraméliser le sucre dans l'huile, ambre foncé, 2 min.",
+            "tip": "Gardez la viande à portée de main : le sucre passe de parfait à amer en quelques secondes.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Calienta el aceite en una olla pesada a fuego medio-alto. Añade el azúcar moreno y deja que se derrita y burbujee unos 2 minutos hasta tomar color ámbar oscuro, casi humeando.",
+            "chefInstruction": "Quemar el azúcar en aceite hasta ámbar oscuro, 2 min.",
+            "tip": "Ten el rabo junto al fuego: el azúcar pasa de perfecto a amargo en segundos.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Aqueça o óleo numa panela pesada em fogo médio-alto. Junte o açúcar mascavo e deixe derreter e borbulhar por uns 2 minutos até ficar âmbar escuro, quase soltando fumaça.",
+            "chefInstruction": "Queimar o açúcar no óleo até âmbar escuro, 2 min.",
+            "tip": "Deixe a rabada ao lado do fogão: o açúcar passa de perfeito a amargo em segundos.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Heat di oil for heavy pot for medium-high fire. Add brown sugar make e melt and dey bubble like 2 minutes until e turn dark brown, almost dey smoke.",
+            "chefInstruction": "Burn sugar for oil reach dark brown, 2 minutes.",
+            "tip": "Make di oxtail dey near you — burnt sugar fit turn bitter for seconds.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "भारी बर्तन में मध्यम-तेज़ आँच पर तेल गरम करें। ब्राउन शुगर डालें और लगभग 2 मिनट पिघलने और बुलबुले आने दें जब तक गहरा अंबर रंग न हो जाए, लगभग धुआँ उठने तक।",
+            "chefInstruction": "तेल में चीनी गहरी अंबर होने तक 2 मिनट जलाएँ।",
+            "tip": "ऑक्सटेल चूल्हे के पास तैयार रखें — जली चीनी कुछ सेकंड में कड़वी हो जाती है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Shake the herbs and onion off the oxtail (keep them) and add the meat to the pot in batches. Brown well on all sides for about 12 minutes in total, until deep brown and sticky.",
+        "chefInstruction": "Brown oxtail in batches, 12 min.",
+        "timerSec": 720,
+        "tip": "Stand back as the meat goes in — the hot sugar spits.",
+        "alerts": [
+          {
+            "atSec": 360,
+            "message": "Turn the pieces now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Secouez les herbes et l'oignon de la viande (gardez-les) et mettez la queue dans la cocotte en plusieurs fois. Faites bien dorer de tous côtés environ 12 minutes au total, jusqu'à ce qu'elle soit brun foncé et collante.",
+            "chefInstruction": "Dorer la queue en plusieurs fois, 12 min.",
+            "tip": "Reculez quand la viande entre : le sucre chaud éclabousse.",
+            "alerts": [
+              "Retournez les morceaux maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Sacude las hierbas y la cebolla del rabo (guárdalas) y pon la carne en la olla por tandas. Dora bien por todos lados unos 12 minutos en total, hasta que esté marrón oscuro y pegajosa.",
+            "chefInstruction": "Dorar el rabo por tandas, 12 min.",
+            "tip": "Apártate al echar la carne: el azúcar caliente salpica.",
+            "alerts": [
+              "Da vuelta a las piezas ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Sacuda as ervas e a cebola da rabada (guarde-as) e coloque a carne na panela aos poucos. Doure bem de todos os lados por uns 12 minutos no total, até ficar marrom escura e grudenta.",
+            "chefInstruction": "Dourar a rabada aos poucos, 12 min.",
+            "tip": "Afaste-se ao colocar a carne: o açúcar quente espirra.",
+            "alerts": [
+              "Vire os pedaços agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Shake di leaf and onion comot from di oxtail (keep dem), put di meat for pot small small. Brown am well for all side like 12 minutes total, until e dark brown and dey sticky.",
+            "chefInstruction": "Brown oxtail small small, 12 minutes.",
+            "tip": "Shift back when you dey put di meat — di hot sugar dey splash.",
+            "alerts": [
+              "Turn di pieces now"
+            ]
+          },
+          "hi": {
+            "instruction": "ऑक्सटेल से जड़ी-बूटियाँ और प्याज़ झाड़ें (उन्हें रखें) और मांस को थोड़ा-थोड़ा करके बर्तन में डालें। हर तरफ़ से लगभग 12 मिनट तक गहरा भूरा और चिपचिपा होने तक भूनें।",
+            "chefInstruction": "ऑक्सटेल थोड़ा-थोड़ा करके 12 मिनट भूनें।",
+            "tip": "मांस डालते समय पीछे हटें — गरम चीनी छींटे मारती है।",
+            "alerts": [
+              "अब टुकड़े पलटें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Return all the oxtail to the pot with the reserved herbs, the rest of the onion and garlic, the ketchup and the remaining 1 tbsp browning. Pour in the 1.25 litres of hot water, add the whole scotch bonnet, bring to the boil, then cover and simmer on low for 2½ hours until the meat is very tender. (In a pressure cooker: 45 minutes.)",
+        "chefInstruction": "Add aromatics, ketchup, browning, 1.25 l water, pepper; simmer 2½ h.",
+        "timerSec": 9000,
+        "tip": "Low and slow is everything: a gentle blip, not a rolling boil, gives silky meat.",
+        "alerts": [
+          {
+            "atSec": 3600,
+            "message": "Check the liquid now — add 250 ml hot water if it is below halfway"
+          },
+          {
+            "atSec": 6300,
+            "message": "Add the carrots now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Remettez toute la viande dans la cocotte avec les herbes réservées, le reste de l'oignon et de l'ail, le ketchup et la dernière c. à s. de browning. Versez 1,25 litre d'eau chaude, ajoutez le scotch bonnet entier, portez à ébullition, puis couvrez et laissez mijoter à feu doux 2 h 30 jusqu'à ce que la viande soit très tendre. (À l'autocuiseur : 45 minutes.)",
+            "chefInstruction": "Aromates, ketchup, browning, 1,25 l d'eau, piment ; mijoter 2 h 30.",
+            "tip": "Doux et lent, c'est tout : un léger frémissement, pas un gros bouillon, pour une viande fondante.",
+            "alerts": [
+              "Vérifiez le liquide : ajoutez 250 ml d'eau chaude s'il est sous la moitié",
+              "Ajoutez les carottes maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Devuelve todo el rabo a la olla con las hierbas reservadas, el resto de la cebolla y el ajo, el kétchup y la última cda de browning. Vierte 1,25 litros de agua caliente, añade el scotch bonnet entero, lleva a ebullición, tapa y cuece a fuego bajo 2 horas y media hasta que la carne esté muy tierna. (En olla a presión: 45 minutos.)",
+            "chefInstruction": "Aromáticos, kétchup, browning, 1,25 l de agua, chile; 2 h 30.",
+            "tip": "Lento y suave es la clave: un hervor tímido, no fuerte, da una carne sedosa.",
+            "alerts": [
+              "Revisa el líquido ahora: añade 250 ml de agua caliente si está por debajo de la mitad",
+              "Añade las zanahorias ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Volte toda a rabada para a panela com as ervas reservadas, o resto da cebola e do alho, o ketchup e a última c. sopa de browning. Despeje 1,25 litro de água quente, junte a scotch bonnet inteira, deixe ferver, tampe e cozinhe em fogo baixo por 2 horas e meia até a carne ficar bem macia. (Na panela de pressão: 45 minutos.)",
+            "chefInstruction": "Aromáticos, ketchup, browning, 1,25 l de água, pimenta; 2 h 30.",
+            "tip": "Fogo baixo e paciência são tudo: fervura leve, não forte, dá carne sedosa.",
+            "alerts": [
+              "Confira o líquido agora: junte 250 ml de água quente se estiver abaixo da metade",
+              "Junte as cenouras agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Put all di oxtail back for pot with di leaf wey you keep, di remaining onion and garlic, ketchup and di last 1 spoon browning. Pour 1.25 litre hot water, add di whole scotch bonnet, make e boil, then cover am, cook for low fire 2 hours 30 minutes until di meat soft well well. (Pressure pot: 45 minutes.)",
+            "chefInstruction": "Add spice, ketchup, browning, 1.25 l water, pepper; cook 2½ hours.",
+            "tip": "Low fire and patience na everything: make e dey boil small small, no be strong boil.",
+            "alerts": [
+              "Check di water now — add 250 ml hot water if e don go below half",
+              "Add di carrot now"
+            ]
+          },
+          "hi": {
+            "instruction": "सारा ऑक्सटेल बचाई जड़ी-बूटियों, बाकी प्याज़-लहसुन, केचप और बचे 1 बड़े चम्मच ब्राउनिंग के साथ बर्तन में डालें। 1.25 लीटर गरम पानी और साबुत स्कॉच बोनट डालें, उबाल आने दें, फिर ढककर धीमी आँच पर 2½ घंटे तक पकाएँ जब तक मांस बहुत नरम न हो जाए। (प्रेशर कुकर में: 45 मिनट।)",
+            "chefInstruction": "मसाले, केचप, ब्राउनिंग, 1.25 ली. पानी, मिर्च; 2½ घंटे पकाएँ।",
+            "tip": "धीमी आँच और धैर्य ही सब कुछ है: हल्का उबाल, तेज़ नहीं।",
+            "alerts": [
+              "अब तरल जाँचें — आधे से कम हो तो 250 मि.ली. गरम पानी डालें",
+              "अब गाजर डालें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 6,
+        "instruction": "While the oxtail simmers, make the spinners: mix the flour with a pinch of salt and about 50 ml cold water to make a firm dough. Knead for a minute, then roll small pieces between your palms into thin finger shapes about 6 cm long.",
+        "chefInstruction": "Make spinners: flour + salt + ~50 ml water; roll into fingers.",
+        "timerSec": 0,
+        "tip": "Keep the spinners thin so they cook through in the gravy without going doughy.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Pendant que la viande mijote, préparez les spinners : mélangez la farine avec une pincée de sel et environ 50 ml d'eau froide pour obtenir une pâte ferme. Pétrissez une minute, puis roulez de petits morceaux entre vos paumes en forme de doigts fins d'environ 6 cm.",
+            "chefInstruction": "Spinners : farine + sel + ~50 ml d'eau ; rouler en doigts.",
+            "tip": "Gardez les spinners fins pour qu'ils cuisent dans la sauce sans rester pâteux.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Mientras el rabo se cuece, haz los spinners: mezcla la harina con una pizca de sal y unos 50 ml de agua fría para formar una masa firme. Amasa un minuto y luego enrolla trocitos entre las palmas en forma de dedos finos de unos 6 cm.",
+            "chefInstruction": "Spinners: harina + sal + ~50 ml de agua; enrollar en dedos.",
+            "tip": "Hazlos finos para que se cocinen en la salsa sin quedar pastosos.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Enquanto a rabada cozinha, faça os spinners: misture a farinha com uma pitada de sal e cerca de 50 ml de água fria até virar uma massa firme. Sove por um minuto e enrole pedacinhos entre as palmas em forma de dedos finos de uns 6 cm.",
+            "chefInstruction": "Spinners: farinha + sal + ~50 ml de água; enrolar em dedos.",
+            "tip": "Deixe-os finos para cozinharem no molho sem ficarem massudos.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "As di oxtail dey cook, make di spinners: mix di flour with small salt and like 50 ml cold water make am strong dough. Knead am one minute, then roll small pieces for your palm make dem thin like finger, like 6 cm long.",
+            "chefInstruction": "Make spinners: flour + salt + ~50 ml water; roll am like finger.",
+            "tip": "Make di spinners thin so dem go cook well inside di sauce.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "ऑक्सटेल पकते समय स्पिनर्स बनाएँ: आटे में एक चुटकी नमक और लगभग 50 मि.ली. ठंडा पानी मिलाकर सख़्त आटा गूँधें। एक मिनट गूँधें, फिर छोटे टुकड़ों को हथेलियों में घुमाकर लगभग 6 सेमी लंबी पतली उंगली जैसी आकृति दें।",
+            "chefInstruction": "स्पिनर्स: आटा + नमक + ~50 मि.ली. पानी; उंगली जैसे बेलें।",
+            "tip": "स्पिनर्स पतले रखें ताकि ग्रेवी में पूरे पकें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 7,
+        "instruction": "Uncover the pot, add the spinners and butter beans and stir gently. Simmer uncovered for 15 minutes until the spinners are cooked and the gravy has thickened.",
+        "chefInstruction": "Add spinners + butter beans; simmer uncovered 15 min.",
+        "timerSec": 900,
+        "tip": "Butter beans go in late so they stay whole and creamy.",
+        "alerts": [
+          {
+            "atSec": 600,
+            "message": "Stir gently from the bottom now so nothing sticks"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Découvrez, ajoutez les spinners et les haricots de Lima et remuez doucement. Laissez mijoter à découvert 15 minutes jusqu'à ce que les spinners soient cuits et la sauce épaissie.",
+            "chefInstruction": "Ajouter spinners + haricots ; mijoter à découvert 15 min.",
+            "tip": "Les haricots arrivent tard pour rester entiers et crémeux.",
+            "alerts": [
+              "Remuez doucement le fond maintenant pour que rien n'accroche"
+            ]
+          },
+          "es": {
+            "instruction": "Destapa, añade los spinners y los frijoles de lima y remueve con suavidad. Cuece destapado 15 minutos hasta que los spinners estén hechos y la salsa espese.",
+            "chefInstruction": "Añadir spinners + frijoles; cocer destapado 15 min.",
+            "tip": "Los frijoles van al final para que queden enteros y cremosos.",
+            "alerts": [
+              "Remueve suave desde el fondo ahora para que nada se pegue"
+            ]
+          },
+          "pt": {
+            "instruction": "Destampe, junte os spinners e o feijão-fava e mexa com cuidado. Cozinhe destampado por 15 minutos até os spinners cozinharem e o molho engrossar.",
+            "chefInstruction": "Juntar spinners + feijão; destampado 15 min.",
+            "tip": "O feijão entra no final para ficar inteiro e cremoso.",
+            "alerts": [
+              "Mexa com cuidado pelo fundo agora para nada grudar"
+            ]
+          },
+          "pcm": {
+            "instruction": "Open di pot, add spinners and butter beans, stir am softly. Cook am open 15 minutes until di spinners done and di sauce don thick.",
+            "chefInstruction": "Add spinners + butter beans; cook open 15 minutes.",
+            "tip": "Butter beans dey enter late so dem no go scatter.",
+            "alerts": [
+              "Stir am softly from di bottom now make nothing stick"
+            ]
+          },
+          "hi": {
+            "instruction": "ढक्कन हटाएँ, स्पिनर्स और लाइमा बीन्स डालें और धीरे से चलाएँ। बिना ढके 15 मिनट पकाएँ जब तक स्पिनर्स पक न जाएँ और ग्रेवी गाढ़ी न हो जाए।",
+            "chefInstruction": "स्पिनर्स + बीन्स डालें; बिना ढके 15 मिनट।",
+            "tip": "बीन्स आख़िर में डालें ताकि साबुत और मलाईदार रहें।",
+            "alerts": [
+              "अब तले से धीरे चलाएँ ताकि कुछ चिपके नहीं"
+            ]
+          }
+        }
+      },
+      {
+        "order": 8,
+        "instruction": "Remove the scotch bonnet and thyme stalks. Spoon off any fat floating on top, taste and adjust the salt, and add a few more drops of browning if you want a darker gravy. Simmer 5 more minutes.",
+        "chefInstruction": "Skim fat, adjust salt and colour; 5 min.",
+        "timerSec": 300,
+        "tip": "The gravy should be glossy and thick enough to coat a spoon.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Retirez le scotch bonnet et les tiges de thym. Dégraissez la surface, goûtez, rectifiez le sel et ajoutez quelques gouttes de browning pour une sauce plus foncée. Mijotez encore 5 minutes.",
+            "chefInstruction": "Dégraisser, rectifier sel et couleur ; 5 min.",
+            "tip": "La sauce doit être brillante et napper une cuillère.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Saca el scotch bonnet y los tallos de tomillo. Retira la grasa de la superficie, prueba y ajusta la sal, y añade unas gotas más de browning si quieres la salsa más oscura. Cuece 5 minutos más.",
+            "chefInstruction": "Desgrasar, ajustar sal y color; 5 min.",
+            "tip": "La salsa debe quedar brillante y espesa como para cubrir una cuchara.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Retire a scotch bonnet e os talos de tomilho. Tire a gordura da superfície, prove e acerte o sal, e junte mais umas gotas de browning se quiser o molho mais escuro. Cozinhe mais 5 minutos.",
+            "chefInstruction": "Tirar a gordura, acertar sal e cor; 5 min.",
+            "tip": "O molho deve ficar brilhante e grosso o bastante para cobrir uma colher.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Comot di scotch bonnet and thyme stick. Use spoon remove di oil wey dey float for top, taste am, adjust salt, and add small browning if you want di sauce dark pass. Cook am 5 minutes more.",
+            "chefInstruction": "Remove oil, check salt and colour; 5 minutes.",
+            "tip": "Di sauce suppose dey shine and thick reach to cover spoon.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "स्कॉच बोनट और थाइम की डंडियाँ निकालें। ऊपर तैरती चर्बी चम्मच से हटाएँ, चखकर नमक ठीक करें, और गहरी ग्रेवी चाहिए तो ब्राउनिंग की कुछ बूँदें और डालें। 5 मिनट और पकाएँ।",
+            "chefInstruction": "चर्बी हटाएँ, नमक और रंग ठीक करें; 5 मिनट।",
+            "tip": "ग्रेवी चमकदार और इतनी गाढ़ी हो कि चम्मच पर चिपके।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 9,
+        "instruction": "Turn off the heat and rest for 10 minutes. Serve with rice and peas or white rice, steamed cabbage and fried sweet plantain.",
+        "chefInstruction": "Rest 10 min; serve with rice and peas.",
+        "timerSec": 600,
+        "tip": "Pour plenty of gravy over the rice — that is half the joy of oxtail.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Éteignez le feu et laissez reposer 10 minutes. Servez avec du riz aux pois ou du riz blanc, du chou vapeur et des bananes plantain frites.",
+            "chefInstruction": "Repos 10 min ; servir avec riz aux pois.",
+            "tip": "Versez beaucoup de sauce sur le riz : c'est la moitié du plaisir.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Apaga el fuego y deja reposar 10 minutos. Sirve con arroz con frijoles o arroz blanco, repollo al vapor y plátano maduro frito.",
+            "chefInstruction": "Reposar 10 min; servir con arroz con frijoles.",
+            "tip": "Echa mucha salsa sobre el arroz: es la mitad del placer del rabo.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Desligue o fogo e deixe descansar 10 minutos. Sirva com arroz com feijão ou arroz branco, repolho no vapor e banana-da-terra frita.",
+            "chefInstruction": "Descansar 10 min; servir com arroz com feijão.",
+            "tip": "Regue o arroz com bastante molho: é metade da graça da rabada.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Off di fire, make e rest 10 minutes. Serve am with rice and peas or white rice, steamed cabbage and fried dodo.",
+            "chefInstruction": "Rest 10 minutes; serve with rice and peas.",
+            "tip": "Pour plenty sauce on top di rice — na half of di sweetness of oxtail be dat.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "आँच बंद करें और 10 मिनट आराम दें। राइस एंड पीज़ या सादे चावल, भाप में पकी पत्ता गोभी और तले मीठे प्लांटेन के साथ परोसें।",
+            "chefInstruction": "10 मिनट आराम; राइस एंड पीज़ के साथ परोसें।",
+            "tip": "चावल पर ढेर सारी ग्रेवी डालें — ऑक्सटेल का आधा मज़ा यही है।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 790,
+      "protein": 46,
+      "carbs": 50,
+      "fat": 44
+    },
+    "translations": {
+      "fr": {
+        "title": "Queue de bœuf aux haricots de Lima",
+        "storySummary": "Mijotée des heures avec browning, piment et scotch bonnet jusqu'à se détacher de l'os, la queue de bœuf est le plat de fête des Jamaïcains."
+      },
+      "es": {
+        "title": "Rabo de res con frijoles de lima",
+        "storySummary": "Cocido durante horas con browning, pimienta de Jamaica y scotch bonnet hasta deshacerse del hueso, el rabo es el plato de ocasión especial jamaicano."
+      },
+      "pt": {
+        "title": "Rabada com feijão-fava",
+        "storySummary": "Cozida por horas com browning, pimenta-da-jamaica e scotch bonnet até soltar do osso, a rabada é o prato de ocasiões especiais na Jamaica."
+      },
+      "pcm": {
+        "title": "Oxtail and Butter Beans",
+        "storySummary": "Oxtail wey dem cook for hours with browning, pimento and scotch bonnet until di meat dey fall from bone — na special day food for Jamaica."
+      },
+      "hi": {
+        "title": "ऑक्सटेल और बटर बीन्स",
+        "storySummary": "ब्राउनिंग, ऑलस्पाइस और स्कॉच बोनट के साथ घंटों पकाया गया ऑक्सटेल, जो हड्डी से छूट जाए — जमैका का ख़ास मौक़ों का व्यंजन।"
+      }
+    },
+    "relatedRecipeIds": [
+      "jamaica-rice-and-peas",
+      "ghana-groundnut-stew",
+      "uk-sunday-roast"
+    ]
+  }
+]

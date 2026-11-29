@@ -1,0 +1,1032 @@
+[
+  {
+    "id": "jamaica-sorrel",
+    "countryId": "jamaica",
+    "title": "Sorrel",
+    "slug": "sorrel",
+    "emoji": "🍷",
+    "imageUrl": "",
+    "difficulty": "beginner",
+    "prepMin": 10,
+    "cookMin": 15,
+    "servings": 8,
+    "story": "Sorrel is the deep-red drink of a Jamaican Christmas, brewed from dried hibiscus flowers with fresh ginger, pimento and cloves and left to steep overnight. Families make big batches in December to share with neighbours alongside Christmas cake. The same flower is zobo in Nigeria and sobolo in Ghana, a lovely link across the diaspora.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "drink",
+    "tags": [
+      "cold-drink",
+      "refreshing",
+      "festive",
+      "vegan",
+      "sweet"
+    ],
+    "spiceLevel": 1,
+    "isHot": false,
+    "isAlcoholFree": true,
+    "ingredients": [
+      {
+        "key": "sorrel",
+        "name": "Dried sorrel (hibiscus flowers)",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "jamaica-dried-sorrel",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 30,
+          "protein": 0.5,
+          "carbs": 7,
+          "fat": 0.3
+        },
+        "cost": {
+          "uk": 2.0,
+          "us": 3.0,
+          "ng": 500,
+          "gh": 8
+        },
+        "nameTranslations": {
+          "fr": "Fleurs d'hibiscus séchées",
+          "es": "Flor de Jamaica",
+          "pt": "Flor de hibisco seca",
+          "pcm": "Zobo leaf",
+          "hi": "सूखे हिबिस्कस फूल"
+        }
+      },
+      {
+        "key": "ginger",
+        "name": "Fresh ginger, sliced",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": "jamaica-ginger",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 48,
+          "protein": 1,
+          "carbs": 10.7,
+          "fat": 0.5
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 0.7,
+          "ng": 300,
+          "gh": 4
+        },
+        "nameTranslations": {
+          "fr": "Gingembre frais",
+          "es": "Jengibre fresco",
+          "pt": "Gengibre fresco",
+          "pcm": "Ginger",
+          "hi": "अदरक"
+        }
+      },
+      {
+        "key": "water",
+        "name": "Water",
+        "amount": 2,
+        "unit": "l",
+        "aisle": "drinks",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0,
+          "us": 0,
+          "ng": 0,
+          "gh": 0
+        },
+        "nameTranslations": {
+          "fr": "Eau",
+          "es": "Agua",
+          "pt": "Água",
+          "pcm": "Water",
+          "hi": "पानी"
+        }
+      },
+      {
+        "key": "cinnamon",
+        "name": "Cinnamon stick",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "spices",
+        "pantryId": "jamaica-cinnamon",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 6,
+          "protein": 0.1,
+          "carbs": 2,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.4,
+          "ng": 100,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Bâtons de cannelle",
+          "es": "Canela en rama",
+          "pt": "Canela em pau",
+          "pcm": "Cinnamon",
+          "hi": "दालचीनी"
+        }
+      },
+      {
+        "key": "cloves",
+        "name": "Whole cloves",
+        "amount": 6,
+        "unit": "piece",
+        "aisle": "spices",
+        "pantryId": "jamaica-cloves",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 2,
+          "protein": 0,
+          "carbs": 0.4,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.2,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Clous de girofle",
+          "es": "Clavos de olor",
+          "pt": "Cravo-da-índia",
+          "pcm": "Clove",
+          "hi": "लौंग"
+        }
+      },
+      {
+        "key": "pimento",
+        "name": "Pimento berries (whole allspice)",
+        "amount": 10,
+        "unit": "piece",
+        "aisle": "spices",
+        "pantryId": "jamaica-pimento-berries",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 4,
+          "protein": 0.1,
+          "carbs": 1,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Baies de piment de la Jamaïque",
+          "es": "Pimienta de Jamaica en grano",
+          "pt": "Pimenta-da-jamaica em grão",
+          "pcm": "Pimento seed",
+          "hi": "साबुत ऑलस्पाइस"
+        }
+      },
+      {
+        "key": "orange",
+        "name": "Orange peel (from 1 orange)",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "jamaica-oranges",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 20,
+          "protein": 0.4,
+          "carbs": 5,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.6,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Oranges",
+          "es": "Naranjas",
+          "pt": "Laranjas",
+          "pcm": "Orange",
+          "hi": "संतरा"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "Brown sugar",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "jamaica-brown-sugar",
+        "gPerCup": 220,
+        "optional": false,
+        "nutrition": {
+          "kcal": 950,
+          "protein": 0,
+          "carbs": 245,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.6,
+          "us": 0.7,
+          "ng": 700,
+          "gh": 7
+        },
+        "nameTranslations": {
+          "fr": "Sucre roux",
+          "es": "Azúcar moreno",
+          "pt": "Açúcar mascavo",
+          "pcm": "Brown sugar",
+          "hi": "ब्राउन शुगर"
+        }
+      },
+      {
+        "key": "lime",
+        "name": "Lime, juiced",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "jamaica-lime",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 10,
+          "protein": 0.2,
+          "carbs": 3.5,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.25,
+          "us": 0.3,
+          "ng": 100,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Citron vert",
+          "es": "Lima",
+          "pt": "Limão",
+          "pcm": "Lime",
+          "hi": "नींबू"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Put the dried sorrel in a sieve and rinse quickly under cold water to remove any dust.",
+        "chefInstruction": "Rinse the sorrel.",
+        "timerSec": 0,
+        "tip": "Buy deep-red, whole petals — they give the best colour.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mettez l'oseille séchée dans une passoire et rincez rapidement à l'eau froide pour enlever la poussière.",
+            "chefInstruction": "Rincer l'oseille.",
+            "tip": "Choisissez des pétales entiers rouge foncé : ils donnent la plus belle couleur.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Pon la flor de Jamaica en un colador y enjuágala rápido con agua fría para quitar el polvo.",
+            "chefInstruction": "Enjuagar la flor.",
+            "tip": "Compra pétalos enteros y rojo oscuro: dan el mejor color.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Coloque a flor de hibisco numa peneira e lave rapidamente em água fria para tirar a poeira.",
+            "chefInstruction": "Lavar o hibisco.",
+            "tip": "Escolha pétalas inteiras e vermelho-escuras: dão a melhor cor.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Put di dry sorrel for sieve, wash am quick for cold water make dust comot.",
+            "chefInstruction": "Wash di sorrel.",
+            "tip": "Buy di deep red, whole leaf — na dem dey give di best colour.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "सूखे हिबिस्कस फूल छलनी में रखें और धूल हटाने के लिए ठंडे पानी में जल्दी से धो लें।",
+            "chefInstruction": "फूल धो लें।",
+            "tip": "गहरे लाल, साबुत पंखुड़ियाँ लें — इनसे सबसे अच्छा रंग आता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Bring the water to the boil in a large pot with the ginger, cinnamon, cloves, pimento berries and orange peel. Boil for 5 minutes to draw out the spices.",
+        "chefInstruction": "Boil water with ginger and spices 5 min.",
+        "timerSec": 300,
+        "tip": "Bash the ginger slices with a rolling pin first for a stronger kick.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Portez l'eau à ébullition dans une grande casserole avec le gingembre, la cannelle, les clous de girofle, les baies de piment et le zeste d'orange. Faites bouillir 5 minutes pour extraire les épices.",
+            "chefInstruction": "Bouillir l'eau avec gingembre et épices 5 min.",
+            "tip": "Écrasez d'abord les tranches de gingembre au rouleau pour plus de piquant.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Hierve el agua en una olla grande con el jengibre, la canela, los clavos, la pimienta de Jamaica y la cáscara de naranja. Hierve 5 minutos para extraer las especias.",
+            "chefInstruction": "Hervir agua con jengibre y especias 5 min.",
+            "tip": "Golpea antes las rodajas de jengibre con un rodillo para más picor.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Ferva a água numa panela grande com o gengibre, a canela, os cravos, a pimenta-da-jamaica e a casca de laranja. Ferva por 5 minutos para extrair as especiarias.",
+            "chefInstruction": "Ferver água com gengibre e especiarias 5 min.",
+            "tip": "Amasse antes as fatias de gengibre com um rolo para dar mais ardor.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Boil di water for big pot with ginger, cinnamon, clove, pimento seed and orange peel. Boil am 5 minutes make di spice comot.",
+            "chefInstruction": "Boil water with ginger and spice 5 minutes.",
+            "tip": "Use rolling pin knock di ginger first make e hot pass.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "बड़े बर्तन में पानी को अदरक, दालचीनी, लौंग, ऑलस्पाइस और संतरे के छिलके के साथ उबालें। मसालों का स्वाद निकालने के लिए 5 मिनट उबालें।",
+            "chefInstruction": "पानी में अदरक और मसाले 5 मिनट उबालें।",
+            "tip": "ज़्यादा तीखेपन के लिए अदरक के टुकड़े पहले बेलन से कूट लें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Add the sorrel, let it come back to the boil for 2 minutes, then turn off the heat. Cover and leave to steep at room temperature for at least 4 hours, or overnight for the traditional strong brew.",
+        "chefInstruction": "Add sorrel, boil 2 min; cover and steep 4 h to overnight.",
+        "timerSec": 14400,
+        "tip": "Longer steeping gives a deeper colour and a bolder, tangier flavour.",
+        "alerts": [
+          {
+            "atSec": 7200,
+            "message": "Give it a stir now and press the petals with a spoon"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Ajoutez l'oseille, laissez reprendre l'ébullition 2 minutes, puis éteignez le feu. Couvrez et laissez infuser à température ambiante au moins 4 heures, ou toute la nuit pour l'infusion forte traditionnelle.",
+            "chefInstruction": "Ajouter l'oseille, bouillir 2 min ; infuser 4 h à une nuit.",
+            "tip": "Plus l'infusion est longue, plus la couleur est profonde et le goût acidulé.",
+            "alerts": [
+              "Remuez maintenant et pressez les pétales avec une cuillère"
+            ]
+          },
+          "es": {
+            "instruction": "Añade la flor, deja que vuelva a hervir 2 minutos y apaga el fuego. Tapa y deja reposar a temperatura ambiente al menos 4 horas, o toda la noche para la infusión fuerte tradicional.",
+            "chefInstruction": "Añadir flor, hervir 2 min; reposar 4 h o toda la noche.",
+            "tip": "Cuanto más repose, más intenso el color y más ácido el sabor.",
+            "alerts": [
+              "Remueve ahora y presiona los pétalos con una cuchara"
+            ]
+          },
+          "pt": {
+            "instruction": "Junte o hibisco, deixe voltar a ferver por 2 minutos e desligue o fogo. Tampe e deixe em infusão em temperatura ambiente por pelo menos 4 horas, ou a noite toda para a bebida forte tradicional.",
+            "chefInstruction": "Juntar hibisco, ferver 2 min; infusão 4 h ou a noite toda.",
+            "tip": "Quanto mais tempo, mais profunda a cor e mais forte e ácido o sabor.",
+            "alerts": [
+              "Mexa agora e aperte as pétalas com uma colher"
+            ]
+          },
+          "pcm": {
+            "instruction": "Add di sorrel, make e boil again 2 minutes, then off di fire. Cover am, leave am for room 4 hours at least, or overnight for di strong original one.",
+            "chefInstruction": "Add sorrel, boil 2 minutes; cover, soak 4 hours to overnight.",
+            "tip": "Di longer e soak, di deeper di colour and di stronger di taste.",
+            "alerts": [
+              "Stir am now and press di leaf with spoon"
+            ]
+          },
+          "hi": {
+            "instruction": "हिबिस्कस डालें, 2 मिनट फिर उबाल आने दें, फिर आँच बंद करें। ढककर कमरे के तापमान पर कम से कम 4 घंटे, या पारंपरिक गाढ़े स्वाद के लिए रात भर भीगने दें।",
+            "chefInstruction": "फूल डालें, 2 मिनट उबालें; 4 घंटे से रात भर भिगोएँ।",
+            "tip": "जितना ज़्यादा भिगोएँगे, रंग उतना गहरा और स्वाद उतना खट्टा-तेज़।",
+            "alerts": [
+              "अब चलाएँ और चम्मच से पंखुड़ियाँ दबाएँ"
+            ]
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Strain through a fine sieve or muslin into a large jug, pressing the petals to get every drop. Stir in the sugar until dissolved, then add the lime juice. Taste and add more sugar if you like it sweeter.",
+        "chefInstruction": "Strain, sweeten, add lime.",
+        "timerSec": 0,
+        "tip": "Don't throw out the petals — boil them again with fresh ginger for a lighter second batch.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Filtrez au tamis fin ou à l'étamine dans un grand pichet en pressant les pétales. Ajoutez le sucre en remuant jusqu'à dissolution, puis le jus de citron vert. Goûtez et sucrez davantage si vous le souhaitez.",
+            "chefInstruction": "Filtrer, sucrer, ajouter le citron vert.",
+            "tip": "Ne jetez pas les pétales : refaites-les bouillir avec du gingembre frais pour une deuxième tournée plus légère.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Cuela con un colador fino o una tela en una jarra grande, presionando los pétalos. Añade el azúcar removiendo hasta disolver, luego el jugo de lima. Prueba y añade más azúcar si lo quieres más dulce.",
+            "chefInstruction": "Colar, endulzar, añadir lima.",
+            "tip": "No tires los pétalos: hiérvelos otra vez con jengibre fresco para una segunda tanda más suave.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Coe numa peneira fina ou pano numa jarra grande, apertando as pétalas. Junte o açúcar mexendo até dissolver e depois o suco de limão. Prove e adoce mais se quiser.",
+            "chefInstruction": "Coar, adoçar, juntar o limão.",
+            "tip": "Não jogue as pétalas fora: ferva de novo com gengibre fresco para uma segunda leva mais leve.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Sieve am with fine sieve or clean cloth inside big jug, press di leaf make all di water comot. Stir sugar inside until e melt, then add lime juice. Taste am, add more sugar if you want am sweet pass.",
+            "chefInstruction": "Sieve am, add sugar, add lime.",
+            "tip": "No throw di leaf away — boil dem again with fresh ginger for second round.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "बारीक छलनी या मलमल से बड़े जग में छानें, पंखुड़ियों को दबाकर हर बूँद निकालें। चीनी घुलने तक मिलाएँ, फिर नींबू का रस डालें। चखें और ज़्यादा मीठा चाहिए तो चीनी और डालें।",
+            "chefInstruction": "छानें, मीठा करें, नींबू डालें।",
+            "tip": "पंखुड़ियाँ न फेंकें — ताज़ा अदरक के साथ फिर उबालकर दूसरा हल्का बैच बनाएँ।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Pour into clean bottles and chill in the fridge for at least 2 hours. Serve very cold over ice.",
+        "chefInstruction": "Bottle and chill 2 h; serve over ice.",
+        "timerSec": 7200,
+        "tip": "Sorrel keeps for up to a week in the fridge.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Versez dans des bouteilles propres et réfrigérez au moins 2 heures. Servez bien frais sur des glaçons.",
+            "chefInstruction": "Mettre en bouteille, réfrigérer 2 h ; servir sur glace.",
+            "tip": "L'oseille se garde jusqu'à une semaine au réfrigérateur.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Vierte en botellas limpias y enfría en la nevera al menos 2 horas. Sirve muy frío con hielo.",
+            "chefInstruction": "Embotellar y enfriar 2 h; servir con hielo.",
+            "tip": "Se conserva hasta una semana en la nevera.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Coloque em garrafas limpas e gele na geladeira por pelo menos 2 horas. Sirva bem gelado com gelo.",
+            "chefInstruction": "Engarrafar e gelar 2 h; servir com gelo.",
+            "tip": "Dura até uma semana na geladeira.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Pour am for clean bottle, put for fridge at least 2 hours. Serve am cold with ice block.",
+            "chefInstruction": "Bottle am, chill 2 hours; serve with ice.",
+            "tip": "Sorrel fit last one week for fridge.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "साफ़ बोतलों में भरें और कम से कम 2 घंटे फ्रिज में ठंडा करें। बर्फ़ के साथ बहुत ठंडा परोसें।",
+            "chefInstruction": "बोतल में भरें, 2 घंटे ठंडा करें; बर्फ़ के साथ परोसें।",
+            "tip": "फ्रिज में एक हफ़्ते तक चलता है।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 140,
+      "protein": 0.3,
+      "carbs": 35,
+      "fat": 0.1
+    },
+    "translations": {
+      "fr": {
+        "title": "Oseille (sorrel)",
+        "storySummary": "La boisson rouge du Noël jamaïcain, infusée d'hibiscus, de gingembre et d'épices — la cousine du zobo nigérian et du sobolo ghanéen."
+      },
+      "es": {
+        "title": "Sorrel (agua de Jamaica)",
+        "storySummary": "La bebida roja de la Navidad jamaicana, de flor de Jamaica, jengibre y especias, prima del zobo nigeriano y el sobolo ghanés."
+      },
+      "pt": {
+        "title": "Sorrel (chá de hibisco)",
+        "storySummary": "A bebida vermelha do Natal jamaicano, de hibisco, gengibre e especiarias, prima do zobo nigeriano e do sobolo ganês."
+      },
+      "pcm": {
+        "title": "Sorrel",
+        "storySummary": "Di red drink of Jamaican Christmas, wey dem brew with sorrel, ginger and spice — na di same family as our zobo."
+      },
+      "hi": {
+        "title": "सॉरेल",
+        "storySummary": "जमैकन क्रिसमस का लाल पेय, हिबिस्कस, अदरक और मसालों से बना — नाइजीरिया के ज़ोबो का रिश्तेदार।"
+      }
+    },
+    "relatedRecipeIds": [
+      "nigeria-zobo",
+      "ghana-sobolo",
+      "jamaica-ginger-beer"
+    ]
+  },
+  {
+    "id": "jamaica-ginger-beer",
+    "countryId": "jamaica",
+    "title": "Jamaican Ginger Beer",
+    "slug": "ginger-beer",
+    "emoji": "🫚",
+    "imageUrl": "",
+    "difficulty": "beginner",
+    "prepMin": 15,
+    "cookMin": 10,
+    "servings": 6,
+    "story": "Homemade ginger beer is a Jamaican Christmas and Sunday-dinner tradition, so fiery with fresh ginger it tingles the back of your throat. Grandmothers grated piles of ginger root and left it to steep with lime and spice. This version skips fermentation, so it is completely alcohol-free and ready the same day.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "drink",
+    "tags": [
+      "cold-drink",
+      "refreshing",
+      "spicy",
+      "vegan",
+      "festive"
+    ],
+    "spiceLevel": 2,
+    "isHot": false,
+    "isAlcoholFree": true,
+    "ingredients": [
+      {
+        "key": "ginger",
+        "name": "Fresh ginger, unpeeled and washed",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": "jamaica-ginger",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 200,
+          "protein": 4.5,
+          "carbs": 44,
+          "fat": 1.9
+        },
+        "cost": {
+          "uk": 2.0,
+          "us": 2.5,
+          "ng": 1200,
+          "gh": 15
+        },
+        "nameTranslations": {
+          "fr": "Gingembre frais",
+          "es": "Jengibre fresco",
+          "pt": "Gengibre fresco",
+          "pcm": "Ginger",
+          "hi": "अदरक"
+        }
+      },
+      {
+        "key": "water",
+        "name": "Water",
+        "amount": 1.5,
+        "unit": "l",
+        "aisle": "drinks",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0,
+          "us": 0,
+          "ng": 0,
+          "gh": 0
+        },
+        "nameTranslations": {
+          "fr": "Eau",
+          "es": "Agua",
+          "pt": "Água",
+          "pcm": "Water",
+          "hi": "पानी"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "Brown sugar",
+        "amount": 200,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "jamaica-brown-sugar",
+        "gPerCup": 220,
+        "optional": false,
+        "nutrition": {
+          "kcal": 760,
+          "protein": 0,
+          "carbs": 196,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 0.6,
+          "ng": 600,
+          "gh": 6
+        },
+        "nameTranslations": {
+          "fr": "Sucre roux",
+          "es": "Azúcar moreno",
+          "pt": "Açúcar mascavo",
+          "pcm": "Brown sugar",
+          "hi": "ब्राउन शुगर"
+        }
+      },
+      {
+        "key": "lime",
+        "name": "Limes, juiced",
+        "amount": 3,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "jamaica-lime",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 30,
+          "protein": 0.6,
+          "carbs": 10.5,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.75,
+          "us": 0.9,
+          "ng": 300,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Citron vert",
+          "es": "Lima",
+          "pt": "Limão",
+          "pcm": "Lime",
+          "hi": "नींबू"
+        }
+      },
+      {
+        "key": "cloves",
+        "name": "Whole cloves",
+        "amount": 4,
+        "unit": "piece",
+        "aisle": "spices",
+        "pantryId": "jamaica-cloves",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1,
+          "protein": 0,
+          "carbs": 0.3,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.15,
+          "ng": 30,
+          "gh": 0.3
+        },
+        "nameTranslations": {
+          "fr": "Clous de girofle",
+          "es": "Clavos de olor",
+          "pt": "Cravo-da-índia",
+          "pcm": "Clove",
+          "hi": "लौंग"
+        }
+      },
+      {
+        "key": "pimento",
+        "name": "Pimento berries (whole allspice)",
+        "amount": 6,
+        "unit": "piece",
+        "aisle": "spices",
+        "pantryId": "jamaica-pimento-berries",
+        "gPerCup": null,
+        "optional": true,
+        "nutrition": {
+          "kcal": 2,
+          "protein": 0,
+          "carbs": 0.5,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.1,
+          "ng": 30,
+          "gh": 0.3
+        },
+        "nameTranslations": {
+          "fr": "Baies de piment de la Jamaïque",
+          "es": "Pimienta de Jamaica en grano",
+          "pt": "Pimenta-da-jamaica em grão",
+          "pcm": "Pimento seed",
+          "hi": "साबुत ऑलस्पाइस"
+        }
+      },
+      {
+        "key": "sparkling-water",
+        "name": "Sparkling water, chilled",
+        "amount": 1,
+        "unit": "l",
+        "aisle": "drinks",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 1.0,
+          "ng": 600,
+          "gh": 6
+        },
+        "nameTranslations": {
+          "fr": "Eau gazeuse",
+          "es": "Agua con gas",
+          "pt": "Água com gás",
+          "pcm": "Soda water",
+          "hi": "सोडा पानी"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Scrub the ginger well and grate it, skin and all, on the coarse side of a box grater (or chop roughly and pulse in a blender with a little of the water).",
+        "chefInstruction": "Grate ginger, skin on.",
+        "timerSec": 0,
+        "tip": "The skin holds lots of flavour, so just wash it well instead of peeling.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Brossez bien le gingembre et râpez-le avec la peau sur le côté gros d'une râpe (ou hachez-le grossièrement et mixez-le avec un peu d'eau).",
+            "chefInstruction": "Râper le gingembre avec la peau.",
+            "tip": "La peau contient beaucoup de goût : lavez-la bien au lieu d'éplucher.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Frota bien el jengibre y rállalo con piel en el lado grueso del rallador (o pícalo y tritúralo en la licuadora con un poco del agua).",
+            "chefInstruction": "Rallar el jengibre con piel.",
+            "tip": "La piel tiene mucho sabor, así que lávala bien en vez de pelarla.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Esfregue bem o gengibre e rale com casca no lado grosso do ralador (ou pique e bata no liquidificador com um pouco da água).",
+            "chefInstruction": "Ralar o gengibre com casca.",
+            "tip": "A casca tem muito sabor, então lave bem em vez de descascar.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Wash di ginger well well, grate am with di skin for di big side of grater (or cut am and blend am with small of di water).",
+            "chefInstruction": "Grate ginger with skin.",
+            "tip": "Di skin get plenty taste, so just wash am, no peel am.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "अदरक को अच्छी तरह रगड़कर धोएँ और छिलके समेत कद्दूकस के मोटे हिस्से पर कसें (या मोटा काटकर थोड़े पानी के साथ ब्लेंडर में चलाएँ)।",
+            "chefInstruction": "छिलके समेत अदरक कसें।",
+            "tip": "छिलके में बहुत स्वाद होता है, छीलने की बजाय अच्छी तरह धोएँ।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Bring the water to the boil with the cloves and pimento berries for 10 minutes, then pour it over the grated ginger in a heatproof bowl. Cover and leave to steep for 1 hour.",
+        "chefInstruction": "Boil water + spices 10 min; pour over ginger; steep 1 h.",
+        "timerSec": 3600,
+        "tip": "For an even more fiery brew, steep overnight in the fridge.",
+        "alerts": [
+          {
+            "atSec": 1800,
+            "message": "Stir now and press the ginger with a spoon to release more heat"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Faites bouillir l'eau avec les clous de girofle et les baies de piment 10 minutes, puis versez-la sur le gingembre râpé dans un bol résistant à la chaleur. Couvrez et laissez infuser 1 heure.",
+            "chefInstruction": "Bouillir eau + épices 10 min ; verser sur le gingembre ; 1 h.",
+            "tip": "Pour une boisson encore plus piquante, laissez infuser une nuit au réfrigérateur.",
+            "alerts": [
+              "Remuez maintenant et pressez le gingembre avec une cuillère"
+            ]
+          },
+          "es": {
+            "instruction": "Hierve el agua con los clavos y la pimienta de Jamaica 10 minutos y viértela sobre el jengibre rallado en un bol resistente al calor. Tapa y deja reposar 1 hora.",
+            "chefInstruction": "Hervir agua + especias 10 min; verter sobre el jengibre; 1 h.",
+            "tip": "Para una bebida aún más picante, déjala toda la noche en la nevera.",
+            "alerts": [
+              "Remueve ahora y presiona el jengibre con una cuchara"
+            ]
+          },
+          "pt": {
+            "instruction": "Ferva a água com os cravos e a pimenta-da-jamaica por 10 minutos e despeje sobre o gengibre ralado numa tigela resistente ao calor. Tampe e deixe em infusão por 1 hora.",
+            "chefInstruction": "Ferver água + especiarias 10 min; despejar no gengibre; 1 h.",
+            "tip": "Para ficar ainda mais ardido, deixe na geladeira a noite toda.",
+            "alerts": [
+              "Mexa agora e aperte o gengibre com uma colher"
+            ]
+          },
+          "pcm": {
+            "instruction": "Boil di water with clove and pimento seed 10 minutes, then pour am on top di grated ginger for bowl wey fit hot water. Cover am, leave am 1 hour.",
+            "chefInstruction": "Boil water + spice 10 minutes; pour on ginger; leave 1 hour.",
+            "tip": "If you want am hotter, leave am for fridge overnight.",
+            "alerts": [
+              "Stir am now and press di ginger with spoon make e bring more pepper"
+            ]
+          },
+          "hi": {
+            "instruction": "पानी को लौंग और ऑलस्पाइस के साथ 10 मिनट उबालें, फिर गर्मी-रोधी कटोरे में कसे अदरक पर डालें। ढककर 1 घंटा भीगने दें।",
+            "chefInstruction": "पानी + मसाले 10 मिनट उबालें; अदरक पर डालें; 1 घंटा।",
+            "tip": "और तीखा चाहिए तो रात भर फ्रिज में भिगोएँ।",
+            "alerts": [
+              "अब चलाएँ और चम्मच से अदरक दबाएँ"
+            ]
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Strain through a sieve lined with muslin or a clean tea towel, then gather it up and squeeze hard to get all the ginger juice out.",
+        "chefInstruction": "Strain through cloth; squeeze hard.",
+        "timerSec": 0,
+        "tip": "Wear clean kitchen gloves if your hands are sensitive — the ginger is strong.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Filtrez à travers une passoire garnie d'étamine ou d'un torchon propre, puis rassemblez et pressez fort pour extraire tout le jus de gingembre.",
+            "chefInstruction": "Filtrer dans un linge ; presser fort.",
+            "tip": "Mettez des gants si vos mains sont sensibles : le gingembre est fort.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Cuela por un colador con una tela fina o un paño limpio, luego júntalo y exprime fuerte para sacar todo el jugo de jengibre.",
+            "chefInstruction": "Colar con tela; exprimir fuerte.",
+            "tip": "Usa guantes si tienes las manos sensibles: el jengibre es fuerte.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Coe numa peneira forrada com pano fino ou pano de prato limpo, depois junte as pontas e aperte bem para tirar todo o suco do gengibre.",
+            "chefInstruction": "Coar no pano; apertar bem.",
+            "tip": "Use luvas se suas mãos forem sensíveis: o gengibre é forte.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Sieve am with clean cloth, then gather di cloth squeeze am hard make all di ginger water comot.",
+            "chefInstruction": "Sieve with cloth; squeeze am hard.",
+            "tip": "Wear glove if your hand dey sensitive — di ginger strong.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "मलमल या साफ़ कपड़े से लगी छलनी से छानें, फिर कपड़ा समेटकर ज़ोर से निचोड़ें ताकि अदरक का पूरा रस निकल जाए।",
+            "chefInstruction": "कपड़े से छानें; ज़ोर से निचोड़ें।",
+            "tip": "हाथ संवेदनशील हों तो दस्ताने पहनें — अदरक तेज़ होता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Stir the sugar and lime juice into the warm ginger liquid until the sugar dissolves. Pour into a bottle and chill for at least 1 hour.",
+        "chefInstruction": "Add sugar + lime; chill 1 h.",
+        "timerSec": 3600,
+        "tip": "This ginger base keeps for 5 days in the fridge.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Ajoutez le sucre et le jus de citron vert au liquide de gingembre tiède en remuant jusqu'à dissolution. Mettez en bouteille et réfrigérez au moins 1 heure.",
+            "chefInstruction": "Sucre + citron vert ; réfrigérer 1 h.",
+            "tip": "Cette base au gingembre se garde 5 jours au réfrigérateur.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Mezcla el azúcar y el jugo de lima con el líquido tibio de jengibre hasta que el azúcar se disuelva. Embotella y enfría al menos 1 hora.",
+            "chefInstruction": "Añadir azúcar + lima; enfriar 1 h.",
+            "tip": "Esta base de jengibre dura 5 días en la nevera.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Misture o açúcar e o suco de limão no líquido morno de gengibre até dissolver. Coloque numa garrafa e gele por pelo menos 1 hora.",
+            "chefInstruction": "Juntar açúcar + limão; gelar 1 h.",
+            "tip": "Essa base de gengibre dura 5 dias na geladeira.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Stir di sugar and lime juice inside di warm ginger water until di sugar melt. Pour am for bottle, put for fridge at least 1 hour.",
+            "chefInstruction": "Add sugar + lime; chill 1 hour.",
+            "tip": "Dis ginger base fit last 5 days for fridge.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "गुनगुने अदरक के रस में चीनी और नींबू का रस चीनी घुलने तक मिलाएँ। बोतल में भरें और कम से कम 1 घंटा ठंडा करें।",
+            "chefInstruction": "चीनी + नींबू मिलाएँ; 1 घंटा ठंडा करें।",
+            "tip": "यह अदरक बेस फ्रिज में 5 दिन चलता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "To serve, fill glasses with ice, pour in the ginger base to halfway and top up with chilled sparkling water. Stir gently and serve straight away.",
+        "chefInstruction": "Half ginger base, half sparkling water, over ice.",
+        "timerSec": 0,
+        "tip": "Prefer it flat like many Jamaican grannies make it? Use still cold water instead of sparkling.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Pour servir, remplissez les verres de glaçons, versez la base au gingembre jusqu'à mi-hauteur et complétez avec l'eau gazeuse bien froide. Remuez doucement et servez aussitôt.",
+            "chefInstruction": "Moitié base, moitié eau gazeuse, sur glace.",
+            "tip": "Vous le préférez plat, comme le font beaucoup de grands-mères jamaïcaines ? Utilisez de l'eau plate froide.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Para servir, llena los vasos de hielo, vierte la base de jengibre hasta la mitad y completa con agua con gas fría. Remueve suave y sirve enseguida.",
+            "chefInstruction": "Mitad base, mitad agua con gas, con hielo.",
+            "tip": "¿Lo prefieres sin gas como muchas abuelas jamaicanas? Usa agua fría sin gas.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Para servir, encha os copos de gelo, coloque a base de gengibre até a metade e complete com água com gás gelada. Mexa com cuidado e sirva na hora.",
+            "chefInstruction": "Metade base, metade água com gás, com gelo.",
+            "tip": "Prefere sem gás como muitas avós jamaicanas? Use água gelada sem gás.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "To serve, fill cup with ice, pour di ginger base reach half and full am with cold soda water. Stir am softly, serve am sharp sharp.",
+            "chefInstruction": "Half ginger base, half soda water, with ice.",
+            "tip": "You like am flat like plenty Jamaican grandmas dey make am? Use cold normal water.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "परोसने के लिए गिलासों में बर्फ़ भरें, आधे तक अदरक बेस डालें और ठंडे सोडा पानी से भरें। धीरे से चलाएँ और तुरंत परोसें।",
+            "chefInstruction": "आधा अदरक बेस, आधा सोडा, बर्फ़ के साथ।",
+            "tip": "बिना गैस पसंद है, जैसे कई जमैकन दादियाँ बनाती हैं? सादा ठंडा पानी डालें।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 165,
+      "protein": 0.8,
+      "carbs": 41,
+      "fat": 0.3
+    },
+    "translations": {
+      "fr": {
+        "title": "Ginger beer jamaïcain",
+        "storySummary": "Boisson maison des fêtes jamaïcaines, brûlante de gingembre frais et de citron vert — ici sans fermentation, donc sans alcool."
+      },
+      "es": {
+        "title": "Ginger beer jamaicana",
+        "storySummary": "Bebida casera de las fiestas jamaicanas, picante de jengibre fresco y lima, aquí sin fermentar y sin alcohol."
+      },
+      "pt": {
+        "title": "Ginger beer jamaicana",
+        "storySummary": "Bebida caseira das festas jamaicanas, ardida de gengibre fresco e limão, aqui sem fermentação e sem álcool."
+      },
+      "pcm": {
+        "title": "Jamaican Ginger Beer",
+        "storySummary": "Home-made ginger drink wey hot for throat with fresh ginger and lime — dis one no ferment, so no alcohol at all."
+      },
+      "hi": {
+        "title": "जमैकन जिंजर बियर",
+        "storySummary": "ताज़े अदरक और नींबू से बना जमैकन घरेलू पेय, गले में चुभने वाला तीखा — यहाँ बिना किण्वन, पूरी तरह शराब-मुक्त।"
+      }
+    },
+    "relatedRecipeIds": [
+      "jamaica-sorrel",
+      "nigeria-chapman",
+      "uk-pimms-zero"
+    ]
+  }
+]

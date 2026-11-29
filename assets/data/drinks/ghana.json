@@ -1,0 +1,859 @@
+[
+ {
+  "id": "ghana-sobolo",
+  "countryId": "ghana",
+  "title": "Sobolo",
+  "slug": "sobolo",
+  "emoji": "🍷",
+  "imageUrl": "",
+  "difficulty": "beginner",
+  "prepMin": 15,
+  "cookMin": 50,
+  "servings": 8,
+  "story": "Sobolo is Ghana's deep-crimson hibiscus drink, sold ice-cold in little plastic bottles at bus stations, school gates and every party. Ghanaians spike it with plenty of fresh ginger, pineapple and the smoky warmth of grains of selim, so it is tart, sweet and gently fiery all at once. Neighbours across West Africa call it bissap or zobo; in Accra it is simply sobolo.",
+  "verifiedBy": null,
+  "type": "signature",
+  "category": "drink",
+  "tags": [
+   "cold-drink",
+   "refreshing",
+   "vegan",
+   "vegetarian",
+   "sweet",
+   "party",
+   "gluten-free"
+  ],
+  "spiceLevel": 1,
+  "isHot": false,
+  "isAlcoholFree": true,
+  "ingredients": [
+   {
+    "key": "hibiscus",
+    "name": "Dried Hibiscus (Sobolo Leaves)",
+    "amount": 100,
+    "unit": "g",
+    "aisle": "drinks",
+    "pantryId": "ghana-hibiscus",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 40,
+     "protein": 1,
+     "carbs": 9,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 1.8,
+     "us": 3.28,
+     "ng": 800,
+     "gh": 10
+    },
+    "nameTranslations": {
+     "fr": "Fleurs d'hibiscus séchées (bissap)",
+     "es": "Flor de jamaica seca",
+     "pt": "Flor de hibisco seca",
+     "pcm": "Zobo leaf",
+     "hi": "सूखे गुड़हल के फूल"
+    }
+   },
+   {
+    "key": "ginger",
+    "name": "Fresh Ginger",
+    "amount": 100,
+    "unit": "g",
+    "aisle": "produce",
+    "pantryId": "ghana-ginger",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 80,
+     "protein": 1.8,
+     "carbs": 18,
+     "fat": 0.8
+    },
+    "cost": {
+     "uk": 0.6,
+     "us": 0.9,
+     "ng": 300,
+     "gh": 5
+    },
+    "nameTranslations": {
+     "fr": "Gingembre frais",
+     "es": "Jengibre fresco",
+     "pt": "Gengibre fresco",
+     "pcm": "Ginger (citta)",
+     "hi": "अदरक"
+    }
+   },
+   {
+    "key": "pineapple",
+    "name": "Pineapple",
+    "amount": 1,
+    "unit": "piece",
+    "aisle": "produce",
+    "pantryId": "ghana-pineapple",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 450,
+     "protein": 5,
+     "carbs": 118,
+     "fat": 1
+    },
+    "cost": {
+     "uk": 1.3,
+     "us": 2.48,
+     "ng": 1500,
+     "gh": 15
+    },
+    "nameTranslations": {
+     "fr": "Ananas",
+     "es": "Piña",
+     "pt": "Abacaxi",
+     "pcm": "Pineapple (ope oyinbo)",
+     "hi": "अनानास"
+    }
+   },
+   {
+    "key": "cloves",
+    "name": "Cloves",
+    "amount": 1,
+    "unit": "tsp",
+    "aisle": "spices",
+    "pantryId": "ghana-cloves",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 7,
+     "protein": 0.1,
+     "carbs": 1.3,
+     "fat": 0.3
+    },
+    "cost": {
+     "uk": 0.1,
+     "us": 0.15,
+     "ng": 50,
+     "gh": 1
+    },
+    "nameTranslations": {
+     "fr": "Clous de girofle",
+     "es": "Clavos de olor",
+     "pt": "Cravinho",
+     "pcm": "Clove (kanafuru)",
+     "hi": "लौंग"
+    }
+   },
+   {
+    "key": "grains-of-selim",
+    "name": "Grains of Selim",
+    "amount": 5,
+    "unit": "piece",
+    "aisle": "spices",
+    "pantryId": "ghana-grains-of-selim",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 5,
+     "protein": 0,
+     "carbs": 1,
+     "fat": 0.1
+    },
+    "cost": {
+     "uk": 0.3,
+     "us": 0.45,
+     "ng": 150,
+     "gh": 1.5
+    },
+    "nameTranslations": {
+     "fr": "Poivre de Selim (hwentia)",
+     "es": "Pimienta de Selim (hwentia)",
+     "pt": "Pimenta-de-Selim (hwentia)",
+     "pcm": "Uda (hwentia)",
+     "hi": "सेलिम दाने (ह्वेन्तिया)"
+    }
+   },
+   {
+    "key": "sugar",
+    "name": "Sugar",
+    "amount": 150,
+    "unit": "g",
+    "aisle": "pantry",
+    "pantryId": "ghana-sugar",
+    "gPerCup": 200,
+    "optional": false,
+    "nutrition": {
+     "kcal": 600,
+     "protein": 0,
+     "carbs": 150,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.15,
+     "us": 0.3,
+     "ng": 250,
+     "gh": 2.5
+    },
+    "nameTranslations": {
+     "fr": "Sucre",
+     "es": "Azúcar",
+     "pt": "Açúcar",
+     "pcm": "Sugar",
+     "hi": "चीनी"
+    }
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "instruction": "Rinse the dried hibiscus twice in cold water to remove dust and sand. Peel the pineapple, keeping the peels, and cut the flesh into chunks. Slice the ginger thinly, no need to peel.",
+    "chefInstruction": "Rinse hibiscus. Peel pineapple (keep peels). Slice ginger.",
+    "timerSec": 0,
+    "tip": "The pineapple peels carry lots of flavour; Ghanaian aunties never throw them away.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Rincez deux fois l'hibiscus à l'eau froide. Épluchez l'ananas en gardant les peaux et coupez la chair en morceaux. Émincez le gingembre sans l'éplucher.",
+      "chefInstruction": "Rincer hibiscus. Éplucher ananas (garder peaux). Émincer gingembre.",
+      "tip": "Les peaux d'ananas ont beaucoup de goût ; les tantes ghanéennes ne les jettent jamais.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Enjuaga el hibisco dos veces en agua fría. Pela la piña guardando las cáscaras y corta la pulpa en trozos. Corta el jengibre en láminas finas, sin pelar.",
+      "chefInstruction": "Enjuagar hibisco. Pelar piña (guardar cáscaras). Laminar jengibre.",
+      "tip": "Las cáscaras de piña tienen mucho sabor; las tías ghanesas nunca las tiran.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Lave o hibisco duas vezes em água fria. Descasque o ananás guardando as cascas e corte a polpa em pedaços. Corte o gengibre em fatias finas, sem descascar.",
+      "chefInstruction": "Lavar hibisco. Descascar ananás (guardar cascas). Fatiar gengibre.",
+      "tip": "As cascas de ananás têm muito sabor; as tias ganesas nunca as deitam fora.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Wash di sobolo leaf two times for cold water. Peel di pineapple, keep di peel, cut di inside. Slice di ginger thin, no need to peel am.",
+      "chefInstruction": "Wash leaf. Peel pineapple (keep peel). Slice ginger.",
+      "tip": "Pineapple peel get plenty taste; Ghana aunties no dey throw am away.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "सूखे गुड़हल को ठंडे पानी में दो बार धोएँ। अनानास छीलें, छिलके बचाकर रखें और गूदे के टुकड़े करें। अदरक बिना छीले पतला काटें।",
+      "chefInstruction": "गुड़हल धोएँ। अनानास छीलें (छिलके रखें)। अदरक काटें।",
+      "tip": "अनानास के छिलकों में बहुत स्वाद होता है; घाना की आंटियाँ इन्हें कभी नहीं फेंकतीं।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 2,
+    "instruction": "Put the hibiscus, pineapple peels, ginger, cloves and lightly crushed grains of selim in a large pot with 2.5 litres of water. Bring to the boil and boil for 20 minutes.",
+    "chefInstruction": "Hibiscus, peels, ginger, cloves, selim + 2.5 l water. Boil 20 min.",
+    "timerSec": 1200,
+    "tip": "Use a stainless steel pot; hibiscus stains plastic and enamel.",
+    "alerts": [
+     {
+      "atSec": 600,
+      "message": "Push the floating leaves down and stir"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Mettez l'hibiscus, les peaux d'ananas, le gingembre, les clous de girofle et le poivre de Selim légèrement écrasé dans une grande marmite avec 2,5 litres d'eau. Portez à ébullition et faites bouillir 20 minutes.",
+      "chefInstruction": "Tout + 2,5 l d'eau. Bouillir 20 min.",
+      "tip": "Utilisez une marmite en inox : l'hibiscus tache le plastique et l'émail.",
+      "alerts": [
+       "Enfoncez les feuilles qui flottent et remuez"
+      ]
+     },
+     "es": {
+      "instruction": "Pon el hibisco, las cáscaras de piña, el jengibre, los clavos y la pimienta de Selim ligeramente machacada en una olla grande con 2,5 litros de agua. Lleva a ebullición y hierve 20 minutos.",
+      "chefInstruction": "Todo + 2,5 l de agua. Hervir 20 min.",
+      "tip": "Usa una olla de acero inoxidable; el hibisco mancha el plástico y el esmalte.",
+      "alerts": [
+       "Hunde las hojas que flotan y remueve"
+      ]
+     },
+     "pt": {
+      "instruction": "Coloque o hibisco, as cascas de ananás, o gengibre, o cravinho e a pimenta-de-Selim ligeiramente esmagada numa panela grande com 2,5 litros de água. Leve a ferver e ferva 20 minutos.",
+      "chefInstruction": "Tudo + 2,5 l de água. Ferver 20 min.",
+      "tip": "Use uma panela de inox; o hibisco mancha plástico e esmalte.",
+      "alerts": [
+       "Afunde as folhas que flutuam e mexa"
+      ]
+     },
+     "pcm": {
+      "instruction": "Put di sobolo leaf, pineapple peel, ginger, clove and hwentia wey you crush small for big pot with 2.5 litres water. Make e boil for 20 minutes.",
+      "chefInstruction": "Everything + 2.5 l water. Boil 20 min.",
+      "tip": "Use steel pot; sobolo dey stain plastic.",
+      "alerts": [
+       "Push di leaf wey dey float down, stir am"
+      ]
+     },
+     "hi": {
+      "instruction": "गुड़हल, अनानास के छिलके, अदरक, लौंग और हल्के कुटे सेलिम दाने 2.5 लीटर पानी के साथ बड़े बर्तन में डालें। उबाल आने दें और 20 मिनट उबालें।",
+      "chefInstruction": "सब कुछ + 2.5 ली पानी। 20 मिनट उबालें।",
+      "tip": "स्टील का बर्तन लें; गुड़हल प्लास्टिक और इनेमल पर दाग छोड़ता है।",
+      "alerts": [
+       "तैरते पत्तों को नीचे दबाएँ और चलाएँ"
+      ]
+     }
+    }
+   },
+   {
+    "order": 3,
+    "instruction": "Turn off the heat, cover the pot and leave to steep for 30 minutes so the colour turns deep ruby.",
+    "chefInstruction": "Off heat, cover, steep 30 min.",
+    "timerSec": 1800,
+    "tip": "Steeping longer gives more colour; boiling longer gives bitterness.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Éteignez, couvrez et laissez infuser 30 minutes pour que la couleur devienne rubis profond.",
+      "chefInstruction": "Hors du feu, couvrir, infuser 30 min.",
+      "tip": "Infuser plus longtemps donne de la couleur ; bouillir plus longtemps donne de l'amertume.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Apaga el fuego, tapa y deja reposar 30 minutos para que tome un color rubí intenso.",
+      "chefInstruction": "Apagar, tapar, infusionar 30 min.",
+      "tip": "Reposar más da color; hervir más da amargor.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Desligue o lume, tape e deixe em infusão 30 minutos para ganhar uma cor rubi intensa.",
+      "chefInstruction": "Desligar, tapar, infusão 30 min.",
+      "tip": "Infundir mais dá cor; ferver mais dá amargor.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Off di fire, cover di pot, leave am for 30 minutes make di colour turn deep red.",
+      "chefInstruction": "Off fire, cover, leave 30 min.",
+      "tip": "If you leave am long, colour go deep; if you boil am long, e go bitter.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "आँच बंद करें, ढकें और 30 मिनट भीगने दें ताकि रंग गहरा माणिक जैसा हो जाए।",
+      "chefInstruction": "आँच बंद, ढकें, 30 मिनट भिगोएँ।",
+      "tip": "ज़्यादा भिगोने से रंग आता है; ज़्यादा उबालने से कड़वाहट।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 4,
+    "instruction": "Blend the pineapple flesh with 250 ml water and strain. Strain the sobolo through a fine sieve or clean cloth, add the pineapple juice and stir in the sugar while still warm until it dissolves. Taste and add more sugar if you like.",
+    "chefInstruction": "Blend + strain pineapple. Strain sobolo, add juice and sugar.",
+    "timerSec": 0,
+    "tip": "Sweeten while warm: sugar dissolves much faster.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Mixez la chair d'ananas avec 250 ml d'eau et filtrez. Filtrez le sobolo au tamis fin ou dans un linge, ajoutez le jus d'ananas et le sucre tant que c'est tiède. Goûtez et sucrez davantage si besoin.",
+      "chefInstruction": "Mixer, filtrer l'ananas. Filtrer, ajouter jus et sucre.",
+      "tip": "Sucrez tiède : le sucre fond bien plus vite.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Tritura la pulpa de piña con 250 ml de agua y cuela. Cuela el sobolo por un colador fino o un paño, añade el zumo de piña y el azúcar mientras está tibio. Prueba y añade más azúcar si quieres.",
+      "chefInstruction": "Triturar y colar piña. Colar, añadir zumo y azúcar.",
+      "tip": "Endulza en tibio: el azúcar se disuelve más rápido.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Bata a polpa de ananás com 250 ml de água e coe. Coe o sobolo por um passador fino ou pano, junte o sumo de ananás e o açúcar enquanto está morno. Prove e junte mais açúcar se quiser.",
+      "chefInstruction": "Bater e coar ananás. Coar, juntar sumo e açúcar.",
+      "tip": "Adoce morno: o açúcar dissolve mais depressa.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Blend di pineapple with 250 ml water, sieve am. Sieve di sobolo with fine sieve or clean cloth, add di pineapple juice and sugar as e still warm. Taste am, add more sugar if you want.",
+      "chefInstruction": "Blend, sieve pineapple. Sieve sobolo, add juice, sugar.",
+      "tip": "Put sugar when e still warm; e go melt quick.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "अनानास के गूदे को 250 ml पानी के साथ पीसकर छान लें। सोबोलो को बारीक छलनी या साफ़ कपड़े से छानें, अनानास का रस डालें और गुनगुना रहते चीनी घोलें। चखकर चाहें तो और चीनी डालें।",
+      "chefInstruction": "अनानास पीसकर छानें। सोबोलो छानें, रस और चीनी मिलाएँ।",
+      "tip": "गुनगुने में मीठा करें: चीनी जल्दी घुलती है।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 5,
+    "instruction": "Pour into bottles or a jug and chill for at least 2 hours. Serve very cold, over ice.",
+    "chefInstruction": "Bottle and chill 2 hrs. Serve over ice.",
+    "timerSec": 7200,
+    "tip": "It keeps for 4 to 5 days in the fridge; freeze some in ice-cube trays for 'ice sobolo'.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Versez en bouteilles ou dans une carafe et réfrigérez au moins 2 heures. Servez très frais, avec des glaçons.",
+      "chefInstruction": "Mettre en bouteille, réfrigérer 2 h.",
+      "tip": "Il se garde 4 à 5 jours au frigo ; congelez-en en bacs à glaçons.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Vierte en botellas o una jarra y enfría al menos 2 horas. Sirve muy frío con hielo.",
+      "chefInstruction": "Embotellar, enfriar 2 h.",
+      "tip": "Dura 4 a 5 días en la nevera; congela un poco en cubiteras.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Deite em garrafas ou num jarro e refrigere pelo menos 2 horas. Sirva bem frio com gelo.",
+      "chefInstruction": "Engarrafar, refrigerar 2 h.",
+      "tip": "Conserva 4 a 5 dias no frigorífico; congele um pouco em cuvetes de gelo.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Pour am for bottle or jug, put am for fridge at least 2 hours. Serve am cold well-well with ice.",
+      "chefInstruction": "Bottle am, fridge 2 hrs.",
+      "tip": "E fit last 4 to 5 days for fridge; freeze some for ice tray make 'ice sobolo'.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "बोतलों या जग में भरें और कम से कम 2 घंटे ठंडा करें। बर्फ़ के साथ बहुत ठंडा परोसें।",
+      "chefInstruction": "बोतल में भरें, 2 घंटे ठंडा करें।",
+      "tip": "फ्रिज में 4 से 5 दिन चलता है; कुछ आइस ट्रे में जमा लें।",
+      "alerts": []
+     }
+    }
+   }
+  ],
+  "nutrition": {
+   "kcal": 148,
+   "protein": 1.0,
+   "carbs": 37.2,
+   "fat": 0.3
+  },
+  "translations": {
+   "fr": {
+    "title": "Sobolo",
+    "storySummary": "Boisson ghanéenne à l'hibiscus, au gingembre, à l'ananas et au poivre de Selim, servie glacée dans les gares routières et à toutes les fêtes."
+   },
+   "es": {
+    "title": "Sobolo",
+    "storySummary": "Bebida ghanesa de hibisco con jengibre, piña y pimienta de Selim, que se vende helada en estaciones de autobús y en todas las fiestas."
+   },
+   "pt": {
+    "title": "Sobolo",
+    "storySummary": "Bebida ganesa de hibisco com gengibre, ananás e pimenta-de-Selim, vendida gelada nas estações de autocarro e em todas as festas."
+   },
+   "pcm": {
+    "title": "Sobolo",
+    "storySummary": "Na Ghana zobo: hibiscus drink with ginger, pineapple and hwentia, dem dey sell am cold for station and every party."
+   },
+   "hi": {
+    "title": "सोबोलो",
+    "storySummary": "घाना का गुड़हल पेय, जिसमें अदरक, अनानास और सेलिम दाने पड़ते हैं; बस अड्डों और हर पार्टी में ठंडा बिकता है।"
+   }
+  },
+  "relatedRecipeIds": [
+   "ghana-asana",
+   "nigeria-zobo",
+   "jamaica-sorrel"
+  ]
+ },
+ {
+  "id": "ghana-asana",
+  "countryId": "ghana",
+  "title": "Asaana (Caramel Corn Drink)",
+  "slug": "asana",
+  "emoji": "🥤",
+  "imageUrl": "",
+  "difficulty": "intermediate",
+  "prepMin": 15,
+  "cookMin": 40,
+  "servings": 6,
+  "story": "Asaana is a Fante favourite from Ghana's Central Region: fermented corn boiled into a light liquid, then sweetened with dark caramel so it tastes like a malty, slightly tangy soft drink. Long before fizzy drinks arrived, it was what you offered a guest on a hot afternoon, and it is still sold in chilled sachets around Cape Coast. It is naturally alcohol-free.",
+  "verifiedBy": null,
+  "type": "signature",
+  "category": "drink",
+  "tags": [
+   "cold-drink",
+   "refreshing",
+   "sweet",
+   "vegan",
+   "vegetarian",
+   "gluten-free"
+  ],
+  "spiceLevel": 0,
+  "isHot": false,
+  "isAlcoholFree": true,
+  "ingredients": [
+   {
+    "key": "corn-dough",
+    "name": "Fermented Corn Dough",
+    "amount": 400,
+    "unit": "g",
+    "aisle": "pantry",
+    "pantryId": "ghana-corn-dough",
+    "gPerCup": null,
+    "optional": false,
+    "nutrition": {
+     "kcal": 880,
+     "protein": 20,
+     "carbs": 180,
+     "fat": 8
+    },
+    "cost": {
+     "uk": 1.6,
+     "us": 2.5,
+     "ng": 1000,
+     "gh": 12
+    },
+    "nameTranslations": {
+     "fr": "Pâte de maïs fermentée",
+     "es": "Masa de maíz fermentada",
+     "pt": "Massa de milho fermentada",
+     "pcm": "Corn dough wey ferment",
+     "hi": "किण्वित मक्का का आटा"
+    }
+   },
+   {
+    "key": "sugar",
+    "name": "Sugar",
+    "amount": 250,
+    "unit": "g",
+    "aisle": "pantry",
+    "pantryId": "ghana-sugar",
+    "gPerCup": 200,
+    "optional": false,
+    "nutrition": {
+     "kcal": 1000,
+     "protein": 0,
+     "carbs": 250,
+     "fat": 0
+    },
+    "cost": {
+     "uk": 0.25,
+     "us": 0.5,
+     "ng": 400,
+     "gh": 4
+    },
+    "nameTranslations": {
+     "fr": "Sucre",
+     "es": "Azúcar",
+     "pt": "Açúcar",
+     "pcm": "Sugar",
+     "hi": "चीनी"
+    }
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "instruction": "Whisk the fermented corn dough into 1.5 litres of cold water until completely smooth, then pour through a fine sieve to remove any husks.",
+    "chefInstruction": "Whisk dough into 1.5 l cold water. Sieve.",
+    "timerSec": 0,
+    "tip": "Always start with cold water; hot water makes the dough lump.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Délayez la pâte de maïs fermentée dans 1,5 litre d'eau froide jusqu'à ce que ce soit lisse, puis passez au tamis fin pour retirer les sons.",
+      "chefInstruction": "Délayer dans 1,5 l d'eau froide. Tamiser.",
+      "tip": "Commencez toujours à l'eau froide ; l'eau chaude fait des grumeaux.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Bate la masa de maíz fermentada en 1,5 litros de agua fría hasta que quede lisa y pásala por un colador fino para quitar las cascarillas.",
+      "chefInstruction": "Batir en 1,5 l de agua fría. Colar.",
+      "tip": "Empieza siempre con agua fría; la caliente forma grumos.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Bata a massa de milho fermentada em 1,5 litros de água fria até ficar lisa e passe por um passador fino para retirar as cascas.",
+      "chefInstruction": "Bater em 1,5 l de água fria. Coar.",
+      "tip": "Comece sempre com água fria; a quente faz grumos.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Mix di ferment corn dough for 1.5 litres cold water until e smooth, then pour am through fine sieve make di chaff comot.",
+      "chefInstruction": "Mix dough for 1.5 l cold water. Sieve.",
+      "tip": "Always start with cold water; hot water go make lump.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "किण्वित मक्के के आटे को 1.5 लीटर ठंडे पानी में पूरी तरह चिकना होने तक फेंटें, फिर भूसी हटाने के लिए बारीक छलनी से छानें।",
+      "chefInstruction": "आटा 1.5 ली ठंडे पानी में घोलें। छानें।",
+      "tip": "हमेशा ठंडे पानी से शुरू करें; गरम पानी में गाँठें पड़ती हैं।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 2,
+    "instruction": "Bring to the boil over medium heat, stirring constantly, then simmer for 20 minutes, still stirring often. It should end up like thin single cream.",
+    "chefInstruction": "Boil, stirring, then simmer 20 min. Thin as single cream.",
+    "timerSec": 1200,
+    "tip": "If it thickens too much, whisk in hot water a little at a time.",
+    "alerts": [
+     {
+      "atSec": 600,
+      "message": "Keep stirring from the bottom; it scorches easily"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Portez à ébullition sur feu moyen en remuant sans cesse, puis laissez frémir 20 minutes en remuant souvent. Le résultat doit ressembler à une crème liquide légère.",
+      "chefInstruction": "Bouillir en remuant, frémir 20 min.",
+      "tip": "Si ça épaissit trop, ajoutez de l'eau chaude petit à petit.",
+      "alerts": [
+       "Continuez à remuer le fond : ça attache facilement"
+      ]
+     },
+     "es": {
+      "instruction": "Lleva a ebullición a fuego medio sin dejar de remover y cuece 20 minutos removiendo a menudo. Debe quedar como una nata líquida ligera.",
+      "chefInstruction": "Hervir removiendo, cocer 20 min.",
+      "tip": "Si espesa demasiado, añade agua caliente poco a poco.",
+      "alerts": [
+       "Sigue removiendo el fondo; se quema fácilmente"
+      ]
+     },
+     "pt": {
+      "instruction": "Leve a ferver em lume médio sem parar de mexer e cozinhe 20 minutos mexendo frequentemente. Deve ficar como natas líquidas leves.",
+      "chefInstruction": "Ferver mexendo, cozinhar 20 min.",
+      "tip": "Se engrossar demais, junte água quente aos poucos.",
+      "alerts": [
+       "Continue a mexer o fundo; queima facilmente"
+      ]
+     },
+     "pcm": {
+      "instruction": "Make e boil for medium fire, dey stir non-stop, then cook am small-small 20 minutes, dey stir. E suppose light like thin cream.",
+      "chefInstruction": "Boil, stir, cook 20 min.",
+      "tip": "If e too thick, add hot water small-small.",
+      "alerts": [
+       "Keep stirring from bottom; e dey burn quick"
+      ]
+     },
+     "hi": {
+      "instruction": "मध्यम आँच पर लगातार चलाते हुए उबाल लाएँ, फिर 20 मिनट धीमी आँच पर बार-बार चलाते हुए पकाएँ। यह पतली क्रीम जैसा होना चाहिए।",
+      "chefInstruction": "चलाते हुए उबालें, 20 मिनट पकाएँ।",
+      "tip": "ज़्यादा गाढ़ा हो तो थोड़ा-थोड़ा गरम पानी मिलाएँ।",
+      "alerts": [
+       "नीचे से चलाते रहें; यह जल्दी जलता है"
+      ]
+     }
+    }
+   },
+   {
+    "order": 3,
+    "instruction": "Meanwhile, put 150 g of the sugar in a dry, heavy pan over medium heat. Let it melt and cook for 6 to 8 minutes until it turns a deep amber caramel.",
+    "chefInstruction": "Caramelise 150 g sugar dry, 6–8 min, deep amber.",
+    "timerSec": 480,
+    "tip": "Go dark but not black: burnt caramel makes the drink bitter.",
+    "alerts": [
+     {
+      "atSec": 300,
+      "message": "Swirl the pan; don't stir with a spoon"
+     }
+    ],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Pendant ce temps, mettez 150 g de sucre dans une poêle épaisse sèche sur feu moyen. Laissez fondre et cuire 6 à 8 minutes jusqu'à obtenir un caramel ambré foncé.",
+      "chefInstruction": "Caraméliser 150 g de sucre à sec, 6–8 min.",
+      "tip": "Allez jusqu'au foncé mais pas au noir : un caramel brûlé rend la boisson amère.",
+      "alerts": [
+       "Faites tourner la poêle, sans cuillère"
+      ]
+     },
+     "es": {
+      "instruction": "Mientras tanto, pon 150 g de azúcar en una sartén gruesa y seca a fuego medio. Deja que se funda y cocine 6 a 8 minutos hasta un caramelo ámbar oscuro.",
+      "chefInstruction": "Caramelizar 150 g de azúcar en seco, 6–8 min.",
+      "tip": "Oscuro pero no negro: el caramelo quemado amarga la bebida.",
+      "alerts": [
+       "Mueve la sartén en círculos; no remuevas con cuchara"
+      ]
+     },
+     "pt": {
+      "instruction": "Entretanto, coloque 150 g de açúcar numa frigideira grossa e seca em lume médio. Deixe derreter e cozinhar 6 a 8 minutos até um caramelo âmbar escuro.",
+      "chefInstruction": "Caramelizar 150 g de açúcar a seco, 6–8 min.",
+      "tip": "Escuro mas não preto: caramelo queimado amarga a bebida.",
+      "alerts": [
+       "Rode a frigideira; não mexa com colher"
+      ]
+     },
+     "pcm": {
+      "instruction": "As e dey cook, put 150 g sugar for dry heavy pan for medium fire. Make e melt and cook 6 to 8 minutes until e turn dark brown caramel.",
+      "chefInstruction": "Burn 150 g sugar dry, 6–8 min.",
+      "tip": "Make am dark but no black; burnt caramel go make am bitter.",
+      "alerts": [
+       "Shake di pan round; no use spoon stir am"
+      ]
+     },
+     "hi": {
+      "instruction": "इस बीच 150 ग्राम चीनी को सूखे भारी पैन में मध्यम आँच पर रखें। पिघलने दें और 6 से 8 मिनट गहरे एम्बर रंग का कैरामेल बनने तक पकाएँ।",
+      "chefInstruction": "150 ग्राम चीनी सूखी कैरामेल करें, 6–8 मिनट।",
+      "tip": "गहरा करें पर काला नहीं: जला कैरामेल पेय को कड़वा बनाता है।",
+      "alerts": [
+       "पैन घुमाएँ; चम्मच से न चलाएँ"
+      ]
+     }
+    }
+   },
+   {
+    "order": 4,
+    "instruction": "Take the caramel off the heat and carefully pour in 250 ml hot water; it will hiss and spit. Stir for about 2 minutes until the caramel has dissolved into a dark syrup.",
+    "chefInstruction": "Add 250 ml hot water to caramel carefully. Stir 2 min.",
+    "timerSec": 120,
+    "tip": "Stand back and use a long-handled spoon; caramel burns are serious.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Retirez le caramel du feu et versez prudemment 250 ml d'eau chaude ; ça siffle et éclabousse. Remuez environ 2 minutes jusqu'à obtenir un sirop foncé.",
+      "chefInstruction": "Ajouter 250 ml d'eau chaude. Remuer 2 min.",
+      "tip": "Reculez et utilisez une cuillère à long manche : les brûlures de caramel sont graves.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Retira el caramelo del fuego y vierte con cuidado 250 ml de agua caliente; chisporroteará. Remueve unos 2 minutos hasta que se disuelva en un almíbar oscuro.",
+      "chefInstruction": "Añadir 250 ml de agua caliente. Remover 2 min.",
+      "tip": "Apártate y usa una cuchara de mango largo; el caramelo quema mucho.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Retire o caramelo do lume e deite com cuidado 250 ml de água quente; vai chiar e salpicar. Mexa cerca de 2 minutos até dissolver num xarope escuro.",
+      "chefInstruction": "Juntar 250 ml de água quente. Mexer 2 min.",
+      "tip": "Afaste-se e use uma colher de cabo comprido; queimaduras de caramelo são graves.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Comot di caramel from fire, pour 250 ml hot water inside slowly; e go hiss and splash. Stir am like 2 minutes until e melt become dark syrup.",
+      "chefInstruction": "Add 250 ml hot water. Stir 2 min.",
+      "tip": "Stand back, use long spoon; caramel burn no be small thing.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "कैरामेल को आँच से हटाएँ और सावधानी से 250 ml गरम पानी डालें; यह छींटे मारेगा। लगभग 2 मिनट चलाएँ जब तक गहरा सिरप न बन जाए।",
+      "chefInstruction": "250 ml गरम पानी डालें। 2 मिनट चलाएँ।",
+      "tip": "पीछे खड़े रहें और लंबे हैंडल वाला चम्मच लें; कैरामेल से गहरी जलन होती है।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 5,
+    "instruction": "Stir the caramel syrup and the remaining 100 g sugar into the corn liquid until dissolved. Leave to cool for 30 minutes.",
+    "chefInstruction": "Add syrup + 100 g sugar. Cool 30 min.",
+    "timerSec": 1800,
+    "tip": "Taste now: it should be sweet with a soft sourness, like a malt drink.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Incorporez le sirop de caramel et les 100 g de sucre restants au liquide de maïs. Laissez refroidir 30 minutes.",
+      "chefInstruction": "Ajouter sirop + 100 g de sucre. Refroidir 30 min.",
+      "tip": "Goûtez : c'est sucré avec une légère acidité, comme une boisson maltée.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Incorpora el almíbar de caramelo y los 100 g de azúcar restantes al líquido de maíz. Deja enfriar 30 minutos.",
+      "chefInstruction": "Añadir almíbar + 100 g de azúcar. Enfriar 30 min.",
+      "tip": "Prueba: debe ser dulce con un toque ácido, como una malta.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Junte o xarope de caramelo e os 100 g de açúcar restantes ao líquido de milho. Deixe arrefecer 30 minutos.",
+      "chefInstruction": "Juntar xarope + 100 g de açúcar. Arrefecer 30 min.",
+      "tip": "Prove: deve ser doce com uma acidez suave, como uma bebida de malte.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Pour di caramel syrup and di remaining 100 g sugar inside di corn water, stir am. Leave am cool 30 minutes.",
+      "chefInstruction": "Add syrup + 100 g sugar. Cool 30 min.",
+      "tip": "Taste am: e suppose sweet with small sour, like malt.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "कैरामेल सिरप और बची 100 ग्राम चीनी मक्के के घोल में मिलाएँ। 30 मिनट ठंडा होने दें।",
+      "chefInstruction": "सिरप + 100 ग्राम चीनी मिलाएँ। 30 मिनट ठंडा करें।",
+      "tip": "अभी चखें: मीठा और हल्का खट्टा, माल्ट पेय जैसा होना चाहिए।",
+      "alerts": []
+     }
+    }
+   },
+   {
+    "order": 6,
+    "instruction": "Pour into bottles and chill for 3 hours. Shake before serving very cold over ice.",
+    "chefInstruction": "Bottle, chill 3 hrs. Shake, serve over ice.",
+    "timerSec": 10800,
+    "tip": "Drink within 3 days; it slowly gets more sour as it keeps fermenting.",
+    "alerts": [],
+    "videoTimestampSec": null,
+    "translations": {
+     "fr": {
+      "instruction": "Mettez en bouteilles et réfrigérez 3 heures. Secouez avant de servir bien frais avec des glaçons.",
+      "chefInstruction": "Mettre en bouteille, réfrigérer 3 h.",
+      "tip": "À boire dans les 3 jours : elle s'acidifie lentement.",
+      "alerts": []
+     },
+     "es": {
+      "instruction": "Embotella y enfría 3 horas. Agita antes de servir muy frío con hielo.",
+      "chefInstruction": "Embotellar, enfriar 3 h.",
+      "tip": "Tómala en 3 días; se vuelve más ácida poco a poco.",
+      "alerts": []
+     },
+     "pt": {
+      "instruction": "Engarrafe e refrigere 3 horas. Agite antes de servir bem frio com gelo.",
+      "chefInstruction": "Engarrafar, refrigerar 3 h.",
+      "tip": "Beba em 3 dias; vai ficando mais ácida aos poucos.",
+      "alerts": []
+     },
+     "pcm": {
+      "instruction": "Pour am for bottle, put for fridge 3 hours. Shake am before you serve am cold with ice.",
+      "chefInstruction": "Bottle, fridge 3 hrs.",
+      "tip": "Drink am inside 3 days; e go dey sour small-small.",
+      "alerts": []
+     },
+     "hi": {
+      "instruction": "बोतलों में भरें और 3 घंटे ठंडा करें। परोसने से पहले हिलाएँ और बर्फ़ के साथ बहुत ठंडा परोसें।",
+      "chefInstruction": "बोतल में भरें, 3 घंटे ठंडा करें।",
+      "tip": "3 दिन में पी लें; यह धीरे-धीरे और खट्टा होता जाता है।",
+      "alerts": []
+     }
+    }
+   }
+  ],
+  "nutrition": {
+   "kcal": 313,
+   "protein": 3.3,
+   "carbs": 71.7,
+   "fat": 1.3
+  },
+  "translations": {
+   "fr": {
+    "title": "Asaana (boisson au maïs caramélisé)",
+    "storySummary": "Boisson fanti de maïs fermenté adoucie au caramel, au goût de malt légèrement acidulé, toujours vendue bien fraîche autour de Cape Coast."
+   },
+   "es": {
+    "title": "Asaana (bebida de maíz con caramelo)",
+    "storySummary": "Bebida fante de maíz fermentado endulzada con caramelo, con sabor a malta ligeramente ácida, que aún se vende fría en Cape Coast."
+   },
+   "pt": {
+    "title": "Asaana (bebida de milho caramelizado)",
+    "storySummary": "Bebida fante de milho fermentado adoçada com caramelo, com sabor a malte ligeiramente ácido, ainda vendida gelada em Cape Coast."
+   },
+   "pcm": {
+    "title": "Asaana (Corn Caramel Drink)",
+    "storySummary": "Fante drink wey dem make from ferment corn and caramel sugar; e taste like malt with small sour, dem still dey sell am cold for Cape Coast."
+   },
+   "hi": {
+    "title": "आसाना (कैरामेल मक्का पेय)",
+    "storySummary": "घाना के फांटे लोगों का पेय: किण्वित मक्के को उबालकर कैरामेल से मीठा किया जाता है, स्वाद हल्का खट्टा माल्ट जैसा; केप कोस्ट में आज भी ठंडा बिकता है।"
+   }
+  },
+  "relatedRecipeIds": [
+   "ghana-sobolo",
+   "ghana-kelewele",
+   "mexico-horchata"
+  ]
+ }
+]

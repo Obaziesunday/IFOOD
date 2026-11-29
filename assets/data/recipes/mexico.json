@@ -1,0 +1,4247 @@
+[
+  {
+    "id": "mexico-birria-tacos",
+    "countryId": "mexico",
+    "title": "Birria Tacos",
+    "slug": "birria-tacos",
+    "emoji": "🌮",
+    "imageUrl": "",
+    "difficulty": "intermediate",
+    "prepMin": 30,
+    "cookMin": 210,
+    "servings": 6,
+    "story": "Birria was born in Jalisco, where cooks braised tough goat in a deep red chile adobo until it fell from the bone, serving it at weddings, baptisms and Sunday family lunches. In Tijuana the beef version met the tortilla: street cooks began dipping tacos in the glossy red fat, griddling them crisp and serving a cup of consomé on the side for dunking. That ritual crossed the border and became a sensation, but at home it is still what it always was — a slow pot that brings everyone to the table.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "main",
+    "tags": [
+      "spicy",
+      "beef",
+      "street-food",
+      "comfort",
+      "impressive",
+      "party",
+      "gluten-free"
+    ],
+    "spiceLevel": 3,
+    "ingredients": [
+      {
+        "key": "beef-chuck",
+        "name": "Beef chuck, in large chunks",
+        "amount": 1000,
+        "unit": "g",
+        "aisle": "meat",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 2200,
+          "protein": 190,
+          "carbs": 0,
+          "fat": 158
+        },
+        "cost": {
+          "uk": 11.0,
+          "us": 12.0,
+          "ng": 10000,
+          "gh": 130
+        },
+        "nameTranslations": {
+          "fr": "Paleron de bœuf",
+          "es": "Espaldilla de res",
+          "pt": "Acém bovino",
+          "pcm": "Cow meat (chuck)",
+          "hi": "बीफ़ चक"
+        }
+      },
+      {
+        "key": "short-ribs",
+        "name": "Beef short ribs, bone-in",
+        "amount": 400,
+        "unit": "g",
+        "aisle": "meat",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1160,
+          "protein": 68,
+          "carbs": 0,
+          "fat": 96
+        },
+        "cost": {
+          "uk": 6.0,
+          "us": 7.5,
+          "ng": 5000,
+          "gh": 60
+        },
+        "nameTranslations": {
+          "fr": "Plat de côtes de bœuf",
+          "es": "Costilla de res",
+          "pt": "Costela bovina",
+          "pcm": "Cow rib with bone",
+          "hi": "बीफ़ शॉर्ट रिब्स"
+        }
+      },
+      {
+        "key": "guajillo",
+        "name": "Guajillo chiles, dried",
+        "amount": 8,
+        "unit": "piece",
+        "aisle": "spices",
+        "pantryId": "mexico-guajillo-chile",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 130,
+          "protein": 5,
+          "carbs": 24,
+          "fat": 2.5
+        },
+        "cost": {
+          "uk": 1.5,
+          "us": 1.2,
+          "ng": 1200,
+          "gh": 12
+        },
+        "nameTranslations": {
+          "fr": "Piments guajillo séchés",
+          "es": "Chiles guajillo",
+          "pt": "Pimentas guajillo secas",
+          "pcm": "Dry guajillo pepper",
+          "hi": "सूखी ग्वाहिलो मिर्च"
+        }
+      },
+      {
+        "key": "ancho",
+        "name": "Ancho chiles, dried",
+        "amount": 3,
+        "unit": "piece",
+        "aisle": "spices",
+        "pantryId": "mexico-ancho-chile",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 85,
+          "protein": 3.5,
+          "carbs": 15,
+          "fat": 2.5
+        },
+        "cost": {
+          "uk": 1.2,
+          "us": 1.0,
+          "ng": 900,
+          "gh": 9
+        },
+        "nameTranslations": {
+          "fr": "Piments ancho séchés",
+          "es": "Chiles anchos",
+          "pt": "Pimentas ancho secas",
+          "pcm": "Dry ancho pepper",
+          "hi": "सूखी आंचो मिर्च"
+        }
+      },
+      {
+        "key": "arbol",
+        "name": "Chiles de árbol, dried",
+        "amount": 3,
+        "unit": "piece",
+        "aisle": "spices",
+        "pantryId": "mexico-arbol-chile",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 9,
+          "protein": 0.4,
+          "carbs": 1.5,
+          "fat": 0.4
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.2,
+          "ng": 100,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Piments de arbol",
+          "es": "Chiles de árbol",
+          "pt": "Pimentas de árvore",
+          "pcm": "Dry hot pepper",
+          "hi": "चिले दे आर्बोल"
+        }
+      },
+      {
+        "key": "chipotle",
+        "name": "Chipotle peppers in adobo",
+        "amount": 2,
+        "unit": "piece",
+        "aisle": "pantry",
+        "pantryId": "mexico-chipotle-in-adobo",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 25,
+          "protein": 0.5,
+          "carbs": 4,
+          "fat": 1
+        },
+        "cost": {
+          "uk": 0.6,
+          "us": 0.4,
+          "ng": 500,
+          "gh": 6
+        },
+        "nameTranslations": {
+          "fr": "Piments chipotle en adobo",
+          "es": "Chiles chipotles en adobo",
+          "pt": "Pimentas chipotle em adobo",
+          "pcm": "Smoked pepper for sauce",
+          "hi": "अडोबो में चिपोटले"
+        }
+      },
+      {
+        "key": "tomato",
+        "name": "Plum tomatoes",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 45,
+          "protein": 2,
+          "carbs": 10,
+          "fat": 0.5
+        },
+        "cost": {
+          "uk": 0.6,
+          "us": 0.8,
+          "ng": 500,
+          "gh": 5
+        },
+        "nameTranslations": {
+          "fr": "Tomates olivettes",
+          "es": "Jitomates guaje",
+          "pt": "Tomates italianos",
+          "pcm": "Tomato",
+          "hi": "टमाटर"
+        }
+      },
+      {
+        "key": "onion",
+        "name": "White onions",
+        "amount": 2,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 120,
+          "protein": 3.3,
+          "carbs": 28,
+          "fat": 0.3
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 0.9,
+          "ng": 600,
+          "gh": 5
+        },
+        "nameTranslations": {
+          "fr": "Oignons blancs",
+          "es": "Cebollas blancas",
+          "pt": "Cebolas brancas",
+          "pcm": "White onion",
+          "hi": "सफ़ेद प्याज़"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic",
+        "amount": 8,
+        "unit": "clove",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 36,
+          "protein": 1.5,
+          "carbs": 8,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.4,
+          "us": 0.4,
+          "ng": 300,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Ail",
+          "es": "Ajo",
+          "pt": "Alho",
+          "pcm": "Garlic",
+          "hi": "लहसुन"
+        }
+      },
+      {
+        "key": "oregano",
+        "name": "Mexican oregano, dried",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": "mexico-mexican-oregano",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 3,
+          "protein": 0.1,
+          "carbs": 0.7,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.2,
+          "ng": 100,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Origan mexicain",
+          "es": "Orégano mexicano",
+          "pt": "Orégano mexicano",
+          "pcm": "Mexican oregano",
+          "hi": "मैक्सिकन ओरेगैनो"
+        }
+      },
+      {
+        "key": "cumin",
+        "name": "Ground cumin",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 8,
+          "protein": 0.4,
+          "carbs": 0.9,
+          "fat": 0.5
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.1,
+          "ng": 100,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Cumin moulu",
+          "es": "Comino molido",
+          "pt": "Cominho em pó",
+          "pcm": "Cumin powder",
+          "hi": "पिसा जीरा"
+        }
+      },
+      {
+        "key": "cloves",
+        "name": "Whole cloves",
+        "amount": 3,
+        "unit": "piece",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 2,
+          "protein": 0,
+          "carbs": 0.4,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Clous de girofle",
+          "es": "Clavos de olor",
+          "pt": "Cravinhos",
+          "pcm": "Clove",
+          "hi": "लौंग"
+        }
+      },
+      {
+        "key": "canela",
+        "name": "Mexican cinnamon stick (5 cm)",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "spices",
+        "pantryId": "mexico-mexican-cinnamon",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 6,
+          "protein": 0.1,
+          "carbs": 2,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.2,
+          "ng": 100,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Bâton de cannelle de Ceylan",
+          "es": "Raja de canela",
+          "pt": "Pau de canela",
+          "pcm": "Cinnamon stick",
+          "hi": "दालचीनी की डंडी"
+        }
+      },
+      {
+        "key": "bay",
+        "name": "Bay leaves",
+        "amount": 3,
+        "unit": "piece",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 2,
+          "protein": 0,
+          "carbs": 0.4,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Feuilles de laurier",
+          "es": "Hojas de laurel",
+          "pt": "Folhas de louro",
+          "pcm": "Bay leaf",
+          "hi": "तेज पत्ता"
+        }
+      },
+      {
+        "key": "vinegar",
+        "name": "Apple cider vinegar",
+        "amount": 2,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 6,
+          "protein": 0,
+          "carbs": 0.3,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.2,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Vinaigre de cidre",
+          "es": "Vinagre de manzana",
+          "pt": "Vinagre de maçã",
+          "pcm": "Apple vinegar",
+          "hi": "सेब का सिरका"
+        }
+      },
+      {
+        "key": "stock",
+        "name": "Beef stock (or water)",
+        "amount": 1500,
+        "unit": "ml",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 100,
+          "protein": 15,
+          "carbs": 3,
+          "fat": 3
+        },
+        "cost": {
+          "uk": 1.0,
+          "us": 1.5,
+          "ng": 1500,
+          "gh": 15
+        },
+        "nameTranslations": {
+          "fr": "Bouillon de bœuf",
+          "es": "Caldo de res",
+          "pt": "Caldo de carne",
+          "pcm": "Beef stock",
+          "hi": "बीफ़ स्टॉक"
+        }
+      },
+      {
+        "key": "tortillas",
+        "name": "Corn tortillas",
+        "amount": 12,
+        "unit": "piece",
+        "aisle": "bakery",
+        "pantryId": "mexico-corn-tortillas",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 650,
+          "protein": 17,
+          "carbs": 134,
+          "fat": 8
+        },
+        "cost": {
+          "uk": 1.75,
+          "us": 2.3,
+          "ng": 3000,
+          "gh": 35
+        },
+        "nameTranslations": {
+          "fr": "Tortillas de maïs",
+          "es": "Tortillas de maíz",
+          "pt": "Tortilhas de milho",
+          "pcm": "Corn tortilla",
+          "hi": "मक्के की टॉर्टिया"
+        }
+      },
+      {
+        "key": "oaxaca",
+        "name": "Oaxaca cheese, pulled into strings",
+        "amount": 150,
+        "unit": "g",
+        "aisle": "dairy",
+        "pantryId": "mexico-oaxaca-cheese",
+        "gPerCup": null,
+        "optional": true,
+        "nutrition": {
+          "kcal": 450,
+          "protein": 33,
+          "carbs": 3,
+          "fat": 33
+        },
+        "cost": {
+          "uk": 2.0,
+          "us": 3.0,
+          "ng": 3500,
+          "gh": 45
+        },
+        "nameTranslations": {
+          "fr": "Fromage d'Oaxaca",
+          "es": "Queso Oaxaca",
+          "pt": "Queijo Oaxaca",
+          "pcm": "Stretchy cheese",
+          "hi": "ओहाका चीज़"
+        }
+      },
+      {
+        "key": "coriander",
+        "name": "Fresh coriander (cilantro)",
+        "amount": 1,
+        "unit": "bunch",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 7,
+          "protein": 0.6,
+          "carbs": 1,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.7,
+          "us": 0.8,
+          "ng": 300,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Coriandre fraîche",
+          "es": "Cilantro",
+          "pt": "Coentro",
+          "pcm": "Fresh coriander (efirin oyinbo)",
+          "hi": "हरा धनिया"
+        }
+      },
+      {
+        "key": "lime",
+        "name": "Limes",
+        "amount": 3,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 60,
+          "protein": 1.5,
+          "carbs": 20,
+          "fat": 0.4
+        },
+        "cost": {
+          "uk": 0.9,
+          "us": 0.9,
+          "ng": 600,
+          "gh": 6
+        },
+        "nameTranslations": {
+          "fr": "Citrons verts",
+          "es": "Limones",
+          "pt": "Limões",
+          "pcm": "Lime",
+          "hi": "नींबू"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "Salt",
+        "amount": 1,
+        "unit": "to taste",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.05,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Sel",
+          "es": "Sal",
+          "pt": "Sal",
+          "pcm": "Salt",
+          "hi": "नमक"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Wipe the dried chiles, snip off the stems and shake out the seeds. Toast the guajillos, anchos and árbol chiles in a dry heavy pan over medium heat for 20–30 seconds per side, pressing down with a spatula, until fragrant and slightly puffed.",
+        "chefInstruction": "Stem, seed and dry-toast chiles 20–30 sec per side.",
+        "timerSec": 120,
+        "tip": "They should smell like dried fruit and coffee. If they smoke or turn black, throw them out — burnt chiles make the whole stew bitter.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Essuyez les piments séchés, coupez les queues et videz les graines. Faites griller guajillos, anchos et árbol à sec dans une poêle épaisse à feu moyen 20 à 30 secondes par face, en pressant avec une spatule, jusqu'à ce qu'ils embaument.",
+            "chefInstruction": "Équeuter, épépiner, griller à sec 20–30 s par face.",
+            "tip": "Ils doivent sentir le fruit sec et le café. S'ils fument ou noircissent, jetez-les : un piment brûlé rend tout le plat amer.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Limpia los chiles secos, quítales el rabo y las semillas. Tuesta los guajillos, anchos y de árbol en un comal o sartén gruesa a fuego medio 20 a 30 segundos por lado, presionando con una espátula, hasta que suelten aroma.",
+            "chefInstruction": "Desvenar y tostar los chiles 20–30 s por lado.",
+            "tip": "Deben oler a fruta seca y café. Si humean o se ponen negros, tíralos: un chile quemado amarga todo el guiso.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Limpe as pimentas secas, corte os talos e tire as sementes. Toste as guajillo, ancho e de árvore numa frigideira grossa seca em fogo médio por 20 a 30 segundos de cada lado, pressionando com uma espátula, até soltarem aroma.",
+            "chefInstruction": "Tirar talos e sementes, tostar a seco 20–30 s por lado.",
+            "tip": "Devem cheirar a fruta seca e café. Se fumegarem ou escurecerem, descarte: pimenta queimada amarga o prato todo.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Clean the dry pepper, cut the stem comot and shake out the seed. Put the guajillo, ancho and árbol for dry pan for medium fire, 20–30 seconds each side, press am small with spatula until e begin smell nice.",
+            "chefInstruction": "Remove stem and seed, dry-toast pepper 20–30 sec each side.",
+            "tip": "E suppose smell like dry fruit and coffee. If e start to smoke or turn black, throw am away — burnt pepper go make the whole stew bitter.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "सूखी मिर्चों को पोंछें, डंठल काटें और बीज झाड़ दें। ग्वाहिलो, आंचो और आर्बोल मिर्चों को भारी सूखे तवे पर मध्यम आँच पर हर तरफ़ 20–30 सेकंड स्पैचुला से दबाते हुए भूनें, जब तक खुशबू न आने लगे।",
+            "chefInstruction": "डंठल-बीज निकालें, सूखे तवे पर हर तरफ़ 20–30 सेकंड भूनें।",
+            "tip": "इनसे सूखे मेवे और कॉफ़ी जैसी खुशबू आनी चाहिए। अगर धुआँ उठे या काली पड़ जाएँ तो फेंक दें — जली मिर्च पूरा स्ट्यू कड़वा कर देती है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Put the toasted chiles in a bowl and cover with just-boiled water; weigh them down with a plate and soak for 20 minutes. Meanwhile, in the same dry pan, char the tomatoes, one onion (halved) and the garlic cloves (unpeeled) over medium-high heat.",
+        "chefInstruction": "Soak chiles in hot water 20 min. Char tomatoes, ½ onion, garlic.",
+        "timerSec": 1200,
+        "tip": "Keep the soaking water — if your blender struggles later, a splash of it adds extra chile flavour.",
+        "alerts": [
+          {
+            "atSec": 600,
+            "message": "Turn the tomatoes and onion so they char on all sides; peel the garlic now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mettez les piments grillés dans un bol, couvrez d'eau frémissante, posez une assiette dessus et laissez tremper 20 minutes. Pendant ce temps, dans la même poêle sèche, faites noircir les tomates, un oignon coupé en deux et l'ail non épluché à feu moyen-vif.",
+            "chefInstruction": "Tremper les piments 20 min. Noircir tomates, oignon, ail.",
+            "tip": "Gardez l'eau de trempage : un trait aide le mixeur et ajoute du goût.",
+            "alerts": [
+              "Retournez tomates et oignon pour les noircir de tous côtés ; épluchez l'ail maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Pon los chiles tostados en un tazón, cúbrelos con agua recién hervida, pon un plato encima y déjalos remojar 20 minutos. Mientras, en el mismo comal, asa los jitomates, una cebolla partida a la mitad y los ajos con cáscara a fuego medio-alto.",
+            "chefInstruction": "Remojar chiles 20 min. Asar jitomate, cebolla y ajo.",
+            "tip": "Guarda el agua del remojo: un chorrito ayuda a la licuadora y suma sabor.",
+            "alerts": [
+              "Voltea los jitomates y la cebolla para que se asen parejo; pela los ajos ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Coloque as pimentas tostadas numa tigela, cubra com água fervente, ponha um prato por cima e deixe de molho 20 minutos. Enquanto isso, na mesma frigideira seca, toste os tomates, uma cebola cortada ao meio e o alho com casca em fogo médio-alto.",
+            "chefInstruction": "Hidratar pimentas 20 min. Tostar tomate, cebola e alho.",
+            "tip": "Guarde a água do molho: um pouco ajuda o liquidificador e dá sabor.",
+            "alerts": [
+              "Vire os tomates e a cebola para tostarem por igual; descasque o alho agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Put the toasted pepper for bowl, pour hot water wey just boil cover am, put plate on top make e soak for 20 minutes. Same time, for that same dry pan, roast tomato, one onion wey you cut half, and garlic with the skin for medium-high fire.",
+            "chefInstruction": "Soak pepper for hot water 20 min. Roast tomato, onion, garlic.",
+            "tip": "No throw the soaking water away — small of am go help blender and add more taste.",
+            "alerts": [
+              "Turn the tomato and onion make all side roast; peel the garlic now"
+            ]
+          },
+          "hi": {
+            "instruction": "भुनी मिर्चों को कटोरे में रखें, उबलता पानी डालें, ऊपर प्लेट रखकर 20 मिनट भिगोएँ। इस बीच उसी सूखे तवे पर टमाटर, आधा कटा एक प्याज़ और छिलके वाला लहसुन मध्यम-तेज़ आँच पर भूनें।",
+            "chefInstruction": "मिर्चें 20 मिनट भिगोएँ। टमाटर, प्याज़, लहसुन भूनें।",
+            "tip": "भिगोने वाला पानी रखें — ब्लेंडर के लिए थोड़ा डालें, स्वाद भी बढ़ेगा।",
+            "alerts": [
+              "टमाटर और प्याज़ पलटें ताकि हर तरफ़ से भुनें; अब लहसुन छीलें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Pat the beef chuck and short ribs dry and season generously with salt. Heat a large heavy pot or Dutch oven over medium-high heat and brown the meat in batches, about 10 minutes in total, until deeply coloured on all sides.",
+        "chefInstruction": "Salt beef, sear in batches 10 min until dark brown.",
+        "timerSec": 600,
+        "tip": "Don't crowd the pot — if the meat steams instead of sizzles, take some out and work in two batches.",
+        "alerts": [
+          {
+            "atSec": 300,
+            "message": "Flip the beef chunks now so the other sides brown"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Séchez le paleron et le plat de côtes, salez généreusement. Faites chauffer une grande cocotte en fonte à feu moyen-vif et saisissez la viande en plusieurs fois, environ 10 minutes, jusqu'à ce qu'elle soit bien dorée.",
+            "chefInstruction": "Saler le bœuf, saisir par lots 10 min.",
+            "tip": "Ne surchargez pas la cocotte : si la viande bout au lieu de grésiller, faites deux fournées.",
+            "alerts": [
+              "Retournez les morceaux de bœuf maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Seca la carne y las costillas y sálalas bien. Calienta una olla grande y gruesa a fuego medio-alto y dora la carne por tandas, unos 10 minutos en total, hasta que tome buen color por todos lados.",
+            "chefInstruction": "Salar la carne y dorar por tandas 10 min.",
+            "tip": "No llenes la olla: si la carne suelta agua en vez de chisporrotear, hazla en dos tandas.",
+            "alerts": [
+              "Voltea los trozos de carne ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Seque o acém e a costela e tempere bem com sal. Aqueça uma panela grande e pesada em fogo médio-alto e doure a carne em levas, cerca de 10 minutos no total, até ficar bem corada.",
+            "chefInstruction": "Salgar a carne e selar em levas por 10 min.",
+            "tip": "Não lote a panela: se a carne cozinhar no vapor em vez de chiar, faça em duas levas.",
+            "alerts": [
+              "Vire os pedaços de carne agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Dry the beef and rib with paper towel, put plenty salt. Heat big heavy pot for medium-high fire and fry the meat small small (batches), about 10 minutes, until all side brown well.",
+            "chefInstruction": "Salt the meat, fry am for batches 10 min till e brown.",
+            "tip": "No pack the pot full — if the meat dey boil instead of to sizzle, comot some and do am two times.",
+            "alerts": [
+              "Turn the meat now make the other side brown"
+            ]
+          },
+          "hi": {
+            "instruction": "बीफ़ और रिब्स को सुखाकर अच्छी तरह नमक लगाएँ। बड़े भारी पतीले को मध्यम-तेज़ आँच पर गरम करें और मांस को थोड़ा-थोड़ा करके कुल लगभग 10 मिनट तक हर तरफ़ से गहरा भूरा होने तक सेंकें।",
+            "chefInstruction": "बीफ़ पर नमक लगाएँ, बैच में 10 मिनट सेंकें।",
+            "tip": "पतीला ठसाठस न भरें — अगर मांस चटकने के बजाय पानी छोड़े, तो दो बार में सेंकें।",
+            "alerts": [
+              "अब मांस के टुकड़े पलटें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Drain the chiles and put them in a blender with the charred tomatoes, onion and garlic, the chipotles, oregano, cumin, cloves, vinegar and 500 ml of the stock. Blend for 2 full minutes until completely smooth, then push the sauce through a sieve.",
+        "chefInstruction": "Blend chiles, veg, chipotle, spices, vinegar, 500 ml stock. Strain.",
+        "timerSec": 0,
+        "tip": "Straining is the secret to silky consomé; press hard with a spoon and scrape the sieve underneath.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Égouttez les piments et mixez-les avec tomates, oignon et ail grillés, chipotles, origan, cumin, girofle, vinaigre et 500 ml de bouillon pendant 2 bonnes minutes, puis passez la sauce au tamis.",
+            "chefInstruction": "Mixer piments, légumes, épices, vinaigre, 500 ml bouillon. Tamiser.",
+            "tip": "Le tamis est le secret d'un consommé soyeux ; pressez fort avec une cuillère.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Escurre los chiles y licúalos con el jitomate, cebolla y ajo asados, los chipotles, orégano, comino, clavos, vinagre y 500 ml del caldo durante 2 minutos completos; luego cuela la salsa.",
+            "chefInstruction": "Licuar chiles, verduras, especias, vinagre y 500 ml de caldo. Colar.",
+            "tip": "Colar es el secreto de un consomé sedoso; presiona fuerte con una cuchara.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Escorra as pimentas e bata no liquidificador com tomate, cebola e alho tostados, chipotles, orégano, cominho, cravos, vinagre e 500 ml do caldo por 2 minutos inteiros; depois passe na peneira.",
+            "chefInstruction": "Bater pimentas, legumes, especiarias, vinagre e 500 ml de caldo. Coar.",
+            "tip": "Coar é o segredo de um consomê sedoso; pressione bem com uma colher.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Drain the pepper, put am for blender with the roasted tomato, onion and garlic, chipotle, oregano, cumin, clove, vinegar and 500 ml stock. Blend am full 2 minutes till e smooth well, then sieve am.",
+            "chefInstruction": "Blend pepper, veg, spice, vinegar, 500 ml stock. Sieve am.",
+            "tip": "To sieve na the secret of smooth consomé; press am well with spoon.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "मिर्चें छानकर भुने टमाटर, प्याज़, लहसुन, चिपोटले, ओरेगैनो, जीरा, लौंग, सिरका और 500 मिली स्टॉक के साथ ब्लेंडर में पूरे 2 मिनट पीसें, फिर सॉस को छलनी से छान लें।",
+            "chefInstruction": "मिर्च, सब्ज़ियाँ, मसाले, सिरका, 500 मिली स्टॉक पीसें। छानें।",
+            "tip": "छानना ही रेशमी कोंसोमे का राज़ है; चम्मच से अच्छी तरह दबाएँ।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Return all the beef to the pot, pour over the chile sauce and the remaining 1 litre of stock, and add the bay leaves, cinnamon stick and 2 teaspoons of salt. Bring to the boil, then cover and simmer on the lowest heat for 3 hours until the meat falls apart.",
+        "chefInstruction": "Add adobo, 1 l stock, bay, canela. Cover, low simmer 3 h.",
+        "timerSec": 10800,
+        "tip": "A bare simmer — a bubble every second or two — gives tender meat; a hard boil makes it stringy.",
+        "alerts": [
+          {
+            "atSec": 3600,
+            "message": "Stir and check the liquid; add 250 ml hot water if the meat is poking out"
+          },
+          {
+            "atSec": 7200,
+            "message": "Taste the broth and adjust the salt now; the meat should be getting soft"
+          },
+          {
+            "atSec": 9900,
+            "message": "Nearly there: chop the second onion and the coriander, and cut the limes into wedges now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Remettez toute la viande dans la cocotte, versez la sauce et le litre de bouillon restant, ajoutez laurier, cannelle et 2 cuillères à café de sel. Portez à ébullition, couvrez et laissez mijoter à feu très doux 3 heures, jusqu'à ce que la viande s'effiloche.",
+            "chefInstruction": "Ajouter sauce, 1 l de bouillon, laurier, cannelle. Mijoter 3 h.",
+            "tip": "Un frémissement léger donne une viande fondante ; une ébullition forte la rend filandreuse.",
+            "alerts": [
+              "Remuez et vérifiez le liquide ; ajoutez 250 ml d'eau chaude si la viande dépasse",
+              "Goûtez le bouillon et rectifiez le sel maintenant",
+              "Presque prêt : hachez le second oignon et la coriandre, coupez les citrons verts maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Regresa toda la carne a la olla, vierte la salsa y el litro de caldo restante, y añade laurel, canela y 2 cucharaditas de sal. Lleva a hervor, tapa y cocina a fuego bajísimo 3 horas, hasta que la carne se deshaga.",
+            "chefInstruction": "Agregar adobo, 1 l de caldo, laurel y canela. Tapar 3 h a fuego bajo.",
+            "tip": "Un hervor suave, apenas una burbuja, deja la carne tierna; un hervor fuerte la deja hebrosa.",
+            "alerts": [
+              "Mueve y revisa el líquido; agrega 250 ml de agua caliente si la carne queda descubierta",
+              "Prueba el caldo y ajusta la sal ahora",
+              "Ya casi: pica la otra cebolla y el cilantro, y corta los limones ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Volte toda a carne para a panela, despeje o molho e o litro de caldo restante, junte louro, canela e 2 colheres de chá de sal. Leve a ferver, tampe e cozinhe em fogo mínimo por 3 horas, até a carne desfiar.",
+            "chefInstruction": "Juntar molho, 1 l de caldo, louro e canela. Tampar e cozinhar 3 h.",
+            "tip": "Uma fervura suave deixa a carne macia; fervura forte deixa-a fibrosa.",
+            "alerts": [
+              "Mexa e confira o líquido; junte 250 ml de água quente se a carne ficar descoberta",
+              "Prove o caldo e acerte o sal agora",
+              "Quase lá: pique a outra cebola e o coentro e corte os limões agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Put all the meat back for pot, pour the pepper sauce and the remaining 1 litre stock, add bay leaf, cinnamon and 2 teaspoon salt. Make e boil, then cover am, reduce fire to the lowest and cook am 3 hours until the meat dey scatter.",
+            "chefInstruction": "Add sauce, 1 l stock, bay leaf, cinnamon. Cover, cook low 3 hrs.",
+            "tip": "Make e dey boil small small — strong boiling go make the meat tough like rope.",
+            "alerts": [
+              "Stir am and check the water; add 250 ml hot water if meat dey show for top",
+              "Taste the soup and add salt now if e need am",
+              "E don near: chop the other onion and coriander, cut the lime now"
+            ]
+          },
+          "hi": {
+            "instruction": "सारा मांस वापस पतीले में डालें, मिर्च सॉस और बचा 1 लीटर स्टॉक डालें, तेज पत्ता, दालचीनी और 2 छोटे चम्मच नमक मिलाएँ। उबाल आने दें, फिर ढककर सबसे धीमी आँच पर 3 घंटे पकाएँ जब तक मांस बिखरने न लगे।",
+            "chefInstruction": "सॉस, 1 लीटर स्टॉक, तेज पत्ता, दालचीनी डालें। ढककर 3 घंटे धीमे पकाएँ।",
+            "tip": "बहुत हल्का उबाल मांस को नरम रखता है; तेज़ उबाल से मांस रेशेदार हो जाता है।",
+            "alerts": [
+              "हिलाएँ और पानी देखें; अगर मांस बाहर दिखे तो 250 मिली गरम पानी डालें",
+              "अब शोरबा चखें और नमक ठीक करें",
+              "लगभग तैयार: दूसरा प्याज़ और धनिया काटें, नींबू के टुकड़े अभी काटें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 6,
+        "instruction": "Lift the meat onto a board, discard the bones, bay leaves and cinnamon, and shred the beef with two forks. Skim the shiny red fat from the surface of the broth into a small bowl — this is what you'll dip the tortillas in. The broth that remains is your consomé.",
+        "chefInstruction": "Shred beef, discard bones. Skim red fat into a bowl.",
+        "timerSec": 0,
+        "tip": "Moisten the shredded meat with a ladle of consomé so it stays juicy in the tacos.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Sortez la viande sur une planche, jetez os, laurier et cannelle, et effilochez le bœuf à la fourchette. Écumez la graisse rouge en surface dans un petit bol : c'est dedans que vous tremperez les tortillas. Le bouillon restant est votre consommé.",
+            "chefInstruction": "Effilocher le bœuf. Récupérer la graisse rouge dans un bol.",
+            "tip": "Arrosez la viande effilochée d'une louche de consommé pour qu'elle reste juteuse.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Saca la carne a una tabla, retira huesos, laurel y canela, y deshebra la res con dos tenedores. Retira con un cucharón la grasa roja de la superficie y guárdala en un tazón: ahí vas a remojar las tortillas. El caldo que queda es tu consomé.",
+            "chefInstruction": "Deshebrar la carne. Separar la grasa roja en un tazón.",
+            "tip": "Humedece la carne deshebrada con un cucharón de consomé para que quede jugosa.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Retire a carne para uma tábua, descarte ossos, louro e canela e desfie com dois garfos. Retire a gordura vermelha da superfície para uma tigelinha: é nela que vai mergulhar as tortilhas. O caldo que sobra é o consomê.",
+            "chefInstruction": "Desfiar a carne. Separar a gordura vermelha numa tigela.",
+            "tip": "Regue a carne desfiada com uma concha de consomê para ficar suculenta.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Carry the meat put for board, throw the bone, bay leaf and cinnamon away, then use two fork scatter the meat. Pack the shiny red oil wey dey top of the soup put for small bowl — na there you go dip the tortilla. The soup wey remain na your consomé.",
+            "chefInstruction": "Scatter the meat, remove bone. Pack red oil put for bowl.",
+            "tip": "Pour one spoon of consomé on top the scattered meat make e no dry.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "मांस को बोर्ड पर निकालें, हड्डियाँ, तेज पत्ता और दालचीनी हटा दें और दो काँटों से बीफ़ को रेशों में तोड़ें। शोरबे के ऊपर तैरती लाल चर्बी को एक छोटे कटोरे में निकालें — इसी में टॉर्टिया डुबोनी है। बचा शोरबा आपका कोंसोमे है।",
+            "chefInstruction": "मांस के रेशे करें, हड्डियाँ हटाएँ। लाल चर्बी कटोरे में निकालें।",
+            "tip": "रेशेदार मांस पर एक करछी कोंसोमे डालें ताकि वह रसीला रहे।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 7,
+        "instruction": "Bring the consomé back to a gentle simmer for 10 minutes. Taste and season with salt and a squeeze of lime. Keep it hot on the back of the stove.",
+        "chefInstruction": "Simmer consomé 10 min. Season with salt and lime.",
+        "timerSec": 600,
+        "tip": "If it tastes flat, it needs salt; if it tastes heavy, it needs lime.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Remettez le consommé à frémir 10 minutes. Goûtez, salez et ajoutez un filet de citron vert. Gardez-le bien chaud.",
+            "chefInstruction": "Mijoter le consommé 10 min. Saler, citronner.",
+            "tip": "S'il est fade, il manque du sel ; s'il est lourd, il manque du citron.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Vuelve a calentar el consomé a fuego suave 10 minutos. Prueba y sazona con sal y un chorrito de limón. Mantenlo caliente.",
+            "chefInstruction": "Hervir consomé 10 min. Sazonar con sal y limón.",
+            "tip": "Si sabe plano, le falta sal; si sabe pesado, le falta limón.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Leve o consomê de volta a ferver suavemente por 10 minutos. Prove e tempere com sal e um pouco de limão. Mantenha quente.",
+            "chefInstruction": "Ferver o consomê 10 min. Temperar com sal e limão.",
+            "tip": "Se estiver sem graça, falta sal; se estiver pesado, falta limão.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Make the consomé boil small again for 10 minutes. Taste am, add salt and small lime juice. Keep am hot for back of the cooker.",
+            "chefInstruction": "Boil consomé 10 min. Add salt and lime.",
+            "tip": "If e taste flat, e need salt; if e heavy for mouth, e need lime.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "कोंसोमे को फिर से 10 मिनट धीमी आँच पर उबालें। चखकर नमक और थोड़ा नींबू डालें। इसे गरम रखें।",
+            "chefInstruction": "कोंसोमे 10 मिनट उबालें। नमक और नींबू डालें।",
+            "tip": "फीका लगे तो नमक चाहिए; भारी लगे तो नींबू चाहिए।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 8,
+        "instruction": "Heat a large frying pan or griddle over medium heat. Dip a tortilla in the red fat, lay it in the pan, top one half with a little Oaxaca cheese and a spoonful of beef, then fold. Fry for about 2½ minutes per side until crisp and the cheese melts. Repeat with the rest.",
+        "chefInstruction": "Dip tortilla in red fat, fill with cheese + beef, fold, fry 2½ min per side.",
+        "timerSec": 300,
+        "tip": "Press the tacos gently with a spatula — the more contact with the pan, the crispier the shell.",
+        "alerts": [
+          {
+            "atSec": 150,
+            "message": "Flip the taco now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Faites chauffer une grande poêle à feu moyen. Trempez une tortilla dans la graisse rouge, posez-la dans la poêle, garnissez une moitié de fromage et de bœuf, puis repliez. Faites dorer environ 2 minutes et demie par face jusqu'à ce que ce soit croustillant. Recommencez.",
+            "chefInstruction": "Tremper, garnir fromage + bœuf, plier, dorer 2½ min par face.",
+            "tip": "Pressez doucement les tacos avec une spatule pour une coque plus croustillante.",
+            "alerts": [
+              "Retournez le taco maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Calienta un sartén grande o comal a fuego medio. Pasa una tortilla por la grasa roja, ponla en el comal, cubre la mitad con un poco de queso y carne, y dóblala. Dórala unos 2 minutos y medio por lado hasta que quede crujiente y el queso se derrita. Repite.",
+            "chefInstruction": "Pasar la tortilla por la grasa, rellenar, doblar, dorar 2½ min por lado.",
+            "tip": "Aplasta un poco los tacos con la espátula: más contacto, más crujientes.",
+            "alerts": [
+              "Voltea el taco ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Aqueça uma frigideira grande em fogo médio. Mergulhe uma tortilha na gordura vermelha, coloque na frigideira, cubra metade com queijo e carne e dobre. Frite cerca de 2 minutos e meio de cada lado até ficar crocante. Repita.",
+            "chefInstruction": "Mergulhar a tortilha, rechear, dobrar, fritar 2½ min por lado.",
+            "tip": "Pressione os tacos com a espátula: mais contato, mais crocância.",
+            "alerts": [
+              "Vire o taco agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Heat big frying pan for medium fire. Dip one tortilla inside the red oil, put am for pan, put small cheese and meat for one half, fold am. Fry am about 2½ minutes each side until e crispy and the cheese melt. Do the rest like that.",
+            "chefInstruction": "Dip tortilla for red oil, add cheese + meat, fold, fry 2½ min each side.",
+            "tip": "Press the taco small with spatula — e go crispy pass.",
+            "alerts": [
+              "Turn the taco now"
+            ]
+          },
+          "hi": {
+            "instruction": "बड़े तवे को मध्यम आँच पर गरम करें। एक टॉर्टिया लाल चर्बी में डुबोकर तवे पर रखें, आधे हिस्से पर थोड़ा चीज़ और बीफ़ रखें, फिर मोड़ दें। हर तरफ़ लगभग ढाई मिनट कुरकुरा होने तक सेंकें। बाकी के साथ दोहराएँ।",
+            "chefInstruction": "टॉर्टिया चर्बी में डुबोएँ, चीज़ + बीफ़ भरें, मोड़ें, हर तरफ़ ढाई मिनट सेंकें।",
+            "tip": "टाको को स्पैचुला से हल्का दबाएँ — ज़्यादा संपर्क, ज़्यादा कुरकुरापन।",
+            "alerts": [
+              "अब टाको पलटें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 9,
+        "instruction": "Ladle the hot consomé into small cups and top with chopped onion and coriander. Serve the tacos straight away with lime wedges, and dunk each taco into the consomé before every bite.",
+        "chefInstruction": "Serve tacos with cups of consomé, onion, coriander, lime.",
+        "timerSec": 0,
+        "tip": "Leftover birria freezes beautifully for up to 3 months — freeze meat and consomé together.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Versez le consommé chaud dans de petites tasses, parsemez d'oignon et de coriandre. Servez les tacos aussitôt avec des quartiers de citron vert, et trempez chaque taco dans le consommé avant de croquer.",
+            "chefInstruction": "Servir avec consommé, oignon, coriandre, citron vert.",
+            "tip": "La birria se congèle très bien jusqu'à 3 mois, viande et consommé ensemble.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Sirve el consomé caliente en tazas y ponle cebolla y cilantro picados. Sirve los tacos de inmediato con limones y moja cada taco en el consomé antes de cada mordida.",
+            "chefInstruction": "Servir tacos con consomé, cebolla, cilantro y limón.",
+            "tip": "La birria sobrante se congela muy bien hasta 3 meses, carne y consomé juntos.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Sirva o consomê quente em canequinhas com cebola e coentro picados. Sirva os tacos na hora com gomos de limão e mergulhe cada taco no consomê antes de morder.",
+            "chefInstruction": "Servir tacos com consomê, cebola, coentro e limão.",
+            "tip": "Birria congela muito bem por até 3 meses, carne e consomê juntos.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Pour the hot consomé for small cup, put chopped onion and coriander on top. Serve the taco sharp sharp with lime, and dip every taco inside the consomé before you bite.",
+            "chefInstruction": "Serve taco with consomé, onion, coriander, lime.",
+            "tip": "Leftover birria fit stay for freezer reach 3 months — freeze meat and consomé together.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "गरम कोंसोमे छोटे कपों में डालें, ऊपर कटा प्याज़ और धनिया डालें। टाको तुरंत नींबू के साथ परोसें और हर कौर से पहले टाको को कोंसोमे में डुबोएँ।",
+            "chefInstruction": "टाको, कोंसोमे, प्याज़, धनिया और नींबू के साथ परोसें।",
+            "tip": "बची बिरिया 3 महीने तक फ़्रीज़ हो सकती है — मांस और कोंसोमे साथ जमाएँ।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 851,
+      "protein": 57.0,
+      "carbs": 42.7,
+      "fat": 51.1
+    },
+    "translations": {
+      "fr": {
+        "title": "Tacos de birria",
+        "storySummary": "Ragoût de bœuf au piment de Jalisco, servi en tacos croustillants à tremper dans leur consommé."
+      },
+      "es": {
+        "title": "Tacos de birria",
+        "storySummary": "El guiso de chiles de Jalisco que en Tijuana se volvió taco dorado para mojar en su consomé."
+      },
+      "pt": {
+        "title": "Tacos de birria",
+        "storySummary": "Ensopado de carne com pimentas de Jalisco, servido em tacos crocantes para mergulhar no consomê."
+      },
+      "pcm": {
+        "title": "Birria Tacos",
+        "storySummary": "Jalisco pepper beef stew wey Tijuana people turn to crispy taco wey you dey dip inside the soup."
+      },
+      "hi": {
+        "title": "बिरिया टाको",
+        "storySummary": "जलिस्को का मिर्च वाला बीफ़ स्ट्यू, जिसे तिहुआना ने कुरकुरे टाको में बदला जो कोंसोमे में डुबोकर खाए जाते हैं।"
+      }
+    },
+    "relatedRecipeIds": [
+      "mexico-pozole",
+      "mexico-chiles-rellenos",
+      "jamaica-oxtail",
+      "nigeria-pepper-soup"
+    ]
+  },
+  {
+    "id": "mexico-chicken-enchiladas",
+    "countryId": "mexico",
+    "title": "Chicken Enchiladas Verdes",
+    "slug": "chicken-enchiladas",
+    "emoji": "🫔",
+    "imageUrl": "",
+    "difficulty": "beginner",
+    "prepMin": 25,
+    "cookMin": 50,
+    "servings": 4,
+    "story": "Enchiladas are as old as the tortilla itself: in the markets of Aztec Tenochtitlan, cooks rolled tortillas around fillings and drenched them in chile sauce. Enchiladas verdes, bathed in a tangy tomatillo and serrano salsa, are the everyday favourite of central Mexico — the dish grandmothers make when the family turns up hungry. Cool crema and salty queso fresco on top balance the bright green heat.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "main",
+    "tags": [
+      "chicken",
+      "comfort",
+      "spicy",
+      "baked",
+      "gluten-free"
+    ],
+    "spiceLevel": 2,
+    "ingredients": [
+      {
+        "key": "chicken",
+        "name": "Boneless chicken breasts or thighs",
+        "amount": 600,
+        "unit": "g",
+        "aisle": "meat",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 720,
+          "protein": 135,
+          "carbs": 0,
+          "fat": 16
+        },
+        "cost": {
+          "uk": 4.5,
+          "us": 6.0,
+          "ng": 6000,
+          "gh": 70
+        },
+        "nameTranslations": {
+          "fr": "Blancs ou cuisses de poulet désossés",
+          "es": "Pechugas o muslos de pollo sin hueso",
+          "pt": "Peito ou coxa de frango sem osso",
+          "pcm": "Chicken (no bone)",
+          "hi": "बोनलेस चिकन"
+        }
+      },
+      {
+        "key": "onion",
+        "name": "White onion",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 60,
+          "protein": 1.6,
+          "carbs": 14,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.5,
+          "ng": 300,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Oignon blanc",
+          "es": "Cebolla blanca",
+          "pt": "Cebola branca",
+          "pcm": "White onion",
+          "hi": "सफ़ेद प्याज़"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic",
+        "amount": 3,
+        "unit": "clove",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 13,
+          "protein": 0.6,
+          "carbs": 3,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.2,
+          "ng": 100,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Ail",
+          "es": "Ajo",
+          "pt": "Alho",
+          "pcm": "Garlic",
+          "hi": "लहसुन"
+        }
+      },
+      {
+        "key": "bay",
+        "name": "Bay leaves",
+        "amount": 2,
+        "unit": "piece",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1,
+          "protein": 0,
+          "carbs": 0.3,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Feuilles de laurier",
+          "es": "Hojas de laurel",
+          "pt": "Folhas de louro",
+          "pcm": "Bay leaf",
+          "hi": "तेज पत्ता"
+        }
+      },
+      {
+        "key": "tomatillo",
+        "name": "Tomatillos, husked",
+        "amount": 600,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": "mexico-tomatillo",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 192,
+          "protein": 5.8,
+          "carbs": 35,
+          "fat": 6
+        },
+        "cost": {
+          "uk": 3.0,
+          "us": 3.5,
+          "ng": 2500,
+          "gh": 25
+        },
+        "nameTranslations": {
+          "fr": "Tomatilles",
+          "es": "Tomates verdes",
+          "pt": "Tomatilhos",
+          "pcm": "Green husk tomato",
+          "hi": "टोमाटिलो"
+        }
+      },
+      {
+        "key": "serrano",
+        "name": "Serrano chiles",
+        "amount": 2,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "mexico-serrano-chile",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 4,
+          "protein": 0.2,
+          "carbs": 0.8,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.4,
+          "us": 0.3,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Piments serrano",
+          "es": "Chiles serranos",
+          "pt": "Pimentas serrano",
+          "pcm": "Serrano pepper",
+          "hi": "सेरानो मिर्च"
+        }
+      },
+      {
+        "key": "coriander",
+        "name": "Fresh coriander (cilantro)",
+        "amount": 1,
+        "unit": "bunch",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 7,
+          "protein": 0.6,
+          "carbs": 1,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.7,
+          "us": 0.8,
+          "ng": 300,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Coriandre fraîche",
+          "es": "Cilantro",
+          "pt": "Coentro",
+          "pcm": "Fresh coriander",
+          "hi": "हरा धनिया"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "Vegetable oil",
+        "amount": 3,
+        "unit": "tbsp",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 400,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 45
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.2,
+          "ng": 300,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Huile végétale",
+          "es": "Aceite vegetal",
+          "pt": "Óleo vegetal",
+          "pcm": "Vegetable oil",
+          "hi": "रिफ़ाइंड तेल"
+        }
+      },
+      {
+        "key": "tortillas",
+        "name": "Corn tortillas",
+        "amount": 12,
+        "unit": "piece",
+        "aisle": "bakery",
+        "pantryId": "mexico-corn-tortillas",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 650,
+          "protein": 17,
+          "carbs": 134,
+          "fat": 8
+        },
+        "cost": {
+          "uk": 1.75,
+          "us": 2.3,
+          "ng": 3000,
+          "gh": 35
+        },
+        "nameTranslations": {
+          "fr": "Tortillas de maïs",
+          "es": "Tortillas de maíz",
+          "pt": "Tortilhas de milho",
+          "pcm": "Corn tortilla",
+          "hi": "मक्के की टॉर्टिया"
+        }
+      },
+      {
+        "key": "crema",
+        "name": "Crema mexicana (or crème fraîche)",
+        "amount": 120,
+        "unit": "ml",
+        "aisle": "dairy",
+        "pantryId": "mexico-crema-mexicana",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 360,
+          "protein": 3,
+          "carbs": 4,
+          "fat": 36
+        },
+        "cost": {
+          "uk": 1.0,
+          "us": 2.0,
+          "ng": 2000,
+          "gh": 25
+        },
+        "nameTranslations": {
+          "fr": "Crème mexicaine",
+          "es": "Crema mexicana",
+          "pt": "Creme mexicano",
+          "pcm": "Mexican cream",
+          "hi": "मैक्सिकन क्रीम"
+        }
+      },
+      {
+        "key": "queso-fresco",
+        "name": "Queso fresco, crumbled",
+        "amount": 100,
+        "unit": "g",
+        "aisle": "dairy",
+        "pantryId": "mexico-queso-fresco",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 300,
+          "protein": 18,
+          "carbs": 3,
+          "fat": 24
+        },
+        "cost": {
+          "uk": 1.2,
+          "us": 2.0,
+          "ng": 800,
+          "gh": 12
+        },
+        "nameTranslations": {
+          "fr": "Queso fresco émietté",
+          "es": "Queso fresco desmoronado",
+          "pt": "Queijo fresco esfarelado",
+          "pcm": "Soft white cheese (wara)",
+          "hi": "क्वेसो फ्रेस्को"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "Salt",
+        "amount": 1,
+        "unit": "to taste",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.05,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Sel",
+          "es": "Sal",
+          "pt": "Sal",
+          "pcm": "Salt",
+          "hi": "नमक"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Put the chicken in a saucepan with half the onion, 2 garlic cloves, the bay leaves and 1 teaspoon of salt. Cover with cold water by 2 cm, bring to the boil, then lower the heat and simmer gently for 20 minutes until cooked through.",
+        "chefInstruction": "Poach chicken with ½ onion, garlic, bay, salt. Simmer 20 min.",
+        "timerSec": 1200,
+        "tip": "Starting in cold water keeps the chicken juicy — and gives you a light broth for the sauce.",
+        "alerts": [
+          {
+            "atSec": 600,
+            "message": "Skim off any grey foam from the surface now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mettez le poulet dans une casserole avec la moitié de l'oignon, 2 gousses d'ail, le laurier et 1 cuillère à café de sel. Couvrez d'eau froide, portez à ébullition puis laissez frémir 20 minutes.",
+            "chefInstruction": "Pocher le poulet avec oignon, ail, laurier, sel. 20 min.",
+            "tip": "Partir à l'eau froide garde le poulet moelleux et donne un bouillon léger pour la sauce.",
+            "alerts": [
+              "Écumez la mousse grise maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Pon el pollo en una olla con media cebolla, 2 dientes de ajo, el laurel y 1 cucharadita de sal. Cúbrelo con agua fría, lleva a hervor y cocina a fuego bajo 20 minutos.",
+            "chefInstruction": "Cocer el pollo con cebolla, ajo, laurel y sal. 20 min.",
+            "tip": "Empezar en agua fría deja el pollo jugoso y te da un caldo ligero para la salsa.",
+            "alerts": [
+              "Retira la espuma gris de la superficie ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Coloque o frango numa panela com metade da cebola, 2 dentes de alho, o louro e 1 colher de chá de sal. Cubra com água fria, leve a ferver e cozinhe em fogo baixo por 20 minutos.",
+            "chefInstruction": "Cozinhar o frango com cebola, alho, louro e sal. 20 min.",
+            "tip": "Começar em água fria deixa o frango suculento e dá um caldo leve para o molho.",
+            "alerts": [
+              "Retire a espuma cinzenta da superfície agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Put the chicken for pot with half onion, 2 garlic, bay leaf and 1 teaspoon salt. Pour cold water cover am, make e boil, then reduce fire make e cook small small for 20 minutes.",
+            "chefInstruction": "Boil chicken with onion, garlic, bay leaf, salt. 20 min.",
+            "tip": "To start with cold water dey keep the chicken soft — and you go get light stock for the sauce.",
+            "alerts": [
+              "Remove the grey foam for top now"
+            ]
+          },
+          "hi": {
+            "instruction": "चिकन को आधे प्याज़, 2 लहसुन की कलियों, तेज पत्ते और 1 छोटा चम्मच नमक के साथ पतीले में रखें। ठंडा पानी डालकर उबाल आने दें, फिर धीमी आँच पर 20 मिनट पकाएँ।",
+            "chefInstruction": "चिकन को प्याज़, लहसुन, तेज पत्ता, नमक के साथ 20 मिनट उबालें।",
+            "tip": "ठंडे पानी से शुरू करने पर चिकन रसीला रहता है और सॉस के लिए हल्का शोरबा भी मिलता है।",
+            "alerts": [
+              "अब ऊपर का भूरा झाग निकाल दें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Turn off the heat and let the chicken cool in its broth for 10 minutes. Lift it out, shred it with two forks and season with a pinch of salt. Keep 250 ml of the broth for the sauce.",
+        "chefInstruction": "Rest chicken 10 min in broth, shred. Save 250 ml broth.",
+        "timerSec": 600,
+        "tip": "Cooling in the broth stops the chicken drying out.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Éteignez le feu et laissez le poulet tiédir 10 minutes dans son bouillon. Effilochez-le à la fourchette et salez légèrement. Gardez 250 ml de bouillon.",
+            "chefInstruction": "Reposer 10 min, effilocher. Garder 250 ml de bouillon.",
+            "tip": "Refroidir dans le bouillon empêche le poulet de se dessécher.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Apaga el fuego y deja que el pollo repose 10 minutos en su caldo. Sácalo, deshébralo y sazónalo con una pizca de sal. Guarda 250 ml del caldo.",
+            "chefInstruction": "Reposar 10 min, deshebrar. Guardar 250 ml de caldo.",
+            "tip": "Enfriarlo en el caldo evita que se reseque.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Desligue o fogo e deixe o frango descansar 10 minutos no caldo. Retire, desfie e tempere com uma pitada de sal. Reserve 250 ml do caldo.",
+            "chefInstruction": "Descansar 10 min, desfiar. Reservar 250 ml de caldo.",
+            "tip": "Esfriar no caldo evita que o frango resseque.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Off the fire, leave the chicken inside the stock for 10 minutes make e cool small. Comot am, scatter am with fork, add small salt. Keep 250 ml of the stock.",
+            "chefInstruction": "Rest chicken 10 min, scatter am. Keep 250 ml stock.",
+            "tip": "If e cool inside the stock, e no go dry.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "आँच बंद करें और चिकन को 10 मिनट शोरबे में ठंडा होने दें। निकालकर काँटों से रेशे करें और थोड़ा नमक डालें। 250 मिली शोरबा बचा लें।",
+            "chefInstruction": "चिकन 10 मिनट शोरबे में रखें, रेशे करें। 250 मिली शोरबा रखें।",
+            "tip": "शोरबे में ठंडा होने से चिकन सूखता नहीं।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Peel the papery husks off the tomatillos and rinse off the sticky coating. Put them in a pan with the serrano chiles, cover with water and simmer for about 10 minutes, until they turn from bright to olive green and soften.",
+        "chefInstruction": "Husk, rinse, simmer tomatillos + serranos 10 min.",
+        "timerSec": 600,
+        "tip": "Pull them out as soon as they change colour — overcooked tomatillos burst and the sauce turns watery.",
+        "alerts": [
+          {
+            "atSec": 300,
+            "message": "Turn the tomatillos over so they cook evenly"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Retirez l'enveloppe des tomatilles et rincez-les. Mettez-les avec les piments serrano dans une casserole d'eau et laissez frémir environ 10 minutes, jusqu'à ce qu'elles passent du vert vif au vert olive.",
+            "chefInstruction": "Éplucher, rincer, cuire tomatilles + serranos 10 min.",
+            "tip": "Sortez-les dès qu'elles changent de couleur, sinon elles éclatent et la sauce devient aqueuse.",
+            "alerts": [
+              "Retournez les tomatilles pour une cuisson égale"
+            ]
+          },
+          "es": {
+            "instruction": "Quita la cáscara a los tomates verdes y enjuágalos. Ponlos en una olla con los chiles serranos, cúbrelos con agua y hiérvelos unos 10 minutos, hasta que pasen de verde brillante a verde olivo.",
+            "chefInstruction": "Pelar, enjuagar y hervir tomates y serranos 10 min.",
+            "tip": "Sácalos en cuanto cambien de color: si se revientan, la salsa queda aguada.",
+            "alerts": [
+              "Voltea los tomates para que se cuezan parejo"
+            ]
+          },
+          "pt": {
+            "instruction": "Tire a casca dos tomatilhos e lave. Coloque numa panela com as pimentas serrano, cubra com água e cozinhe por cerca de 10 minutos, até mudarem de verde vivo para verde-oliva.",
+            "chefInstruction": "Descascar, lavar, cozinhar tomatilhos e serranos 10 min.",
+            "tip": "Retire assim que mudarem de cor; se estourarem, o molho fica aguado.",
+            "alerts": [
+              "Vire os tomatilhos para cozinharem por igual"
+            ]
+          },
+          "pcm": {
+            "instruction": "Peel the paper skin comot from the tomatillo, wash the gum off. Put am for pot with the serrano pepper, pour water cover am, boil am about 10 minutes until the colour change from bright green to dull green.",
+            "chefInstruction": "Peel, wash, boil tomatillo + serrano 10 min.",
+            "tip": "Comot dem once colour change — if dem burst, the sauce go watery.",
+            "alerts": [
+              "Turn the tomatillo make all side cook"
+            ]
+          },
+          "hi": {
+            "instruction": "टोमाटिलो के कागज़ी छिलके उतारें और चिपचिपी परत धो दें। इन्हें सेरानो मिर्च के साथ पानी में लगभग 10 मिनट उबालें, जब तक रंग चमकीले हरे से जैतूनी हरा न हो जाए।",
+            "chefInstruction": "टोमाटिलो छीलें, धोएँ, सेरानो के साथ 10 मिनट उबालें।",
+            "tip": "रंग बदलते ही निकाल लें — ज़्यादा पकने पर फट जाते हैं और सॉस पानीदार हो जाती है।",
+            "alerts": [
+              "टोमाटिलो पलटें ताकि बराबर पकें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Drain the tomatillos and serranos and blend them with 1 garlic clove, a quarter of the onion, half the coriander, the 250 ml of reserved broth and 1 teaspoon of salt until smooth, about 1 minute.",
+        "chefInstruction": "Blend tomatillos, serranos, garlic, ¼ onion, coriander, broth, salt.",
+        "timerSec": 0,
+        "tip": "Taste the raw sauce for heat now; add another serrano if you want it spicier.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Égouttez et mixez tomatilles et piments avec 1 gousse d'ail, un quart d'oignon, la moitié de la coriandre, les 250 ml de bouillon et 1 cuillère à café de sel, environ 1 minute.",
+            "chefInstruction": "Mixer tomatilles, piments, ail, oignon, coriandre, bouillon, sel.",
+            "tip": "Goûtez le piquant maintenant ; ajoutez un serrano si vous l'aimez plus relevé.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Escurre y licúa los tomates y chiles con 1 diente de ajo, un cuarto de cebolla, la mitad del cilantro, los 250 ml de caldo y 1 cucharadita de sal, como 1 minuto.",
+            "chefInstruction": "Licuar tomate, chile, ajo, cebolla, cilantro, caldo y sal.",
+            "tip": "Prueba el picor ahora; agrega otro serrano si lo quieres más picoso.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Escorra e bata os tomatilhos e pimentas com 1 dente de alho, um quarto da cebola, metade do coentro, os 250 ml de caldo e 1 colher de chá de sal, cerca de 1 minuto.",
+            "chefInstruction": "Bater tomatilho, pimenta, alho, cebola, coentro, caldo e sal.",
+            "tip": "Prove a ardência agora; junte outra serrano se quiser mais picante.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Drain am, blend the tomatillo and pepper with 1 garlic, quarter onion, half of the coriander, the 250 ml stock and 1 teaspoon salt, about 1 minute.",
+            "chefInstruction": "Blend tomatillo, pepper, garlic, onion, coriander, stock, salt.",
+            "tip": "Taste the pepper level now; add another serrano if you want am hotter.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "पानी निकालकर टोमाटिलो और मिर्च को 1 लहसुन, चौथाई प्याज़, आधा धनिया, 250 मिली शोरबा और 1 छोटा चम्मच नमक के साथ लगभग 1 मिनट पीसें।",
+            "chefInstruction": "टोमाटिलो, मिर्च, लहसुन, प्याज़, धनिया, शोरबा, नमक पीसें।",
+            "tip": "अभी तीखापन चखें; ज़्यादा तीखा चाहिए तो एक और सेरानो डालें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Heat 1 tablespoon of oil in a wide pan over medium-high heat. Pour in the sauce all at once (stand back, it splutters) and simmer for 8 minutes, until it darkens slightly and coats the back of a spoon.",
+        "chefInstruction": "Fry sauce in 1 tbsp oil, simmer 8 min to thicken.",
+        "timerSec": 480,
+        "tip": "'Frying' the salsa is the Mexican trick that turns a raw-tasting purée into a rich, rounded sauce.",
+        "alerts": [
+          {
+            "atSec": 240,
+            "message": "Stir and scrape the bottom; taste for salt now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Faites chauffer 1 cuillère à soupe d'huile dans une sauteuse. Versez la sauce d'un coup (attention aux projections) et laissez mijoter 8 minutes jusqu'à ce qu'elle épaississe.",
+            "chefInstruction": "Frire la sauce dans 1 c. à soupe d'huile, 8 min.",
+            "tip": "« Frire » la salsa est l'astuce mexicaine qui la rend ronde et profonde.",
+            "alerts": [
+              "Remuez et raclez le fond ; goûtez le sel maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Calienta 1 cucharada de aceite en una cacerola ancha. Vierte la salsa de golpe (cuidado, salpica) y déjala hervir 8 minutos, hasta que se oscurezca un poco y espese.",
+            "chefInstruction": "Freír la salsa en 1 cda de aceite y cocinar 8 min.",
+            "tip": "Freír la salsa es el truco mexicano que le quita el sabor crudo.",
+            "alerts": [
+              "Mueve y raspa el fondo; prueba de sal ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Aqueça 1 colher de sopa de óleo numa panela larga. Despeje o molho de uma vez (cuidado, espirra) e cozinhe 8 minutos, até escurecer um pouco e engrossar.",
+            "chefInstruction": "Fritar o molho em 1 colher de óleo, 8 min.",
+            "tip": "'Fritar' o molho é o truque mexicano que tira o gosto cru.",
+            "alerts": [
+              "Mexa e raspe o fundo; prove o sal agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Heat 1 tablespoon oil for wide pan. Pour the sauce enter one time (stand back, e go splash) and cook am 8 minutes until e thick small and colour darken.",
+            "chefInstruction": "Fry sauce for 1 tbsp oil, cook 8 min.",
+            "tip": "To fry the salsa na Mexican style wey dey comot the raw taste.",
+            "alerts": [
+              "Stir am, scrape the bottom; taste salt now"
+            ]
+          },
+          "hi": {
+            "instruction": "चौड़ी कड़ाही में 1 बड़ा चम्मच तेल गरम करें। सॉस एक साथ डालें (छींटे पड़ेंगे) और 8 मिनट पकाएँ जब तक थोड़ा गाढ़ा और गहरा न हो जाए।",
+            "chefInstruction": "1 बड़ा चम्मच तेल में सॉस डालें, 8 मिनट पकाएँ।",
+            "tip": "सॉस को 'तड़का' देना ही मैक्सिकन तरीका है जो कच्चापन हटाता है।",
+            "alerts": [
+              "हिलाएँ, तला खुरचें; अब नमक चखें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 6,
+        "instruction": "Heat the remaining 2 tablespoons of oil in a frying pan over medium heat. Pass each tortilla through the hot oil for about 5 seconds per side, just to soften it, then drain on kitchen paper.",
+        "chefInstruction": "Flash-fry each tortilla 5 sec per side to soften.",
+        "timerSec": 180,
+        "tip": "This quick fry stops the tortillas tearing when you roll them and keeps them from going soggy in the sauce.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Faites chauffer les 2 cuillères à soupe d'huile restantes. Passez chaque tortilla 5 secondes par face dans l'huile chaude pour l'assouplir, puis égouttez sur du papier absorbant.",
+            "chefInstruction": "Passer chaque tortilla 5 s par face dans l'huile.",
+            "tip": "Ce passage évite que les tortillas se déchirent ou ramollissent dans la sauce.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Calienta las 2 cucharadas de aceite restantes. Pasa cada tortilla por el aceite caliente unos 5 segundos por lado, solo para suavizarla, y escúrrela en papel.",
+            "chefInstruction": "Pasar cada tortilla 5 s por lado en aceite.",
+            "tip": "Así no se rompen al enrollar ni se deshacen en la salsa.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Aqueça as 2 colheres de óleo restantes. Passe cada tortilha no óleo quente cerca de 5 segundos de cada lado, só para amaciar, e escorra em papel.",
+            "chefInstruction": "Passar cada tortilha 5 s de cada lado no óleo.",
+            "tip": "Assim não rasgam ao enrolar nem desmancham no molho.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Heat the remaining 2 tablespoon oil. Pass each tortilla inside the hot oil about 5 seconds each side to soften am, then drain am for paper towel.",
+            "chefInstruction": "Pass each tortilla for hot oil 5 sec each side.",
+            "tip": "This one dey stop the tortilla from tearing when you roll am.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "बचा 2 बड़े चम्मच तेल गरम करें। हर टॉर्टिया को हर तरफ़ लगभग 5 सेकंड गरम तेल में डालें ताकि नरम हो जाए, फिर काग़ज़ पर निकालें।",
+            "chefInstruction": "हर टॉर्टिया 5 सेकंड प्रति तरफ़ तेल में नरम करें।",
+            "tip": "इससे रोल करते समय टॉर्टिया फटती नहीं और सॉस में गलती नहीं।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 7,
+        "instruction": "Heat the oven to 180°C (160°C fan). Dip each tortilla in the green sauce, fill with a line of chicken, roll it up and lay it seam-side down in a baking dish. Pour the remaining sauce over and bake for 10 minutes until bubbling.",
+        "chefInstruction": "Dip, fill, roll. Cover with sauce, bake 180°C 10 min.",
+        "timerSec": 600,
+        "tip": "In many Mexican homes enchiladas aren't baked at all — if you're hungry, just pour hot sauce over and serve.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Préchauffez le four à 180 °C. Trempez chaque tortilla dans la sauce verte, garnissez de poulet, roulez et rangez dans un plat, jointure dessous. Nappez du reste de sauce et enfournez 10 minutes.",
+            "chefInstruction": "Tremper, garnir, rouler. Napper, four 180 °C 10 min.",
+            "tip": "Dans beaucoup de foyers mexicains on ne les passe même pas au four : sauce chaude et on mange.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Calienta el horno a 180 °C. Pasa cada tortilla por la salsa verde, rellénala de pollo, enróllala y acomódala en un refractario. Báñalas con el resto de la salsa y hornea 10 minutos.",
+            "chefInstruction": "Bañar, rellenar, enrollar. Cubrir con salsa, hornear 180 °C 10 min.",
+            "tip": "En muchas casas mexicanas ni se hornean: salsa caliente encima y a comer.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Aqueça o forno a 180 °C. Passe cada tortilha no molho verde, recheie com frango, enrole e arrume numa travessa. Cubra com o restante do molho e asse 10 minutos.",
+            "chefInstruction": "Molhar, rechear, enrolar. Cobrir com molho, forno 180 °C 10 min.",
+            "tip": "Em muitas casas mexicanas nem vão ao forno: molho quente por cima e pronto.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Heat oven to 180°C. Dip each tortilla inside the green sauce, put chicken inside, roll am, arrange am for baking dish. Pour the remaining sauce on top and bake 10 minutes.",
+            "chefInstruction": "Dip, fill, roll. Pour sauce, bake 180°C 10 min.",
+            "tip": "Plenty Mexican houses no even dey bake am — dem just pour hot sauce and chop.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "ओवन 180°C पर गरम करें। हर टॉर्टिया हरी सॉस में डुबोएँ, चिकन भरें, रोल करें और बेकिंग डिश में रखें। बची सॉस ऊपर डालकर 10 मिनट बेक करें।",
+            "chefInstruction": "डुबोएँ, भरें, रोल करें। सॉस डालकर 180°C पर 10 मिनट बेक करें।",
+            "tip": "कई मैक्सिकन घरों में इन्हें बेक भी नहीं करते — गरम सॉस डालो और खाओ।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 8,
+        "instruction": "Drizzle the enchiladas with crema, scatter over the crumbled queso fresco, thin slices of the remaining onion and the rest of the coriander. Serve immediately, two or three per person.",
+        "chefInstruction": "Top with crema, queso fresco, onion, coriander. Serve.",
+        "timerSec": 0,
+        "tip": "Refried beans and Mexican red rice on the side make this a full comida.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Arrosez de crème, parsemez de queso fresco, de fines lamelles d'oignon et du reste de coriandre. Servez aussitôt, deux ou trois par personne.",
+            "chefInstruction": "Crème, fromage, oignon, coriandre. Servir.",
+            "tip": "Haricots refrits et riz rouge à côté en font un vrai repas.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Báñalas con crema, espolvorea el queso fresco, rodajas finas de cebolla y el resto del cilantro. Sirve de inmediato, dos o tres por persona.",
+            "chefInstruction": "Crema, queso, cebolla y cilantro. Servir.",
+            "tip": "Con frijoles refritos y arroz rojo se vuelve una comida completa.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Regue com creme, espalhe o queijo fresco, fatias finas de cebola e o resto do coentro. Sirva na hora, duas ou três por pessoa.",
+            "chefInstruction": "Creme, queijo, cebola e coentro. Servir.",
+            "tip": "Com feijão refrito e arroz vermelho vira uma refeição completa.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Pour cream on top, scatter the soft cheese, thin onion and remaining coriander. Serve am sharp sharp, two or three for each person.",
+            "chefInstruction": "Top with cream, cheese, onion, coriander. Serve.",
+            "tip": "Refried beans and red rice for side go make am full meal.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "ऊपर क्रीम डालें, क्वेसो फ्रेस्को, पतले कटे प्याज़ और बचा धनिया छिड़कें। तुरंत परोसें, हर व्यक्ति को दो-तीन।",
+            "chefInstruction": "क्रीम, चीज़, प्याज़, धनिया डालकर परोसें।",
+            "tip": "साथ में रिफ़्राइड बीन्स और लाल चावल से पूरा भोजन बनता है।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 677,
+      "protein": 45.4,
+      "carbs": 48.8,
+      "fat": 33.9
+    },
+    "translations": {
+      "fr": {
+        "title": "Enchiladas vertes au poulet",
+        "storySummary": "Tortillas roulées au poulet, nappées de sauce tomatille-piment, le plat familial du centre du Mexique."
+      },
+      "es": {
+        "title": "Enchiladas verdes de pollo",
+        "storySummary": "Tortillas rellenas de pollo bañadas en salsa verde, el plato de diario de las abuelas del centro de México."
+      },
+      "pt": {
+        "title": "Enchiladas verdes de frango",
+        "storySummary": "Tortilhas recheadas de frango cobertas com molho de tomatilho, o prato do dia a dia do centro do México."
+      },
+      "pcm": {
+        "title": "Chicken Enchiladas (Green)",
+        "storySummary": "Tortilla wey dem roll with chicken and pour green tomatillo sauce — na grandma everyday food for Mexico."
+      },
+      "hi": {
+        "title": "चिकन एनचिलाडा वर्देस",
+        "storySummary": "चिकन से भरी टॉर्टिया हरी टोमाटिलो सॉस में, मध्य मेक्सिको का रोज़ाना का घरेलू व्यंजन।"
+      }
+    },
+    "relatedRecipeIds": [
+      "mexico-chiles-rellenos",
+      "mexico-birria-tacos",
+      "india-butter-chicken",
+      "uk-chicken-tikka-masala"
+    ]
+  },
+  {
+    "id": "mexico-guacamole-chips",
+    "countryId": "mexico",
+    "title": "Guacamole & Totopos",
+    "slug": "guacamole-chips",
+    "emoji": "🥑",
+    "imageUrl": "",
+    "difficulty": "beginner",
+    "prepMin": 20,
+    "cookMin": 10,
+    "servings": 4,
+    "story": "The Aztecs called it ahuacamolli — avocado sauce — and pounded it in stone molcajetes long before the Spanish arrived. Today it sits on nearly every Mexican table, scooped up with totopos, crisp chips fried from yesterday's tortillas. It is the dish that teaches the most Mexican lesson of all: simple ingredients, treated with care, served right away.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "snack",
+    "tags": [
+      "vegan",
+      "vegetarian",
+      "quick",
+      "party",
+      "healthy",
+      "gluten-free",
+      "fried"
+    ],
+    "spiceLevel": 2,
+    "ingredients": [
+      {
+        "key": "avocado",
+        "name": "Ripe Hass avocados",
+        "amount": 3,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 720,
+          "protein": 9,
+          "carbs": 38,
+          "fat": 66
+        },
+        "cost": {
+          "uk": 2.4,
+          "us": 3.0,
+          "ng": 3000,
+          "gh": 30
+        },
+        "nameTranslations": {
+          "fr": "Avocats Hass mûrs",
+          "es": "Aguacates Hass maduros",
+          "pt": "Abacates Hass maduros",
+          "pcm": "Ripe avocado (pear)",
+          "hi": "पके हास एवोकाडो"
+        }
+      },
+      {
+        "key": "onion",
+        "name": "White onion, finely chopped",
+        "amount": 50,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 20,
+          "protein": 0.5,
+          "carbs": 4.7,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.15,
+          "us": 0.2,
+          "ng": 100,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Oignon blanc haché",
+          "es": "Cebolla blanca picada",
+          "pt": "Cebola branca picada",
+          "pcm": "Chopped white onion",
+          "hi": "बारीक कटा सफ़ेद प्याज़"
+        }
+      },
+      {
+        "key": "serrano",
+        "name": "Serrano chile",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "mexico-serrano-chile",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 2,
+          "protein": 0.1,
+          "carbs": 0.4,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.15,
+          "ng": 100,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Piment serrano",
+          "es": "Chile serrano",
+          "pt": "Pimenta serrano",
+          "pcm": "Serrano pepper",
+          "hi": "सेरानो मिर्च"
+        }
+      },
+      {
+        "key": "tomato",
+        "name": "Ripe tomato",
+        "amount": 120,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 22,
+          "protein": 1,
+          "carbs": 4.7,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.4,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Tomate mûre",
+          "es": "Jitomate maduro",
+          "pt": "Tomate maduro",
+          "pcm": "Tomato",
+          "hi": "पका टमाटर"
+        }
+      },
+      {
+        "key": "coriander",
+        "name": "Fresh coriander (cilantro)",
+        "amount": 0.5,
+        "unit": "bunch",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 4,
+          "protein": 0.3,
+          "carbs": 0.5,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.35,
+          "us": 0.4,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Coriandre fraîche",
+          "es": "Cilantro",
+          "pt": "Coentro",
+          "pcm": "Fresh coriander",
+          "hi": "हरा धनिया"
+        }
+      },
+      {
+        "key": "lime",
+        "name": "Lime",
+        "amount": 1,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 20,
+          "protein": 0.5,
+          "carbs": 7,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.3,
+          "ng": 200,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Citron vert",
+          "es": "Limón",
+          "pt": "Limão",
+          "pcm": "Lime",
+          "hi": "नींबू"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "Flaky or coarse salt",
+        "amount": 1,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.05,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Sel en flocons",
+          "es": "Sal de grano",
+          "pt": "Sal grosso",
+          "pcm": "Salt",
+          "hi": "मोटा नमक"
+        }
+      },
+      {
+        "key": "tortillas",
+        "name": "Corn tortillas (a day old is best)",
+        "amount": 10,
+        "unit": "piece",
+        "aisle": "bakery",
+        "pantryId": "mexico-corn-tortillas",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 540,
+          "protein": 14,
+          "carbs": 112,
+          "fat": 7
+        },
+        "cost": {
+          "uk": 1.5,
+          "us": 1.9,
+          "ng": 2500,
+          "gh": 30
+        },
+        "nameTranslations": {
+          "fr": "Tortillas de maïs",
+          "es": "Tortillas de maíz",
+          "pt": "Tortilhas de milho",
+          "pcm": "Corn tortilla",
+          "hi": "मक्के की टॉर्टिया"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "Vegetable oil, for frying",
+        "amount": 500,
+        "unit": "ml",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 360,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 40
+        },
+        "cost": {
+          "uk": 1.2,
+          "us": 1.5,
+          "ng": 2000,
+          "gh": 20
+        },
+        "nameTranslations": {
+          "fr": "Huile végétale pour friture",
+          "es": "Aceite vegetal para freír",
+          "pt": "Óleo vegetal para fritar",
+          "pcm": "Oil for frying",
+          "hi": "तलने का तेल"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Stack the tortillas and cut them into 6 wedges each, like a pizza. Spread them out on a tray and leave to dry for 10 minutes — slightly dry tortillas fry crisper and absorb less oil.",
+        "chefInstruction": "Cut tortillas into 6 wedges. Air-dry 10 min.",
+        "timerSec": 600,
+        "tip": "Day-old tortillas are perfect here; this is how Mexican kitchens use up yesterday's stack.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Empilez les tortillas et coupez-les en 6 triangles, comme une pizza. Étalez-les et laissez sécher 10 minutes : plus sèches, elles frient mieux et boivent moins d'huile.",
+            "chefInstruction": "Couper en 6 triangles. Sécher 10 min.",
+            "tip": "Les tortillas de la veille sont parfaites : c'est ainsi qu'on les recycle au Mexique.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Apila las tortillas y córtalas en 6 triángulos, como pizza. Extiéndelas en una charola y déjalas orear 10 minutos: así quedan más crujientes y absorben menos aceite.",
+            "chefInstruction": "Cortar en 6 triángulos. Orear 10 min.",
+            "tip": "Las tortillas del día anterior son ideales; así se aprovechan en casa.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Empilhe as tortilhas e corte cada uma em 6 triângulos, como pizza. Espalhe numa assadeira e deixe secar 10 minutos: ficam mais crocantes e absorvem menos óleo.",
+            "chefInstruction": "Cortar em 6 triângulos. Secar 10 min.",
+            "tip": "Tortilhas do dia anterior são perfeitas; é assim que se aproveitam no México.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Pack the tortilla together, cut each one to 6 pieces like pizza. Spread dem for tray make dem dry for 10 minutes — dry tortilla go fry crispy pass and no go drink oil.",
+            "chefInstruction": "Cut tortilla to 6 pieces. Leave am dry 10 min.",
+            "tip": "Yesterday tortilla na the best for this one.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "टॉर्टिया एक के ऊपर एक रखकर पिज़्ज़ा की तरह 6 तिकोने टुकड़ों में काटें। ट्रे पर फैलाकर 10 मिनट सूखने दें — थोड़ी सूखी टॉर्टिया ज़्यादा कुरकुरी तलती है और कम तेल सोखती है।",
+            "chefInstruction": "टॉर्टिया के 6 तिकोने काटें। 10 मिनट सुखाएँ।",
+            "tip": "एक दिन पुरानी टॉर्टिया इसके लिए सबसे अच्छी है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Pour the oil into a deep, heavy pan to a depth of about 3 cm and heat over medium-high heat to 180°C, about 8 minutes. Line a tray with kitchen paper.",
+        "chefInstruction": "Heat 3 cm oil to 180°C, about 8 min.",
+        "timerSec": 480,
+        "tip": "No thermometer? Drop in one wedge: it should sizzle immediately and float within a few seconds.",
+        "alerts": [
+          {
+            "atSec": 360,
+            "message": "Test the oil with one wedge now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Versez l'huile sur environ 3 cm dans une casserole profonde et chauffez à 180 °C, environ 8 minutes. Préparez un plateau avec du papier absorbant.",
+            "chefInstruction": "Chauffer 3 cm d'huile à 180 °C, 8 min.",
+            "tip": "Sans thermomètre : plongez un triangle, il doit grésiller tout de suite.",
+            "alerts": [
+              "Testez l'huile avec un triangle maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Vierte el aceite en una olla honda, unos 3 cm, y caliéntalo a fuego medio-alto a 180 °C, unos 8 minutos. Prepara una charola con papel absorbente.",
+            "chefInstruction": "Calentar 3 cm de aceite a 180 °C, 8 min.",
+            "tip": "¿Sin termómetro? Echa un triángulo: debe burbujear de inmediato.",
+            "alerts": [
+              "Prueba el aceite con un triángulo ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Coloque cerca de 3 cm de óleo numa panela funda e aqueça em fogo médio-alto até 180 °C, cerca de 8 minutos. Forre uma bandeja com papel.",
+            "chefInstruction": "Aquecer 3 cm de óleo a 180 °C, 8 min.",
+            "tip": "Sem termômetro? Jogue um triângulo: deve chiar na hora.",
+            "alerts": [
+              "Teste o óleo com um triângulo agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Pour oil for deep pot reach about 3 cm, heat am for medium-high fire reach 180°C, about 8 minutes. Put paper towel for tray.",
+            "chefInstruction": "Heat 3 cm oil to 180°C, 8 min.",
+            "tip": "No thermometer? Drop one piece: e suppose sizzle sharp sharp.",
+            "alerts": [
+              "Test the oil with one piece now"
+            ]
+          },
+          "hi": {
+            "instruction": "गहरे भारी बर्तन में लगभग 3 सेमी तेल डालें और मध्यम-तेज़ आँच पर 180°C तक लगभग 8 मिनट गरम करें। ट्रे पर किचन पेपर बिछाएँ।",
+            "chefInstruction": "3 सेमी तेल 180°C तक 8 मिनट गरम करें।",
+            "tip": "थर्मामीटर नहीं? एक टुकड़ा डालें: तुरंत छनछनाना चाहिए।",
+            "alerts": [
+              "अब एक टुकड़ा डालकर तेल जाँचें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Fry the wedges in batches for about 2 minutes, until golden and the bubbling slows down. Lift out onto the paper and sprinkle with salt while still hot. Repeat with the rest.",
+        "chefInstruction": "Fry wedges in batches 2 min until golden. Salt hot.",
+        "timerSec": 120,
+        "tip": "Salt them the second they come out of the oil — that's when it sticks.",
+        "alerts": [
+          {
+            "atSec": 60,
+            "message": "Stir the chips so they colour evenly"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Faites frire les triangles par fournées environ 2 minutes, jusqu'à ce qu'ils soient dorés et que le bouillonnement ralentisse. Égouttez et salez immédiatement.",
+            "chefInstruction": "Frire par fournées 2 min. Saler à chaud.",
+            "tip": "Salez dès la sortie de l'huile, c'est là que le sel accroche.",
+            "alerts": [
+              "Remuez les chips pour une couleur égale"
+            ]
+          },
+          "es": {
+            "instruction": "Fríe los triángulos por tandas unos 2 minutos, hasta que estén dorados y el burbujeo baje. Sácalos al papel y sálalos en caliente.",
+            "chefInstruction": "Freír por tandas 2 min. Salar en caliente.",
+            "tip": "Sálalos en cuanto salen del aceite: es cuando la sal se pega.",
+            "alerts": [
+              "Mueve los totopos para que se doren parejo"
+            ]
+          },
+          "pt": {
+            "instruction": "Frite os triângulos em levas por cerca de 2 minutos, até dourarem e o borbulhar diminuir. Escorra no papel e salgue ainda quente.",
+            "chefInstruction": "Fritar em levas 2 min. Salgar quente.",
+            "tip": "Salgue assim que saírem do óleo: é quando o sal gruda.",
+            "alerts": [
+              "Mexa os chips para dourarem por igual"
+            ]
+          },
+          "pcm": {
+            "instruction": "Fry the pieces small small about 2 minutes until dem golden and the bubbles reduce. Put dem for paper and sprinkle salt while dem still hot.",
+            "chefInstruction": "Fry 2 min till golden. Salt dem hot.",
+            "tip": "Salt dem the moment dem comot from oil — na that time salt dey hold.",
+            "alerts": [
+              "Stir the chips make dem brown everywhere"
+            ]
+          },
+          "hi": {
+            "instruction": "टुकड़ों को थोड़ा-थोड़ा करके लगभग 2 मिनट सुनहरा होने तक तलें, जब बुलबुले कम हो जाएँ। काग़ज़ पर निकालें और गरम रहते ही नमक छिड़कें।",
+            "chefInstruction": "बैच में 2 मिनट सुनहरा तलें। गरम पर नमक डालें।",
+            "tip": "तेल से निकलते ही नमक डालें — तभी चिपकता है।",
+            "alerts": [
+              "चिप्स हिलाएँ ताकि बराबर रंग आए"
+            ]
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Make the base: in a molcajete or a wide bowl, crush the chopped onion, finely chopped serrano (seeds removed if you like it mild), half the chopped coriander and the salt into a rough paste.",
+        "chefInstruction": "Crush onion, serrano, coriander, salt to a paste.",
+        "timerSec": 0,
+        "tip": "Grinding the aromatics first releases their oils so the flavour spreads through every bite of avocado.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Préparez la base : dans un molcajete ou un grand bol, écrasez l'oignon haché, le serrano finement haché (épépiné si vous l'aimez doux), la moitié de la coriandre et le sel en pâte grossière.",
+            "chefInstruction": "Écraser oignon, serrano, coriandre, sel en pâte.",
+            "tip": "Écraser d'abord les aromates libère leurs huiles dans tout le guacamole.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Haz la base: en un molcajete o tazón amplio, machaca la cebolla, el serrano picado (sin semillas si lo quieres suave), la mitad del cilantro y la sal hasta formar una pasta.",
+            "chefInstruction": "Machacar cebolla, serrano, cilantro y sal.",
+            "tip": "Moler primero los aromáticos reparte su sabor en todo el guacamole.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Faça a base: num pilão ou tigela larga, amasse a cebola, a serrano picada (sem sementes se quiser suave), metade do coentro e o sal até virar uma pasta.",
+            "chefInstruction": "Amassar cebola, serrano, coentro e sal.",
+            "tip": "Amassar os temperos primeiro espalha o sabor pelo guacamole todo.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Make the base: for mortar or wide bowl, crush the chopped onion, chopped serrano (remove seed if you no like hot), half of the coriander and salt till e be rough paste.",
+            "chefInstruction": "Crush onion, serrano, coriander, salt together.",
+            "tip": "To crush the spice first make the taste reach everywhere.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "बेस बनाएँ: मोल्काहेते या चौड़े कटोरे में कटा प्याज़, बारीक कटी सेरानो (हल्का चाहिए तो बीज निकालें), आधा धनिया और नमक कूटकर दरदरा पेस्ट बनाएँ।",
+            "chefInstruction": "प्याज़, सेरानो, धनिया, नमक कूटें।",
+            "tip": "पहले मसाले कूटने से उनका स्वाद पूरे ग्वाकामोले में फैलता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Halve the avocados, remove the stones and scoop the flesh into the bowl. Mash with a fork or the pestle, leaving it chunky — real guacamole has texture, not the smoothness of a purée.",
+        "chefInstruction": "Add avocado flesh, mash coarsely, keep it chunky.",
+        "timerSec": 0,
+        "tip": "A ripe avocado yields to gentle pressure near the stem; if it's hard, ripen it in a paper bag with a banana for a day.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Coupez les avocats en deux, retirez le noyau et ajoutez la chair. Écrasez grossièrement à la fourchette : un vrai guacamole garde des morceaux.",
+            "chefInstruction": "Ajouter l'avocat, écraser grossièrement.",
+            "tip": "Un avocat mûr cède sous une légère pression près de la queue.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Parte los aguacates, quita el hueso y pon la pulpa en el tazón. Machaca con tenedor o mano del molcajete, dejándolo con trozos: el guacamole de verdad tiene textura.",
+            "chefInstruction": "Agregar aguacate y machacar dejando trozos.",
+            "tip": "Un aguacate maduro cede un poco al presionar cerca del rabito.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Corte os abacates ao meio, tire o caroço e coloque a polpa na tigela. Amasse com garfo, deixando pedaços: guacamole de verdade tem textura.",
+            "chefInstruction": "Juntar o abacate e amassar grosseiramente.",
+            "tip": "Abacate maduro cede levemente ao apertar perto do cabo.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Cut the avocado half, remove the seed, scoop the inside put for bowl. Mash am with fork but leave some lumps — real guacamole get texture, e no be pap.",
+            "chefInstruction": "Add avocado, mash am rough, leave lumps.",
+            "tip": "Ripe avocado go soft small when you press am near the stem.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "एवोकाडो आधे काटें, गुठली निकालें और गूदा कटोरे में डालें। काँटे से दरदरा मसलें, टुकड़े रहने दें — असली ग्वाकामोले में बनावट होती है।",
+            "chefInstruction": "एवोकाडो डालें, दरदरा मसलें।",
+            "tip": "पका एवोकाडो डंठल के पास हल्का दबाने पर दबता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 6,
+        "instruction": "Seed and dice the tomato and fold it in with the rest of the coriander and the juice of the lime. Taste with a chip and adjust the salt and lime.",
+        "chefInstruction": "Fold in diced tomato, coriander, lime. Adjust salt.",
+        "timerSec": 0,
+        "tip": "Always taste guacamole with a chip, not a spoon — the chip is salty, so you'll season it just right.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Épépinez et coupez la tomate en dés, incorporez-la avec le reste de la coriandre et le jus du citron vert. Goûtez avec une chips et rectifiez.",
+            "chefInstruction": "Ajouter tomate, coriandre, citron vert. Rectifier.",
+            "tip": "Goûtez toujours avec une chips, pas une cuillère : elle est déjà salée.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Quita las semillas al jitomate, pícalo e incorpóralo con el resto del cilantro y el jugo del limón. Prueba con un totopo y ajusta sal y limón.",
+            "chefInstruction": "Agregar jitomate, cilantro y limón. Ajustar.",
+            "tip": "Prueba siempre con un totopo, no con cuchara: el totopo ya tiene sal.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Tire as sementes do tomate, corte em cubos e misture com o resto do coentro e o suco do limão. Prove com um chip e acerte o sal.",
+            "chefInstruction": "Juntar tomate, coentro e limão. Acertar.",
+            "tip": "Prove sempre com um chip, não com colher: o chip já é salgado.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Remove the tomato seed, dice am, mix am with the remaining coriander and lime juice. Taste with one chip and add salt or lime if e need.",
+            "chefInstruction": "Add tomato, coriander, lime. Adjust salt.",
+            "tip": "Always taste am with chip, no be spoon — the chip don already get salt.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "टमाटर के बीज निकालकर बारीक काटें और बचे धनिये व नींबू के रस के साथ मिलाएँ। एक चिप से चखकर नमक और नींबू ठीक करें।",
+            "chefInstruction": "टमाटर, धनिया, नींबू मिलाएँ। नमक ठीक करें।",
+            "tip": "हमेशा चिप से चखें, चम्मच से नहीं — चिप पहले से नमकीन है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 7,
+        "instruction": "Serve straight away with the warm chips. If you must wait, press cling film directly onto the surface of the guacamole to stop it browning, and keep it cool for up to 2 hours.",
+        "chefInstruction": "Serve at once with warm chips.",
+        "timerSec": 0,
+        "tip": "Leaving the stone in the bowl is a myth — it's air contact that browns guacamole, so cover the surface.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Servez aussitôt avec les chips tièdes. Pour patienter, posez du film alimentaire directement sur le guacamole et gardez-le au frais jusqu'à 2 heures.",
+            "chefInstruction": "Servir aussitôt avec les chips tièdes.",
+            "tip": "Le noyau dans le bol est un mythe : c'est l'air qui noircit l'avocat.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Sirve de inmediato con los totopos calientes. Si hay que esperar, pon plástico pegado a la superficie y guárdalo en frío hasta 2 horas.",
+            "chefInstruction": "Servir de inmediato con totopos calientes.",
+            "tip": "Lo del hueso en el guacamole es un mito: lo que lo oscurece es el aire.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Sirva na hora com os chips mornos. Se precisar esperar, cubra a superfície com filme plástico e guarde na geladeira até 2 horas.",
+            "chefInstruction": "Servir na hora com chips mornos.",
+            "tip": "Deixar o caroço é mito: é o ar que escurece o guacamole.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Serve am sharp sharp with the warm chips. If you must wait, press nylon wrap touch the guacamole top and keep am cool reach 2 hours.",
+            "chefInstruction": "Serve now with warm chips.",
+            "tip": "To put the seed inside no dey work — na air dey make am turn black, so cover the top.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "गरम चिप्स के साथ तुरंत परोसें। रुकना पड़े तो क्लिंग फ़िल्म सीधे ग्वाकामोले की सतह पर दबाएँ और 2 घंटे तक ठंडा रखें।",
+            "chefInstruction": "गरम चिप्स के साथ तुरंत परोसें।",
+            "tip": "गुठली रखने वाली बात मिथक है — हवा से रंग बदलता है, इसलिए सतह ढकें।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 422,
+      "protein": 6.3,
+      "carbs": 41.8,
+      "fat": 28.4
+    },
+    "translations": {
+      "fr": {
+        "title": "Guacamole et totopos",
+        "storySummary": "La sauce d'avocat aztèque, écrasée au molcajete et servie avec des chips de tortilla maison."
+      },
+      "es": {
+        "title": "Guacamole con totopos",
+        "storySummary": "El ahuacamolli de los aztecas, machacado en molcajete y servido con totopos recién fritos."
+      },
+      "pt": {
+        "title": "Guacamole com totopos",
+        "storySummary": "O molho de abacate dos astecas, amassado no pilão e servido com chips de tortilha caseiros."
+      },
+      "pcm": {
+        "title": "Guacamole and Chips",
+        "storySummary": "Avocado sauce from Aztec time, wey dem crush for stone mortar and chop with fresh tortilla chips."
+      },
+      "hi": {
+        "title": "ग्वाकामोले और टोटोपोस",
+        "storySummary": "एज़्टेक काल की एवोकाडो चटनी, पत्थर में कूटी, ताज़े टॉर्टिया चिप्स के साथ।"
+      }
+    },
+    "relatedRecipeIds": [
+      "mexico-birria-tacos",
+      "mexico-agua-fresca",
+      "ghana-kelewele",
+      "nigeria-suya"
+    ]
+  },
+  {
+    "id": "mexico-pozole",
+    "countryId": "mexico",
+    "title": "Pozole Rojo",
+    "slug": "pozole",
+    "emoji": "🍲",
+    "imageUrl": "",
+    "difficulty": "intermediate",
+    "prepMin": 30,
+    "cookMin": 150,
+    "servings": 6,
+    "story": "Pozole is one of Mexico's oldest dishes: a pre-Hispanic stew of cacahuazintle corn, treated with lime until the kernels burst open like flowers. Red pozole from Jalisco is the dish of celebration — it fills giant pots on 15 and 16 September for Independence Day, at Christmas and at every big family gathering. Half the joy is at the table, where everyone crowns their bowl with crunchy cabbage, radish, oregano and lime.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "soup",
+    "tags": [
+      "soup",
+      "pork",
+      "spicy",
+      "comfort",
+      "festive",
+      "party",
+      "gluten-free"
+    ],
+    "spiceLevel": 2,
+    "ingredients": [
+      {
+        "key": "pork",
+        "name": "Boneless pork shoulder, in 5 cm chunks",
+        "amount": 1000,
+        "unit": "g",
+        "aisle": "meat",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 2300,
+          "protein": 170,
+          "carbs": 0,
+          "fat": 178
+        },
+        "cost": {
+          "uk": 7.0,
+          "us": 8.0,
+          "ng": 9000,
+          "gh": 100
+        },
+        "nameTranslations": {
+          "fr": "Échine de porc désossée",
+          "es": "Maciza de cerdo (pierna o espaldilla)",
+          "pt": "Paleta suína sem osso",
+          "pcm": "Pork shoulder",
+          "hi": "पोर्क शोल्डर"
+        }
+      },
+      {
+        "key": "hominy",
+        "name": "Hominy (pozole corn), drained",
+        "amount": 800,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": "mexico-hominy",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 580,
+          "protein": 12,
+          "carbs": 116,
+          "fat": 7
+        },
+        "cost": {
+          "uk": 6.0,
+          "us": 4.6,
+          "ng": 1600,
+          "gh": 20
+        },
+        "nameTranslations": {
+          "fr": "Maïs hominy égoutté",
+          "es": "Maíz pozolero",
+          "pt": "Milho para pozole",
+          "pcm": "Big pozole corn",
+          "hi": "होमिनी मक्का"
+        }
+      },
+      {
+        "key": "onion",
+        "name": "White onions",
+        "amount": 2,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 120,
+          "protein": 3.3,
+          "carbs": 28,
+          "fat": 0.3
+        },
+        "cost": {
+          "uk": 0.5,
+          "us": 0.9,
+          "ng": 600,
+          "gh": 5
+        },
+        "nameTranslations": {
+          "fr": "Oignons blancs",
+          "es": "Cebollas blancas",
+          "pt": "Cebolas brancas",
+          "pcm": "White onion",
+          "hi": "सफ़ेद प्याज़"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic",
+        "amount": 8,
+        "unit": "clove",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 36,
+          "protein": 1.5,
+          "carbs": 8,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.4,
+          "us": 0.4,
+          "ng": 300,
+          "gh": 3
+        },
+        "nameTranslations": {
+          "fr": "Ail",
+          "es": "Ajo",
+          "pt": "Alho",
+          "pcm": "Garlic",
+          "hi": "लहसुन"
+        }
+      },
+      {
+        "key": "bay",
+        "name": "Bay leaves",
+        "amount": 2,
+        "unit": "piece",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1,
+          "protein": 0,
+          "carbs": 0.3,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Feuilles de laurier",
+          "es": "Hojas de laurel",
+          "pt": "Folhas de louro",
+          "pcm": "Bay leaf",
+          "hi": "तेज पत्ता"
+        }
+      },
+      {
+        "key": "guajillo",
+        "name": "Guajillo chiles, dried",
+        "amount": 6,
+        "unit": "piece",
+        "aisle": "spices",
+        "pantryId": "mexico-guajillo-chile",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 100,
+          "protein": 4,
+          "carbs": 18,
+          "fat": 2
+        },
+        "cost": {
+          "uk": 1.1,
+          "us": 0.9,
+          "ng": 900,
+          "gh": 9
+        },
+        "nameTranslations": {
+          "fr": "Piments guajillo séchés",
+          "es": "Chiles guajillo",
+          "pt": "Pimentas guajillo secas",
+          "pcm": "Dry guajillo pepper",
+          "hi": "सूखी ग्वाहिलो मिर्च"
+        }
+      },
+      {
+        "key": "ancho",
+        "name": "Ancho chiles, dried",
+        "amount": 2,
+        "unit": "piece",
+        "aisle": "spices",
+        "pantryId": "mexico-ancho-chile",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 57,
+          "protein": 2.3,
+          "carbs": 10,
+          "fat": 1.7
+        },
+        "cost": {
+          "uk": 0.8,
+          "us": 0.7,
+          "ng": 600,
+          "gh": 6
+        },
+        "nameTranslations": {
+          "fr": "Piments ancho séchés",
+          "es": "Chiles anchos",
+          "pt": "Pimentas ancho secas",
+          "pcm": "Dry ancho pepper",
+          "hi": "सूखी आंचो मिर्च"
+        }
+      },
+      {
+        "key": "oregano",
+        "name": "Mexican oregano, dried",
+        "amount": 2,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": "mexico-mexican-oregano",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 6,
+          "protein": 0.2,
+          "carbs": 1.4,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.3,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Origan mexicain",
+          "es": "Orégano mexicano",
+          "pt": "Orégano mexicano",
+          "pcm": "Mexican oregano",
+          "hi": "मैक्सिकन ओरेगैनो"
+        }
+      },
+      {
+        "key": "cabbage",
+        "name": "White cabbage, finely shredded",
+        "amount": 200,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 50,
+          "protein": 2.6,
+          "carbs": 12,
+          "fat": 0.2
+        },
+        "cost": {
+          "uk": 0.6,
+          "us": 1.0,
+          "ng": 500,
+          "gh": 5
+        },
+        "nameTranslations": {
+          "fr": "Chou blanc émincé",
+          "es": "Col o repollo rallado",
+          "pt": "Repolho fatiado",
+          "pcm": "Cabbage",
+          "hi": "पत्तागोभी"
+        }
+      },
+      {
+        "key": "radish",
+        "name": "Radishes, thinly sliced",
+        "amount": 8,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 16,
+          "protein": 0.7,
+          "carbs": 3.4,
+          "fat": 0.1
+        },
+        "cost": {
+          "uk": 0.6,
+          "us": 1.0,
+          "ng": 500,
+          "gh": 8
+        },
+        "nameTranslations": {
+          "fr": "Radis",
+          "es": "Rábanos",
+          "pt": "Rabanetes",
+          "pcm": "Radish",
+          "hi": "मूली (लाल)"
+        }
+      },
+      {
+        "key": "lime",
+        "name": "Limes",
+        "amount": 3,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 60,
+          "protein": 1.5,
+          "carbs": 20,
+          "fat": 0.4
+        },
+        "cost": {
+          "uk": 0.9,
+          "us": 0.9,
+          "ng": 600,
+          "gh": 6
+        },
+        "nameTranslations": {
+          "fr": "Citrons verts",
+          "es": "Limones",
+          "pt": "Limões",
+          "pcm": "Lime",
+          "hi": "नींबू"
+        }
+      },
+      {
+        "key": "tostadas",
+        "name": "Tostadas (crisp fried tortillas), to serve",
+        "amount": 6,
+        "unit": "piece",
+        "aisle": "bakery",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": true,
+        "nutrition": {
+          "kcal": 360,
+          "protein": 6,
+          "carbs": 48,
+          "fat": 17
+        },
+        "cost": {
+          "uk": 2.0,
+          "us": 2.5,
+          "ng": 2000,
+          "gh": 25
+        },
+        "nameTranslations": {
+          "fr": "Tostadas",
+          "es": "Tostadas",
+          "pt": "Tostadas",
+          "pcm": "Crispy tortilla",
+          "hi": "टोस्टाडा"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "Salt",
+        "amount": 1,
+        "unit": "tbsp",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.05,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Sel",
+          "es": "Sal",
+          "pt": "Sal",
+          "pcm": "Salt",
+          "hi": "नमक"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Put the pork in a large pot (at least 6 litres) with 3 litres of cold water, one onion cut in half, 6 garlic cloves, the bay leaves and the salt. Bring to the boil over high heat and skim off the grey foam for 10 minutes.",
+        "chefInstruction": "Pork + 3 l water, ½ onions, garlic, bay, salt. Boil, skim 10 min.",
+        "timerSec": 600,
+        "tip": "Skimming now is what gives you a clear, clean-tasting broth at the end.",
+        "alerts": [
+          {
+            "atSec": 300,
+            "message": "Skim the foam again — most of it rises now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mettez le porc dans une grande marmite (6 litres minimum) avec 3 litres d'eau froide, un oignon coupé en deux, 6 gousses d'ail, le laurier et le sel. Portez à ébullition à feu vif et écumez pendant 10 minutes.",
+            "chefInstruction": "Porc + 3 l d'eau, oignon, ail, laurier, sel. Bouillir, écumer 10 min.",
+            "tip": "Écumer maintenant donne un bouillon clair et net.",
+            "alerts": [
+              "Écumez encore, c'est maintenant que l'écume monte"
+            ]
+          },
+          "es": {
+            "instruction": "Pon la carne en una olla grande (de al menos 6 litros) con 3 litros de agua fría, una cebolla partida a la mitad, 6 dientes de ajo, el laurel y la sal. Lleva a hervor a fuego alto y espuma durante 10 minutos.",
+            "chefInstruction": "Carne + 3 l de agua, cebolla, ajo, laurel, sal. Hervir y espumar 10 min.",
+            "tip": "Espumar ahora te da un caldo limpio y claro.",
+            "alerts": [
+              "Vuelve a espumar, ahora sube la mayoría"
+            ]
+          },
+          "pt": {
+            "instruction": "Coloque a carne numa panela grande (pelo menos 6 litros) com 3 litros de água fria, uma cebola cortada ao meio, 6 dentes de alho, o louro e o sal. Leve a ferver em fogo alto e retire a espuma por 10 minutos.",
+            "chefInstruction": "Carne + 3 l de água, cebola, alho, louro, sal. Ferver e escumar 10 min.",
+            "tip": "Escumar agora garante um caldo limpo e claro.",
+            "alerts": [
+              "Escume de novo, a maior parte sobe agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Put the pork for big pot (at least 6 litres) with 3 litres cold water, one onion cut half, 6 garlic, bay leaf and salt. Make e boil for high fire and remove the grey foam for 10 minutes.",
+            "chefInstruction": "Pork + 3 l water, onion, garlic, bay leaf, salt. Boil, remove foam 10 min.",
+            "tip": "To remove the foam now na wetin go make the soup clear.",
+            "alerts": [
+              "Remove the foam again — na now most of am dey rise"
+            ]
+          },
+          "hi": {
+            "instruction": "पोर्क को बड़े पतीले (कम से कम 6 लीटर) में 3 लीटर ठंडे पानी, आधा कटा एक प्याज़, 6 लहसुन, तेज पत्ता और नमक के साथ रखें। तेज़ आँच पर उबालें और 10 मिनट तक भूरा झाग निकालते रहें।",
+            "chefInstruction": "पोर्क + 3 लीटर पानी, प्याज़, लहसुन, तेज पत्ता, नमक। उबालें, झाग 10 मिनट निकालें।",
+            "tip": "अभी झाग निकालने से अंत में शोरबा साफ़ और हल्का बनता है।",
+            "alerts": [
+              "फिर से झाग निकालें — अब सबसे ज़्यादा उठता है"
+            ]
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Lower the heat, partly cover the pot and simmer gently for 1½ hours, until the pork is tender enough to pull apart with a fork.",
+        "chefInstruction": "Partly cover, simmer 1½ h until pork is tender.",
+        "timerSec": 5400,
+        "tip": "Use this time to prepare the chiles and the garnishes.",
+        "alerts": [
+          {
+            "atSec": 2700,
+            "message": "Check the water level; top up with hot water so the meat stays covered"
+          },
+          {
+            "atSec": 4500,
+            "message": "Start toasting and soaking the chiles for the red sauce now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Baissez le feu, couvrez à moitié et laissez frémir 1 h 30, jusqu'à ce que le porc se défasse à la fourchette.",
+            "chefInstruction": "Couvrir à moitié, mijoter 1 h 30.",
+            "tip": "Profitez-en pour préparer les piments et les garnitures.",
+            "alerts": [
+              "Vérifiez le niveau d'eau ; ajoutez de l'eau chaude pour couvrir la viande",
+              "Commencez à griller et faire tremper les piments maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Baja el fuego, tapa la olla a medias y cocina a fuego suave 1 hora y media, hasta que la carne se deshaga con un tenedor.",
+            "chefInstruction": "Tapar a medias y cocinar 1½ h.",
+            "tip": "Aprovecha para preparar los chiles y las guarniciones.",
+            "alerts": [
+              "Revisa el agua; agrega agua caliente para que la carne quede cubierta",
+              "Empieza a tostar y remojar los chiles ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Abaixe o fogo, tampe parcialmente e cozinhe suavemente por 1 hora e meia, até a carne desfiar com um garfo.",
+            "chefInstruction": "Tampar parcialmente e cozinhar 1h30.",
+            "tip": "Aproveite para preparar as pimentas e os acompanhamentos.",
+            "alerts": [
+              "Confira a água; junte água quente para a carne ficar coberta",
+              "Comece a tostar e hidratar as pimentas agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Reduce the fire, cover the pot half way and cook am small small for 1½ hours until the pork soft reach to scatter with fork.",
+            "chefInstruction": "Cover half, cook 1½ hrs till pork soft.",
+            "tip": "Use this time prepare the pepper and the toppings.",
+            "alerts": [
+              "Check the water; add hot water make the meat stay under",
+              "Start to toast and soak the pepper now"
+            ]
+          },
+          "hi": {
+            "instruction": "आँच धीमी करें, पतीला आधा ढकें और 1½ घंटे धीरे-धीरे पकाएँ जब तक पोर्क काँटे से टूटने लायक नरम न हो जाए।",
+            "chefInstruction": "आधा ढककर 1½ घंटे धीमे पकाएँ।",
+            "tip": "इस समय में मिर्च और सजावट की चीज़ें तैयार करें।",
+            "alerts": [
+              "पानी देखें; मांस ढका रहे इसके लिए गरम पानी डालें",
+              "अब मिर्चें भूनना और भिगोना शुरू करें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Stem and seed the guajillo and ancho chiles. Toast them in a dry pan over medium heat for 20 seconds per side until fragrant, then soak in just-boiled water for 20 minutes until soft.",
+        "chefInstruction": "Stem, seed, toast chiles 20 sec/side. Soak 20 min.",
+        "timerSec": 1200,
+        "tip": "Taste the soaking water: if it's very bitter, the chiles were over-toasted — use fresh water for blending.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Équeutez et épépinez les piments. Grillez-les à sec 20 secondes par face, puis faites-les tremper 20 minutes dans de l'eau frémissante.",
+            "chefInstruction": "Griller les piments 20 s par face. Tremper 20 min.",
+            "tip": "Si l'eau de trempage est très amère, les piments ont trop grillé : mixez avec de l'eau propre.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Desvena los guajillos y anchos. Tuéstalos en un comal a fuego medio 20 segundos por lado y remójalos en agua recién hervida 20 minutos.",
+            "chefInstruction": "Desvenar, tostar 20 s por lado. Remojar 20 min.",
+            "tip": "Si el agua del remojo sabe muy amarga, se tostaron de más: licúa con agua limpia.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Tire talos e sementes das pimentas. Toste a seco 20 segundos de cada lado e deixe de molho em água fervente por 20 minutos.",
+            "chefInstruction": "Tostar pimentas 20 s por lado. Hidratar 20 min.",
+            "tip": "Se a água do molho estiver muito amarga, tostaram demais: bata com água limpa.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Remove stem and seed from the guajillo and ancho. Toast dem for dry pan 20 seconds each side, then soak dem inside hot water for 20 minutes till dem soft.",
+            "chefInstruction": "Toast pepper 20 sec each side. Soak 20 min.",
+            "tip": "If the soaking water too bitter, the pepper don burn small — use fresh water to blend.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "ग्वाहिलो और आंचो मिर्च के डंठल-बीज निकालें। सूखे तवे पर हर तरफ़ 20 सेकंड भूनें, फिर उबलते पानी में 20 मिनट भिगोएँ।",
+            "chefInstruction": "मिर्चें हर तरफ़ 20 सेकंड भूनें। 20 मिनट भिगोएँ।",
+            "tip": "भिगोने का पानी बहुत कड़वा हो तो मिर्चें ज़्यादा भुन गईं — ताज़े पानी से पीसें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Drain the chiles and blend with the remaining 2 garlic cloves, a quarter of the second onion, 1 teaspoon of oregano and 250 ml of the pork broth until very smooth. Strain the sauce through a sieve.",
+        "chefInstruction": "Blend chiles, garlic, ¼ onion, oregano, 250 ml broth. Strain.",
+        "timerSec": 0,
+        "tip": "Straining removes the chile skins that would otherwise float in the bowls.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Égouttez et mixez les piments avec les 2 gousses d'ail restantes, un quart du second oignon, 1 cuillère à café d'origan et 250 ml de bouillon. Passez au tamis.",
+            "chefInstruction": "Mixer piments, ail, oignon, origan, 250 ml bouillon. Tamiser.",
+            "tip": "Le tamis retire les peaux qui flotteraient dans les bols.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Escurre los chiles y licúalos con los 2 ajos restantes, un cuarto de la otra cebolla, 1 cucharadita de orégano y 250 ml del caldo. Cuela la salsa.",
+            "chefInstruction": "Licuar chiles, ajo, cebolla, orégano, 250 ml de caldo. Colar.",
+            "tip": "Colar quita las pieles de chile que flotarían en el plato.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Escorra as pimentas e bata com os 2 dentes de alho restantes, um quarto da outra cebola, 1 colher de chá de orégano e 250 ml do caldo. Coe o molho.",
+            "chefInstruction": "Bater pimentas, alho, cebola, orégano, 250 ml de caldo. Coar.",
+            "tip": "Coar retira as peles que boiariam no prato.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Drain the pepper, blend am with the remaining 2 garlic, quarter of the other onion, 1 teaspoon oregano and 250 ml of the pork stock till e smooth. Sieve am.",
+            "chefInstruction": "Blend pepper, garlic, onion, oregano, 250 ml stock. Sieve.",
+            "tip": "Sieving dey remove the pepper skin wey for float inside the soup.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "मिर्चें छानकर बचे 2 लहसुन, दूसरे प्याज़ का चौथाई, 1 छोटा चम्मच ओरेगैनो और 250 मिली शोरबे के साथ बारीक पीसें। सॉस छान लें।",
+            "chefInstruction": "मिर्च, लहसुन, प्याज़, ओरेगैनो, 250 मिली शोरबा पीसें। छानें।",
+            "tip": "छानने से मिर्च के छिलके कटोरे में नहीं तैरते।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Lift the pork out onto a board, discard the onion and bay leaves from the pot, and pull the meat into bite-sized pieces with two forks.",
+        "chefInstruction": "Remove pork, discard onion and bay, pull into bite-sized pieces.",
+        "timerSec": 0,
+        "tip": "Keep the pieces chunky — pozole should have generous mouthfuls of meat.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Sortez le porc sur une planche, retirez l'oignon et le laurier de la marmite et défaites la viande en bouchées.",
+            "chefInstruction": "Sortir le porc, retirer oignon et laurier, effilocher.",
+            "tip": "Gardez de beaux morceaux : le pozole doit être généreux.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Saca la carne a una tabla, retira la cebolla y el laurel de la olla y deshebra la carne en trozos de un bocado.",
+            "chefInstruction": "Sacar la carne, quitar cebolla y laurel, deshebrar.",
+            "tip": "Deja trozos generosos: el pozole debe ser abundante.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Retire a carne para uma tábua, tire a cebola e o louro da panela e desfie a carne em pedaços de um bocado.",
+            "chefInstruction": "Retirar carne, descartar cebola e louro, desfiar.",
+            "tip": "Deixe pedaços generosos: pozole deve ser farto.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Carry the pork comot put for board, remove the onion and bay leaf from pot, and use fork scatter the meat to small pieces wey fit one mouth.",
+            "chefInstruction": "Remove pork, throw onion and bay leaf, pull meat small.",
+            "tip": "Leave the pieces big small — pozole suppose get plenty meat.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "पोर्क को बोर्ड पर निकालें, पतीले से प्याज़ और तेज पत्ता हटा दें और मांस को निवाले के आकार के टुकड़ों में तोड़ें।",
+            "chefInstruction": "पोर्क निकालें, प्याज़-तेज पत्ता हटाएँ, टुकड़े करें।",
+            "tip": "टुकड़े बड़े रखें — पोज़ोले में भरपूर मांस होना चाहिए।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 6,
+        "instruction": "Rinse the hominy well in a colander. Add it to the broth with the strained red chile sauce and the pork, stir, and simmer uncovered for 30 minutes so the corn soaks up the flavour.",
+        "chefInstruction": "Add hominy, red sauce and pork. Simmer 30 min.",
+        "timerSec": 1800,
+        "tip": "Canned hominy is already cooked; it just needs time to drink up the broth. The kernels will 'bloom' and open like flowers.",
+        "alerts": [
+          {
+            "atSec": 900,
+            "message": "Taste and add salt now; the broth should be well seasoned"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Rincez bien le maïs. Ajoutez-le au bouillon avec la sauce rouge tamisée et le porc, et laissez mijoter 30 minutes à découvert.",
+            "chefInstruction": "Ajouter maïs, sauce rouge, porc. Mijoter 30 min.",
+            "tip": "Le maïs en conserve est déjà cuit ; il doit juste s'imprégner du bouillon et « fleurir ».",
+            "alerts": [
+              "Goûtez et salez maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Enjuaga muy bien el maíz. Agrégalo al caldo junto con la salsa roja colada y la carne, y cocina destapado 30 minutos.",
+            "chefInstruction": "Agregar maíz, salsa roja y carne. Hervir 30 min.",
+            "tip": "El maíz de lata ya está cocido; solo necesita absorber el caldo y 'florear'.",
+            "alerts": [
+              "Prueba y sala ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Lave bem o milho. Junte ao caldo com o molho vermelho coado e a carne e cozinhe destampado por 30 minutos.",
+            "chefInstruction": "Juntar milho, molho e carne. Cozinhar 30 min.",
+            "tip": "O milho em lata já está cozido; só precisa absorver o caldo e 'florescer'.",
+            "alerts": [
+              "Prove e salgue agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Wash the hominy well. Pour am inside the stock with the red pepper sauce and the pork, stir am, cook am open for 30 minutes make the corn drink the taste.",
+            "chefInstruction": "Add hominy, red sauce, pork. Cook 30 min.",
+            "tip": "Can hominy don already cook; e just need time to soak the soup and open like flower.",
+            "alerts": [
+              "Taste am, add salt now"
+            ]
+          },
+          "hi": {
+            "instruction": "होमिनी को अच्छी तरह धोएँ। इसे छनी लाल मिर्च सॉस और पोर्क के साथ शोरबे में डालें और 30 मिनट खुला पकाएँ।",
+            "chefInstruction": "होमिनी, लाल सॉस और पोर्क डालें। 30 मिनट पकाएँ।",
+            "tip": "डिब्बाबंद होमिनी पकी होती है; बस उसे शोरबा सोखने और 'खिलने' का समय चाहिए।",
+            "alerts": [
+              "अब चखकर नमक डालें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 7,
+        "instruction": "While the pozole simmers, prepare the garnishes: shred the cabbage finely, slice the radishes, finely chop the rest of the onion, cut the limes into wedges, and put everything in small bowls with the remaining oregano and the tostadas.",
+        "chefInstruction": "Prep garnishes: cabbage, radish, onion, lime, oregano, tostadas.",
+        "timerSec": 0,
+        "tip": "The garnishes are not optional decoration — the crunch and lime are half of the dish.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Pendant la cuisson, préparez les garnitures : chou émincé, radis en rondelles, oignon haché, quartiers de citron vert, origan et tostadas dans de petits bols.",
+            "chefInstruction": "Garnitures : chou, radis, oignon, citron vert, origan, tostadas.",
+            "tip": "Les garnitures ne sont pas décoratives : le croquant et le citron font la moitié du plat.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Mientras hierve, prepara la guarnición: col finamente rallada, rábanos en rodajas, cebolla picada, limones en cuartos, orégano y tostadas en platitos.",
+            "chefInstruction": "Guarnición: col, rábano, cebolla, limón, orégano, tostadas.",
+            "tip": "La guarnición no es adorno: lo crujiente y el limón son la mitad del plato.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Enquanto cozinha, prepare os acompanhamentos: repolho fatiado fino, rabanetes em rodelas, cebola picada, limão em gomos, orégano e tostadas em potinhos.",
+            "chefInstruction": "Acompanhamentos: repolho, rabanete, cebola, limão, orégano, tostadas.",
+            "tip": "Os acompanhamentos não são enfeite: a crocância e o limão são metade do prato.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "As the pozole dey cook, prepare the toppings: slice cabbage thin, slice radish, chop the remaining onion, cut lime, put everything for small bowls with oregano and tostadas.",
+            "chefInstruction": "Prepare toppings: cabbage, radish, onion, lime, oregano, tostadas.",
+            "tip": "The toppings no be decoration — the crunch and lime na half of the food.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "पोज़ोले पकते समय सजावट तैयार करें: पत्तागोभी बारीक काटें, मूली के पतले टुकड़े, बचा प्याज़ बारीक, नींबू के टुकड़े, और सब छोटी कटोरियों में ओरेगैनो व टोस्टाडा के साथ रखें।",
+            "chefInstruction": "सजावट: पत्तागोभी, मूली, प्याज़, नींबू, ओरेगैनो, टोस्टाडा।",
+            "tip": "सजावट सिर्फ़ दिखावे के लिए नहीं — कुरकुरापन और नींबू आधा स्वाद हैं।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 8,
+        "instruction": "Give the pozole a final 10 minute simmer with the lid on, then taste once more for salt. The broth should be brick red and glossy.",
+        "chefInstruction": "Cover, final simmer 10 min. Check salt.",
+        "timerSec": 600,
+        "tip": "Pozole tastes even better the next day; it keeps in the fridge for 4 days.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Laissez mijoter encore 10 minutes à couvert, puis rectifiez le sel. Le bouillon doit être rouge brique et brillant.",
+            "chefInstruction": "Couvrir, mijoter 10 min. Rectifier le sel.",
+            "tip": "Le pozole est encore meilleur le lendemain ; il se garde 4 jours au frais.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Dale un último hervor tapado de 10 minutos y prueba de sal. El caldo debe quedar rojo ladrillo y brillante.",
+            "chefInstruction": "Tapar y hervir 10 min más. Ajustar sal.",
+            "tip": "El pozole sabe mejor al día siguiente; dura 4 días en el refri.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Cozinhe mais 10 minutos tampado e prove o sal. O caldo deve ficar vermelho-tijolo e brilhante.",
+            "chefInstruction": "Tampar, cozinhar mais 10 min. Acertar sal.",
+            "tip": "Pozole fica ainda melhor no dia seguinte; dura 4 dias na geladeira.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Cover am, cook am last 10 minutes, then taste the salt again. The soup suppose red like brick and shine.",
+            "chefInstruction": "Cover, cook 10 min more. Check salt.",
+            "tip": "Pozole sweet pass the next day; e fit stay for fridge 4 days.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "ढककर आख़िरी 10 मिनट पकाएँ, फिर नमक एक बार और चखें। शोरबा ईंट-लाल और चमकदार होना चाहिए।",
+            "chefInstruction": "ढककर 10 मिनट और पकाएँ। नमक जाँचें।",
+            "tip": "पोज़ोले अगले दिन और स्वादिष्ट लगता है; फ़्रिज में 4 दिन चलता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 9,
+        "instruction": "Ladle into deep bowls with plenty of meat and corn. Bring the garnishes to the table and let everyone add cabbage, radish, onion, a pinch of oregano crushed between the palms and a good squeeze of lime, with tostadas on the side.",
+        "chefInstruction": "Serve in deep bowls; everyone adds their own garnishes.",
+        "timerSec": 0,
+        "tip": "Crumble a little dried chile de árbol on top if you like extra heat.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Servez dans des bols creux avec beaucoup de viande et de maïs. Chacun ajoute chou, radis, oignon, une pincée d'origan frotté entre les paumes et un bon filet de citron vert, avec des tostadas.",
+            "chefInstruction": "Servir en bols creux ; chacun garnit le sien.",
+            "tip": "Émiettez un peu de piment de arbol séché pour plus de piquant.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Sirve en platos hondos con bastante carne y maíz. Que cada quien le ponga col, rábano, cebolla, una pizca de orégano frotado entre las manos y un buen chorro de limón, con tostadas al lado.",
+            "chefInstruction": "Servir en platos hondos; cada quien se sirve su guarnición.",
+            "tip": "Desmorona un chile de árbol seco encima si te gusta más picoso.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Sirva em tigelas fundas com bastante carne e milho. Cada um coloca repolho, rabanete, cebola, uma pitada de orégano esfregado nas mãos e um bom tanto de limão, com tostadas ao lado.",
+            "chefInstruction": "Servir em tigelas fundas; cada um põe os seus acompanhamentos.",
+            "tip": "Esfarele uma pimenta de árvore seca por cima se quiser mais picante.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Share am inside deep bowl with plenty meat and corn. Bring the toppings come table make everybody add cabbage, radish, onion, small oregano wey you rub for palm, and squeeze lime, with tostadas for side.",
+            "chefInstruction": "Serve for deep bowl; everybody add their own toppings.",
+            "tip": "Crush small dry árbol pepper on top if you want am hot.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "गहरे कटोरों में ख़ूब मांस और मक्का डालकर परोसें। सजावट मेज़ पर रखें ताकि हर कोई पत्तागोभी, मूली, प्याज़, हथेलियों में मसला ओरेगैनो और नींबू डाले, साथ में टोस्टाडा।",
+            "chefInstruction": "गहरे कटोरों में परोसें; हर कोई अपनी सजावट डाले।",
+            "tip": "ज़्यादा तीखा चाहिए तो ऊपर सूखी आर्बोल मिर्च चूरकर डालें।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 614,
+      "protein": 34.0,
+      "carbs": 44.2,
+      "fat": 34.5
+    },
+    "translations": {
+      "fr": {
+        "title": "Pozole rouge",
+        "storySummary": "Soupe ancestrale de maïs hominy et de porc au piment rouge, plat des fêtes de l'Indépendance."
+      },
+      "es": {
+        "title": "Pozole rojo",
+        "storySummary": "El caldo prehispánico de maíz pozolero y cerdo en chile rojo, rey de las fiestas patrias."
+      },
+      "pt": {
+        "title": "Pozole vermelho",
+        "storySummary": "Sopa ancestral de milho e porco com pimenta vermelha, o prato das festas da Independência."
+      },
+      "pcm": {
+        "title": "Pozole Rojo",
+        "storySummary": "Old-old Mexican soup of big corn and pork for red pepper sauce, na party food for Independence Day."
+      },
+      "hi": {
+        "title": "पोज़ोले रोहो",
+        "storySummary": "होमिनी मक्का और पोर्क का प्राचीन लाल मिर्च वाला सूप, मेक्सिको के स्वतंत्रता दिवस का व्यंजन।"
+      }
+    },
+    "relatedRecipeIds": [
+      "mexico-birria-tacos",
+      "nigeria-pepper-soup",
+      "morocco-harira-soup",
+      "japan-tonkotsu-ramen"
+    ]
+  },
+  {
+    "id": "mexico-chiles-rellenos",
+    "countryId": "mexico",
+    "title": "Chiles Rellenos",
+    "slug": "chiles-rellenos",
+    "emoji": "🫑",
+    "imageUrl": "",
+    "difficulty": "chef",
+    "prepMin": 40,
+    "cookMin": 35,
+    "servings": 4,
+    "story": "Chiles rellenos come from Puebla, the city of convents and kitchens where the poblano pepper gets its name. Roasted, peeled by hand, filled with melting cheese and wrapped in a cloud of egg batter, they are a labour of love that Mexican families save for Sundays and special guests. Served in a pool of light tomato caldillo, every bite is smoky, creamy and gently spicy.",
+    "verifiedBy": null,
+    "type": "signature",
+    "category": "main",
+    "tags": [
+      "vegetarian",
+      "fried",
+      "impressive",
+      "comfort",
+      "dairy"
+    ],
+    "spiceLevel": 1,
+    "ingredients": [
+      {
+        "key": "poblano",
+        "name": "Poblano peppers, large and flat",
+        "amount": 4,
+        "unit": "piece",
+        "aisle": "produce",
+        "pantryId": "mexico-poblano-pepper",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 120,
+          "protein": 5,
+          "carbs": 28,
+          "fat": 1
+        },
+        "cost": {
+          "uk": 2.6,
+          "us": 3.6,
+          "ng": 2000,
+          "gh": 24
+        },
+        "nameTranslations": {
+          "fr": "Piments poblanos",
+          "es": "Chiles poblanos",
+          "pt": "Pimentas poblano",
+          "pcm": "Poblano pepper",
+          "hi": "पोब्लानो मिर्च"
+        }
+      },
+      {
+        "key": "oaxaca",
+        "name": "Oaxaca cheese, pulled into strips",
+        "amount": 250,
+        "unit": "g",
+        "aisle": "dairy",
+        "pantryId": "mexico-oaxaca-cheese",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 750,
+          "protein": 55,
+          "carbs": 5,
+          "fat": 55
+        },
+        "cost": {
+          "uk": 3.5,
+          "us": 5.0,
+          "ng": 6000,
+          "gh": 75
+        },
+        "nameTranslations": {
+          "fr": "Fromage d'Oaxaca",
+          "es": "Queso Oaxaca",
+          "pt": "Queijo Oaxaca",
+          "pcm": "Stretchy cheese",
+          "hi": "ओहाका चीज़"
+        }
+      },
+      {
+        "key": "eggs",
+        "name": "Large eggs, separated",
+        "amount": 4,
+        "unit": "piece",
+        "aisle": "dairy",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 286,
+          "protein": 25,
+          "carbs": 1.4,
+          "fat": 19
+        },
+        "cost": {
+          "uk": 1.0,
+          "us": 1.6,
+          "ng": 720,
+          "gh": 10
+        },
+        "nameTranslations": {
+          "fr": "Gros œufs",
+          "es": "Huevos grandes",
+          "pt": "Ovos grandes",
+          "pcm": "Big eggs",
+          "hi": "बड़े अंडे"
+        }
+      },
+      {
+        "key": "flour",
+        "name": "Plain flour",
+        "amount": 60,
+        "unit": "g",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": 125,
+        "optional": false,
+        "nutrition": {
+          "kcal": 220,
+          "protein": 6,
+          "carbs": 46,
+          "fat": 0.6
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.1,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Farine",
+          "es": "Harina de trigo",
+          "pt": "Farinha de trigo",
+          "pcm": "Flour",
+          "hi": "मैदा"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "Vegetable oil, for frying",
+        "amount": 500,
+        "unit": "ml",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 540,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 60
+        },
+        "cost": {
+          "uk": 1.2,
+          "us": 1.5,
+          "ng": 2000,
+          "gh": 20
+        },
+        "nameTranslations": {
+          "fr": "Huile végétale pour friture",
+          "es": "Aceite vegetal para freír",
+          "pt": "Óleo vegetal para fritar",
+          "pcm": "Oil for frying",
+          "hi": "तलने का तेल"
+        }
+      },
+      {
+        "key": "tomato",
+        "name": "Ripe tomatoes",
+        "amount": 600,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 108,
+          "protein": 5,
+          "carbs": 23,
+          "fat": 1.2
+        },
+        "cost": {
+          "uk": 1.5,
+          "us": 2.0,
+          "ng": 1500,
+          "gh": 15
+        },
+        "nameTranslations": {
+          "fr": "Tomates mûres",
+          "es": "Jitomates maduros",
+          "pt": "Tomates maduros",
+          "pcm": "Tomato",
+          "hi": "पके टमाटर"
+        }
+      },
+      {
+        "key": "onion",
+        "name": "White onion",
+        "amount": 75,
+        "unit": "g",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 30,
+          "protein": 0.8,
+          "carbs": 7,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.2,
+          "us": 0.3,
+          "ng": 150,
+          "gh": 2
+        },
+        "nameTranslations": {
+          "fr": "Oignon blanc",
+          "es": "Cebolla blanca",
+          "pt": "Cebola branca",
+          "pcm": "White onion",
+          "hi": "सफ़ेद प्याज़"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "Garlic",
+        "amount": 2,
+        "unit": "clove",
+        "aisle": "produce",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 9,
+          "protein": 0.4,
+          "carbs": 2,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.1,
+          "ng": 100,
+          "gh": 1
+        },
+        "nameTranslations": {
+          "fr": "Ail",
+          "es": "Ajo",
+          "pt": "Alho",
+          "pcm": "Garlic",
+          "hi": "लहसुन"
+        }
+      },
+      {
+        "key": "stock",
+        "name": "Chicken stock",
+        "amount": 250,
+        "unit": "ml",
+        "aisle": "pantry",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 25,
+          "protein": 2,
+          "carbs": 2,
+          "fat": 1
+        },
+        "cost": {
+          "uk": 0.3,
+          "us": 0.5,
+          "ng": 500,
+          "gh": 5
+        },
+        "nameTranslations": {
+          "fr": "Bouillon de volaille",
+          "es": "Caldo de pollo",
+          "pt": "Caldo de galinha",
+          "pcm": "Chicken stock",
+          "hi": "चिकन स्टॉक"
+        }
+      },
+      {
+        "key": "oregano",
+        "name": "Mexican oregano, dried",
+        "amount": 0.5,
+        "unit": "tsp",
+        "aisle": "spices",
+        "pantryId": "mexico-mexican-oregano",
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 1.5,
+          "protein": 0,
+          "carbs": 0.3,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.1,
+          "us": 0.1,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Origan mexicain",
+          "es": "Orégano mexicano",
+          "pt": "Orégano mexicano",
+          "pcm": "Mexican oregano",
+          "hi": "मैक्सिकन ओरेगैनो"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "Salt",
+        "amount": 1,
+        "unit": "to taste",
+        "aisle": "spices",
+        "pantryId": null,
+        "gPerCup": null,
+        "optional": false,
+        "nutrition": {
+          "kcal": 0,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0
+        },
+        "cost": {
+          "uk": 0.05,
+          "us": 0.05,
+          "ng": 50,
+          "gh": 0.5
+        },
+        "nameTranslations": {
+          "fr": "Sel",
+          "es": "Sal",
+          "pt": "Sal",
+          "pcm": "Salt",
+          "hi": "नमक"
+        }
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "instruction": "Roast the poblanos directly over a gas flame (or under a very hot grill), turning with tongs, for about 8 minutes until the skin is blistered and blackened all over.",
+        "chefInstruction": "Char poblanos over flame 8 min, turning, until black.",
+        "timerSec": 480,
+        "tip": "Char the skin, not the flesh: move on as soon as each patch blisters so the pepper stays firm enough to stuff.",
+        "alerts": [
+          {
+            "atSec": 240,
+            "message": "Turn the peppers so the other side blackens"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Faites griller les poblanos directement sur la flamme du gaz (ou sous un gril très chaud) en les tournant à la pince, environ 8 minutes, jusqu'à ce que la peau soit cloquée et noircie partout.",
+            "chefInstruction": "Noircir les poblanos à la flamme 8 min.",
+            "tip": "Brûlez la peau, pas la chair : tournez dès qu'une zone cloque.",
+            "alerts": [
+              "Tournez les piments pour noircir l'autre face"
+            ]
+          },
+          "es": {
+            "instruction": "Asa los poblanos directo sobre la flama de la estufa (o bajo un gratinador muy caliente), volteándolos con pinzas, unos 8 minutos, hasta que la piel esté ampollada y negra.",
+            "chefInstruction": "Asar los poblanos a la flama 8 min.",
+            "tip": "Quema la piel, no la carne: voltea en cuanto se ampolle cada parte.",
+            "alerts": [
+              "Voltea los chiles para que se asen del otro lado"
+            ]
+          },
+          "pt": {
+            "instruction": "Asse as pimentas poblano diretamente na chama do fogão (ou sob um grill bem quente), virando com uma pinça, por cerca de 8 minutos, até a pele ficar empolada e preta.",
+            "chefInstruction": "Tostar as poblano na chama 8 min.",
+            "tip": "Queime a pele, não a polpa: vire assim que cada parte empolar.",
+            "alerts": [
+              "Vire as pimentas para tostar o outro lado"
+            ]
+          },
+          "pcm": {
+            "instruction": "Roast the poblano direct for gas fire (or under hot grill), turn am with tong, about 8 minutes till the skin swell and black everywhere.",
+            "chefInstruction": "Roast poblano for open fire 8 min till black.",
+            "tip": "Burn the skin, no burn the inside: turn am once one side don swell.",
+            "alerts": [
+              "Turn the pepper make the other side black"
+            ]
+          },
+          "hi": {
+            "instruction": "पोब्लानो को सीधे गैस की लौ पर (या बहुत गरम ग्रिल के नीचे) चिमटे से घुमाते हुए लगभग 8 मिनट भूनें, जब तक छिलका फफोलेदार और पूरा काला न हो जाए।",
+            "chefInstruction": "पोब्लानो लौ पर 8 मिनट काला होने तक भूनें।",
+            "tip": "छिलका जलाएँ, गूदा नहीं: जैसे ही एक हिस्से पर फफोले आएँ, घुमा दें।",
+            "alerts": [
+              "मिर्च पलटें ताकि दूसरी तरफ़ भी काली हो"
+            ]
+          }
+        }
+      },
+      {
+        "order": 2,
+        "instruction": "Put the hot peppers in a bowl, cover tightly with a plate or cling film, and leave them to sweat for 10 minutes. The steam loosens the skins.",
+        "chefInstruction": "Cover hot peppers, sweat 10 min.",
+        "timerSec": 600,
+        "tip": "Don't rinse them under the tap later — water washes away the smoky flavour.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mettez les piments chauds dans un bol bien couvert et laissez-les suer 10 minutes. La vapeur décolle la peau.",
+            "chefInstruction": "Couvrir, laisser suer 10 min.",
+            "tip": "Ne les rincez pas ensuite : l'eau emporte le goût fumé.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Pon los chiles calientes en un tazón bien tapado y déjalos 'sudar' 10 minutos. El vapor afloja la piel.",
+            "chefInstruction": "Tapar y dejar sudar 10 min.",
+            "tip": "No los enjuagues bajo el chorro: el agua se lleva el sabor ahumado.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Coloque as pimentas quentes numa tigela bem tampada e deixe 'suar' por 10 minutos. O vapor solta a pele.",
+            "chefInstruction": "Tampar e deixar suar 10 min.",
+            "tip": "Não lave na torneira: a água leva o sabor defumado.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Put the hot pepper for bowl, cover am tight with plate or nylon, leave am make e sweat for 10 minutes. The steam go loose the skin.",
+            "chefInstruction": "Cover hot pepper, leave am 10 min.",
+            "tip": "No wash am for tap after — water go wash the smoky taste comot.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "गरम मिर्चों को कटोरे में रखकर प्लेट या क्लिंग फ़िल्म से कसकर ढकें और 10 मिनट 'पसीना' आने दें। भाप से छिलका ढीला हो जाता है।",
+            "chefInstruction": "गरम मिर्चें ढककर 10 मिनट रखें।",
+            "tip": "बाद में नल के नीचे न धोएँ — पानी धुएँदार स्वाद बहा देता है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 3,
+        "instruction": "Rub off the blackened skin with your fingers or a damp paper towel. Make a single slit down one side of each pepper, from just below the stem to 1 cm from the tip, and carefully pull out the seed pod and veins, leaving the stem on.",
+        "chefInstruction": "Peel, slit one side, remove seeds; keep stems.",
+        "timerSec": 0,
+        "tip": "Wear gloves if you have sensitive skin, and keep the pepper in one piece — a small tear can be patched with cheese.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Retirez la peau noircie avec les doigts ou un papier humide. Fendez chaque piment sur un côté, sous la queue jusqu'à 1 cm de la pointe, et retirez délicatement graines et nervures en gardant la queue.",
+            "chefInstruction": "Peler, fendre, épépiner ; garder la queue.",
+            "tip": "Gardez le piment entier ; une petite déchirure se répare avec du fromage.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Quita la piel quemada con los dedos o un papel húmedo. Haz un corte a lo largo de un lado, desde debajo del rabo hasta 1 cm de la punta, y saca con cuidado las semillas y venas, dejando el rabo.",
+            "chefInstruction": "Pelar, abrir por un lado y desvenar; dejar el rabo.",
+            "tip": "Mantén el chile entero; una rotura pequeña se tapa con queso.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Retire a pele queimada com os dedos ou papel úmido. Faça um corte num dos lados, de logo abaixo do talo até 1 cm da ponta, e tire com cuidado as sementes, mantendo o talo.",
+            "chefInstruction": "Descascar, abrir de um lado, tirar sementes; manter o talo.",
+            "tip": "Mantenha a pimenta inteira; um rasgo pequeno se tapa com queijo.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Rub the black skin comot with your finger or wet paper towel. Cut one line for one side of each pepper, from under the stem reach 1 cm before the end, and carefully remove the seed, leave the stem.",
+            "chefInstruction": "Peel, cut one side, remove seed; leave stem.",
+            "tip": "Wear glove if your skin dey sensitive; keep the pepper whole.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "उँगलियों या गीले काग़ज़ से जला छिलका रगड़कर उतारें। हर मिर्च के एक तरफ़ डंठल के नीचे से सिरे से 1 सेमी पहले तक चीरा लगाएँ और सावधानी से बीज निकालें, डंठल रहने दें।",
+            "chefInstruction": "छीलें, एक तरफ़ चीरें, बीज निकालें; डंठल रखें।",
+            "tip": "त्वचा संवेदनशील हो तो दस्ताने पहनें; मिर्च साबुत रखें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 4,
+        "instruction": "Make the caldillo: blend the tomatoes, onion and garlic until smooth. Heat 1 tablespoon of oil in a saucepan, pour in the purée and fry for 2 minutes, then add the stock, oregano and ½ teaspoon of salt and simmer for 15 minutes until slightly thickened.",
+        "chefInstruction": "Blend tomato, onion, garlic. Fry, add stock + oregano, simmer 15 min.",
+        "timerSec": 900,
+        "tip": "Caldillo should be a light, spoonable broth, not a thick sauce — add a splash of water if it gets too thick.",
+        "alerts": [
+          {
+            "atSec": 450,
+            "message": "Stir and taste; add salt now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Préparez le caldillo : mixez tomates, oignon et ail. Chauffez 1 cuillère à soupe d'huile, versez la purée et faites-la frire 2 minutes, puis ajoutez bouillon, origan et ½ cuillère à café de sel et laissez mijoter 15 minutes.",
+            "chefInstruction": "Mixer tomate, oignon, ail. Frire, ajouter bouillon, mijoter 15 min.",
+            "tip": "Le caldillo doit rester léger, pas épais : allongez d'un peu d'eau si besoin.",
+            "alerts": [
+              "Remuez et goûtez ; salez maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Haz el caldillo: licúa jitomates, cebolla y ajo. Calienta 1 cucharada de aceite, fríe la salsa 2 minutos, agrega el caldo, el orégano y ½ cucharadita de sal y cocina 15 minutos.",
+            "chefInstruction": "Licuar jitomate, cebolla, ajo. Freír, añadir caldo y hervir 15 min.",
+            "tip": "El caldillo debe ser ligero, no espeso; agrega un chorrito de agua si hace falta.",
+            "alerts": [
+              "Mueve y prueba; sala ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Faça o caldillo: bata tomates, cebola e alho. Aqueça 1 colher de sopa de óleo, frite o purê por 2 minutos, junte o caldo, o orégano e ½ colher de chá de sal e cozinhe 15 minutos.",
+            "chefInstruction": "Bater tomate, cebola, alho. Fritar, juntar caldo e cozinhar 15 min.",
+            "tip": "O caldillo deve ser leve, não grosso; junte um pouco de água se precisar.",
+            "alerts": [
+              "Mexa e prove; salgue agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Make the caldillo: blend tomato, onion and garlic smooth. Heat 1 tablespoon oil for pot, pour the blend and fry am 2 minutes, add stock, oregano and ½ teaspoon salt, cook am 15 minutes.",
+            "chefInstruction": "Blend tomato, onion, garlic. Fry, add stock, cook 15 min.",
+            "tip": "Caldillo suppose light like soup, e no be thick stew — add small water if e thick.",
+            "alerts": [
+              "Stir and taste; add salt now"
+            ]
+          },
+          "hi": {
+            "instruction": "काल्दियो बनाएँ: टमाटर, प्याज़ और लहसुन पीसें। 1 बड़ा चम्मच तेल गरम कर प्यूरी 2 मिनट भूनें, फिर स्टॉक, ओरेगैनो और आधा छोटा चम्मच नमक डालकर 15 मिनट पकाएँ।",
+            "chefInstruction": "टमाटर, प्याज़, लहसुन पीसें। भूनें, स्टॉक डालें, 15 मिनट पकाएँ।",
+            "tip": "काल्दियो पतला शोरबा होना चाहिए, गाढ़ी ग्रेवी नहीं — ज़रूरत हो तो थोड़ा पानी डालें।",
+            "alerts": [
+              "हिलाएँ और चखें; अब नमक डालें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 5,
+        "instruction": "Pat the peppers dry inside and out. Stuff each one with a quarter of the Oaxaca cheese, without overfilling, and close the slit with a toothpick or two.",
+        "chefInstruction": "Pat dry, stuff with cheese, close with toothpicks.",
+        "timerSec": 0,
+        "tip": "A dry pepper is essential — the flour and batter won't stick to a wet one.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Séchez bien les piments. Farcissez chacun d'un quart du fromage sans trop remplir, et refermez avec un ou deux cure-dents.",
+            "chefInstruction": "Sécher, farcir de fromage, fermer au cure-dent.",
+            "tip": "Un piment sec est essentiel : la pâte n'adhère pas sur un piment humide.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Seca bien los chiles por dentro y por fuera. Rellena cada uno con una cuarta parte del queso sin llenarlo de más y ciérralo con uno o dos palillos.",
+            "chefInstruction": "Secar, rellenar de queso y cerrar con palillos.",
+            "tip": "El chile debe estar seco: la harina y el capeado no se pegan si está húmedo.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Seque bem as pimentas por dentro e por fora. Recheie cada uma com um quarto do queijo sem exagerar e feche com um ou dois palitos.",
+            "chefInstruction": "Secar, rechear com queijo, fechar com palitos.",
+            "tip": "A pimenta deve estar seca: a massa não gruda se estiver molhada.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Dry the pepper inside and outside. Stuff each one with quarter of the cheese, no overfill am, then close am with one or two toothpick.",
+            "chefInstruction": "Dry, stuff with cheese, close with toothpick.",
+            "tip": "Pepper must dry — flour and batter no go hold if e wet.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "मिर्चों को अंदर-बाहर से सुखाएँ। हर मिर्च में चौथाई चीज़ भरें, ज़्यादा न भरें, और एक-दो टूथपिक से चीरा बंद करें।",
+            "chefInstruction": "सुखाएँ, चीज़ भरें, टूथपिक से बंद करें।",
+            "tip": "मिर्च सूखी होना ज़रूरी है — गीली पर आटा और घोल नहीं चिपकता।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 6,
+        "instruction": "Put 3 tablespoons of the flour on a plate and roll each stuffed pepper in it to coat completely, then tap off the excess.",
+        "chefInstruction": "Dredge peppers in flour, tap off excess.",
+        "timerSec": 0,
+        "tip": "The thin flour layer is the glue that holds the egg batter on.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Mettez 3 cuillères à soupe de farine dans une assiette et roulez-y chaque piment farci, puis tapotez pour ôter l'excédent.",
+            "chefInstruction": "Fariner les piments, tapoter.",
+            "tip": "La fine couche de farine sert de colle pour la pâte aux œufs.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Pon 3 cucharadas de harina en un plato y revuelca cada chile para cubrirlo por completo; sacude el exceso.",
+            "chefInstruction": "Enharinar los chiles y sacudir.",
+            "tip": "La capa fina de harina es el pegamento del capeado.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Coloque 3 colheres de sopa de farinha num prato e passe cada pimenta recheada, cobrindo bem; bata para tirar o excesso.",
+            "chefInstruction": "Enfarinhar as pimentas e sacudir.",
+            "tip": "A camada fina de farinha é a cola que segura a massa de ovos.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Put 3 tablespoon flour for plate, roll each pepper inside make flour cover am, then tap am make the extra fall.",
+            "chefInstruction": "Roll pepper for flour, shake off extra.",
+            "tip": "That small flour na the glue wey go hold the egg batter.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "एक प्लेट में 3 बड़े चम्मच मैदा रखें, हर भरी मिर्च को उसमें पूरी तरह लपेटें और अतिरिक्त झाड़ दें।",
+            "chefInstruction": "मिर्चों पर मैदा लपेटें, अतिरिक्त झाड़ें।",
+            "tip": "मैदे की पतली परत अंडे के घोल को चिपकाने का काम करती है।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 7,
+        "instruction": "Make the capeado (egg batter): in a very clean bowl, whisk the egg whites with a pinch of salt for about 3 minutes until they hold stiff peaks. Fold in the yolks one at a time, then 1 tablespoon of the remaining flour, gently, so the foam stays airy.",
+        "chefInstruction": "Whisk whites to stiff peaks 3 min; fold in yolks and 1 tbsp flour.",
+        "timerSec": 180,
+        "tip": "Any trace of yolk or grease in the bowl stops the whites rising — wipe the bowl with a little lime juice first.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Préparez le capeado : dans un bol très propre, fouettez les blancs avec une pincée de sel environ 3 minutes jusqu'à pics fermes. Incorporez les jaunes un à un, puis 1 cuillère à soupe de farine, délicatement.",
+            "chefInstruction": "Monter les blancs 3 min ; incorporer jaunes et farine.",
+            "tip": "La moindre trace de gras empêche les blancs de monter : essuyez le bol au citron vert.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Haz el capeado: en un tazón muy limpio, bate las claras con una pizca de sal unos 3 minutos, a punto de turrón. Incorpora las yemas una a una y luego 1 cucharada de harina, con movimientos envolventes.",
+            "chefInstruction": "Batir claras a punto de turrón 3 min; añadir yemas y harina.",
+            "tip": "Cualquier rastro de grasa impide que suban: limpia el tazón con limón.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Faça o capeado: numa tigela bem limpa, bata as claras com uma pitada de sal por cerca de 3 minutos, até picos firmes. Incorpore as gemas uma a uma e depois 1 colher de sopa de farinha, delicadamente.",
+            "chefInstruction": "Bater claras em neve 3 min; incorporar gemas e farinha.",
+            "tip": "Qualquer gordura impede as claras de subir: limpe a tigela com limão.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Make the capeado (egg batter): for clean bowl, whisk the egg white with small salt about 3 minutes till e stand stiff. Fold the yolk in one by one, then 1 tablespoon flour, gently, make the foam no fall.",
+            "chefInstruction": "Whisk egg white 3 min till stiff; fold in yolk and flour.",
+            "tip": "Any oil or yolk for the bowl go stop the egg white from rising — clean the bowl with lime first.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "कापेआदो (अंडे का घोल) बनाएँ: एकदम साफ़ कटोरे में अंडे की सफ़ेदी चुटकी भर नमक के साथ लगभग 3 मिनट तक सख़्त चोटियाँ बनने तक फेंटें। एक-एक कर ज़र्दी मिलाएँ, फिर 1 बड़ा चम्मच मैदा हल्के हाथ से मिलाएँ।",
+            "chefInstruction": "सफ़ेदी 3 मिनट सख़्त फेंटें; ज़र्दी और मैदा मिलाएँ।",
+            "tip": "कटोरे में ज़रा भी चिकनाई हो तो सफ़ेदी नहीं फूलती — पहले नींबू से पोंछें।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 8,
+        "instruction": "Pour about 2 cm of oil into a wide frying pan and heat over medium-high heat to 180°C, about 6 minutes.",
+        "chefInstruction": "Heat 2 cm oil to 180°C, about 6 min.",
+        "timerSec": 360,
+        "tip": "A drop of batter should puff and turn golden in about 30 seconds.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Versez environ 2 cm d'huile dans une grande poêle et chauffez à 180 °C, environ 6 minutes.",
+            "chefInstruction": "Chauffer 2 cm d'huile à 180 °C, 6 min.",
+            "tip": "Une goutte de pâte doit gonfler et dorer en 30 secondes.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Vierte unos 2 cm de aceite en un sartén amplio y caliéntalo a 180 °C, unos 6 minutos.",
+            "chefInstruction": "Calentar 2 cm de aceite a 180 °C, 6 min.",
+            "tip": "Una gota de capeado debe inflarse y dorarse en unos 30 segundos.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Coloque cerca de 2 cm de óleo numa frigideira larga e aqueça a 180 °C, cerca de 6 minutos.",
+            "chefInstruction": "Aquecer 2 cm de óleo a 180 °C, 6 min.",
+            "tip": "Uma gota de massa deve inflar e dourar em cerca de 30 segundos.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Pour oil reach about 2 cm for wide frying pan and heat am reach 180°C, about 6 minutes.",
+            "chefInstruction": "Heat 2 cm oil to 180°C, 6 min.",
+            "tip": "One drop of batter suppose swell and turn gold for about 30 seconds.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "चौड़े पैन में लगभग 2 सेमी तेल डालें और मध्यम-तेज़ आँच पर 180°C तक लगभग 6 मिनट गरम करें।",
+            "chefInstruction": "2 सेमी तेल 180°C तक 6 मिनट गरम करें।",
+            "tip": "घोल की एक बूँद लगभग 30 सेकंड में फूलकर सुनहरी होनी चाहिए।",
+            "alerts": []
+          }
+        }
+      },
+      {
+        "order": 9,
+        "instruction": "Holding a pepper by the stem, dip it into the batter to coat it completely and lay it gently in the hot oil. Spoon hot oil over the top while the bottom fries for 2 minutes, then turn and fry 2 minutes more until puffed and golden. Fry two at a time.",
+        "chefInstruction": "Coat in batter, fry 2 min, spoon oil over, turn, 2 min more.",
+        "timerSec": 240,
+        "tip": "Turn with two spatulas or a spatula and a spoon — the batter is delicate until it sets.",
+        "alerts": [
+          {
+            "atSec": 120,
+            "message": "Carefully turn the peppers now"
+          }
+        ],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "En tenant le piment par la queue, plongez-le dans la pâte pour l'enrober entièrement et déposez-le dans l'huile chaude. Arrosez le dessus d'huile pendant 2 minutes, retournez et faites frire 2 minutes de plus. Deux à la fois.",
+            "chefInstruction": "Enrober, frire 2 min en arrosant, retourner, 2 min.",
+            "tip": "Retournez avec deux spatules : la pâte est fragile tant qu'elle n'a pas pris.",
+            "alerts": [
+              "Retournez délicatement les piments maintenant"
+            ]
+          },
+          "es": {
+            "instruction": "Tomando el chile por el rabo, pásalo por el capeado hasta cubrirlo y colócalo con cuidado en el aceite. Báñalo con aceite por encima mientras se fríe 2 minutos, voltéalo y fríe 2 minutos más hasta que esté dorado. De dos en dos.",
+            "chefInstruction": "Capear, freír 2 min bañando con aceite, voltear, 2 min más.",
+            "tip": "Voltea con dos espátulas: el capeado es delicado hasta que cuaja.",
+            "alerts": [
+              "Voltea los chiles con cuidado ahora"
+            ]
+          },
+          "pt": {
+            "instruction": "Segurando a pimenta pelo talo, mergulhe na massa até cobrir e coloque com cuidado no óleo quente. Regue o topo com óleo enquanto frita 2 minutos, vire e frite mais 2 minutos até dourar. Duas de cada vez.",
+            "chefInstruction": "Empanar, fritar 2 min regando, virar, mais 2 min.",
+            "tip": "Vire com duas espátulas: a massa é frágil até firmar.",
+            "alerts": [
+              "Vire as pimentas com cuidado agora"
+            ]
+          },
+          "pcm": {
+            "instruction": "Hold the pepper by the stem, dip am inside the batter make e cover well, put am gently inside hot oil. Spoon hot oil on top as the bottom dey fry for 2 minutes, then turn am fry another 2 minutes till e swell and turn gold. Do two at a time.",
+            "chefInstruction": "Dip for batter, fry 2 min, pour oil on top, turn, 2 min more.",
+            "tip": "Use two spatula turn am — the batter soft till e set.",
+            "alerts": [
+              "Turn the pepper carefully now"
+            ]
+          },
+          "hi": {
+            "instruction": "मिर्च को डंठल से पकड़कर घोल में पूरी तरह डुबोएँ और धीरे से गरम तेल में रखें। नीचे की तरफ़ 2 मिनट तलते हुए ऊपर तेल डालते रहें, फिर पलटकर 2 मिनट और सुनहरा तलें। एक बार में दो।",
+            "chefInstruction": "घोल में लपेटें, 2 मिनट तलें, ऊपर तेल डालें, पलटें, 2 मिनट और।",
+            "tip": "दो स्पैचुला से पलटें — घोल जमने तक नाज़ुक रहता है।",
+            "alerts": [
+              "अब सावधानी से मिर्चें पलटें"
+            ]
+          }
+        }
+      },
+      {
+        "order": 10,
+        "instruction": "Drain the chiles rellenos on kitchen paper and remove the toothpicks. Ladle the hot caldillo into shallow bowls, set a pepper in the middle and serve straight away, with Mexican red rice and warm tortillas.",
+        "chefInstruction": "Drain, remove toothpicks, serve on hot caldillo.",
+        "timerSec": 0,
+        "tip": "Serve immediately: the batter is at its best in the first few minutes, before it soaks up the broth.",
+        "alerts": [],
+        "videoTimestampSec": null,
+        "translations": {
+          "fr": {
+            "instruction": "Égouttez les chiles rellenos sur du papier et retirez les cure-dents. Versez le caldillo chaud dans des assiettes creuses, posez un piment au centre et servez aussitôt avec du riz rouge et des tortillas.",
+            "chefInstruction": "Égoutter, ôter les cure-dents, servir sur le caldillo.",
+            "tip": "Servez immédiatement : la pâte est meilleure avant de s'imbiber du bouillon.",
+            "alerts": []
+          },
+          "es": {
+            "instruction": "Escurre los chiles rellenos en papel y quítales los palillos. Sirve el caldillo caliente en platos hondos, pon un chile al centro y sirve de inmediato con arroz rojo y tortillas calientes.",
+            "chefInstruction": "Escurrir, quitar palillos, servir sobre el caldillo.",
+            "tip": "Sírvelos de inmediato: el capeado está en su punto antes de absorber el caldo.",
+            "alerts": []
+          },
+          "pt": {
+            "instruction": "Escorra os chiles rellenos em papel e retire os palitos. Coloque o caldillo quente em pratos fundos, ponha uma pimenta no centro e sirva na hora com arroz vermelho e tortilhas quentes.",
+            "chefInstruction": "Escorrer, tirar palitos, servir sobre o caldillo.",
+            "tip": "Sirva logo: a massa fica melhor antes de absorver o caldo.",
+            "alerts": []
+          },
+          "pcm": {
+            "instruction": "Drain the chiles rellenos for paper towel, remove the toothpick. Pour hot caldillo for shallow bowl, put one pepper for middle and serve sharp sharp with red rice and warm tortilla.",
+            "chefInstruction": "Drain, remove toothpick, serve on top hot caldillo.",
+            "tip": "Serve am quick — the batter sweet pass before e soak the soup.",
+            "alerts": []
+          },
+          "hi": {
+            "instruction": "चिले रेयेनोस को काग़ज़ पर निकालकर टूथपिक हटा दें। गरम काल्दियो छिछले कटोरों में डालें, बीच में एक मिर्च रखें और तुरंत लाल चावल व गरम टॉर्टिया के साथ परोसें।",
+            "chefInstruction": "तेल निथारें, टूथपिक हटाएँ, गरम काल्दियो पर परोसें।",
+            "tip": "तुरंत परोसें: शोरबा सोखने से पहले घोल सबसे अच्छा लगता है।",
+            "alerts": []
+          }
+        }
+      }
+    ],
+    "nutrition": {
+      "kcal": 522,
+      "protein": 24.8,
+      "carbs": 28.7,
+      "fat": 34.4
+    },
+    "translations": {
+      "fr": {
+        "title": "Chiles rellenos",
+        "storySummary": "Poivrons poblanos grillés, farcis de fromage d'Oaxaca, enrobés d'œuf mousseux et servis dans un bouillon de tomate."
+      },
+      "es": {
+        "title": "Chiles rellenos",
+        "storySummary": "Chiles poblanos asados, rellenos de queso Oaxaca, capeados y servidos en caldillo de jitomate."
+      },
+      "pt": {
+        "title": "Chiles rellenos",
+        "storySummary": "Pimentas poblano assadas, recheadas com queijo, empanadas em ovo e servidas em caldo de tomate."
+      },
+      "pcm": {
+        "title": "Chiles Rellenos (Stuffed Pepper)",
+        "storySummary": "Roasted poblano pepper wey dem stuff with cheese, cover with egg batter, fry and serve inside tomato soup."
+      },
+      "hi": {
+        "title": "चिले रेयेनोस",
+        "storySummary": "भुनी पोब्लानो मिर्च में चीज़ भरकर, फूले अंडे के घोल में तलकर, टमाटर के शोरबे में परोसी जाती है।"
+      }
+    },
+    "relatedRecipeIds": [
+      "mexico-chicken-enchiladas",
+      "mexico-pozole",
+      "india-palak-paneer",
+      "turkey-menemen"
+    ]
+  }
+]
