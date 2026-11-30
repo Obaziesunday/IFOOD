@@ -94,12 +94,10 @@ class ProfileAvatar extends StatelessWidget {
     final photo = auth.photoBytes;
     return CircleAvatar(
       radius: radius,
-      backgroundColor: t.colorScheme.primary,
+      backgroundColor: photo == null ? Ds.peach : t.colorScheme.primary,
       backgroundImage: photo == null ? null : MemoryImage(photo),
-      child: photo != null
-          ? null
-          : Text(auth.displayName.isNotEmpty ? auth.displayName[0].toUpperCase() : '🍽️',
-              style: TextStyle(fontSize: radius * 0.8, color: t.colorScheme.onPrimary)),
+      // No uploaded photo: the default chef (Ifee), never a letter or grey placeholder.
+      child: photo != null ? null : ClipOval(child: IfeeIcon(faceOnly: true, dimension: radius * 2)),
     );
   }
 }
