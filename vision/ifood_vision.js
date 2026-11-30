@@ -91,7 +91,38 @@
     return Object.values(found).sort((a, b) => b.confidence - a.confidence);
   }
 
+  // ImageNet dish classes → dish names IFOOD knows (allergy check).
+  const DISHES = [
+    ['pizza', 'Pizza'], ['carbonara', 'Spaghetti Carbonara'], ['burrito', 'Burrito'], ['hotdog', 'Hot Dog'],
+    ['cheeseburger', 'Cheeseburger'], ['guacamole', 'Guacamole'], ['ice cream', 'Ice Cream'], ['consomme', 'Clear Soup'],
+    ['potpie', 'Pot Pie'], ['meat loaf', 'Meat Loaf'], ['trifle', 'Trifle'], ['bagel', 'Bagel'], ['pretzel', 'Pretzel'],
+    ['french loaf', 'Bread'], ['mashed potato', 'Mashed Potatoes'], ['dough', 'Bread'], ['chocolate sauce', 'Chocolate Cake'],
+    ['eggnog', 'Milkshake'], ['espresso', 'Espresso'], ['dungeness crab', 'Crab'], ['king crab', 'Crab'], ['rock crab', 'Crab'],
+    ['lobster', 'Lobster'], ['crayfish', 'Crayfish'], ['plate', null], ['soup bowl', 'Soup'], ['hot pot', 'Soup'], ['wok', 'Stir Fry'],
+    ['head cabbage', 'Salad'], ['broccoli', 'Salad'], ['cucumber', 'Salad'], ['bell pepper', 'Salad'], ['strawberry', 'Fruit'],
+    ['banana', 'Fruit'], ['granny smith', 'Fruit'], ['orange', 'Fruit'], ['lemon', 'Fruit'], ['pineapple', 'Fruit'],
+  ];
+  async function classifyDish(dataUrl) {
+    const { cls } = await load();
+    const img = new Image();
+    img.src = dataUrl;
+    await img.decode();
+    const preds = await cls.classify(crop(img, 0, 0, img.naturalWidth, img.naturalHeight), 10);
+    const out = {};
+    for (const p of preds) {
+      const n = p.className.toLowerCase();
+      for (const [k, v] of DISHES) {
+        if (v && n.split(',').some((s) => s.trim().startsWith(k))) {
+          out[v] = Math.max(out[v] || 0, p.probability);
+          break;
+        }
+      }
+    }
+    return Object.entries(out).map(([dish, confidence]) => ({ dish, confidence })).sort((a, b) => b.confidence - a.confidence);
+  }
+
   window.ifoodVision = {
+    classifyDish: async (dataUrl) => JSON.stringify(await classifyDish(dataUrl)),
     available: true,
     // Returns a JSON string: [{name, confidence (0-1), source}]
     detectIngredients: async (dataUrl) => JSON.stringify(await detect(dataUrl)),
