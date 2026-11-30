@@ -60,10 +60,10 @@ def same_name(a, b):
 
 def get(params, tries=6):
     params = {**params, 'format': 'json', 'formatversion': '2', 'maxlag': '5'}
-    url = API + '?' + urllib.parse.urlencode(params)
+    body = urllib.parse.urlencode(params).encode()
     for i in range(tries):
         try:
-            req = urllib.request.Request(url, headers={'User-Agent': UA})
+            req = urllib.request.Request(API, data=body, headers={'User-Agent': UA, 'Content-Type': 'application/x-www-form-urlencoded'})
             with urllib.request.urlopen(req, timeout=40) as r:
                 data = json.load(r)
             if 'error' in data and data['error'].get('code') == 'maxlag':
@@ -71,6 +71,7 @@ def get(params, tries=6):
                 continue
             return data
         except Exception as e:  # 429 / network: back off
+            print('retry', i, type(e).__name__, str(e)[:80], flush=True)
             time.sleep(4 * (i + 1))
     return {}
 
@@ -97,6 +98,8 @@ def pages_for_titles(titles):
             if v in by_title:
                 out[k] = by_title[v]
         time.sleep(0.6)
+        if (i // 40) % 25 == 0:
+            print(f'titles {i}/{len(titles)}', flush=True)
     return out
 
 
