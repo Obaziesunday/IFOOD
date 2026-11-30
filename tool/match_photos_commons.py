@@ -19,12 +19,7 @@ def words(s):
 
 
 def commons(params):
-    old = m.API
-    m.API = API
-    try:
-        return m.get(params)
-    finally:
-        m.API = old
+    return m.get(params, api=API)
 
 
 def search_file(name, aliases):

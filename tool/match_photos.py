@@ -58,12 +58,13 @@ def same_name(a, b):
     return ta == tb or (len(ta & tb) / len(ta | tb) >= 0.75 and min(len(ta), len(tb)) >= 2)
 
 
-def get(params, tries=6):
+def get(params, tries=6, api=None):
+    api = api or API
     params = {**params, 'format': 'json', 'formatversion': '2', 'maxlag': '5'}
     body = urllib.parse.urlencode(params).encode()
     for i in range(tries):
         try:
-            req = urllib.request.Request(API, data=body, headers={'User-Agent': UA, 'Content-Type': 'application/x-www-form-urlencoded'})
+            req = urllib.request.Request(api, data=body, headers={'User-Agent': UA, 'Content-Type': 'application/x-www-form-urlencoded'})
             with urllib.request.urlopen(req, timeout=40) as r:
                 data = json.load(r)
             if 'error' in data and data['error'].get('code') == 'maxlag':
