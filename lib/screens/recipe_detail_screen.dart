@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:share_plus/share_plus.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../core/design.dart';
 import '../core/l10n.dart';
@@ -142,6 +143,21 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
           flexibleSpace: FlexibleSpaceBar(
             background: Stack(fit: StackFit.expand, children: [
               FoodImage(recipe: r, radius: 0, emojiSize: 120),
+              if (r.imageCredit.isNotEmpty)
+                Positioned(
+                  left: 12,
+                  bottom: 12,
+                  right: 170,
+                  child: GestureDetector(
+                    onTap: r.imageSource.isEmpty ? null : () => launchUrl(Uri.parse(r.imageSource), mode: LaunchMode.externalApplication),
+                    child: Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                      decoration: BoxDecoration(color: Colors.black.withValues(alpha: 0.45), borderRadius: BorderRadius.circular(8)),
+                      child: Text('📷 ${r.imageCredit}',
+                          maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(color: Colors.white, fontSize: 10.5)),
+                    ),
+                  ),
+                ),
               Positioned(
                 right: 18,
                 bottom: 18,

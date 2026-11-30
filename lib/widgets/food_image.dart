@@ -26,7 +26,7 @@ class FoodImage extends StatelessWidget {
             width: width,
             height: height,
             errorBuilder: (_, _, _) => fallback,
-            loadingBuilder: (c, w, p) => p == null ? w : fallback,
+            loadingBuilder: (c, w, p) => p == null ? w : const ColoredBox(color: Ds.creamDeep),
           );
     return ClipRRect(
       borderRadius: BorderRadius.circular(radius),

@@ -249,6 +249,8 @@ class Recipe {
     required this.slug,
     this.emoji = '🍲',
     this.imageUrl = '',
+    this.imageCredit = '',
+    this.imageSource = '',
     this.difficulty = Difficulty.beginner,
     this.prepMin = 0,
     this.cookMin = 0,
@@ -278,6 +280,10 @@ class Recipe {
   final String slug;
   final String emoji;
   final String imageUrl;
+
+  /// Photo credit ("Photo: Jane Doe, CC BY-SA 4.0, Wikimedia Commons") and its source page.
+  final String imageCredit;
+  final String imageSource;
   final Difficulty difficulty;
   final int prepMin;
   final int cookMin;
@@ -326,6 +332,8 @@ class Recipe {
       slug: '${j['slug'] ?? ''}',
       emoji: '${j['emoji'] ?? (kind == RecipeKind.drink ? '🥤' : '🍲')}',
       imageUrl: '${j['imageUrl'] ?? ''}',
+      imageCredit: '${j['imageCredit'] ?? ''}',
+      imageSource: '${j['imageSource'] ?? ''}',
       difficulty: Difficulty.parse(j['difficulty'] as String?),
       prepMin: _i(j['prepMin']),
       cookMin: _i(j['cookMin']),

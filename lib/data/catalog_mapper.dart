@@ -43,6 +43,9 @@ Recipe communityFromCatalog(String countryId, Map<String, dynamic> e, {required 
     'nutrition': {'kcal': e['kcalPerServing'] ?? 0},
     'isHot': e['isHot'] == true,
     'isAlcoholFree': true,
+    'imageUrl': e['imageUrl'] ?? '',
+    'imageCredit': e['imageCredit'] ?? '',
+    'imageSource': e['imageSource'] ?? '',
     ...Map<String, dynamic>.from(e['video'] as Map? ?? const {}),
   });
 }

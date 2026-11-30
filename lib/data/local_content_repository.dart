@@ -47,6 +47,23 @@ class LocalContentRepository extends ContentRepository {
     return _countries = list;
   }
 
+  Map<String, Map<String, dynamic>>? _photos;
+
+  /// Real dish photos (Wikimedia Commons), keyed by recipe id — see tool/match_photos.py.
+  Future<Map<String, Map<String, dynamic>>> _photoMap() async {
+    if (_photos != null) return _photos!;
+    final raw = await _json('assets/data/photos.json', const {});
+    return _photos = (raw as Map).map((k, v) => MapEntry('$k', Map<String, dynamic>.from(v as Map)));
+  }
+
+  static void _applyPhoto(Map<String, dynamic> m, Map<String, dynamic>? ph) {
+    if (ph == null || '${m['imageUrl'] ?? ''}'.isNotEmpty) return;
+    m['imageUrl'] = ph['url'];
+    final who = '${ph['artist'] ?? ''}'.trim();
+    m['imageCredit'] = [if (who.isNotEmpty) who, '${ph['license'] ?? ''}', 'Wikimedia Commons'].where((x) => x.isNotEmpty).join(' · ');
+    m['imageSource'] = ph['file'] ?? ph['page'] ?? '';
+  }
+
   Future<Map<String, Map<String, dynamic>>> _videoMap() async {
     if (_videos != null) return _videos!;
     final raw = await _json('assets/data/videos.json', const {});
@@ -56,9 +73,11 @@ class LocalContentRepository extends ContentRepository {
   Future<void> _loadCountry(String cid) async {
     if (_foods.containsKey(cid)) return;
     final videos = await _videoMap();
+    final photos = await _photoMap();
     Recipe sig(Map e, RecipeKind kind) {
       final m = Map<String, dynamic>.from(e);
       m['kind'] = kind.name;
+      _applyPhoto(m, photos['${m['id']}']);
       final v = videos[m['id']];
       if (v != null && (m['youtubeVideoId'] ?? '') == '') m.addAll(v);
       return Recipe.fromJson(m);
@@ -99,9 +118,11 @@ class LocalContentRepository extends ContentRepository {
     return _dishLoading ??= () async {
       final raw = await _json('assets/data/dishes.json', const []);
       final videos = await _videoMap();
+      final photos = await _photoMap();
       final out = <String, List<Recipe>>{};
       for (final e in (raw as List).whereType<Map>()) {
         final m = Map<String, dynamic>.from(e);
+        _applyPhoto(m, photos['${m['id']}']);
         final v = videos[m['id']];
         if (v != null) m['video'] = v;
         final cid = '${m['countryId']}';
