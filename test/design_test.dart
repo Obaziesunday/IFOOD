@@ -1,0 +1,61 @@
+import 'dart:io';
+
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:ifood/data/local_content_repository.dart';
+import 'package:ifood/models/filters.dart';
+import 'package:ifood/services/ifood_assistant.dart';
+import 'package:ifood/widgets/ifee_mascot.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+void main() {
+  setUp(() => SharedPreferences.setMockInitialValues({}));
+
+  testWidgets('Ifee renders every pose at every size', (t) async {
+    await t.pumpWidget(MaterialApp(
+      home: Scaffold(
+        body: SingleChildScrollView(
+          child: Wrap(children: [
+            for (final p in IfeePose.values)
+              for (final s in IfeeSize.values) IfeeMascot(pose: p, size: s, animate: false),
+          ]),
+        ),
+      ),
+    ));
+    expect(find.byType(IfeeMascot), findsNWidgets(IfeePose.values.length * IfeeSize.values.length));
+    expect(t.takeException(), isNull);
+  });
+
+  group('IFOOD AI (on-device answers)', () {
+    final repo = LocalContentRepository(reader: (p) async => File(p).readAsString());
+    final ai = IfoodAssistant(repo, allRecipes: () async => (await repo.recipes(const RecipeQuery(), limit: 1000)).items, location: 'uk', lang: 'en');
+
+    test('rescue question → 3-step fix + Rescue action', () async {
+      final r = await ai.ask('My stew is too salty', const []);
+      expect(r.textKey, 'ai_rescue_intro');
+      expect(r.args['problem'], 'salty');
+      expect(r.lines.length, 3);
+      expect(r.actions, contains(AssistantAction.rescue));
+      expect(IfoodAssistant.rescueProblem('Something spicy and quick'), isNull);
+    });
+
+    test('what can I cook with … → recipes', () async {
+      final r = await ai.ask('What can I cook with chicken and rice?', const []);
+      expect(r.recipes, isNotEmpty);
+    });
+
+    test('substitute → pantry swap for the user location', () async {
+      final r = await ai.ask('Substitute for scotch bonnet', const []);
+      expect(r.textKey, anyOf('ai_swap', 'ai_swap_original'));
+      expect(r.actions, contains(AssistantAction.pantry));
+    });
+
+    test('craving → Signature recipes; unknown dish → request', () async {
+      final r = await ai.ask('Something spicy and quick', const []);
+      expect(r.recipes, isNotEmpty);
+      expect(r.recipes.every((x) => x.isSignature), isTrue);
+      final u = await ai.ask('Show me zzqx pudding', const []);
+      expect(u.textKey, 'ai_not_found');
+    });
+  });
+}

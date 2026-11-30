@@ -2,7 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../core/l10n.dart';
-import '../core/theme.dart';
+import '../core/design.dart';
+import '../widgets/ifee_mascot.dart';
 import '../services/auth_service.dart';
 import '../state/settings_provider.dart';
 import 'login_screen.dart';
@@ -15,14 +16,14 @@ class IfoodLogo extends StatelessWidget {
   final Color? color;
   @override
   Widget build(BuildContext context) {
-    final c = color ?? Theme.of(context).colorScheme.primary;
+    final c = color ?? (Theme.of(context).brightness == Brightness.dark ? Colors.white : Ds.navy);
     return Row(mainAxisSize: MainAxisSize.min, children: [
       Container(
-        width: size * 1.1,
-        height: size * 1.1,
-        decoration: BoxDecoration(color: c, borderRadius: BorderRadius.circular(size * 0.34)),
+        width: size * 1.15,
+        height: size * 1.15,
+        decoration: BoxDecoration(gradient: Ds.blueGradient, borderRadius: BorderRadius.circular(size * 0.36)),
         alignment: Alignment.center,
-        child: Text('🌍', style: TextStyle(fontSize: size * 0.62)),
+        child: IfeeMascot(pose: IfeePose.face, dimension: size * 1.05, animate: false),
       ),
       SizedBox(width: size * 0.25),
       Text('IFOOD',
@@ -52,7 +53,7 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
       Navigator.of(context).pushReplacement(PageRouteBuilder(
         transitionDuration: const Duration(milliseconds: 450),
         pageBuilder: (_, _, _) => !chosen ? const LoginScreen() : (done ? const Shell() : const OnboardingScreen()),
-        transitionsBuilder: (_, a, _, child) => FadeTransition(opacity: a, child: child),
+        transitionsBuilder: (_, a, _, child) => FadeTransition(opacity: a, child: GradientBackground(child: child)),
       ));
     });
   }
@@ -66,21 +67,27 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: kBrandPrimary,
-      body: Center(
+      body: DecoratedBox(
+        decoration: const BoxDecoration(
+          gradient: LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Ds.sky, Colors.white]),
+        ),
+        child: Center(
         child: FadeTransition(
           opacity: CurvedAnimation(parent: _a, curve: Curves.easeOut),
           child: ScaleTransition(
             scale: Tween(begin: 0.9, end: 1.0).animate(CurvedAnimation(parent: _a, curve: Curves.easeOutBack)),
             child: Column(mainAxisSize: MainAxisSize.min, children: [
-              const IfoodLogo(size: 52, color: Colors.white),
-              const SizedBox(height: 14),
+              const IfeeMascot(pose: IfeePose.cooking, size: IfeeSize.large),
+              const SizedBox(height: 18),
+              const IfoodLogo(size: 40),
+              const SizedBox(height: 10),
               Text(context.tr('tagline'),
                   textAlign: TextAlign.center,
-                  style: const TextStyle(color: Colors.white, fontSize: 16, fontWeight: FontWeight.w500)),
+                  style: const TextStyle(color: Ds.grey, fontSize: 15, fontWeight: FontWeight.w500)),
             ]),
           ),
         ),
+      ),
       ),
     );
   }

@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../core/design.dart';
 import '../core/l10n.dart';
-import '../core/theme.dart';
+import '../widgets/ifee_mascot.dart';
 import '../models/country.dart';
 import '../models/filters.dart';
 import '../models/recipe.dart';
@@ -11,17 +12,14 @@ import '../state/library_provider.dart';
 import '../state/settings_provider.dart';
 import '../state/taste_provider.dart';
 import '../widgets/recipe_card.dart';
-import '../widgets/sheets.dart';
-import '../services/auth_service.dart';
 import 'all_countries_screen.dart';
 import 'budget_screen.dart';
 import 'country_detail_screen.dart';
 import 'fridge_screen.dart';
+import 'home_widgets.dart';
 import 'login_screen.dart';
 import 'rescue_screen.dart';
-import 'shell.dart';
 import 'pantry_search_screen.dart';
-import 'search_screen.dart';
 
 void openCountry(BuildContext context, Country c, {String? search}) {
   context.read<SettingsProvider>().selectCountry(c.id);
@@ -105,7 +103,6 @@ class _HomeScreenState extends State<HomeScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final t = Theme.of(context);
     final content = context.watch<ContentProvider>();
     final s = context.watch<SettingsProvider>();
     final taste = context.watch<TasteProvider>();
@@ -122,49 +119,12 @@ class _HomeScreenState extends State<HomeScreen> {
       child: RefreshIndicator(
         onRefresh: _load,
         child: CustomScrollView(slivers: [
-          SliverToBoxAdapter(
-            child: Padding(
-              padding: const EdgeInsets.fromLTRB(20, 14, 8, 0),
-              child: Row(children: [
-                Expanded(
-                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    Text(
-                      selected != null ? '${selected.flagEmoji}  ${selected.greeting}' : context.tr('home_hello'),
-                      style: t.textTheme.headlineSmall,
-                    ),
-                    Text(
-                      selected != null ? selected.greetingMeaning : context.tr('tagline'),
-                      style: t.textTheme.bodyMedium?.copyWith(color: t.colorScheme.onSurfaceVariant),
-                    ),
-                  ]),
-                ),
-                IconButton(
-                  tooltip: context.tr('language'),
-                  icon: const Icon(Icons.language_rounded),
-                  onPressed: () => showLanguageSheet(context),
-                ),
-                _Avatar(),
-              ]),
-            ),
-          ),
+          const SliverToBoxAdapter(child: HomeHeader()),
+          const SliverToBoxAdapter(child: HeroScoreCard()),
+          const SliverToBoxAdapter(child: AskSearchRow()),
+          const SliverToBoxAdapter(child: StatsRow()),
+          const SliverToBoxAdapter(child: ContinueCooking()),
           const SliverToBoxAdapter(child: _HeadlineFeatures()),
-          SliverToBoxAdapter(
-            child: Padding(
-              padding: const EdgeInsets.fromLTRB(20, 14, 20, 0),
-              child: InkWell(
-                borderRadius: BorderRadius.circular(16),
-                onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const SearchScreen())),
-                child: IgnorePointer(
-                  child: TextField(
-                    decoration: InputDecoration(
-                      prefixIcon: const Icon(Icons.search_rounded),
-                      hintText: context.tr('search_dish_ingredient_country'),
-                    ),
-                  ),
-                ),
-              ),
-            ),
-          ),
           SliverToBoxAdapter(
             child: SectionHeader(
               context.tr('cook_the_world'),
@@ -261,42 +221,47 @@ class CountryCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = country;
-    final onColor = c.primaryColor.computeLuminance() > 0.5 ? kInk : Colors.white;
-    return AnimatedContainer(
-      duration: const Duration(milliseconds: 250),
+    final t = Theme.of(context);
+    return SizedBox(
       width: 150,
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(kRadius),
-        boxShadow: softShadow(context),
-        border: selected ? Border.all(color: c.accentColor, width: 3) : null,
-        gradient: LinearGradient(
-          begin: Alignment.topLeft,
-          end: Alignment.bottomRight,
-          colors: [c.primaryColor, Color.lerp(c.primaryColor, c.accentColor, 0.45)!],
+      child: Container(
+        decoration: BoxDecoration(
+          color: t.colorScheme.surfaceContainerLowest,
+          borderRadius: BorderRadius.circular(Ds.rCard),
+          boxShadow: Ds.shadow(context),
+          border: Border.all(color: selected ? Ds.blue : Colors.transparent, width: 2),
         ),
-      ),
-      child: Material(
-        color: Colors.transparent,
-        child: InkWell(
-          borderRadius: BorderRadius.circular(kRadius),
-          onTap: () => openCountry(context, c),
-          child: Padding(
-            padding: const EdgeInsets.all(14),
+        child: Material(
+          color: Colors.transparent,
+          borderRadius: BorderRadius.circular(Ds.rCard),
+          clipBehavior: Clip.antiAlias,
+          child: InkWell(
+            onTap: () => openCountry(context, c),
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Row(children: [
-                Text(c.flagEmoji, style: const TextStyle(fontSize: 30)),
-                const Spacer(),
-                Text(c.heroEmoji, style: const TextStyle(fontSize: 26)),
-              ]),
-              const Spacer(),
-              Text(c.localizedName(context.lang),
-                  maxLines: 2,
-                  overflow: TextOverflow.ellipsis,
-                  style: TextStyle(fontFamily: 'Poppins', fontWeight: FontWeight.w600, fontSize: 16, color: onColor)),
-              Text(c.greeting,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: TextStyle(color: onColor.withValues(alpha: 0.85), fontSize: 12)),
+              Container(
+                height: 70,
+                width: double.infinity,
+                decoration: BoxDecoration(
+                  gradient: LinearGradient(colors: [
+                    Color.lerp(c.primaryColor, Colors.white, 0.84)!,
+                    Color.lerp(c.accentColor, Colors.white, 0.9)!,
+                  ]),
+                ),
+                padding: const EdgeInsets.all(12),
+                child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(c.flagEmoji, style: const TextStyle(fontSize: 30)),
+                  const Spacer(),
+                  Text(c.heroEmoji, style: const TextStyle(fontSize: 22)),
+                ]),
+              ),
+              Padding(
+                padding: const EdgeInsets.fromLTRB(12, 10, 12, 0),
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(c.localizedName(context.lang), maxLines: 1, overflow: TextOverflow.ellipsis, style: t.textTheme.titleSmall),
+                  const SizedBox(height: 2),
+                  Text(c.greeting, maxLines: 1, overflow: TextOverflow.ellipsis, style: t.textTheme.bodySmall?.copyWith(color: Ds.grey)),
+                ]),
+              ),
             ]),
           ),
         ),
@@ -305,64 +270,7 @@ class CountryCard extends StatelessWidget {
   }
 }
 
-class _PantryPromo extends StatelessWidget {
-  @override
-  Widget build(BuildContext context) {
-    final t = Theme.of(context);
-    final loc = context.watch<SettingsProvider>().location;
-    final saved = context.watch<LibraryProvider>().myPantry.length;
-    return Card(
-      color: t.colorScheme.secondary.withValues(alpha: 0.16),
-      child: InkWell(
-        onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const PantrySearchScreen())),
-        child: Padding(
-          padding: const EdgeInsets.all(18),
-          child: Row(children: [
-            const Text('🧺', style: TextStyle(fontSize: 40)),
-            const SizedBox(width: 14),
-            Expanded(
-              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(context.tr('pantry_engine'), style: t.textTheme.titleMedium),
-                const SizedBox(height: 2),
-                Text(context.tr('pantry_engine_promo_$loc'), style: t.textTheme.bodyMedium),
-                if (saved > 0)
-                  Text(context.tr('my_pantry_count', {'n': saved}), style: t.textTheme.bodySmall),
-              ]),
-            ),
-            const Icon(Icons.chevron_right_rounded),
-          ]),
-        ),
-      ),
-    );
-  }
-}
-
-class _Avatar extends StatelessWidget {
-  @override
-  Widget build(BuildContext context) {
-    final auth = context.watch<AuthService>();
-    final t = Theme.of(context);
-    final photo = auth.photoBytes;
-    return Padding(
-      padding: const EdgeInsets.only(right: 8),
-      child: InkWell(
-        customBorder: const CircleBorder(),
-        onTap: () => Shell.goToTab(context, 4),
-        child: CircleAvatar(
-          radius: 18,
-          backgroundColor: t.colorScheme.primary,
-          backgroundImage: photo == null ? null : MemoryImage(photo),
-          child: photo != null
-              ? null
-              : Text(auth.displayName.isNotEmpty ? auth.displayName[0].toUpperCase() : '👤',
-                  style: TextStyle(color: t.colorScheme.onPrimary, fontWeight: FontWeight.w700)),
-        ),
-      ),
-    );
-  }
-}
-
-/// Fridge To Feast · Eat On A Budget · Rescue My Dish — top of Home.
+/// Fridge To Feast · Eat On A Budget · Rescue My Dish.
 class _HeadlineFeatures extends StatelessWidget {
   const _HeadlineFeatures();
 
@@ -374,34 +282,31 @@ class _HeadlineFeatures extends StatelessWidget {
     }
 
     return Padding(
-      padding: const EdgeInsets.fromLTRB(20, 16, 20, 0),
+      padding: const EdgeInsets.fromLTRB(20, 18, 20, 0),
       child: Column(children: [
         _FeatureCard(
-          emoji: '🧊',
+          pose: IfeePose.fridge,
           title: context.tr('fridge_to_feast'),
           body: context.tr('fridge_card_sub'),
-          colors: const [Color(0xFF2E7D6B), Color(0xFF58B09C)],
           onTap: () => go(const FridgeScreen(), loginReason: 'login_reason_fridge'),
           big: true,
         ),
-        const SizedBox(height: 10),
+        const SizedBox(height: 12),
         Row(children: [
           Expanded(
             child: _FeatureCard(
-              emoji: '💷',
+              pose: IfeePose.shopping,
               title: context.tr('eat_on_a_budget'),
               body: context.tr('budget_card_sub'),
-              colors: const [Color(0xFF8A5A00), Color(0xFFE0A43B)],
               onTap: () => go(const BudgetScreen(), loginReason: 'login_reason_budget'),
             ),
           ),
-          const SizedBox(width: 10),
+          const SizedBox(width: 12),
           Expanded(
             child: _FeatureCard(
-              emoji: '🛟',
+              pose: IfeePose.rescue,
               title: context.tr('rescue_my_dish'),
               body: context.tr('rescue_card_sub'),
-              colors: const [Color(0xFFB23A2E), Color(0xFFE56B4E)],
               onTap: () => go(const RescueScreen()),
             ),
           ),
@@ -412,55 +317,45 @@ class _HeadlineFeatures extends StatelessWidget {
 }
 
 class _FeatureCard extends StatelessWidget {
-  const _FeatureCard({
-    required this.emoji,
-    required this.title,
-    required this.body,
-    required this.colors,
-    required this.onTap,
-    this.big = false,
-  });
-  final String emoji, title, body;
-  final List<Color> colors;
+  const _FeatureCard({required this.pose, required this.title, required this.body, required this.onTap, this.big = false});
+  final IfeePose pose;
+  final String title, body;
   final VoidCallback onTap;
   final bool big;
 
   @override
   Widget build(BuildContext context) {
-    return Material(
-      borderRadius: BorderRadius.circular(kRadius),
-      clipBehavior: Clip.antiAlias,
-      child: Ink(
-        decoration: BoxDecoration(gradient: LinearGradient(colors: colors, begin: Alignment.topLeft, end: Alignment.bottomRight)),
-        child: InkWell(
-          onTap: onTap,
-          child: Padding(
-            padding: EdgeInsets.all(big ? 18 : 14),
-            child: big
-                ? Row(children: [
-                    Text(emoji, style: const TextStyle(fontSize: 40)),
-                    const SizedBox(width: 14),
-                    Expanded(
-                      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                        Text(title, style: const TextStyle(fontFamily: 'Poppins', fontWeight: FontWeight.w700, fontSize: 19, color: Colors.white)),
-                        const SizedBox(height: 2),
-                        Text(body, style: const TextStyle(color: Colors.white, fontSize: 13)),
-                      ]),
-                    ),
-                    const Icon(Icons.arrow_forward_rounded, color: Colors.white),
-                  ])
-                : SizedBox(
-                    height: 112,
-                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Text(emoji, style: const TextStyle(fontSize: 28)),
-                      const Spacer(),
-                      Text(title, style: const TextStyle(fontFamily: 'Poppins', fontWeight: FontWeight.w700, fontSize: 15, color: Colors.white)),
-                      Text(body, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(color: Colors.white, fontSize: 12)),
-                    ]),
-                  ),
-          ),
-        ),
-      ),
+    final t = Theme.of(context);
+    return SoftCard(
+      onTap: onTap,
+      padding: EdgeInsets.all(big ? 16 : 14),
+      child: big
+          ? Row(children: [
+              IfeeMascot(pose: pose, dimension: 84),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(title, style: t.textTheme.titleLarge),
+                  const SizedBox(height: 2),
+                  Text(body, style: t.textTheme.bodyMedium?.copyWith(color: Ds.grey)),
+                ]),
+              ),
+              Container(
+                width: 36,
+                height: 36,
+                decoration: const BoxDecoration(gradient: Ds.blueGradient, shape: BoxShape.circle),
+                child: const Icon(Icons.arrow_forward_rounded, color: Colors.white, size: 20),
+              ),
+            ])
+          : SizedBox(
+              height: 150,
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                IfeeMascot(pose: pose, dimension: 64),
+                const Spacer(),
+                Text(title, style: t.textTheme.titleSmall),
+                Text(body, maxLines: 2, overflow: TextOverflow.ellipsis, style: t.textTheme.bodySmall?.copyWith(color: Ds.grey)),
+              ]),
+            ),
     );
   }
 }
@@ -487,6 +382,33 @@ class _AllCountriesCard extends StatelessWidget {
           ),
         ),
       ),
+    );
+  }
+}
+
+class _PantryPromo extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final loc = context.watch<SettingsProvider>().location;
+    final saved = context.watch<LibraryProvider>().myPantry.length;
+    return SoftCard(
+      color: t.brightness == Brightness.dark ? null : const Color(0xFFEAF2FD),
+      onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const PantrySearchScreen())),
+      padding: const EdgeInsets.all(18),
+      child: Row(children: [
+        const Text('🧺', style: TextStyle(fontSize: 40)),
+        const SizedBox(width: 14),
+        Expanded(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(context.tr('pantry_engine'), style: t.textTheme.titleMedium),
+            const SizedBox(height: 2),
+            Text(context.tr('pantry_engine_promo_$loc'), style: t.textTheme.bodyMedium?.copyWith(color: Ds.grey)),
+            if (saved > 0) Text(context.tr('my_pantry_count', {'n': saved}), style: t.textTheme.bodySmall),
+          ]),
+        ),
+        const Icon(Icons.chevron_right_rounded, color: Ds.blue),
+      ]),
     );
   }
 }

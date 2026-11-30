@@ -15,6 +15,7 @@ import '../services/voice_command_service.dart';
 import '../state/cook_session_provider.dart';
 import '../state/settings_provider.dart';
 import '../widgets/video_player.dart';
+import '../widgets/ifee_mascot.dart';
 import 'cook_finish_screen.dart';
 import 'photo_check_screen.dart';
 import 'rescue_screen.dart';
@@ -300,20 +301,6 @@ class _CookModeScreenState extends State<CookModeScreen> {
         if (!didPop) _close();
       },
       child: Scaffold(
-        floatingActionButtonLocation: FloatingActionButtonLocation.endFloat,
-        floatingActionButton: r.hasVideo
-            ? Padding(
-                padding: const EdgeInsets.only(bottom: 140),
-                child: FloatingActionButton.extended(
-                  heroTag: 'video',
-                  backgroundColor: const Color(0xFFFF0000),
-                  foregroundColor: Colors.white,
-                  onPressed: () => showVideoSheet(context, r, onPlayed: s.markVideoWatched),
-                  icon: const Icon(Icons.play_arrow_rounded),
-                  label: Text(context.tr('watch_video')),
-                ),
-              )
-            : null,
         body: SafeArea(
           child: Column(children: [
             // Top bar
@@ -325,6 +312,21 @@ class _CookModeScreenState extends State<CookModeScreen> {
                   child: Text(r.localizedTitle(lang),
                       maxLines: 1, overflow: TextOverflow.ellipsis, style: t.textTheme.titleMedium),
                 ),
+                if (r.hasVideo)
+                  Padding(
+                    padding: const EdgeInsets.only(right: 4),
+                    child: FilledButton.icon(
+                      style: FilledButton.styleFrom(
+                        backgroundColor: const Color(0xFFFF0000),
+                        minimumSize: const Size(40, 36),
+                        padding: const EdgeInsets.symmetric(horizontal: 12),
+                        visualDensity: VisualDensity.compact,
+                      ),
+                      onPressed: () => showVideoSheet(context, r, onPlayed: s.markVideoWatched),
+                      icon: const Icon(Icons.play_arrow_rounded, size: 18),
+                      label: Text(context.tr('watch_video')),
+                    ),
+                  ),
                 IconButton(
                   tooltip: context.tr('voice_readout'),
                   icon: Icon(settings.voice ? Icons.volume_up_rounded : Icons.volume_off_rounded),
@@ -400,7 +402,7 @@ class _CookModeScreenState extends State<CookModeScreen> {
                   if ((d.primaryVelocity ?? 0) < -300 && !s.isLastStep) s.next();
                   if ((d.primaryVelocity ?? 0) > 300) s.back();
                 },
-                child: ListView(padding: const EdgeInsets.fromLTRB(20, 20, 20, 90), children: [
+                child: ListView(padding: const EdgeInsets.fromLTRB(20, 20, 20, 16), children: [
                   AnimatedSwitcher(
                     duration: const Duration(milliseconds: 250),
                     child: Text(
@@ -459,11 +461,11 @@ class _CookModeScreenState extends State<CookModeScreen> {
                 width: double.infinity,
                 height: 48,
                 child: FilledButton.icon(
-                  style: FilledButton.styleFrom(backgroundColor: const Color(0xFFD9553B), foregroundColor: Colors.white),
+                  style: FilledButton.styleFrom(backgroundColor: const Color(0xFFE3EEFC), foregroundColor: const Color(0xFF1A2A4A)),
                   onPressed: () => Navigator.of(context).push(MaterialPageRoute(
                     builder: (_) => RescueScreen(recipe: r, fromCookMode: true),
                   )),
-                  icon: const Text('🛟', style: TextStyle(fontSize: 20)),
+                  icon: const IfeeMascot(pose: IfeePose.rescue, dimension: 34, animate: false),
                   label: Text(context.tr('rescue_my_dish')),
                 ),
               ),

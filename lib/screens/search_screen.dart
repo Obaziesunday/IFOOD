@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../core/design.dart';
 import '../core/l10n.dart';
 import '../core/text_utils.dart';
 import '../models/country.dart';
@@ -31,6 +32,7 @@ class _SearchScreenState extends State<SearchScreen> {
   late final RecipePager _food;
   late final RecipePager _drinks;
   Timer? _debounce;
+  String _scope = 'all'; // all / dishes / drinks / countries
 
   @override
   void initState() {
@@ -79,28 +81,49 @@ class _SearchScreenState extends State<SearchScreen> {
         : content.countries
             .where((c) => matchScore(q, [c.name, c.adjective, ...c.nameTranslations.values]) > 0)
             .toList();
+    final showCountries = _scope == 'all' || _scope == 'countries';
+    final showDrinks = _scope == 'all' || _scope == 'drinks';
+    final showDishes = _scope == 'all' || _scope == 'dishes';
     return Scaffold(
-      appBar: AppBar(
-        titleSpacing: 0,
-        title: TextField(
-          controller: _ctrl,
-          autofocus: widget.initialQuery.isEmpty,
-          textInputAction: TextInputAction.search,
-          onChanged: (_) {
-            _debounce?.cancel();
-            _debounce = Timer(const Duration(milliseconds: 280), _run);
-          },
-          onSubmitted: (_) => _run(),
-          decoration: InputDecoration(
-            hintText: context.tr('search_dish_ingredient_country'),
-            filled: false,
-            border: InputBorder.none,
-            enabledBorder: InputBorder.none,
-            focusedBorder: InputBorder.none,
+      appBar: AppBar(title: Text(context.tr('search_label')), titleTextStyle: t.textTheme.headlineSmall),
+      body: Column(children: [
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+          child: Container(
+            decoration: BoxDecoration(borderRadius: BorderRadius.circular(Ds.rPill), boxShadow: Ds.shadow(context)),
+            child: TextField(
+              controller: _ctrl,
+              autofocus: widget.initialQuery.isEmpty,
+              textInputAction: TextInputAction.search,
+              onChanged: (_) {
+                _debounce?.cancel();
+                _debounce = Timer(const Duration(milliseconds: 280), _run);
+              },
+              onSubmitted: (_) => _run(),
+              decoration: InputDecoration(
+                prefixIcon: const Icon(Icons.search_rounded),
+                hintText: context.tr('search_dish_ingredient_country'),
+                enabledBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(Ds.rPill), borderSide: BorderSide.none),
+              ),
+            ),
           ),
         ),
-      ),
-      body: q.isEmpty
+        SizedBox(
+          height: 46,
+          child: ListView(scrollDirection: Axis.horizontal, padding: const EdgeInsets.symmetric(horizontal: 16), children: [
+            for (final (k, label) in [
+              ('all', context.tr('filter_all')),
+              ('dishes', context.tr('dishes')),
+              ('drinks', context.tr('drinks_title')),
+              ('countries', context.tr('countries')),
+            ])
+              Padding(
+                padding: const EdgeInsets.only(right: 8),
+                child: ChoiceChip(label: Text(label), selected: _scope == k, onSelected: (_) => setState(() => _scope = k)),
+              ),
+          ]),
+        ),
+        Expanded(child: q.isEmpty
           ? ListView(padding: const EdgeInsets.all(20), children: [
               Text(context.tr('try_searching'), style: t.textTheme.titleMedium),
               const SizedBox(height: 10),
@@ -127,7 +150,7 @@ class _SearchScreenState extends State<SearchScreen> {
               builder: (ctx, _) {
                 final none = _food.loadedOnce && _drinks.loadedOnce && _food.items.isEmpty && _drinks.items.isEmpty;
                 return ListView(controller: _scroll, padding: const EdgeInsets.fromLTRB(16, 8, 16, 30), children: [
-                  for (final c in countries)
+                  for (final c in showCountries ? countries : const <Country>[])
                     Padding(
                       padding: const EdgeInsets.only(bottom: 10),
                       child: Card(
@@ -143,7 +166,7 @@ class _SearchScreenState extends State<SearchScreen> {
                     ),
                   if (none && countries.isEmpty)
                     SearchFallback(query: q, country: null, kind: RecipeKind.food),
-                  if (_drinks.items.isNotEmpty) ...[
+                  if (showDrinks && _drinks.items.isNotEmpty) ...[
                     Text(context.tr('drinks_title'), style: t.textTheme.titleMedium),
                     const SizedBox(height: 8),
                     for (final r in _drinks.items)
@@ -151,16 +174,17 @@ class _SearchScreenState extends State<SearchScreen> {
                     if (_drinks.hasMore)
                       TextButton(onPressed: _drinks.loadMore, child: Text(context.tr('more_drinks'))),
                   ],
-                  if (_food.items.isNotEmpty) ...[
+                  if (showDishes && _food.items.isNotEmpty) ...[
                     Text(context.tr('dishes'), style: t.textTheme.titleMedium),
                     const SizedBox(height: 8),
                     for (final r in _food.items)
                       Padding(padding: const EdgeInsets.only(bottom: 10), child: RecipeTile(recipe: r)),
                   ],
-                  LoadMoreIndicator(pager: _food),
+                  if (showDishes) LoadMoreIndicator(pager: _food),
                 ]);
               },
-            ),
+            )),
+      ]),
     );
   }
 }

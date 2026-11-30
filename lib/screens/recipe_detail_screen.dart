@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:share_plus/share_plus.dart';
 
+import '../core/design.dart';
 import '../core/l10n.dart';
 import '../core/theme.dart';
 import '../core/units.dart';
@@ -107,7 +108,7 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
       body: CustomScrollView(slivers: [
         SliverAppBar(
           pinned: true,
-          expandedHeight: 320,
+          expandedHeight: 330,
           actions: [
             IconButton(
               tooltip: context.tr('save'),
@@ -122,36 +123,32 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
               )),
             ),
           ],
+          backgroundColor: Theme.of(context).colorScheme.surface,
           flexibleSpace: FlexibleSpaceBar(
-            background: Stack(fit: StackFit.expand, children: [
-              FoodImage(recipe: r, radius: 0, emojiSize: 96),
-              const DecoratedBox(
-                decoration: BoxDecoration(
-                  gradient: LinearGradient(
-                    begin: Alignment.topCenter,
-                    end: Alignment.bottomCenter,
-                    colors: [Colors.black26, Colors.transparent, Colors.black87],
-                    stops: [0, 0.4, 1],
-                  ),
+            background: SafeArea(
+              bottom: false,
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(16, kToolbarHeight, 16, 8),
+                child: Container(
+                  decoration: BoxDecoration(borderRadius: BorderRadius.circular(Ds.rHero), boxShadow: Ds.shadow(context)),
+                  child: FoodImage(recipe: r, radius: Ds.rHero, emojiSize: 96),
                 ),
               ),
-              Positioned(
-                left: 20,
-                right: 20,
-                bottom: 18,
-                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Wrap(spacing: 8, children: [
-                    if (country != null)
-                      _Pill('${country.flagEmoji} ${country.localizedName(context.lang)}'),
-                    _Pill(context.tr(r.isSignature ? 'badge_signature' : 'badge_community')),
-                    if (r.isDrink) _Pill(r.isHot ? context.tr('hot') : context.tr('cold')),
-                    if (r.isDrink && r.isAlcoholFree) _Pill(context.tr('alcohol_free')),
-                  ]),
-                  const SizedBox(height: 8),
-                  Text(r.localizedTitle(lang),
-                      style: t.textTheme.headlineMedium?.copyWith(color: Colors.white, height: 1.1)),
-                ]),
-              ),
+            ),
+          ),
+        ),
+        SliverToBoxAdapter(
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(20, 8, 20, 0),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Wrap(spacing: 8, runSpacing: 6, children: [
+                if (country != null) _Pill('${country.flagEmoji} ${country.localizedName(context.lang)}'),
+                _Pill(context.tr(r.isSignature ? 'badge_signature' : 'badge_community')),
+                if (r.isDrink) _Pill(r.isHot ? context.tr('hot') : context.tr('cold')),
+                if (r.isDrink && r.isAlcoholFree) _Pill(context.tr('alcohol_free')),
+              ]),
+              const SizedBox(height: 8),
+              Text(r.localizedTitle(lang), style: t.textTheme.headlineMedium?.copyWith(height: 1.1)),
             ]),
           ),
         ),
@@ -278,7 +275,7 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
               if (hasSwaps) ...[
                 const SizedBox(height: 12),
                 Card(
-                  color: t.colorScheme.secondary.withValues(alpha: 0.12),
+                  color: t.brightness == Brightness.dark ? t.colorScheme.surfaceContainer : const Color(0xFFE3EEFC),
                   child: Padding(
                     padding: const EdgeInsets.fromLTRB(14, 8, 8, 10),
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -422,8 +419,9 @@ class _Pill extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Container(
         padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-        decoration: BoxDecoration(color: Colors.white24, borderRadius: BorderRadius.circular(20)),
-        child: Text(text, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w600, fontSize: 12)),
+        decoration: BoxDecoration(color: Ds.blue.withValues(alpha: 0.1), borderRadius: BorderRadius.circular(20)),
+        child: Text(text.toUpperCase(),
+            style: const TextStyle(color: Ds.blue, fontWeight: FontWeight.w700, fontSize: 10.5, letterSpacing: 0.8)),
       );
 }
 

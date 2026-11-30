@@ -109,3 +109,40 @@ export const vision = onCall({ secrets: [ANTHROPIC_API_KEY], memory: "512MiB", t
     throw new HttpsError("internal", "Unexpected response from the vision model.");
   }
 });
+
+/**
+ * IFOOD AI chat. Request: { messages: [{role, content}], language?, location? } → { text }
+ */
+export const assistant = onCall({ secrets: [ANTHROPIC_API_KEY], timeoutSeconds: 60 }, async (req) => {
+  if (!req.auth) throw new HttpsError("unauthenticated", "Sign in first.");
+  const { messages, language, location } = (req.data ?? {}) as {
+    messages?: { role: string; content: string }[];
+    language?: string;
+    location?: string;
+  };
+  const history = (messages ?? [])
+    .filter((m) => (m.role === "user" || m.role === "assistant") && typeof m.content === "string" && m.content.trim())
+    .slice(-20)
+    .map((m) => ({ role: m.role as "user" | "assistant", content: m.content.slice(0, 4000) }));
+  if (!history.length || history[history.length - 1].role !== "user") {
+    throw new HttpsError("invalid-argument", "messages must end with a user message");
+  }
+  const client = new Anthropic({ apiKey: ANTHROPIC_API_KEY.value() });
+  const response = await client.beta.messages.create({
+    model: MODEL,
+    max_tokens: 2000,
+    betas: ["server-side-fallback-2026-07-01"],
+    fallbacks: "default",
+    output_config: { effort: "low" },
+    system:
+      "You are Ifee, IFOOD's friendly baby-chef assistant. IFOOD helps people cook dishes from around the world with " +
+      "ingredients they can buy locally. Answer cooking questions warmly and practically in under 120 words: " +
+      "suggest dishes, give exact fixes for cooking problems (amounts and times), and suggest supermarket swaps. " +
+      "Never give food-safety guarantees; remind people meat must be fully cooked when relevant." +
+      (location ? ` The user shops in: ${location}.` : "") +
+      (language && language !== "en" ? ` Reply in the language with code "${language}".` : ""),
+    messages: history,
+  });
+  if (response.stop_reason === "refusal") return { text: "" };
+  return { text: response.content.flatMap((b) => (b.type === "text" ? [b.text] : [])).join("").trim() };
+});

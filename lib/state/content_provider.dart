@@ -17,6 +17,28 @@ class ContentProvider extends ChangeNotifier {
 
   List<Recipe>? _all;
 
+  /// When the content was last loaded (shown as "UPDATED X MIN AGO").
+  DateTime loadedAt = DateTime.now();
+  int? _drinkCount;
+
+  /// Number of Signature recipes + drinks available.
+  Future<int> signatureCount() async {
+    final foods = (await allRecipes()).where((r) => r.isSignature).length;
+    if (_drinkCount == null) {
+      var n = 0;
+      Object? cursor;
+      var more = true;
+      while (more) {
+        final p = await repo.recipes(const RecipeQuery(kind: RecipeKind.drink), cursor: cursor, limit: 500);
+        n += p.items.where((r) => r.isSignature).length;
+        cursor = p.cursor;
+        more = p.hasMore && p.items.isNotEmpty;
+      }
+      _drinkCount = n;
+    }
+    return foods + _drinkCount!;
+  }
+
   /// Signature (fully curated) countries, in launch order.
   List<Country> get signatureCountries => countries.where((c) => c.signature).toList();
 
@@ -38,6 +60,7 @@ class ContentProvider extends ChangeNotifier {
 
   Future<void> init() async {
     countries = await repo.countries();
+    loadedAt = DateTime.now();
     notifyListeners();
   }
 

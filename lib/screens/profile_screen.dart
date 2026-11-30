@@ -4,7 +4,11 @@ import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:provider/provider.dart';
 
+import '../core/design.dart';
 import '../core/l10n.dart';
+import '../models/plan.dart';
+import '../widgets/ifee_mascot.dart';
+import 'home_widgets.dart' show StatsRow;
 import '../core/units.dart';
 import '../models/recipe.dart';
 import '../services/auth_service.dart';
@@ -42,6 +46,8 @@ class _ProfileScreenState extends State<ProfileScreen> {
         child: NestedScrollView(
           headerSliverBuilder: (ctx, _) => [
             const SliverToBoxAdapter(child: _Header()),
+            const SliverToBoxAdapter(child: _ReviewBanner()),
+            const SliverToBoxAdapter(child: StatsRow(padding: EdgeInsets.fromLTRB(16, 8, 16, 0))),
             const SliverToBoxAdapter(child: _Stats()),
             const SliverToBoxAdapter(child: _Passport()),
             SliverToBoxAdapter(
@@ -157,8 +163,8 @@ class _Header extends StatelessWidget {
             width: double.infinity,
             padding: const EdgeInsets.all(14),
             decoration: BoxDecoration(
-              color: t.colorScheme.secondary.withValues(alpha: 0.14),
-              borderRadius: BorderRadius.circular(16),
+              color: t.brightness == Brightness.dark ? t.colorScheme.surfaceContainer : const Color(0xFFE3EEFC),
+              borderRadius: BorderRadius.circular(Ds.rCard),
             ),
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text(context.tr('taste_profile'), style: t.textTheme.labelLarge),
@@ -183,31 +189,91 @@ class _Stats extends StatelessWidget {
     final savedLabel = saved.isEmpty
         ? formatMoney(0, loc)
         : (saved.containsKey(loc) ? formatMoney(saved[loc]!, loc) : saved.entries.map((e) => formatMoney(e.value, e.key)).join(' + '));
-    Widget tile(String value, String label, String emoji) => Expanded(
-          child: Card(
-            child: Padding(
-              padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 6),
-              child: Column(children: [
-                Text(emoji, style: const TextStyle(fontSize: 20)),
-                const SizedBox(height: 2),
-                FittedBox(child: Text(value, style: t.textTheme.titleMedium)),
-                Text(label, textAlign: TextAlign.center, maxLines: 2, style: t.textTheme.labelSmall),
-              ]),
-            ),
+    Widget tile(String value, String label, IconData icon) => Expanded(
+          child: SoftCard(
+            padding: const EdgeInsets.all(14),
+            child: Row(children: [
+              Container(
+                width: 38,
+                height: 38,
+                decoration: BoxDecoration(color: Ds.blue.withValues(alpha: 0.1), shape: BoxShape.circle),
+                child: Icon(icon, color: Ds.blue, size: 20),
+              ),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  FittedBox(fit: BoxFit.scaleDown, alignment: Alignment.centerLeft, child: Text(value, style: t.textTheme.titleLarge)),
+                  CapsLabel(label, size: 9.5),
+                ]),
+              ),
+            ]),
           ),
         );
     return Padding(
-      padding: const EdgeInsets.fromLTRB(16, 4, 16, 4),
+      padding: const EdgeInsets.fromLTRB(16, 12, 16, 4),
       child: Row(children: [
-        tile('${lib.dishesCooked}', context.tr('stat_dishes_cooked'), '🍳'),
-        const SizedBox(width: 6),
-        tile('${lib.countriesCooked.length}', context.tr('stat_countries_cooked'), '🌍'),
-        const SizedBox(width: 6),
-        tile(savedLabel, context.tr('stat_money_saved'), '💷'),
-        const SizedBox(width: 6),
-        tile('${lib.dishesRescued}', context.tr('stat_dishes_rescued'), '🛟'),
+        tile(savedLabel, context.tr('stat_money_saved'), Icons.savings_outlined),
+        const SizedBox(width: 12),
+        tile('${lib.dishesRescued}', context.tr('stat_dishes_rescued'), Icons.health_and_safety_outlined),
       ]),
     );
+  }
+}
+
+/// Light-blue banner: cooked dishes that still need your review (rating).
+class _ReviewBanner extends StatelessWidget {
+  const _ReviewBanner();
+  @override
+  Widget build(BuildContext context) {
+    final lib = context.watch<LibraryProvider>();
+    final pending = lib.history.where((h) => h.rating == null).toList();
+    if (pending.isEmpty) return const SizedBox.shrink();
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
+      child: SoftCard(
+        color: const Color(0xFFE3EEFC),
+        onTap: () => _rate(context, pending.first),
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+        child: Row(children: [
+          const Icon(Icons.rate_review_rounded, color: Ds.blue),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Text(context.tr('n_need_review', {'n': pending.length}),
+                style: Theme.of(context).textTheme.titleSmall?.copyWith(color: Ds.navy)),
+          ),
+          CapsLabel(context.tr('review_now'), color: Ds.blue),
+        ]),
+      ),
+    );
+  }
+
+  Future<void> _rate(BuildContext context, CookSessionRecord rec) async {
+    final rating = await showModalBottomSheet<String>(
+      context: context,
+      builder: (ctx) => SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
+          child: Column(mainAxisSize: MainAxisSize.min, children: [
+            Text(ctx.tr('did_you_like_dish', {'dish': rec.recipeTitle}), textAlign: TextAlign.center, style: Theme.of(ctx).textTheme.titleLarge),
+            const SizedBox(height: 14),
+            Row(children: [
+              for (final (k, e) in [('love', '😍'), ('ok', '🙂'), ('no', '😕')])
+                Expanded(
+                  child: Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 4),
+                    child: OutlinedButton(onPressed: () => Navigator.pop(ctx, k), child: Text('$e ${ctx.tr('rating_$k')}')),
+                  ),
+                ),
+            ]),
+          ]),
+        ),
+      ),
+    );
+    if (rating == null || !context.mounted) return;
+    final lib = context.read<LibraryProvider>();
+    lib.addHistory(rec..rating = rating);
+    final r = await context.read<ContentProvider>().recipe(rec.recipeId);
+    if (r != null && context.mounted) context.read<TasteProvider>().recordCook(r, rating: rating);
   }
 }
 
@@ -674,11 +740,11 @@ class _Empty extends StatelessWidget {
   final String emoji, text;
   @override
   Widget build(BuildContext context) => Padding(
-        padding: const EdgeInsets.symmetric(vertical: 30),
+        padding: const EdgeInsets.symmetric(vertical: 18),
         child: Column(children: [
-          Text(emoji, style: const TextStyle(fontSize: 44)),
-          const SizedBox(height: 10),
-          Text(text, textAlign: TextAlign.center, style: Theme.of(context).textTheme.bodyLarge),
+          const IfeeMascot(pose: IfeePose.empty, size: IfeeSize.medium),
+          const SizedBox(height: 6),
+          Text(text, textAlign: TextAlign.center, style: Theme.of(context).textTheme.titleMedium),
         ]),
       );
 }

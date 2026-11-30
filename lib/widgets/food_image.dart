@@ -58,7 +58,7 @@ class _Illustrated extends StatelessWidget {
         gradient: LinearGradient(
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
-          colors: [Color.lerp(a, Colors.white, 0.18)!, Color.lerp(a, b, 0.55)!],
+          colors: [Color.lerp(a, Colors.white, 0.82)!, Color.lerp(Color.lerp(a, b, 0.5)!, Colors.white, 0.7)!],
         ),
       ),
       child: Stack(fit: StackFit.expand, children: [
@@ -68,7 +68,7 @@ class _Illustrated extends StatelessWidget {
           child: Container(
             width: 110,
             height: 110,
-            decoration: BoxDecoration(shape: BoxShape.circle, color: Colors.white.withValues(alpha: 0.12)),
+            decoration: BoxDecoration(shape: BoxShape.circle, color: Colors.white.withValues(alpha: 0.4)),
           ),
         ),
         Positioned(
@@ -77,7 +77,7 @@ class _Illustrated extends StatelessWidget {
           child: Container(
             width: 120,
             height: 120,
-            decoration: BoxDecoration(shape: BoxShape.circle, color: Colors.black.withValues(alpha: 0.06)),
+            decoration: BoxDecoration(shape: BoxShape.circle, color: Colors.white.withValues(alpha: 0.3)),
           ),
         ),
         Center(child: Text(emoji, style: TextStyle(fontSize: emojiSize))),

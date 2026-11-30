@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:provider/provider.dart';
 
+import '../widgets/ifee_mascot.dart';
 import '../core/l10n.dart';
 import '../models/recipe.dart';
 import 'package:flutter/foundation.dart' show Uint8List;
@@ -173,8 +174,10 @@ class _RescueScreenState extends State<RescueScreen> {
       body: ListView(padding: const EdgeInsets.fromLTRB(20, 4, 20, 32), children: [
         if (widget.recipe != null)
           Text(context.tr('rescue_for', {'dish': widget.recipe!.localizedTitle(context.lang)}), style: t.textTheme.bodyMedium),
-        const SizedBox(height: 6),
-        Text(context.tr('rescue_whats_wrong'), style: t.textTheme.headlineSmall),
+        Row(children: [
+          Expanded(child: Text(context.tr('rescue_whats_wrong'), style: t.textTheme.headlineSmall)),
+          const IfeeMascot(pose: IfeePose.rescue, dimension: 104),
+        ]),
         const SizedBox(height: 14),
         GridView.count(
           crossAxisCount: 2,
@@ -222,7 +225,7 @@ class _RescueScreenState extends State<RescueScreen> {
           Padding(
             padding: const EdgeInsets.all(20),
             child: Row(children: [
-              const SizedBox(width: 20, height: 20, child: CircularProgressIndicator(strokeWidth: 2)),
+              const IfeeMascot(pose: IfeePose.cooking, dimension: 64),
               const SizedBox(width: 12),
               Expanded(child: Text(context.tr('rescue_diagnosing'))),
             ]),

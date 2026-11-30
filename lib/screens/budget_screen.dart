@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../widgets/ifee_mascot.dart';
 import '../core/l10n.dart';
 import '../core/units.dart';
 import '../models/plan.dart';
@@ -88,8 +89,11 @@ class _BudgetScreenState extends State<BudgetScreen> {
     return Scaffold(
       appBar: AppBar(title: Text(context.tr('eat_on_a_budget'))),
       body: ListView(padding: const EdgeInsets.fromLTRB(20, 4, 20, 32), children: [
-        Text(context.tr('budget_sub'), style: t.textTheme.bodyLarge),
-        const SizedBox(height: 18),
+        Row(children: [
+          Expanded(child: Text(context.tr('budget_sub'), style: t.textTheme.bodyLarge)),
+          const IfeeMascot(pose: IfeePose.shopping, dimension: 110),
+        ]),
+        const SizedBox(height: 14),
         Text(context.tr('family_size'), style: t.textTheme.titleSmall),
         const SizedBox(height: 6),
         Row(children: [
@@ -147,7 +151,7 @@ class _BudgetScreenState extends State<BudgetScreen> {
             future: _plan,
             builder: (ctx, snap) {
               if (snap.connectionState != ConnectionState.done) {
-                return const Padding(padding: EdgeInsets.all(28), child: Center(child: CircularProgressIndicator()));
+                return const Padding(padding: EdgeInsets.all(20), child: Center(child: IfeeMascot(pose: IfeePose.cooking, size: IfeeSize.medium)));
               }
               if (snap.data == null || snap.data!.slots.isEmpty) {
                 return Padding(padding: const EdgeInsets.all(20), child: Text(context.tr('budget_failed')));

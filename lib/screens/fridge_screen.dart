@@ -3,6 +3,8 @@ import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:provider/provider.dart';
 
+import '../widgets/ifee_mascot.dart';
+import '../core/design.dart';
 import '../core/l10n.dart';
 import '../core/units.dart';
 import '../services/fridge_matcher.dart';
@@ -122,8 +124,11 @@ class _FridgeScreenState extends State<FridgeScreen> {
     return Scaffold(
       appBar: AppBar(title: Text(context.tr('fridge_to_feast'))),
       body: ListView(padding: const EdgeInsets.fromLTRB(20, 4, 20, 32), children: [
-        Text(context.tr('fridge_sub'), style: t.textTheme.bodyLarge),
-        const SizedBox(height: 14),
+        Row(children: [
+          Expanded(child: Text(context.tr('fridge_sub'), style: t.textTheme.bodyLarge)),
+          const IfeeMascot(pose: IfeePose.fridge, dimension: 110),
+        ]),
+        const SizedBox(height: 10),
         Row(children: [
           Expanded(
             child: OutlinedButton.icon(
@@ -249,8 +254,8 @@ class _FridgeScreenState extends State<FridgeScreen> {
                 return Padding(
                   padding: const EdgeInsets.all(28),
                   child: Column(children: [
-                    const CircularProgressIndicator(),
-                    const SizedBox(height: 10),
+                    const IfeeMascot(pose: IfeePose.cooking, size: IfeeSize.medium),
+                    const SizedBox(height: 6),
                     Text(context.tr('fridge_searching')),
                   ]),
                 );
@@ -261,11 +266,12 @@ class _FridgeScreenState extends State<FridgeScreen> {
                 Text(context.tr('fridge_results', {'n': res.length}), style: t.textTheme.titleLarge),
                 const SizedBox(height: 10),
                 if (res.isEmpty)
-                  Card(
-                    child: Padding(
-                      padding: const EdgeInsets.all(18),
-                      child: Text(context.tr('fridge_none'), style: t.textTheme.bodyLarge),
-                    ),
+                  SoftCard(
+                    padding: const EdgeInsets.all(18),
+                    child: Column(children: [
+                      const IfeeMascot(pose: IfeePose.empty, size: IfeeSize.medium),
+                      Text(context.tr('fridge_none'), textAlign: TextAlign.center, style: t.textTheme.bodyLarge),
+                    ]),
                   ),
                 for (final m in res.take(60)) _MatchCard(match: m),
                 if (res.length > 60)

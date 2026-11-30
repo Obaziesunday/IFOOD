@@ -3,8 +3,9 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../core/design.dart';
 import '../core/l10n.dart';
-import '../core/theme.dart';
+import '../widgets/ifee_mascot.dart';
 import '../models/country.dart';
 import '../models/filters.dart';
 import '../models/recipe.dart';
@@ -103,46 +104,49 @@ class _CountryDetailScreenState extends State<CountryDetailScreen> {
     if (country == null) return const Scaffold(body: Center(child: CircularProgressIndicator()));
     final t = Theme.of(context);
     final lang = context.lang;
-    final onHero = country.primaryColor.computeLuminance() > 0.5 ? kInk : Colors.white;
     final searching = _search.text.trim().isNotEmpty;
 
     return Scaffold(
       body: CustomScrollView(controller: _scroll, slivers: [
         SliverAppBar(
           pinned: true,
-          expandedHeight: 210,
-          backgroundColor: country.primaryColor,
-          foregroundColor: onHero,
-          title: Text(country.localizedName(lang), style: TextStyle(color: onHero)),
+          expandedHeight: 236,
+          backgroundColor: t.colorScheme.surface,
+          title: Text(country.localizedName(lang)),
           flexibleSpace: FlexibleSpaceBar(
             collapseMode: CollapseMode.pin,
-            background: Container(
-              decoration: BoxDecoration(
-                gradient: LinearGradient(
-                  begin: Alignment.topLeft,
-                  end: Alignment.bottomRight,
-                  colors: [country.primaryColor, Color.lerp(country.primaryColor, country.accentColor, 0.5)!],
-                ),
-              ),
-              child: SafeArea(
-                child: Padding(
-                  padding: const EdgeInsets.fromLTRB(20, 56, 20, 16),
-                  child: Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
+            background: SafeArea(
+              bottom: false,
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(16, kToolbarHeight, 16, 6),
+                child: Container(
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(Ds.rHero),
+                    boxShadow: Ds.shadow(context),
+                    gradient: LinearGradient(
+                      begin: Alignment.topLeft,
+                      end: Alignment.bottomRight,
+                      colors: [
+                        t.colorScheme.surfaceContainerLowest,
+                        Color.lerp(country.primaryColor, t.colorScheme.surfaceContainerLowest, 0.86)!,
+                      ],
+                    ),
+                  ),
+                  padding: const EdgeInsets.all(20),
+                  child: Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
                     Expanded(
-                      child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisAlignment: MainAxisAlignment.end, children: [
-                        Text(country.greeting,
-                            style: t.textTheme.headlineMedium?.copyWith(color: onHero)),
-                        Text(country.greetingMeaning, style: TextStyle(color: onHero.withValues(alpha: 0.85))),
-                        const SizedBox(height: 8),
+                      child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisAlignment: MainAxisAlignment.center, children: [
+                        CapsLabel(country.region.isEmpty ? country.name : '${country.region} · ${country.name}'),
+                        const SizedBox(height: 4),
+                        Text(country.greeting, style: t.textTheme.headlineMedium),
+                        Text(country.greetingMeaning, style: t.textTheme.bodyMedium?.copyWith(color: Ds.grey)),
+                        const SizedBox(height: 10),
                         Container(
                           padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-                          decoration: BoxDecoration(
-                            color: onHero.withValues(alpha: 0.15),
-                            borderRadius: BorderRadius.circular(20),
-                          ),
+                          decoration: BoxDecoration(color: Ds.blue.withValues(alpha: 0.1), borderRadius: BorderRadius.circular(20)),
                           child: Text(
-                            context.tr('measured_in_${country.measurementDefault.name}'),
-                            style: TextStyle(color: onHero, fontSize: 12, fontWeight: FontWeight.w600),
+                            context.tr('measured_in_${country.measurementDefault.name}').toUpperCase(),
+                            style: const TextStyle(color: Ds.blue, fontSize: 10.5, fontWeight: FontWeight.w700, letterSpacing: 0.8),
                           ),
                         ),
                       ]),
@@ -369,13 +373,13 @@ class _CommunityActions extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.fromLTRB(0, 16, 0, 0),
       child: Card(
-        color: country.primaryColor.withValues(alpha: 0.08),
+        color: t.colorScheme.surfaceContainerLowest,
         child: Padding(
           padding: const EdgeInsets.all(18),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Row(children: [
-              const Text('⏳', style: TextStyle(fontSize: 26)),
-              const SizedBox(width: 10),
+              const IfeeMascot(pose: IfeePose.thinking, dimension: 76),
+              const SizedBox(width: 8),
               Expanded(child: Text(context.tr('coming_soon_title'), style: t.textTheme.titleLarge)),
             ]),
             const SizedBox(height: 6),

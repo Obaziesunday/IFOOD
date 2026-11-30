@@ -11,6 +11,13 @@
 - **Welcome / Login (Screen 0):** Google, Apple, Email or Guest. Guests can browse but must log in to save, plan, or use Fridge To Feast and Eat On A Budget.
 - **Profile (Screen 20):** an editable photo, name, location and language. Shows your taste profile and stats (dishes cooked, countries cooked, money saved, dishes rescued), Taste Passport stamps, and tabs for Saved, Cooked, My Pantry, My Budget, My Requests and Settings (language, measurement, notifications), plus Log out.
 
+## Design system & Ifee
+
+- **Look:** clean, soft, calm. Background is a light blue (#A8C8E8) to white gradient with white cards (20px corners), a 24px hero card and 28px pills. Headings use Poppins Bold and body text uses Inter. Primary is a blue gradient (#4A7DFF → #6BA8E8), buttons and text are navy (#1A2A4A), and small labels are grey (#8A94A6) in small caps. Tokens live in `lib/core/design.dart` and the theme in `lib/core/theme.dart`. Country colours appear only as accents on country cards and pages.
+- **Ifee mascot:** `lib/widgets/ifee_mascot.dart` defines `IfeeMascot(pose:, size:)`. Poses are wave, cooking, shopping, rescue, happy, empty, thinking, fridge, jollof and face; sizes are small, medium and large. It is drawn in code and the full character brief is in the file's comments. To use final artwork, a designer can swap the painter for images and every screen updates automatically.
+- **Home figures are real:** cooking score (from your ratings), Signature recipe count, dishes and countries cooked with their 7-day / 7-week bars, and "recipes need review" (cooked dishes you haven't rated yet).
+- **IFOOD AI** (`lib/screens/ai_chat_screen.dart`) uses the `assistant` Cloud Function (Claude) when Firebase is connected. Otherwise it answers on the device from IFOOD's Signature recipes, Rescue fixes, Fridge matching and pantry swaps.
+
 ## Run it
 
 ```bash

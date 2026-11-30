@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../widgets/ifee_mascot.dart';
+import '../core/design.dart';
 import '../core/l10n.dart';
-import '../core/theme.dart';
 import '../services/auth_service.dart';
 import '../state/settings_provider.dart';
 import '../widgets/sheets.dart';
@@ -131,19 +132,11 @@ class _LoginScreenState extends State<LoginScreen> {
             ),
           ]),
           const SizedBox(height: 28),
-          Container(
-            height: 180,
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(28),
-              gradient: const LinearGradient(colors: [kBrandPrimary, kBrandSecondary]),
-            ),
-            alignment: Alignment.center,
-            child: const Text('🍛 🌮 🍜 🥘 🍝', style: TextStyle(fontSize: 36)),
-          ),
-          const SizedBox(height: 28),
-          Text(context.tr('welcome_to_ifood'), style: t.textTheme.headlineMedium),
+          const Center(child: IfeeMascot(pose: IfeePose.jollof, dimension: 220)),
+          const SizedBox(height: 8),
+          Text(context.tr('welcome_to_ifood'), textAlign: TextAlign.center, style: t.textTheme.headlineMedium),
           const SizedBox(height: 6),
-          Text(context.tr('welcome_sub'), style: t.textTheme.bodyLarge),
+          Text(context.tr('welcome_sub'), textAlign: TextAlign.center, style: t.textTheme.bodyLarge?.copyWith(color: Ds.grey)),
           const SizedBox(height: 28),
           btn(context.tr('continue_with_google'),
               const Text('G', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 20, color: Color(0xFF4285F4))),
