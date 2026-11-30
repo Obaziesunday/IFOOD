@@ -1,0 +1,445 @@
+{
+ "foods": [
+  {
+   "name": "Pulaka with Coconut Cream",
+   "aliases": [
+    "Pulaka"
+   ],
+   "category": "main",
+   "tags": [
+    "vegan",
+    "comfort",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Giant swamp taro boiled or baked and served in rich coconut cream.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pulaka (swamp taro)",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Peel and cut the pulaka into chunks.",
+    "Boil for 45 minutes until tender.",
+    "Warm coconut cream with salt for 5 minutes and pour over the pulaka."
+   ],
+   "kcalPerServing": 380,
+   "signature": true
+  },
+  {
+   "name": "Grilled Reef Fish",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood",
+    "grill",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Whole reef fish cooked over open coals with lime.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Reef fish",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Scale and gut the fish and rub with salt.",
+    "Grill over coals for 8-10 minutes per side.",
+    "Serve with lime juice."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Fekei",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "vegetarian",
+    "sweet",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Pudding of grated pulaka or taro or breadfruit baked with coconut cream and syrup.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Taro or pulaka",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grate the taro finely.",
+    "Mix with coconut cream and sugar.",
+    "Wrap in leaves or put in a dish and bake at 180 C for 55 minutes."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Palusami",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "comfort",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Taro leaves baked with coconut cream and onion.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Taro leaves",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Chop onion and mix with cream and salt.",
+    "Wrap in several taro leaves into parcels.",
+    "Bake at 180 C for 40 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Ika Lolo",
+   "aliases": [
+    "Fish in Coconut"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood"
+   ],
+   "spiceLevel": 0,
+   "description": "Fish cooked in coconut cream.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cube the fish and slice onion.",
+    "Simmer onion in coconut cream for 5 minutes.",
+    "Add fish and cook for 12 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Ika Mata",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "fish",
+    "seafood",
+    "healthy",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Raw fish marinated in lime juice and mixed with coconut cream.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tuna",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Lime juice",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Dice the tuna and cover with lime juice.",
+    "Marinate for 20 minutes.",
+    "Drain, mix with onion and coconut cream and serve cold."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Breadfruit Chips",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Thinly sliced breadfruit fried until crisp.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Breadfruit",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Peel and slice breadfruit thinly.",
+    "Fry in hot oil for 6 minutes until crisp.",
+    "Drain and salt."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Coconut Crab",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "seafood"
+   ],
+   "spiceLevel": 0,
+   "description": "Coconut crab boiled or roasted and eaten with coconut cream.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Coconut crab",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the crab in salted water for 30 minutes.",
+    "Crack and serve with coconut cream."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Roasted Breadfruit",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Whole breadfruit roasted on coals until soft.",
+   "prepMin": 5,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Breadfruit",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Place the whole breadfruit on hot coals.",
+    "Roast for 45 minutes turning often.",
+    "Peel and serve with salted coconut cream."
+   ],
+   "kcalPerServing": 300
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Lime Tea",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Black tea with lime and sugar.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Brew tea for 4 minutes.",
+    "Add lime juice and sugar."
+   ],
+   "kcalPerServing": 40,
+   "isHot": true
+  }
+ ]
+}

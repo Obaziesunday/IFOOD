@@ -1,0 +1,1415 @@
+{
+ "foods": [
+  {
+   "name": "Wiener Schnitzel",
+   "aliases": [
+    "Schnitzel"
+   ],
+   "category": "main",
+   "tags": [
+    "baked",
+    "fried",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin breaded veal cutlet fried in butter.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Veal cutlets",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Pound cutlets thin and season.",
+    "Dredge in flour, egg, crumbs.",
+    "Fry in butter 3 minutes per side.",
+    "Serve with lemon."
+   ],
+   "kcalPerServing": 520,
+   "signature": true
+  },
+  {
+   "name": "Tafelspitz",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled beef rump in broth with apple horseradish.",
+   "prepMin": 20,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef rump",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrot",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Celeriac",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Horseradish",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Apple",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer beef with vegetables for 2.5 hours.",
+    "Slice beef.",
+    "Serve with grated apple and horseradish."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Kaiserschmarrn",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Fluffy shredded pancake with raisins and plum compote.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Icing sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Beat batter with yolks and fold whisked whites.",
+    "Fry in butter until set.",
+    "Tear into pieces and caramelise 4 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Apfelstrudel",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin pastry rolled around spiced apples.",
+   "prepMin": 40,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Strudel dough",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Apples",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Raisins",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix apples, raisins, sugar, cinnamon.",
+    "Roll with breadcrumbs.",
+    "Bake at 190C for 40 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Käsespätzle",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Egg noodles layered with melted mountain cheese and fried onions.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Emmental",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix batter and press into boiling water.",
+    "Layer with cheese.",
+    "Top with fried onions."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Gulasch",
+   "aliases": [
+    "Wiener Saftgulasch"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Paprika beef stew with plenty of onions.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 900,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Caraway",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Beef stock",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook onions 15 minutes.",
+    "Add beef, paprika, paste, stock.",
+    "Simmer 2 hours."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Tiroler Gröstl",
+   "aliases": [
+    "Gröstl"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried potatoes with bacon, onion and fried egg.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Boiled potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bacon",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Caraway",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry potatoes 10 minutes.",
+    "Add bacon and onion and cook 8 minutes.",
+    "Top with fried eggs."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Knödel",
+   "aliases": [
+    "Semmelknödel"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Bread dumplings with parsley.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Stale bread",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix cubed bread with milk, egg, fried onion.",
+    "Shape balls.",
+    "Simmer 20 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Leberknödelsuppe",
+   "aliases": [
+    "Liver dumpling soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "beef",
+    "soup"
+   ],
+   "spiceLevel": 0,
+   "description": "Beef broth with liver dumplings.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef liver",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Stale bread",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Eggs",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Marjoram",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Beef broth",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix liver, bread, egg, onion.",
+    "Form dumplings.",
+    "Simmer in broth 20 minutes."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Frittatensuppe",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "vegetarian",
+    "soup"
+   ],
+   "spiceLevel": 0,
+   "description": "Beef broth with strips of pancake.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Beef broth",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chives",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Make pancakes and cut strips.",
+    "Serve in hot broth."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Sachertorte",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Chocolate cake with apricot jam and glaze.",
+   "prepMin": 40,
+   "cookMin": 50,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Dark chocolate",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Flour",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Apricot jam",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Beat batter.",
+    "Bake at 170C for 50 minutes.",
+    "Glaze with jam and chocolate."
+   ],
+   "kcalPerServing": 460
+  },
+  {
+   "name": "Salzburger Nockerl",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked soufflé of eggs and sugar.",
+   "prepMin": 15,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Egg whites",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg yolks",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Flour",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Whisk whites with sugar.",
+    "Fold yolks.",
+    "Bake in butter at 220C for 12 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Topfenstrudel",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Quark filled strudel.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Strudel dough",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Quark",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix filling.",
+    "Roll and bake 40 minutes at 190C."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Marillenknödel",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Apricot-stuffed potato dough dumplings rolled in buttered crumbs.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Apricots",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar cubes",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make dough.",
+    "Wrap each apricot with sugar.",
+    "Simmer 15 minutes.",
+    "Roll in buttered crumbs."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Linzer Torte",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Lattice tart with almond pastry and redcurrant jam.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Almonds",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Redcurrant jam",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Make dough.",
+    "Fill with jam.",
+    "Bake at 180C for 40 minutes."
+   ],
+   "kcalPerServing": 390
+  },
+  {
+   "name": "Palatschinken",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin Austrian crepes with jam.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Apricot jam",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix batter.",
+    "Fry thin.",
+    "Fill with jam."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Backhendl",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Breaded fried chicken Viennese style.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Dredge and crumb.",
+    "Fry 18 minutes."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Erdäpfelsalat",
+   "aliases": [
+    "Austrian potato salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm potato salad with broth and vinegar.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Waxy potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef broth",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chives",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil potatoes 20 minutes.",
+    "Slice.",
+    "Toss with hot dressing."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Beuschel",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 1,
+   "description": "Viennese ragout of veal lung and heart.",
+   "prepMin": 30,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Veal lung and heart",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Capers",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Simmer offal 60 minutes.",
+    "Make roux sauce and simmer 20 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Liptauer",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 1,
+   "description": "Paprika-spiced cream cheese spread.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Quark",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Caraway",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mustard",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix all well.",
+    "Chill 1 hour."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Eierschwammerlgulasch",
+   "aliases": [
+    "Chanterelle goulash"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 1,
+   "description": "Creamy chanterelle goulash.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chanterelles",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Fry mushrooms.",
+    "Add paprika and cream.",
+    "Simmer 10 minutes."
+   ],
+   "kcalPerServing": 190
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Apfelsaftschorle",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Apple juice with sparkling water.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Apple juice",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sparkling water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Fill a glass with ice.",
+    "Pour in apple juice and top with sparkling water, stir gently."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Wiener Melange",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Viennese coffee with steamed milk.",
+   "prepMin": 5,
+   "cookMin": 3,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Espresso",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Steam milk.",
+    "Pour."
+   ],
+   "kcalPerServing": 90,
+   "isHot": true
+  },
+  {
+   "name": "Almdudler",
+   "aliases": [
+    "Alpine herb soda"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Herb soft drink.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Herb lemonade",
+     "amount": 330,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "slice",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Chill the herb lemonade for 1 hour.",
+    "Pour over ice with a lemon slice."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  },
+  {
+   "name": "Holundersaft",
+   "aliases": [
+    "Elderflower drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Elderflower cordial diluted in water.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Elderflower syrup",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix elderflower syrup with cold water and stir for 30 seconds.",
+    "Add lemon juice and ice and serve."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Heiße Schokolade",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick hot chocolate with cream.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cream",
+     "amount": 30,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Warm the milk for 3 minutes without boiling.",
+    "Whisk in the chocolate until melted and top with cream."
+   ],
+   "kcalPerServing": 320,
+   "isHot": true
+  }
+ ]
+}

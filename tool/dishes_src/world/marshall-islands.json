@@ -1,0 +1,668 @@
+{
+ "foods": [
+  {
+   "name": "Grilled Reef Fish",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "grill"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh fish with lime.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Whole fish",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Season.",
+    "Grill 15 minutes."
+   ],
+   "kcalPerServing": 320,
+   "signature": true
+  },
+  {
+   "name": "Pandanus Jam on Bread",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Pandanus fruit jam.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Bread",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Pandanus jam",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Lightly toast the bread for 2 minutes.",
+    "Spread with butter and pandanus jam and serve."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Breadfruit with Coconut",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Roast breadfruit.",
+   "prepMin": 10,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Breadfruit",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Roast 45 minutes.",
+    "Serve with coconut milk."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Coconut Banana Pudding",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Banana pudding with coconut.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Bananas",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Slice the bananas and simmer in coconut milk and sugar for 15 minutes.",
+    "Cool for 10 minutes and serve warm or chilled."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Marshallese Fish Soup",
+   "aliases": [
+    "Fish and coconut soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "fish",
+    "soup"
+   ],
+   "spiceLevel": 1,
+   "description": "Light soup of reef fish simmered with coconut milk, onion and lime.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Reef fish",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer the onion and water for 5 minutes.",
+    "Add the fish and coconut milk and cook gently for 15 minutes.",
+    "Finish with lime juice."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Coconut Crab",
+   "aliases": [
+    "Kōnman"
+   ],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Coconut crab steamed or boiled and served with coconut cream, a prized island delicacy.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Coconut crab",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the crab in salted water for 25 minutes.",
+    "Crack the shell and serve with coconut cream and lime."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Bwiro",
+   "aliases": [
+    "Preserved breadfruit"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Breadfruit that is fermented and preserved in a pit, then cooked into a dense loaf.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Breadfruit",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Peel and cook the breadfruit for 40 minutes until soft.",
+    "Mash with the salt and coconut milk and shape into a loaf.",
+    "Steam for 20 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Taro in Coconut Cream",
+   "aliases": [
+    "Taro with coconut"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled taro finished with thick coconut cream.",
+   "prepMin": 10,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Taro",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the taro for 30 minutes until tender.",
+    "Warm the cream with the salt and pour over the taro."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Rice with Tuna",
+   "aliases": [
+    "Tuna and rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "fish",
+    "rice"
+   ],
+   "spiceLevel": 0,
+   "description": "Steamed rice served with pan-seared or canned tuna, an everyday meal.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tuna",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook the rice for 15 minutes.",
+    "Saute the onion and tuna for 6 minutes and season with soy sauce.",
+    "Serve over the rice."
+   ],
+   "kcalPerServing": 440
+  },
+  {
+   "name": "Raw Tuna with Coconut",
+   "aliases": [
+    "Marshallese poke"
+   ],
+   "category": "salad",
+   "tags": [
+    "fish",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh raw tuna cubes tossed with coconut milk, lime and onion.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tuna",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cut the tuna into cubes.",
+    "Mix with lime juice, onion and coconut milk and chill 10 minutes."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Iaraj",
+   "aliases": [
+    "Coconut candy"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet candy of grated coconut cooked in sugar, a popular Marshallese treat.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Grated coconut",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil sugar and water for 8 minutes into syrup.",
+    "Stir in the coconut and cook for 10 minutes.",
+    "Spread on a tray, cool and cut into pieces."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Pandanus Cake",
+   "aliases": [
+    "Dried pandanus"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Dense sweet cake made from pandanus fruit pulp that is dried in sheets.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Pandanus pulp",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix the pandanus pulp with the sugar and coconut milk.",
+    "Spread thin and bake at 120C for 60 minutes."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Arrowroot Pudding",
+   "aliases": [
+    "Marshallese arrowroot pudding"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Coconut milk pudding thickened with arrowroot and baked until firm.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Arrowroot flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Mix everything and bring to a simmer, stirring.",
+    "Pour into a dish and bake 30 minutes at 180C."
+   ],
+   "kcalPerServing": 210
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Coconut Water",
+   "aliases": [
+    "Fresh coconut water"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh, mildly sweet water from a young coconut.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Young coconut",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "cup",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cut the top off the coconut and pour the water over ice.",
+    "Add a squeeze of lime."
+   ],
+   "kcalPerServing": 50,
+   "isHot": false
+  },
+  {
+   "name": "Pandanus Juice",
+   "aliases": [
+    "Pandanus drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet juice made by pressing ripe pandanus fruit with water.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pandanus pulp",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak the pulp in water for 10 minutes.",
+    "Strain and sweeten and chill."
+   ],
+   "kcalPerServing": 60,
+   "isHot": false
+  }
+ ]
+}

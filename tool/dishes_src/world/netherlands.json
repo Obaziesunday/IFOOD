@@ -1,0 +1,1334 @@
+{
+ "foods": [
+  {
+   "name": "Stamppot",
+   "aliases": [
+    "Boerenkool stamppot"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Mashed potatoes and kale with smoked sausage, the Dutch winter classic.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Curly kale",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Rookworst smoked sausage",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Mustard",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil potatoes for 20 minutes.",
+    "Add the kale for the last 5 minutes and the sausage to heat through for 8 minutes.",
+    "Drain, mash with butter, milk and mustard.",
+    "Slice the sausage and serve on top."
+   ],
+   "kcalPerServing": 560,
+   "signature": true
+  },
+  {
+   "name": "Erwtensoep",
+   "aliases": [
+    "Snert"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick split-pea soup with smoked sausage, so firm a spoon should stand in it.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Green split peas",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rookworst smoked sausage",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Smoked bacon",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Leek",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Celeriac",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer the peas with 2 litres of water and the bacon for 60 minutes.",
+    "Add chopped leek, celeriac and potato and cook for 45 minutes.",
+    "Add the sausage for the last 15 minutes, then slice and serve."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Poffertjes",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert",
+    "vegetarian",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Tiny fluffy pancakes dusted with icing sugar and butter.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Buckwheat or plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dry yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Icing sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk flour, milk, egg and yeast into a batter and rest for 30 minutes.",
+    "Heat a buttered poffertjes pan.",
+    "Drop spoonfuls and cook for 2 minutes per side. Serve with butter and icing sugar."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Bitterballen",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "beef",
+    "fried",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Crispy fried beef ragout balls, served with mustard at every Dutch borrel.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef, cooked and minced",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef stock",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Melt butter, stir in flour for 2 minutes, then add stock and cook for 5 minutes into a thick paste.",
+    "Stir in beef, chill for 3 hours.",
+    "Roll balls, dip in egg and crumbs, and fry at 180C for 4 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Hollandse Nieuwe Haring",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "fish",
+    "seafood",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Raw young herring served with chopped onion and pickles from street stalls.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Fresh herring fillets",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pickled gherkins",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soft rolls",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Chop the onion finely.",
+    "Lay herring on the rolls or serve whole.",
+    "Top with onion and sliced gherkins."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Hutspot",
+   "aliases": [
+    "Klapstuk"
+   ],
+   "category": "stew",
+   "tags": [
+    "comfort",
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Mash of potatoes, carrots and onions served with slow-cooked beef, linked to the relief of Leiden in 1574.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef brisket",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potato",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bay leaf",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Simmer the beef with a bay leaf and salt in water for 90 minutes until tender.",
+    "Add the onion, carrots and potatoes and cook 25 minutes until soft.",
+    "Mash the vegetables with butter and milk and serve with sliced beef."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Boerenkool Stamppot",
+   "aliases": [
+    "Kale mash"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort",
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Mashed potatoes mixed with kale, served with smoked rookworst sausage.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potato",
+     "amount": 900,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Kale",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked sausage",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Mustard",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the potatoes for 20 minutes, adding the kale for the last 10 minutes.",
+    "Heat the sausage in simmering water for 10 minutes.",
+    "Drain and mash with butter, milk and mustard, and serve with sliced sausage."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Snert",
+   "aliases": [
+    "Dutch split pea soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort",
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick split pea soup with smoked sausage, pork and celeriac, so thick a spoon should stand up in it.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Split peas",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork belly",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Smoked sausage",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Leek",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Celeriac",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer the peas and pork belly in the water for 60 minutes.",
+    "Add leek, celeriac and potato and cook 25 minutes.",
+    "Add sliced sausage for the last 5 minutes and serve."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Kapsalon",
+   "aliases": [
+    "Kapsalon"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Rotterdam fast-food dish of fries topped with shawarma meat, melted cheese, salad and garlic sauce.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Fries",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Shawarma meat",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Gouda cheese",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lettuce",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Bake the fries for 20 minutes at 220 C.",
+    "Fry the meat for 6 minutes.",
+    "Layer meat and cheese on the fries and grill 4 minutes until melted, then top with salad and sauce."
+   ],
+   "kcalPerServing": 950
+  },
+  {
+   "name": "Stroopwafel",
+   "aliases": [
+    "Syrup waffle"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Two thin crisp waffle wafers sandwiched with warm caramel syrup.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yeast",
+     "amount": 5,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Syrup",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead flour, butter, sugar, egg, yeast and cinnamon into a dough and rest 30 minutes.",
+    "Press balls in a waffle iron for 1 minute each and cut into rounds while hot.",
+    "Warm the syrup for 3 minutes and sandwich between two wafers."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Oliebollen",
+   "aliases": [
+    "Dutch doughnuts"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Deep-fried yeast dough balls with raisins, eaten on New Year's Eve.",
+   "prepMin": 90,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Icing sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix flour, milk, yeast, egg, sugar and raisins into a thick batter and rise for 60 minutes.",
+    "Deep fry spoonfuls at 180 C for 6 minutes until golden.",
+    "Dust with icing sugar."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Pannenkoeken",
+   "aliases": [
+    "Dutch pancakes"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Large thin pancakes served sweet with syrup or savoury with bacon and cheese.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Syrup",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk flour, milk, eggs and salt into a smooth batter and rest for 15 minutes.",
+    "Fry ladlefuls in butter for 2 minutes per side.",
+    "Serve with syrup."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Uitsmijter",
+   "aliases": [
+    "Dutch open-faced egg sandwich"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Bread topped with ham and cheese and fried eggs.",
+   "prepMin": 5,
+   "cookMin": 8,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Bread",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Ham",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "meat"
+    },
+    {
+     "name": "Gouda cheese",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Butter the bread and top with ham and cheese.",
+    "Fry the eggs for 3 minutes in butter.",
+    "Put eggs on top and serve."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Kibbeling",
+   "aliases": [
+    "Fried fish bites"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "fish",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Battered and fried chunks of cod served with remoulade or garlic sauce.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Cod fillet",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Beer-free sparkling water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Remoulade",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cut the fish into chunks.",
+    "Whisk flour, egg, water and salt into a batter.",
+    "Dip the fish and deep fry at 180 C for 4 minutes and serve with sauce."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Frikandel",
+   "aliases": [
+    "Dutch snack sausage"
+   ],
+   "category": "snack",
+   "tags": [
+    "street-food",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Deep-fried minced meat sausage served with curry ketchup, mayo and onions.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Frikandel sausage",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Curry ketchup",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mayonnaise",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Deep fry the frikandel at 180 C for 5 minutes.",
+    "Serve with sauces and chopped onion."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Rijsttafel",
+   "aliases": [
+    "Dutch-Indonesian rice table"
+   ],
+   "category": "main",
+   "tags": [
+    "party",
+    "impressive"
+   ],
+   "spiceLevel": 2,
+   "description": "Colonial-era feast of many small Indonesian dishes with rice.",
+   "prepMin": 40,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken thigh",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sambal",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peanuts",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook rice for 15 minutes.",
+    "Simmer chicken with coconut milk and sambal for 25 minutes.",
+    "Serve with cucumber and peanuts."
+   ],
+   "kcalPerServing": 700
+  },
+  {
+   "name": "Zuurkoolstamppot",
+   "aliases": [
+    "Sauerkraut mash"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort",
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Mashed potatoes with sauerkraut and bacon, a winter staple.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potato",
+     "amount": 900,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sauerkraut",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bacon",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil the potatoes for 20 minutes.",
+    "Fry the bacon for 8 minutes.",
+    "Mash potatoes with sauerkraut, butter and milk and top with bacon."
+   ],
+   "kcalPerServing": 500
+  },
+  {
+   "name": "Draadjesvlees",
+   "aliases": [
+    "Dutch pulled stew beef"
+   ],
+   "category": "stew",
+   "tags": [
+    "comfort",
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Pulled stewed beef cooked low and slow in stock and spices.",
+   "prepMin": 20,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef shank",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef stock",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bay leaf",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Clove",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Brown the beef in butter for 8 minutes.",
+    "Add onion, stock, bay leaf and cloves.",
+    "Cover and simmer 2.5 hours until it falls apart."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Gevulde Koek",
+   "aliases": [
+    "Almond filled cookie"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Almond-paste filled butter cookie from the Netherlands.",
+   "prepMin": 30,
+   "cookMin": 30,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 125,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Almond paste",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Knead flour, butter, sugar and egg and chill 30 minutes.",
+    "Press half into a tin, cover with almond paste and top with the rest.",
+    "Bake at 180 C for 30 minutes."
+   ],
+   "kcalPerServing": 320
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Warme Chocolademelk",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "dairy",
+    "quick"
+   ],
+   "description": "Warm Dutch chocolate milk, a winter treat on the ice.",
+   "prepMin": 3,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat milk gently for 4 minutes.",
+    "Whisk in chocolate and sugar until melted, about 3 minutes."
+   ],
+   "kcalPerServing": 250,
+   "isHot": true
+  },
+  {
+   "name": "Karnemelk",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Tangy chilled buttermilk, a daily Dutch drink.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Buttermilk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice cubes",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Pour chilled buttermilk over ice.",
+    "Stir in sugar if you like."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Muntthee",
+   "aliases": [
+    "Fresh mint tea"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot infusion of fresh mint leaves, popular in the Netherlands.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Fresh mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pour hot water over the mint.",
+    "Steep for 5 minutes and sweeten."
+   ],
+   "kcalPerServing": 20,
+   "isHot": true
+  },
+  {
+   "name": "Chocomel",
+   "aliases": [
+    "Dutch chocolate milk"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled chocolate milk, a Dutch drink since 1932.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cocoa powder",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk cocoa and sugar with a little milk.",
+    "Add the rest and chill."
+   ],
+   "kcalPerServing": 180,
+   "isHot": false
+  },
+  {
+   "name": "Koffie Verkeerd",
+   "aliases": [
+    "Dutch milky coffee"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Dutch coffee with milk, one part coffee to two parts hot milk.",
+   "prepMin": 2,
+   "cookMin": 3,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Coffee",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Brew the coffee.",
+    "Heat the milk 3 minutes and combine."
+   ],
+   "kcalPerServing": 90,
+   "isHot": true
+  }
+ ]
+}

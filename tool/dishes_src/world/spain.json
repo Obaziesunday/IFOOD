@@ -1,0 +1,2401 @@
+{
+ "foods": [
+  {
+   "name": "Paella Valenciana",
+   "aliases": [
+    "Paella"
+   ],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "chicken",
+    "party",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Saffron rice with chicken, rabbit, green beans and butter beans cooked in a wide pan.",
+   "prepMin": 30,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Bomba rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken pieces",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rabbit",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Green beans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter beans",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Saffron",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 80,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Smoked paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown the meats in oil 12 minutes, add beans and grated tomato, fry 5 minutes.",
+    "Add 1.2 l hot stock with saffron and simmer 10 minutes.",
+    "Scatter rice and cook 18 minutes without stirring, rest 5 minutes."
+   ],
+   "kcalPerServing": 620,
+   "signature": true
+  },
+  {
+   "name": "Paella de Marisco",
+   "aliases": [
+    "Seafood Paella"
+   ],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "seafood",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice with prawns, mussels and squid in saffron fish stock.",
+   "prepMin": 30,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Bomba rice",
+     "amount": 350,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Prawns",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Mussels",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Squid",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Fish stock",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Saffron",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry squid and tomato in oil 8 minutes.",
+    "Add rice and stock; cook 12 minutes.",
+    "Add prawns and mussels; cook 8 minutes and rest 5 minutes."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Arroz Negro",
+   "aliases": [
+    "Black Rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "seafood"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice cooked in squid ink with squid and garlic alioli.",
+   "prepMin": 20,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Bomba rice",
+     "amount": 350,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Squid",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Squid ink",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "fish"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish stock",
+     "amount": 900,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry squid and garlic 6 minutes.",
+    "Add rice, ink and stock.",
+    "Cook 20 minutes and rest 5 minutes."
+   ],
+   "kcalPerServing": 540
+  },
+  {
+   "name": "Fideuà",
+   "aliases": [
+    "Fideua"
+   ],
+   "category": "rice",
+   "tags": [
+    "seafood"
+   ],
+   "spiceLevel": 0,
+   "description": "Toasted short noodles cooked paella-style with seafood.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fideo noodles",
+     "amount": 350,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Prawns",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Squid",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Fish stock",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Saffron",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Toast noodles in oil 4 minutes.",
+    "Fry seafood and tomato 8 minutes, add stock.",
+    "Add noodles, cook 12 minutes uncovered."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Tortilla Española",
+   "aliases": [
+    "Tortilla de Patatas"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick potato and onion omelette.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Slowly fry potato and onion in oil 20 minutes.",
+    "Mix with beaten eggs.",
+    "Cook in a pan 5 minutes per side."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Gazpacho",
+   "aliases": [
+    "Gazpacho Andaluz"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "vegan",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold raw tomato and vegetable soup.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ripe tomatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 1,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sherry vinegar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bread",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Blend all ingredients.",
+    "Strain and season.",
+    "Chill 2 hours."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Salmorejo",
+   "aliases": [
+    "Salmorejo Cordobés"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick cold tomato and bread cream topped with ham and egg.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tomatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bread",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Garlic",
+     "amount": 1,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sherry vinegar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Hard-boiled egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Serrano ham",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "meat"
+    }
+   ],
+   "steps": [
+    "Blend tomatoes, bread, garlic.",
+    "Stream in oil and vinegar.",
+    "Chill 2 hours and top."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Patatas Bravas",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "vegan",
+    "street-food",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Fried potatoes with spicy brava sauce.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato sauce",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Smoked paprika",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Hot paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry potato cubes 20 minutes.",
+    "Simmer sauce with paprika 10 minutes.",
+    "Pour over potatoes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Churros",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "fried",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried choux sticks dusted with sugar.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Oil",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil water, stir in flour.",
+    "Pipe into oil.",
+    "Fry 3 minutes per side and coat in sugar."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Cocido Madrileño",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "comfort",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Chickpea, meat and vegetable stew served in courses.",
+   "prepMin": 30,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Chickpeas",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef shank",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chicken",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chorizo",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak chickpeas overnight.",
+    "Simmer meats and chickpeas 2 hours.",
+    "Add vegetables, cook 40 minutes."
+   ],
+   "kcalPerServing": 720
+  },
+  {
+   "name": "Fabada Asturiana",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Asturian white bean stew with chorizo and morcilla.",
+   "prepMin": 20,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Fabes white beans",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chorizo",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Morcilla",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pork belly",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Saffron",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak beans overnight.",
+    "Simmer with meats 2 hours.",
+    "Rest 15 minutes."
+   ],
+   "kcalPerServing": 740
+  },
+  {
+   "name": "Pisto Manchego",
+   "aliases": [
+    "Pisto"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-cooked tomato and pepper stew.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Courgette",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peppers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onion and pepper 10 minutes.",
+    "Add courgette and tomato.",
+    "Simmer 30 minutes."
+   ],
+   "kcalPerServing": 170
+  },
+  {
+   "name": "Croquetas de Jamón",
+   "aliases": [
+    "Croquetas"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "street-food",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy ham croquettes.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Serrano ham",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make béchamel 10 minutes and add ham.",
+    "Chill 4 hours and shape.",
+    "Crumb and fry 3 minutes."
+   ],
+   "kcalPerServing": 270
+  },
+  {
+   "name": "Gambas al Ajillo",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "seafood",
+    "quick",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Prawns sizzled in olive oil with garlic and chilli.",
+   "prepMin": 10,
+   "cookMin": 6,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Prawns",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 120,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Warm oil with garlic and chilli 3 minutes.",
+    "Add prawns 3 minutes.",
+    "Finish with parsley."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Pulpo a la Gallega",
+   "aliases": [
+    "Pulpo a Feira"
+   ],
+   "category": "main",
+   "tags": [
+    "seafood"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled octopus with paprika, olive oil and potatoes.",
+   "prepMin": 10,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Octopus",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Smoked paprika",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sea salt",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil octopus 50 minutes.",
+    "Boil potatoes 20 minutes.",
+    "Slice and dress."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Pimientos de Padrón",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "quick",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Blistered small green peppers with sea salt.",
+   "prepMin": 2,
+   "cookMin": 6,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Padrón peppers",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sea salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat oil.",
+    "Fry peppers 5 minutes.",
+    "Sprinkle salt."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Albóndigas en Salsa",
+   "aliases": [
+    "Albondigas"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Meatballs in tomato-almond sauce.",
+   "prepMin": 25,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced pork and beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomato sauce",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Almonds",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix and roll meatballs.",
+    "Brown 8 minutes.",
+    "Simmer in sauce 25 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Ensaladilla Rusa",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Potato, tuna and mayonnaise salad.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tuna",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "fish"
+    },
+    {
+     "name": "Mayonnaise",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Peas",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil vegetables 15 minutes.",
+    "Dice.",
+    "Mix with mayo and tuna."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Pan con Tomate",
+   "aliases": [
+    "Pa amb Tomàquet"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "vegan",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Toasted bread rubbed with tomato, oil and garlic.",
+   "prepMin": 5,
+   "cookMin": 3,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Bread",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Ripe tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 1,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Toast bread 3 minutes.",
+    "Rub with garlic and tomato.",
+    "Drizzle oil."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Bacalao al Pil Pil",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish"
+   ],
+   "spiceLevel": 0,
+   "description": "Salt cod in garlic-oil emulsion.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Salt cod",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Desalt cod 24 hours.",
+    "Warm oil with garlic.",
+    "Swirl cod 15 minutes to emulsify."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Calamares a la Romana",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "seafood"
+   ],
+   "spiceLevel": 0,
+   "description": "Battered fried squid rings.",
+   "prepMin": 15,
+   "cookMin": 8,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Squid",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Coat rings in flour and egg.",
+    "Fry 3 minutes.",
+    "Serve with lemon."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Merluza a la Vasca",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish"
+   ],
+   "spiceLevel": 0,
+   "description": "Hake in green parsley and garlic sauce.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Hake",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Clams",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "White wine vinegar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry garlic 2 minutes.",
+    "Add fish and stock 10 minutes.",
+    "Add clams and parsley."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Cochinillo Asado",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Roast suckling pig with crispy skin.",
+   "prepMin": 20,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Suckling pig",
+     "amount": 3,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lard",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Bay leaf",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Season the pig.",
+    "Roast at 180C for 3 hours.",
+    "Rest 15 minutes."
+   ],
+   "kcalPerServing": 780
+  },
+  {
+   "name": "Cordero Asado",
+   "aliases": [
+    "Roast Lamb"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-roasted lamb with garlic and rosemary.",
+   "prepMin": 15,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb shoulder",
+     "amount": 1.8,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Rosemary",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Rub lamb.",
+    "Roast at 170C for 150 minutes.",
+    "Roast potatoes alongside."
+   ],
+   "kcalPerServing": 660
+  },
+  {
+   "name": "Huevos Rotos",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fried",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried eggs broken over potatoes and ham.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Serrano ham",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry potatoes 15 minutes.",
+    "Fry eggs 4 minutes.",
+    "Break over potatoes and add ham."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Migas",
+   "aliases": [
+    "Migas Extremeñas"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried breadcrumbs with chorizo and garlic.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Stale bread",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Chorizo",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Moisten bread.",
+    "Fry garlic and chorizo 5 minutes.",
+    "Add bread 15 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Rabo de Toro",
+   "aliases": [
+    "Oxtail Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-braised oxtail in tomato and vegetable sauce.",
+   "prepMin": 20,
+   "cookMin": 180,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Oxtail",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown the oxtail 15 minutes.",
+    "Add vegetables and water.",
+    "Braise 3 hours."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Lentejas Estofadas",
+   "aliases": [
+    "Lentil Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Lentils with chorizo and vegetables.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lentils",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chorizo",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry vegetables 8 minutes.",
+    "Add lentils and 800 ml water.",
+    "Simmer 35 minutes."
+   ],
+   "kcalPerServing": 410
+  },
+  {
+   "name": "Espinacas con Garbanzos",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Spinach with chickpeas in cumin-garlic sauce.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Spinach",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chickpeas",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry garlic and cumin 2 minutes.",
+    "Add chickpeas and spinach.",
+    "Cook 10 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Escalivada",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Roasted aubergine, pepper and onion.",
+   "prepMin": 10,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Aubergine",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red peppers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Roast at 220C for 45 minutes.",
+    "Peel and slice.",
+    "Dress with oil."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Caldo Gallego",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort",
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Galician white bean, greens and potato soup.",
+   "prepMin": 15,
+   "cookMin": 75,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "White beans",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Turnip greens",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ham hock",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    }
+   ],
+   "steps": [
+    "Soak beans.",
+    "Simmer with ham 50 minutes.",
+    "Add greens and potatoes 20 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Sopa de Ajo",
+   "aliases": [
+    "Garlic Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Castilian garlic and bread soup.",
+   "prepMin": 5,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Garlic",
+     "amount": 8,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bread",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Smoked paprika",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Stock",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry garlic 3 minutes.",
+    "Add bread, paprika and stock 15 minutes.",
+    "Poach eggs 4 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Empanada Gallega",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Galician pie filled with tuna or meat sofrito.",
+   "prepMin": 40,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tuna",
+     "amount": 2,
+     "unit": "can",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peppers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make dough.",
+    "Cook filling 20 minutes.",
+    "Fill and bake 40 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Pollo al Ajillo",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 0,
+   "description": "Garlic chicken pieces.",
+   "prepMin": 10,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 12,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 80,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown chicken 10 minutes.",
+    "Add garlic and 150 ml water.",
+    "Simmer 25 minutes."
+   ],
+   "kcalPerServing": 500
+  },
+  {
+   "name": "Crema Catalana",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Catalan custard with caramelised sugar.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg yolks",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cornstarch",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Infuse milk 10 minutes.",
+    "Cook with yolks and starch 5 minutes.",
+    "Chill and caramelise."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Flan",
+   "aliases": [
+    "Flan de Huevo"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Egg caramel flan.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Caramel sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Coat mould with caramel.",
+    "Mix custard.",
+    "Bake in water bath 45 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Arroz con Leche",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice pudding with lemon and cinnamon.",
+   "prepMin": 5,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon peel",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer rice in milk with peel 40 minutes.",
+    "Add sugar.",
+    "Chill."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Torrijas",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "fried",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Milk-soaked bread fried and dusted in cinnamon sugar.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Bread",
+     "amount": 8,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak slices in milk 5 minutes.",
+    "Dip in egg.",
+    "Fry 3 minutes per side."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Tarta de Santiago",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Almond cake.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Ground almonds",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lemon zest",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Beat eggs and sugar.",
+    "Fold in almonds.",
+    "Bake 40 minutes at 180C."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Natillas",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Vanilla custard.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg yolks",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cornstarch",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat milk.",
+    "Whisk with yolks.",
+    "Cook 8 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Polvorones",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Crumbly almond shortbreads.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 20,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ground almonds",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lard or butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Icing sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Toast flour 10 minutes.",
+    "Mix with fat and sugar.",
+    "Bake 20 minutes at 170C."
+   ],
+   "kcalPerServing": 170
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Horchata de Chufa",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Tiger nut milk.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Tiger nuts",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak 8 hours.",
+    "Blend and strain.",
+    "Chill."
+   ],
+   "kcalPerServing": 150,
+   "isHot": false
+  },
+  {
+   "name": "Chocolate Caliente",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick Spanish hot chocolate.",
+   "prepMin": 5,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cornstarch",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat milk 4 minutes.",
+    "Whisk in rest.",
+    "Cook 4 minutes."
+   ],
+   "kcalPerServing": 300,
+   "isHot": true
+  },
+  {
+   "name": "Café con Leche",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong coffee with hot milk.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Espresso",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brew espresso.",
+    "Steam milk.",
+    "Combine."
+   ],
+   "kcalPerServing": 90,
+   "isHot": true
+  },
+  {
+   "name": "Granizado de Limón",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Lemon slush.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lemons",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Mix juice, sugar, water.",
+    "Freeze 3 hours, stirring hourly.",
+    "Fluff."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  }
+ ]
+}

@@ -1,0 +1,1341 @@
+{
+ "foods": [
+  {
+   "name": "Larb",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "spicy",
+    "quick"
+   ],
+   "spiceLevel": 2,
+   "description": "Minced meat salad with lime, herbs and toasted rice powder.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced chicken",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Toasted rice powder",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Shallots",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cook the chicken in a little water for 8 minutes.",
+    "Cool for 5 minutes and add lime, fish sauce, chilli and shallots.",
+    "Toss with rice powder and herbs."
+   ],
+   "kcalPerServing": 260,
+   "signature": true
+  },
+  {
+   "name": "Tam Mak Hoong",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "spicy",
+    "vegetarian"
+   ],
+   "spiceLevel": 3,
+   "description": "Pounded green papaya salad.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Green papaya",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chillies",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Pound garlic and chilli.",
+    "Add papaya, tomatoes and seasoning.",
+    "Pound lightly for 2 minutes and serve."
+   ],
+   "kcalPerServing": 120
+  },
+  {
+   "name": "Khao Piak Sen",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Chicken noodle soup with thick noodles.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice noodles",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ginger",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer chicken, ginger and garlic for 40 minutes.",
+    "Add noodles and cook for 5 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Or Lam",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "spicy",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "A Luang Prabang stew with dried chilli and herbs.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Aubergine",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sticky rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chillies",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer pork and lemongrass for 30 minutes.",
+    "Add aubergine and chilli and cook for 20 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Khao Niao",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "vegan",
+    "rice"
+   ],
+   "spiceLevel": 0,
+   "description": "Sticky rice, the Lao staple.",
+   "prepMin": 5,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Glutinous rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak the rice in water for 4 hours and drain.",
+    "Steam in a covered basket for 25 minutes until sticky and tender."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Mok Pa (Steamed Fish in Banana Leaf)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood",
+    "healthy",
+    "gluten-free"
+   ],
+   "spiceLevel": 1,
+   "description": "Fish with herbs and chilli steamed in a banana leaf parcel.",
+   "prepMin": 25,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish fillets",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Shallots",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pound lemongrass, shallots and chilli into a paste and mix with fish, dill and fish sauce.",
+    "Wrap in banana leaves into packets.",
+    "Steam for 25 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Ping Gai (Lao Grilled Chicken)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken marinated in garlic, lemongrass and fish sauce and grilled over charcoal.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coriander root",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Pound garlic, lemongrass, coriander root and pepper and mix with fish sauce.",
+    "Marinate the chicken for 3 hours.",
+    "Grill over medium heat for 35 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Sai Oua (Lao Sausage)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "grill",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Herb-packed grilled pork sausage with lemongrass, galangal and kaffir lime.",
+   "prepMin": 40,
+   "cookMin": 25,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Minced pork",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pork fat",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Galangal",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Kaffir lime leaves",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chillies",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sausage casing",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "meat"
+    }
+   ],
+   "steps": [
+    "Pound herbs and chillies to a paste.",
+    "Mix with pork, fat and fish sauce and stuff the casing.",
+    "Grill gently for 25 minutes turning."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Khao Poon",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "chicken",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Rice vermicelli in a spicy coconut and chicken broth with fresh vegetables.",
+   "prepMin": 30,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice vermicelli",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Red curry paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer the chicken in 1.2 litres water for 25 minutes and shred.",
+    "Fry curry paste in coconut milk for 5 minutes and add broth for 15 minutes.",
+    "Serve over noodles with vegetables and lime."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Khao Soi Luang Prabang",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "pork"
+   ],
+   "spiceLevel": 1,
+   "description": "Wide rice noodles in a pork and tomato broth topped with minced pork.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Wide rice noodles",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fermented soybean paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry garlic and pork for 8 minutes, add tomatoes and soybean paste.",
+    "Add 1 litre water and simmer for 25 minutes.",
+    "Pour over noodles with spring onions."
+   ],
+   "kcalPerServing": 460
+  },
+  {
+   "name": "Keng No Mai (Bamboo Shoot Soup)",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "A light herb-rich soup of bamboo shoots and pork or chicken.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Bamboo shoots",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Shallots",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Padauk leaves or spinach",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil the bamboo shoots for 10 minutes.",
+    "Simmer pork with lemongrass, shallots, chilli in 800 ml water for 15 minutes.",
+    "Add bamboo and greens and cook for 5 minutes."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Jeow Bong",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "spicy",
+    "vegan"
+   ],
+   "spiceLevel": 2,
+   "description": "Sweet and spicy Luang Prabang chilli paste with buffalo skin or shallots.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Dried chillies",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "spices"
+    },
+    {
+     "name": "Shallots",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 8,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Galangal",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Palm sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Roast chillies, shallots and garlic for 10 minutes and pound.",
+    "Fry the paste with galangal for 10 minutes and season."
+   ],
+   "kcalPerServing": 70
+  },
+  {
+   "name": "Jeow Mak Len (Tomato Dip)",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "spicy",
+    "vegan"
+   ],
+   "spiceLevel": 2,
+   "description": "Charred tomato and chilli dip for sticky rice and vegetables.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tomatoes",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chillies",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Shallots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Char tomatoes, chillies, garlic and shallots over fire for 15 minutes.",
+    "Pound together and stir in coriander and fish sauce."
+   ],
+   "kcalPerServing": 50
+  },
+  {
+   "name": "Nam Khao (Crispy Rice Salad)",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Crispy fried rice balls crumbled with sour pork sausage, herbs and lime.",
+   "prepMin": 30,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cooked rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Red curry paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sour pork or minced pork",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peanuts",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix rice with paste and shape balls, fry until crisp for 10 minutes.",
+    "Cook the pork and crumble the balls.",
+    "Toss with lime, mint, coconut and peanuts."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Sin Dad (Lao Barbecue)",
+   "aliases": [
+    "Lao BBQ"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "pork",
+    "grill",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Table-top grilled meats and vegetables cooked on a domed pan with broth.",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Thin sliced beef and pork",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Glass noodles",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate the meat with garlic and fish sauce for 30 minutes.",
+    "Grill on the dome and cook vegetables and noodles in the broth for 15 minutes."
+   ],
+   "kcalPerServing": 550
+  },
+  {
+   "name": "Khao Jee Pate",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "pork"
+   ],
+   "spiceLevel": 1,
+   "description": "Lao baguette filled with pâté, pickles and chilli sauce.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Baguette",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Pork pâté",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pickled carrots",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Split and toast the baguettes for 3 minutes.",
+    "Spread with pâté and fill with pickles, cucumber, coriander and chilli sauce."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Pho Lao",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Rice noodles in a clear beef broth with herbs and lime.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice noodles",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Star anise",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer beef bones and meat with star anise and onion for 80 minutes.",
+    "Cook noodles for 4 minutes.",
+    "Top with sliced beef, sprouts and lime."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Khao Lam",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Sticky rice and coconut cooked in bamboo tubes.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Glutinous rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black beans",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bamboo tubes",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak rice for 4 hours.",
+    "Mix with coconut milk, sugar and beans and pack into tubes.",
+    "Steam or grill for 50 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Khao Nom Kok (Coconut Pancakes)",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Small coconut rice pancakes cooked in a mould.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Whisk flour, coconut milk, sugar and salt.",
+    "Cook in a greased mould pan for 5 minutes until crisp."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Lao Fish Soup (Tom Pa)",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "fish",
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Light herbal fish soup with dill, lemongrass and chilli.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fish",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Shallots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer lemongrass, shallots, chilli in 1 litre water for 8 minutes.",
+    "Add the fish and poach for 12 minutes.",
+    "Finish with dill and fish sauce."
+   ],
+   "kcalPerServing": 230
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Lao Iced Coffee",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "caffeinated",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong coffee with condensed milk over ice.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Strong coffee",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Condensed milk",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Stir coffee with condensed milk.",
+    "Pour over ice."
+   ],
+   "kcalPerServing": 180,
+   "isHot": false,
+   "category": "drink"
+  },
+  {
+   "name": "Nam Mak Nao (Lime Drink)",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet fresh lime drink.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Lime",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Stir juice, sugar and water.",
+    "Serve over ice."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false,
+   "category": "drink"
+  },
+  {
+   "name": "Nam Oi (Sugarcane Juice)",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Freshly pressed sugarcane juice over ice.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Sugarcane",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Press the sugarcane to extract the juice.",
+    "Serve over ice with lime."
+   ],
+   "kcalPerServing": 150,
+   "isHot": false
+  },
+  {
+   "name": "Lao Hot Tea",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Light green tea served at the table in Lao homes.",
+   "prepMin": 2,
+   "cookMin": 3,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Green tea leaves",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Fresh lemongrass",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Bring the water to a boil and pour over the tea leaves and lemongrass.",
+    "Steep for 3 minutes, strain and sweeten with honey."
+   ],
+   "kcalPerServing": 0,
+   "isHot": true
+  }
+ ]
+}

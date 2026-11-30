@@ -1,0 +1,1169 @@
+{
+ "foods": [
+  {
+   "name": "Poutine",
+   "aliases": [
+    "Quebec poutine"
+   ],
+   "category": "street",
+   "tags": [
+    "comfort",
+    "street-food",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fries topped with fresh cheese curds and hot brown gravy, from Quebec.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cheese curds",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Beef stock",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cut potatoes into fries and fry twice (6 minutes at 160C, then 4 minutes at 190C).",
+    "Make a roux with butter and flour for 2 minutes, add stock and simmer for 8 minutes.",
+    "Pile fries with curds and pour over the gravy."
+   ],
+   "kcalPerServing": 740,
+   "signature": true
+  },
+  {
+   "name": "Tourtière",
+   "aliases": [
+    "Meat pie"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "baked",
+    "festive",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Spiced pork and beef pie, a Quebec Christmas Eve tradition.",
+   "prepMin": 40,
+   "cookMin": 60,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Minced pork",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Allspice",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cloves",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Pastry",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer pork, onion, grated potato, spices and water for 25 minutes.",
+    "Cool and fill pastry.",
+    "Cover and bake at 200C for 35 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Butter Tarts",
+   "aliases": [
+    "Canadian butter tarts"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Flaky pastry shells filled with a gooey butter, sugar and egg filling.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Pastry",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Maple syrup",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix butter, sugar, egg, syrup and raisins.",
+    "Spoon into pastry cases.",
+    "Bake at 200C for 18 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Maple Glazed Salmon",
+   "aliases": [
+    "Maple salmon"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Salmon fillets glazed with maple syrup and mustard.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Salmon fillets",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Maple syrup",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dijon mustard",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix glaze.",
+    "Brush on fish.",
+    "Bake at 200C for 14 minutes."
+   ],
+   "kcalPerServing": 390
+  },
+  {
+   "name": "Pea Soup",
+   "aliases": [
+    "Soupe aux pois"
+   ],
+   "category": "soup",
+   "tags": [
+    "comfort",
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Habitant-style yellow split pea soup with ham or salt pork.",
+   "prepMin": 15,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Yellow split peas",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ham hock",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Celery",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Combine all in a pot.",
+    "Simmer for 2 hours.",
+    "Shred the ham back in and season."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Nanaimo Bars",
+   "aliases": [
+    "Nanaimo"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "No-bake bars with a coconut crumb base, custard buttercream and chocolate top, named for Nanaimo, BC.",
+   "prepMin": 25,
+   "cookMin": 0,
+   "servings": 16,
+   "ingredients": [
+    {
+     "name": "Graham crumbs",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 225,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Desiccated coconut",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Custard powder",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Icing sugar",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix crumbs, coconut, 115g butter and cocoa and press into tin.",
+    "Beat custard powder, sugar and butter and spread.",
+    "Melt chocolate and spread then chill for 2 hours."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Bannock",
+   "aliases": [
+    "Indigenous bannock"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Simple quick bread of the Indigenous peoples, pan-fried or baked.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lard",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Mix dry ingredients and rub in the lard.",
+    "Add water into dough.",
+    "Pat out and bake at 200C for 20 minutes or fry for 6 minutes per side."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Peameal Bacon Sandwich",
+   "aliases": [
+    "Pea meal bacon"
+   ],
+   "category": "street",
+   "tags": [
+    "pork",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Toronto's St Lawrence Market specialty: cornmeal-crusted back bacon on a bun.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Peameal bacon",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Bun",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Mustard",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry bacon for 4 minutes per side.",
+    "Toast buns.",
+    "Assemble with mustard."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Montreal Smoked Meat",
+   "aliases": [
+    "Smoked meat sandwich"
+   ],
+   "category": "street",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Cured, spiced and smoked beef brisket piled on rye with mustard.",
+   "prepMin": 30,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef brisket",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pickling spice",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Rye bread",
+     "amount": 12,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Yellow mustard",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cure brisket in salt and spice for 5 days.",
+    "Steam for 3 hours until tender.",
+    "Slice and serve on rye with mustard."
+   ],
+   "kcalPerServing": 590
+  },
+  {
+   "name": "Montreal Bagels",
+   "aliases": [
+    "Montreal-style bagel"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Small, sweet wood-fired bagels boiled in honey water.",
+   "prepMin": 90,
+   "cookMin": 20,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sesame seeds",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead dough and rest 1 hour.",
+    "Shape rings and boil in honey water 1 minute per side.",
+    "Top with seeds and bake at 230C for 18 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Cretons",
+   "aliases": [
+    "Creton spread"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Spiced pork spread for toast in Quebec breakfasts.",
+   "prepMin": 10,
+   "cookMin": 60,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Minced pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cloves",
+     "amount": 0.25,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Simmer all for 60 minutes.",
+    "Chill in a dish."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Pâté Chinois",
+   "aliases": [
+    "Shepherd's pie Quebec"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort",
+    "beef",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Quebec layered dish of ground beef, creamed corn and mashed potato.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Ground beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Corn",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Fry beef and onion for 10 minutes.",
+    "Top with corn and mashed potato.",
+    "Bake at 190C for 30 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Beaver Tails",
+   "aliases": [
+    "BeaverTails"
+   ],
+   "category": "street",
+   "tags": [
+    "fried",
+    "sweet",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Flat fried pastry stretched like a beaver tail and topped with cinnamon sugar.",
+   "prepMin": 40,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead dough and rest 30 minutes.",
+    "Stretch into ovals.",
+    "Fry for 2 minutes per side and top with cinnamon sugar."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Maple Taffy",
+   "aliases": [
+    "Tire sur la neige"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled maple syrup poured onto snow and rolled on a stick.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Maple syrup",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Snow or crushed ice",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Wooden sticks",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil syrup to 112C.",
+    "Pour in strips onto ice.",
+    "Roll onto sticks."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Pouding Chômeur",
+   "aliases": [
+    "Poor man's pudding"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Cake batter baked in hot maple-cream syrup.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Maple syrup",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix batter.",
+    "Pour sauce into dish and top with batter.",
+    "Bake at 180C for 35 minutes."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Saskatoon Berry Pie",
+   "aliases": [
+    "Saskatoon pie"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Prairie pie made with saskatoon berries.",
+   "prepMin": 30,
+   "cookMin": 45,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Saskatoon berries",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pastry",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Toss berries with sugar and lemon.",
+    "Fill pastry.",
+    "Bake at 200C for 45 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Fish and Chips",
+   "aliases": [
+    "Maritime fish and chips"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Battered cod and fries popular in the Maritimes.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cod fillets",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make batter.",
+    "Fry fries 10 minutes.",
+    "Coat fish and fry 6 minutes."
+   ],
+   "kcalPerServing": 700
+  },
+  {
+   "name": "Lobster Roll",
+   "aliases": [
+    "Maritime lobster roll"
+   ],
+   "category": "street",
+   "tags": [
+    "seafood"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled lobster tossed in mayonnaise in a toasted bun.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cooked lobster meat",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Mayonnaise",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rolls",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Celery",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix lobster and mayo.",
+    "Toast rolls 3 minutes.",
+    "Fill."
+   ],
+   "kcalPerServing": 450
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Maple Hot Chocolate",
+   "aliases": [
+    "Hot chocolate with maple"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm milk chocolate sweetened with maple syrup.",
+   "prepMin": 5,
+   "cookMin": 8,
+   "servings": 2,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Maple syrup",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat milk.",
+    "Whisk in chocolate until melted.",
+    "Stir in syrup."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Virgin Caesar",
+   "aliases": [
+    "Virgin Caesar"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "spicy"
+   ],
+   "spiceLevel": 1,
+   "description": "Non-alcoholic Caesar of clam-tomato juice with spices.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 1,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Clamato juice",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Worcestershire sauce",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Hot sauce",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Celery",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Rim glass with celery salt and fill with ice.",
+    "Add juice, sauces and lime.",
+    "Garnish."
+   ],
+   "kcalPerServing": 60
+  },
+  {
+   "name": "Double-Double Coffee",
+   "aliases": [
+    "Double double"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Coffee with two creams and two sugars.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 1,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Coffee",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cream",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brew coffee.",
+    "Stir in cream and sugar."
+   ],
+   "kcalPerServing": 130
+  },
+  {
+   "name": "Hot Apple Cider",
+   "aliases": [
+    "Cidre chaud"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Spiced warm apple cider.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 4,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Apple juice",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cloves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Orange",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer all 20 minutes.",
+    "Strain."
+   ],
+   "kcalPerServing": 130
+  }
+ ]
+}

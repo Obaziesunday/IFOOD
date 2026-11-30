@@ -1,0 +1,1345 @@
+{
+ "foods": [
+  {
+   "name": "Mămăligă",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Cornmeal porridge with cheese and sour cream.",
+   "prepMin": 5,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Feta",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil water.",
+    "Stir in cornmeal 25 minutes.",
+    "Top."
+   ],
+   "kcalPerServing": 360,
+   "signature": true
+  },
+  {
+   "name": "Sarmale",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Stuffed cabbage rolls.",
+   "prepMin": 40,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cabbage leaves",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fill.",
+    "Simmer 2 hours."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Zeamă",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "chicken",
+    "soup"
+   ],
+   "spiceLevel": 0,
+   "description": "Chicken noodle soup with lovage.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Noodles",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lovage",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer 40 minutes.",
+    "Add noodles 8 minutes."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Plăcinte",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "baked",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Filled flatbread pies.",
+   "prepMin": 60,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Cheese",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Fill.",
+    "Cook 6 minutes per side."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Mici",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Garlic sausage rolls.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bicarbonate",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix.",
+    "Grill 15 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Ciorbă de Perișoare",
+   "aliases": [
+    "Meatball soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup"
+   ],
+   "spiceLevel": 1,
+   "description": "Sour vegetable soup with small meatballs and rice, soured with borș.",
+   "prepMin": 25,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef mince",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Borș",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix mince, rice and egg into small balls.",
+    "Simmer the vegetables in 1.5 litres water 15 minutes.",
+    "Add the meatballs and cook 20 minutes, then add the borș and dill."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Ciorbă de Burtă",
+   "aliases": [
+    "Tripe soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup"
+   ],
+   "spiceLevel": 1,
+   "description": "Creamy tripe soup finished with sour cream, garlic and vinegar.",
+   "prepMin": 30,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef tripe",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg yolk",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil the tripe with the vegetables for 100 minutes and slice.",
+    "Mix sour cream and yolks and temper with broth.",
+    "Stir in the garlic, vinegar and tripe and heat gently 5 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Zeamă de Găină",
+   "aliases": [
+    "Moldovan chicken noodle soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "chicken",
+    "soup"
+   ],
+   "spiceLevel": 0,
+   "description": "Clear chicken soup with homemade noodles, soured with borș.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Noodles",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Borș",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer the chicken and vegetables in 2 litres water 45 minutes.",
+    "Add noodles and cook 8 minutes.",
+    "Add the borș and parsley."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Tochitură",
+   "aliases": [
+    "Pork stew with mămăligă"
+   ],
+   "category": "stew",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 1,
+   "description": "Moldovan pork stew fried in its own fat, served with polenta and cheese.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sausage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Brânză",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Polenta",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Fry the pork and sausage 25 minutes.",
+    "Add the onion and garlic and cook 10 minutes.",
+    "Serve over polenta with brânză and fried egg."
+   ],
+   "kcalPerServing": 720
+  },
+  {
+   "name": "Chiftele",
+   "aliases": [
+    "Moldovan meatballs"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Pan-fried seasoned minced meat patties.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef mince",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bread",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix all ingredients except oil.",
+    "Shape patties and fry 6 minutes per side."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Varză Călită",
+   "aliases": [
+    "Braised cabbage"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Cabbage braised with onion and tomato paste.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cabbage",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Sauté the onion 5 minutes.",
+    "Add cabbage, paste and water and cook covered 30 minutes."
+   ],
+   "kcalPerServing": 140
+  },
+  {
+   "name": "Mămăligă cu Brânză și Smântână",
+   "aliases": [
+    "Polenta with cheese"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Polenta served with salty brânză cheese and sour cream.",
+   "prepMin": 5,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Brânză",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk the cornmeal into boiling salted water and cook 25 minutes.",
+    "Serve with the cheese and cream."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Zacuscă",
+   "aliases": [
+    "Roasted vegetable spread"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Spread of roasted aubergine, peppers and tomato.",
+   "prepMin": 40,
+   "cookMin": 90,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Aubergine",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red pepper",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Roast and peel aubergine and peppers.",
+    "Cook all with oil 90 minutes."
+   ],
+   "kcalPerServing": 120
+  },
+  {
+   "name": "Salată de Vinete",
+   "aliases": [
+    "Aubergine salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Roasted aubergine mashed with onion and oil.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Aubergine",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Roast aubergine 30 minutes, peel and chop.",
+    "Mix with onion, oil and lemon."
+   ],
+   "kcalPerServing": 160
+  },
+  {
+   "name": "Colțunași",
+   "aliases": [
+    "Moldovan dumplings"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Dumplings filled with potato or cheese and served with sour cream.",
+   "prepMin": 40,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Potato",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix dough with egg and water.",
+    "Fill with mashed potato and onion.",
+    "Boil 8 minutes and serve with cream."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Mucenici",
+   "aliases": [
+    "Moldovan figure-eight pastries"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet figure-eight dough shapes boiled in water with walnuts and honey, served on 9 March.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Make and shape dough into figures of eight.",
+    "Boil in sweetened water 15 minutes.",
+    "Serve with walnuts, honey and cinnamon."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Cozonac",
+   "aliases": [
+    "Sweet bread"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Rich sweet yeasted bread with walnuts and cocoa, eaten at Easter and Christmas.",
+   "prepMin": 120,
+   "cookMin": 45,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 14,
+     "unit": "g",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Mix the dough and rise 1 hour.",
+    "Fill with walnut paste and rise again 30 minutes.",
+    "Bake 45 minutes at 175C."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Poale-n Brâu",
+   "aliases": [
+    "Moldovan cheese pastries"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Pastry envelopes with a sweet cheese filling.",
+   "prepMin": 40,
+   "cookMin": 25,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Brânză",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make a dough with flour, butter, sour cream and egg.",
+    "Fill with cheese and fold.",
+    "Bake 25 minutes at 190C."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Gogoși",
+   "aliases": [
+    "Moldovan doughnuts"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Deep-fried doughnuts dusted with sugar.",
+   "prepMin": 90,
+   "cookMin": 10,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make a soft dough and rise 1 hour.",
+    "Fry portions 3 minutes per side."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Vertuta",
+   "aliases": [
+    "Moldovan strudel"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin pastry rolled with apple or cheese filling.",
+   "prepMin": 60,
+   "cookMin": 35,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Apple",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Stretch thin dough.",
+    "Spread with apples, sugar and cinnamon and roll up.",
+    "Bake 35 minutes at 190C."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Bulz",
+   "aliases": [
+    "Moldovan cheese polenta balls"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Balls of polenta filled with cheese and baked.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Brânză",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make thick polenta 25 minutes.",
+    "Fill balls with cheese and bake 5 minutes."
+   ],
+   "kcalPerServing": 390
+  },
+  {
+   "name": "Brânzoaice",
+   "aliases": [
+    "Cheese pancakes"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin pancakes filled with sweetened cheese.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Brânză",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk a batter and fry thin pancakes.",
+    "Fill with cheese and sugar and roll."
+   ],
+   "kcalPerServing": 310
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Compot",
+   "aliases": [
+    "Fruit compote"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Homemade stewed fruit drink.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Apple",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cherry",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer fruit, sugar and water 15 minutes.",
+    "Cool and serve chilled."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Must",
+   "aliases": [
+    "Grape juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh pressed grape juice from Moldovan harvest.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Grapes",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Press the grapes and strain.",
+    "Chill."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  }
+ ]
+}

@@ -1,0 +1,552 @@
+{
+ "foods": [
+  {
+   "name": "Daraba",
+   "aliases": [
+    "Daraba sauce",
+    "Okra and meat sauce"
+   ],
+   "category": "stew",
+   "tags": [
+    "comfort",
+    "gluten-free"
+   ],
+   "spiceLevel": 1,
+   "description": "Chad's slippery okra sauce with meat or dried fish, eaten with boule.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Okra",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried fish",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil beef for 25 minutes.",
+    "Fry onion and tomato in oil for 6 minutes.",
+    "Add chopped okra, dried fish and beef with broth, then simmer 15 minutes."
+   ],
+   "kcalPerServing": 340,
+   "signature": true
+  },
+  {
+   "name": "Boule",
+   "aliases": [
+    "Boule de mil"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Stiff millet or sorghum porridge ball eaten with sauces.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Millet flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 900,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil water.",
+    "Gradually whisk in flour.",
+    "Stir hard 15 minutes and shape into balls."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Salatit Batinjan",
+   "aliases": [
+    "Aubergine salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "vegan",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Roasted aubergine mashed with tomato, onion, lemon and oil.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Aubergines",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grill aubergines for 20 minutes and peel.",
+    "Mash with tomato, onion, lemon, oil.",
+    "Season."
+   ],
+   "kcalPerServing": 130
+  },
+  {
+   "name": "Poisson Salé",
+   "aliases": [
+    "Salted fish"
+   ],
+   "category": "main",
+   "tags": [
+    "fish"
+   ],
+   "spiceLevel": 1,
+   "description": "Salted dried Niger or Chari river fish stewed with tomato and onion.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried salted fish",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak fish 2 hours.",
+    "Fry onion, tomato and chilli 8 minutes.",
+    "Add fish and 200 ml water, simmer 20 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Kisser",
+   "aliases": [
+    "Kissar",
+    "Chadian crepe"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegan",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin, slightly sour sorghum flatbread cooked on a griddle.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Sorghum flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix batter and ferment 12 hours.",
+    "Pour thin rounds onto a hot pan.",
+    "Cook 2 minutes per side."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Peanut Sauce Chicken",
+   "aliases": [
+    "Poulet sauce arachide"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken in a thick peanut sauce.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown chicken.",
+    "Add onion, tomato, peanut butter, 400 ml water.",
+    "Simmer 40 minutes."
+   ],
+   "kcalPerServing": 570
+  },
+  {
+   "name": "Brochettes de Capitaine",
+   "aliases": [
+    "Nile perch skewers"
+   ],
+   "category": "street",
+   "tags": [
+    "fish",
+    "grill",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Grilled skewers of Nile perch.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Nile perch",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cube fish and marinate 20 minutes.",
+    "Skewer.",
+    "Grill 8 minutes."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Beignets",
+   "aliases": [
+    "Chadian fritters"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Deep-fried sweet dough balls.",
+   "prepMin": 30,
+   "cookMin": 10,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix dough and rest 25 minutes.",
+    "Shape balls.",
+    "Fry 3 minutes per side."
+   ],
+   "kcalPerServing": 210
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Karkanji",
+   "aliases": [
+    "Hibiscus drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet red hibiscus drink.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 6,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Dried hibiscus",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil water and steep 15 minutes.",
+    "Strain and sweeten.",
+    "Chill."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Ginger Tea",
+   "aliases": [
+    "Shay bi zanjabil"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "spicy"
+   ],
+   "spiceLevel": 1,
+   "description": "Hot tea with ginger.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ginger",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Black tea",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil ginger 5 minutes.",
+    "Add tea 3 minutes.",
+    "Strain and sweeten."
+   ],
+   "kcalPerServing": 60
+  },
+  {
+   "name": "Jus de Baobab",
+   "aliases": [
+    "Baobab juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Baobab fruit pulp mixed with water, sugar and often milk.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Baobab powder",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Stir powder into water.",
+    "Strain.",
+    "Sweeten and chill."
+   ],
+   "kcalPerServing": 100
+  }
+ ]
+}

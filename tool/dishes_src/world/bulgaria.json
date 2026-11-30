@@ -1,0 +1,1240 @@
+{
+ "foods": [
+  {
+   "name": "Shopska Salad",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "vegetarian",
+    "healthy",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Tomato, cucumber, pepper and onion salad crowned with grated sirene cheese.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tomato",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Roasted pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sirene cheese",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Chop vegetables.",
+    "Dress with oil and salt.",
+    "Grate sirene over the top."
+   ],
+   "kcalPerServing": 220,
+   "signature": true
+  },
+  {
+   "name": "Banitsa",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian",
+    "baked",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Flaky filo pastry layered with egg and sirene cheese.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Filo sheets",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sirene cheese",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yogurt",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Baking soda",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix eggs, cheese, yogurt and soda.",
+    "Layer filo with filling and butter.",
+    "Bake at 190C for 40 minutes."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Kavarma",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Pork and onions slow-cooked in a clay pot with wine-free stock and spices.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mushrooms",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Savory",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown pork 10 minutes.",
+    "Add onion, paprika, tomato and 200 ml water.",
+    "Cover and cook 80 minutes."
+   ],
+   "kcalPerServing": 500
+  },
+  {
+   "name": "Tarator",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "vegetarian",
+    "refreshing",
+    "soup"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold yogurt and cucumber soup with garlic and walnuts.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Yogurt",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cold water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Dice cucumber.",
+    "Whisk yogurt, water, garlic.",
+    "Combine and chill 30 minutes with dill."
+   ],
+   "kcalPerServing": 160
+  },
+  {
+   "name": "Sarmi",
+   "aliases": [
+    "Stuffed cabbage"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Sour cabbage leaves rolled around rice and minced pork.",
+   "prepMin": 40,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pickled cabbage leaves",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Savory",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry onion and rice 5 minutes.",
+    "Mix with meat and spices.",
+    "Roll in leaves.",
+    "Simmer 50 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Kebapche",
+   "aliases": [
+    "Kebabche"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Grilled spiced minced meat sausages.",
+   "prepMin": 15,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced pork and beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Savory",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Baking soda",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix well and rest 1 hour.",
+    "Shape.",
+    "Grill 12 minutes."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Kyufte",
+   "aliases": [
+    "Kufte"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "grill"
+   ],
+   "spiceLevel": 0,
+   "description": "Flat grilled meatballs with cumin.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced pork",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bread",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix mince with grated onion, soaked bread, egg and cumin.",
+    "Shape flat patties.",
+    "Grill 5 minutes per side."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Shkembe Chorba",
+   "aliases": [
+    "Tripe soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "comfort",
+    "soup"
+   ],
+   "spiceLevel": 1,
+   "description": "Tripe soup with vinegar and garlic.",
+   "prepMin": 20,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Tripe",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer tripe 2 hours.",
+    "Make roux and add.",
+    "Serve with garlic and vinegar."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Bob Chorba",
+   "aliases": [
+    "Bean soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegan",
+    "comfort",
+    "soup"
+   ],
+   "spiceLevel": 0,
+   "description": "Beans with onion, carrot and mint.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "White beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak beans overnight.",
+    "Simmer 75 minutes.",
+    "Add fried vegetables."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Lyutenitsa",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 1,
+   "description": "Roasted pepper and tomato spread.",
+   "prepMin": 30,
+   "cookMin": 90,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Red peppers",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Aubergine",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Roast peppers and aubergine at 220C for 35 minutes and peel.",
+    "Mince with tomatoes.",
+    "Cook in oil with sugar and salt for 80 minutes, stirring."
+   ],
+   "kcalPerServing": 70
+  },
+  {
+   "name": "Mish-Mash",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Eggs scrambled with peppers, tomatoes and sirene.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Peppers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sirene",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry peppers 5 minutes.",
+    "Add tomatoes 4 minutes.",
+    "Add eggs and cheese 4 minutes."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Moussaka",
+   "aliases": [
+    "Bulgarian moussaka"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Potato and minced meat bake with yogurt topping.",
+   "prepMin": 30,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced beef pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Yogurt",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cook onion and mince 15 minutes with paprika.",
+    "Layer sliced raw potato and mince in a dish.",
+    "Pour over whisked yogurt and eggs.",
+    "Bake at 190C for 45 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Gyuvech",
+   "aliases": [
+    "Guvech"
+   ],
+   "category": "stew",
+   "tags": [
+    "pork",
+    "baked"
+   ],
+   "spiceLevel": 1,
+   "description": "Baked vegetables and meat in clay pot.",
+   "prepMin": 25,
+   "cookMin": 75,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Peppers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Aubergine",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Okra",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown pork cubes 8 minutes.",
+    "Layer in clay pots with chopped vegetables and 100 ml water.",
+    "Bake at 190C for 70 minutes."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Patatnik",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Rhodope grated potato pie with mint.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Flour",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Savory",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Grate potatoes and onion and squeeze dry.",
+    "Mix with flour, oil, mint and savory.",
+    "Bake in a tray at 200C for 50 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Tikvenik",
+   "aliases": [
+    "Pumpkin banitsa"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Filo with pumpkin, walnuts and sugar.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Filo",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Grate pumpkin and mix with sugar, walnuts and cinnamon.",
+    "Layer with buttered filo.",
+    "Bake at 190C for 40 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Kozunak",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "sweet",
+    "baked",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet braided Easter bread.",
+   "prepMin": 180,
+   "cookMin": 35,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yeast",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix a dough with all ingredients and rise 90 minutes.",
+    "Divide into three strands and braid.",
+    "Rise 30 minutes and bake at 180C for 35 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Mekitsi",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "fried",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried yogurt dough puffs.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yogurt",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Baking soda",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix a soft dough and rest 30 minutes.",
+    "Shape small pieces.",
+    "Fry 2 minutes per side."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Garash Cake",
+   "aliases": [
+    "Garash torte"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Walnut chocolate torte.",
+   "prepMin": 40,
+   "cookMin": 30,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Walnuts",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chocolate",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grind walnuts and fold with beaten yolks, sugar and whites.",
+    "Bake layers at 170C for 25 minutes.",
+    "Fill with chocolate cream."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Snezhanka",
+   "aliases": [
+    "Snow white salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Strained yogurt, cucumber and walnut salad.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Strained yogurt",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Strain yogurt 2 hours.",
+    "Mix with diced cucumber, garlic, walnuts and dill.",
+    "Chill 30 minutes."
+   ],
+   "kcalPerServing": 210
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Ayran",
+   "aliases": [
+    "Airan"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Salted yogurt drink.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Yogurt",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk yogurt, water and salt until smooth.",
+    "Chill 30 minutes."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Mint Tea",
+   "aliases": [
+    "Mint tea"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Mint infusion.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Steep mint in hot water for 5 minutes.",
+    "Strain and add honey."
+   ],
+   "kcalPerServing": 20,
+   "isHot": true
+  },
+  {
+   "name": "Linden Tea",
+   "aliases": [
+    "Lipov chai"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Linden flower tea.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Linden flowers",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Steep linden flowers in hot water for 7 minutes.",
+    "Strain and sweeten."
+   ],
+   "kcalPerServing": 20,
+   "isHot": true
+  }
+ ]
+}

@@ -1,0 +1,1263 @@
+{
+ "foods": [
+  {
+   "name": "Frango à Zambeziana",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken in coconut milk.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Piri-piri",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Marinate.",
+    "Simmer 40 minutes."
+   ],
+   "kcalPerServing": 580,
+   "signature": true
+  },
+  {
+   "name": "Matapa",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Cassava leaves in coconut and peanut.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cassava leaves",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Peanuts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Pound the cassava leaves with garlic.",
+    "Simmer with water for 30 minutes.",
+    "Stir in coconut milk and peanuts and cook for 30 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Peri-Peri Prawns",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "spicy"
+   ],
+   "spiceLevel": 3,
+   "description": "Prawns in piri-piri.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Prawns",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Piri-piri",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate 15 minutes.",
+    "Grill 8 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Xima",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Maize porridge.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Maize flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the salted water.",
+    "Stir in the flour and cook for 20 minutes until thick."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Pão Rolls",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Portuguese-style rolls.",
+   "prepMin": 100,
+   "cookMin": 20,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Strong flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Prove 1 hour.",
+    "Bake 20 minutes."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Piri-Piri Chicken",
+   "aliases": [
+    "Frango piri-piri"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "spicy",
+    "grill"
+   ],
+   "spiceLevel": 3,
+   "description": "Grilled chicken marinated in piri-piri chilli, lemon and garlic.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1.4,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Piri-piri chilli",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Blend chilli, garlic, lemon, oil and paprika into a marinade.",
+    "Marinate chicken 2 hours.",
+    "Grill 40 minutes turning until charred and cooked."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Caril de Amendoim",
+   "aliases": [
+    "Peanut curry"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken simmered in ground peanut and coconut sauce.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Roasted peanuts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion and garlic 5 minutes and brown the chicken.",
+    "Add tomato, ground peanuts and coconut milk and simmer 30 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Caril de Caranguejo",
+   "aliases": [
+    "Crab curry"
+   ],
+   "category": "stew",
+   "tags": [
+    "seafood"
+   ],
+   "spiceLevel": 2,
+   "description": "Crab cooked in coconut curry.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Crab",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cook onion, garlic and curry powder 5 minutes.",
+    "Add tomato, coconut milk and crab.",
+    "Simmer 20 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Camarão à Moçambicana",
+   "aliases": [
+    "Mozambican prawns"
+   ],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Prawns sautéed with garlic, chilli and lemon.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Prawns",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Garlic",
+     "amount": 5,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Piri-piri chilli",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry garlic and chilli in butter 2 minutes.",
+    "Add prawns and cook 5 minutes.",
+    "Finish with lemon."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Feijoada à Moçambicana",
+   "aliases": [
+    "Bean stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 1,
+   "description": "Bean stew with pork and sausage, rice on the side.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Kidney beans",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sausage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak beans overnight.",
+    "Simmer with meat 70 minutes.",
+    "Add tomato and onion and cook 20 minutes."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Matata",
+   "aliases": [
+    "Clams in peanut sauce"
+   ],
+   "category": "stew",
+   "tags": [
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Clams with ground peanuts and coconut over rice.",
+   "prepMin": 20,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Clams",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Ground peanuts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Rice",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook onion and garlic 5 minutes.",
+    "Add peanuts and milk, simmer 15 minutes.",
+    "Add clams for 8 minutes."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Mucapata",
+   "aliases": [
+    "Rice bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Slightly sweet fermented rice flour bread.",
+   "prepMin": 120,
+   "cookMin": 25,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Mix batter and rest 90 minutes.",
+    "Bake 25 minutes at 180C."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Mandioca Frita",
+   "aliases": [
+    "Fried cassava"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp fried cassava sticks.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cassava",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil cassava 10 minutes.",
+    "Fry 8 minutes until golden."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Rissóis de Camarão",
+   "aliases": [
+    "Prawn rissoles"
+   ],
+   "category": "snack",
+   "tags": [
+    "seafood",
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Crisp half-moon pastries filled with creamy prawn sauce.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Prawns",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make a thick white sauce and add chopped prawns.",
+    "Fill pastry, coat in egg and crumbs.",
+    "Fry 4 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Chamuças",
+   "aliases": [
+    "Mozambican samosas"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Triangular pastry filled with spiced meat.",
+   "prepMin": 30,
+   "cookMin": 10,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Pastry sheets",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef mince",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook mince and onion with curry powder 10 minutes.",
+    "Fill triangles and fry 4 minutes."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Bolo Polana",
+   "aliases": [
+    "Cashew and potato cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Cake made with cashew nuts and mashed potato, from Maputo.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Cashews",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mashed potato",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Beat butter, sugar and eggs.",
+    "Fold in nuts and potato.",
+    "Bake 40 minutes at 170C."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Cocada",
+   "aliases": [
+    "Coconut sweet"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Chewy coconut and sugar sweets.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Grated coconut",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Cook sugar and water 8 minutes.",
+    "Add coconut and cook 10 minutes.",
+    "Shape."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Badjias",
+   "aliases": [
+    "Bhajias"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "fried"
+   ],
+   "spiceLevel": 2,
+   "description": "Fritters of chickpea flour and onion.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chickpea flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix a thick batter.",
+    "Fry spoonfuls 4 minutes."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Arroz de Coco",
+   "aliases": [
+    "Coconut rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice cooked in coconut milk.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Prepare and measure all the ingredients.",
+    "Simmer rice in milk and water 18 minutes."
+   ],
+   "kcalPerServing": 370
+  },
+  {
+   "name": "Cabrito Assado",
+   "aliases": [
+    "Roast goat"
+   ],
+   "category": "main",
+   "tags": [
+    "goat"
+   ],
+   "spiceLevel": 1,
+   "description": "Slow roasted goat with garlic and lemon.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Goat",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Piri-piri chilli",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate the goat overnight.",
+    "Roast 2 hours at 170C."
+   ],
+   "kcalPerServing": 550
+  },
+  {
+   "name": "Xiguinha",
+   "aliases": [
+    "Cassava chips"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin crispy cassava chips.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cassava",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Prepare and measure all the ingredients.",
+    "Slice thin and fry 6 minutes."
+   ],
+   "kcalPerServing": 240
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Sugarcane Juice",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "sweet",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Sugarcane",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Press the peeled cane to extract the juice.",
+    "Add lime and serve over ice."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false,
+   "category": "drink"
+  },
+  {
+   "name": "Sumo de Caju",
+   "aliases": [
+    "Cashew fruit juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold juice of cashew apples.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cashew apples",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Prepare and measure all the ingredients.",
+    "Blend, strain and sweeten."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Sumo de Maracujá",
+   "aliases": [
+    "Passion fruit juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Passion fruit juice.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Passion fruit",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Prepare and measure all the ingredients.",
+    "Blend, strain, chill."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Maheu",
+   "aliases": [
+    "Mozambican maize drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Non-alcoholic fermented maize porridge drink.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook cornmeal in water 20 minutes.",
+    "Sweeten and cool."
+   ],
+   "kcalPerServing": 130,
+   "isHot": false
+  }
+ ]
+}

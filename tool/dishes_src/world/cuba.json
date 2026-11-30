@@ -1,0 +1,1332 @@
+{
+ "foods": [
+  {
+   "name": "Ropa Vieja",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Slow-cooked shredded beef in tomato and pepper sauce, a national dish.",
+   "prepMin": 20,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flank steak",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato sauce",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green pepper",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olives",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer the beef in water for 90 minutes until tender, then shred.",
+    "Fry onion, pepper and garlic for 8 minutes.",
+    "Add the beef, tomato sauce and cumin and simmer for 30 minutes.",
+    "Stir in olives and serve with rice."
+   ],
+   "kcalPerServing": 480,
+   "signature": true
+  },
+  {
+   "name": "Moros y Cristianos",
+   "aliases": [
+    "Moros"
+   ],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice cooked together with black beans, onion and garlic.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Black beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bay leaf",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the soaked beans for 40 minutes with bay leaf, keeping the water.",
+    "Fry onion, pepper and garlic for 5 minutes.",
+    "Add the rice, beans and 600 ml bean water.",
+    "Cook covered for 20 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Lechón Asado",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "impressive",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Roast pork marinated in garlic and sour orange.",
+   "prepMin": 20,
+   "cookMin": 240,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Pork shoulder",
+     "amount": 2.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Orange juice",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lime juice",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Garlic",
+     "amount": 8,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oregano",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Blend garlic, citrus juices and spices and marinate the pork overnight.",
+    "Roast at 160C for 4 hours, basting every 45 minutes.",
+    "Rest for 15 minutes and serve."
+   ],
+   "kcalPerServing": 610
+  },
+  {
+   "name": "Cuban Sandwich",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "pork",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Pressed sandwich of roast pork, ham, Swiss cheese and pickles.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Cuban bread",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Roast pork",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Ham",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Swiss cheese",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dill pickles",
+     "amount": 6,
+     "unit": "slice",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mustard",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Spread mustard on the bread and layer pork, ham, cheese and pickles.",
+    "Press in a hot pan for 4 minutes per side until crisp and melted.",
+    "Slice diagonally."
+   ],
+   "kcalPerServing": 720
+  },
+  {
+   "name": "Picadillo a la Cubana",
+   "aliases": [
+    "Cuban picadillo"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Ground beef cooked with tomato, olives, raisins and spices.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ground beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bell pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olives",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown the beef for 8 minutes.",
+    "Add onion and pepper for 5 minutes.",
+    "Add tomato paste, olives, raisins and 100 ml water.",
+    "Simmer for 15 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Vaca Frita",
+   "aliases": [
+    "Fried shredded beef"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Shredded flank steak crisped in a pan with onions and lime.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flank steak",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Limes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer steak for 90 minutes and shred.",
+    "Marinate in lime and garlic for 30 minutes.",
+    "Fry with onions for 8 minutes until crisp."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Congrí",
+   "aliases": [
+    "Rice with red beans"
+   ],
+   "category": "rice",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Rice cooked together with red beans in the east of Cuba.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Red beans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bell pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil soaked beans for 40 minutes.",
+    "Fry onion, pepper and garlic.",
+    "Add rice and bean liquid and cook for 20 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Frijoles Negros",
+   "aliases": [
+    "Cuban black beans"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Black beans simmered with onion, pepper and cumin.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Black beans",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak beans overnight.",
+    "Simmer for 60 minutes.",
+    "Add sofrito of onion, pepper, garlic and cumin.",
+    "Cook for 25 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Ajiaco Cubano",
+   "aliases": [
+    "Cuban stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A stew of meats, corn and root vegetables like yuca, malanga and plantain.",
+   "prepMin": 30,
+   "cookMin": 120,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pork",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Corn cobs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Yuca",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plantains",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Malanga",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer meats for 60 minutes.",
+    "Add roots and corn.",
+    "Cook for 45 minutes more."
+   ],
+   "kcalPerServing": 470
+  },
+  {
+   "name": "Arroz con Pollo",
+   "aliases": [
+    "Chicken and rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken cooked with yellow rice, peas and peppers.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bell pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peas",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown chicken for 8 minutes.",
+    "Add onion, pepper and rice.",
+    "Add 600 ml water and cook 30 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Yuca con Mojo",
+   "aliases": [
+    "Cassava with garlic sauce"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled yuca served with a warm garlic and sour orange sauce.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Yuca",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Orange",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil yuca for 25 minutes.",
+    "Warm garlic in oil for 2 minutes.",
+    "Add orange juice and drizzle over yuca."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Plátanos Maduros",
+   "aliases": [
+    "Fried sweet plantains"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "fried",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Ripe plantain slices fried until caramelised.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ripe plantains",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Slice plantains.",
+    "Fry for 3 minutes per side until deep golden."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Croquetas de Jamón",
+   "aliases": [
+    "Ham croquettes"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy ham fritters coated in crumbs.",
+   "prepMin": 60,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Ham",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make a thick bechamel with butter, flour and milk for 10 minutes.",
+    "Add ham and chill 2 hours.",
+    "Shape, coat and fry for 3 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Tamal Cubano",
+   "aliases": [
+    "Cuban tamale"
+   ],
+   "category": "main",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh corn dough with pork steamed in corn husks.",
+   "prepMin": 40,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Fresh corn cobs",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pork",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Grate the corn.",
+    "Cook pork with onion and garlic.",
+    "Fill husks and tie.",
+    "Steam for 45 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Sopa de Plátano",
+   "aliases": [
+    "Plantain soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy soup of ripe plantain, onion and stock.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green plantains",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Stock",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onion for 5 minutes.",
+    "Add plantains and stock.",
+    "Simmer for 20 minutes and blend."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Pan con Lechón",
+   "aliases": [
+    "Roast pork sandwich"
+   ],
+   "category": "street",
+   "tags": [
+    "pork",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Roast pork with onions and mojo in crusty bread.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Roast pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cuban bread rolls",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mojo sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Slice pork.",
+    "Toss with onions and mojo.",
+    "Fill rolls and press for 5 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Flan de Leche",
+   "aliases": [
+    "Cuban flan"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Caramel custard made with condensed milk.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Condensed milk",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Caramelise the sugar in a mould.",
+    "Blend the rest and pour in.",
+    "Bake in a water bath at 160C for 55 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Arroz con Leche",
+   "aliases": [
+    "Cuban rice pudding"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy rice pudding with cinnamon and lime zest.",
+   "prepMin": 5,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer rice in water for 10 minutes.",
+    "Add milk, sugar and cinnamon for 30 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Boniatillo",
+   "aliases": [
+    "Sweet potato dessert"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "A sweet potato paste cooked with sugar and cinnamon.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Sweet potato",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil sweet potato for 20 minutes and mash.",
+    "Cook with sugar, water and cinnamon for 15 minutes."
+   ],
+   "kcalPerServing": 270
+  },
+  {
+   "name": "Churros",
+   "aliases": [
+    "Cuban churros"
+   ],
+   "category": "dessert",
+   "tags": [
+    "fried",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried dough sticks rolled in sugar.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil water and stir in flour.",
+    "Pipe into hot oil.",
+    "Fry 4 minutes and roll in sugar."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Tostones",
+   "aliases": [
+    "Fried green plantain"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Twice-fried green plantain.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green plantains",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry slices for 4 minutes.",
+    "Smash and fry again for 3 minutes per side."
+   ],
+   "kcalPerServing": 240
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Batido de Mamey",
+   "aliases": [
+    "Mamey shake"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "A thick shake of mamey fruit blended with milk and ice.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Mamey pulp",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend all until smooth."
+   ],
+   "kcalPerServing": 230,
+   "isHot": false
+  },
+  {
+   "name": "Guarapo",
+   "aliases": [
+    "Sugar cane juice"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh pressed sugar cane juice served over ice.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Sugar cane",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Press the cane.",
+    "Add a squeeze of lime and serve cold."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  },
+  {
+   "name": "Cafecito",
+   "aliases": [
+    "Cuban espresso"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong sweet shot of espresso whipped with sugar.",
+   "prepMin": 5,
+   "cookMin": 3,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Espresso grounds",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Brew espresso.",
+    "Whisk the first drops with sugar into foam and pour the rest in."
+   ],
+   "kcalPerServing": 50,
+   "isHot": true
+  },
+  {
+   "name": "Jugo de Guayaba",
+   "aliases": [
+    "Guava juice"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Guava blended with water and sugar.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Guava",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 750,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend, strain and chill."
+   ],
+   "kcalPerServing": 100,
+   "isHot": false
+  },
+  {
+   "name": "Café con Leche",
+   "aliases": [
+    "Milk coffee"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong coffee with hot milk, a Cuban breakfast staple.",
+   "prepMin": 5,
+   "cookMin": 3,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Espresso",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Hot milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brew espresso.",
+    "Add hot milk and sugar."
+   ],
+   "kcalPerServing": 120,
+   "isHot": true
+  }
+ ]
+}

@@ -1,0 +1,1325 @@
+{
+ "foods": [
+  {
+   "name": "Cheese Fondue",
+   "aliases": [
+    "Fondue Suisse",
+    "Käsefondue"
+   ],
+   "category": "main",
+   "tags": [
+    "dairy",
+    "party",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Melted Gruyère and Vacherin cheese eaten with bread cubes.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Gruyère",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vacherin or Emmental",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 1,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Apple juice",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cornstarch",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bread",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Rub pot with garlic and warm juice 5 minutes.",
+    "Add grated cheese gradually 10 minutes.",
+    "Stir in starch and serve with bread."
+   ],
+   "kcalPerServing": 780,
+   "signature": true
+  },
+  {
+   "name": "Rösti",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp grated potato pancake.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Parboil 10 minutes, cool, grate.",
+    "Fry in butter 12 minutes.",
+    "Flip and cook 10 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Raclette",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "dairy",
+    "comfort",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Melted raclette cheese over potatoes with pickles.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Raclette cheese",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Gherkins",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pickled onions",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil potatoes 20 minutes.",
+    "Melt cheese slices.",
+    "Scrape over potatoes."
+   ],
+   "kcalPerServing": 700
+  },
+  {
+   "name": "Zürcher Geschnetzeltes",
+   "aliases": [
+    "Zurich-style Sliced Veal"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Veal strips in creamy mushroom sauce.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Veal",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Mushrooms",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Sear veal 3 minutes.",
+    "Fry mushrooms and onion 8 minutes.",
+    "Add cream 8 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Birchermüesli",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "healthy",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Soaked oats with apple, yoghurt and nuts.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Oats",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Apple",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Yoghurt",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Hazelnuts",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak oats in milk 30 minutes.",
+    "Grate apple.",
+    "Mix."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Älplermagronen",
+   "aliases": [
+    "Alpine Macaroni"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Macaroni with potatoes, cheese, cream and apple sauce.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Macaroni",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cheese",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Apple sauce",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil pasta and potatoes 12 minutes.",
+    "Mix with cheese and cream; bake 15 minutes.",
+    "Top fried onion."
+   ],
+   "kcalPerServing": 720
+  },
+  {
+   "name": "Capuns",
+   "aliases": [
+    "Capuns"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Chard-wrapped Graubünden dough parcels.",
+   "prepMin": 40,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Chard leaves",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried beef",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "meat"
+    }
+   ],
+   "steps": [
+    "Make dough.",
+    "Wrap.",
+    "Simmer in milk 15 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Pizokel",
+   "aliases": [
+    "Pizokel"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Buckwheat or wheat dumplings with cheese.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cheese",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix dough.",
+    "Scrape into boiling water 5 minutes.",
+    "Toss with cheese and butter."
+   ],
+   "kcalPerServing": 500
+  },
+  {
+   "name": "Bündner Gerstensuppe",
+   "aliases": [
+    "Barley Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Graubünden barley and vegetable soup.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pearl barley",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Leek",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked ham",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Simmer barley 45 minutes.",
+    "Add vegetables 15 minutes.",
+    "Add cream."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Basler Mehlsuppe",
+   "aliases": [
+    "Basel Flour Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup"
+   ],
+   "spiceLevel": 0,
+   "description": "Toasted flour soup with cheese.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Stock",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Gruyère",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Brown flour 10 minutes.",
+    "Add stock 15 minutes.",
+    "Top with cheese."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Käseschnitte",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Open cheese toast.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Bread",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Cheese",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Mustard",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Top bread.",
+    "Bake 15 minutes.",
+    "Top with egg."
+   ],
+   "kcalPerServing": 600
+  },
+  {
+   "name": "Papet Vaudois",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Leek and potato stew with sausage.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Leeks",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vaudois sausage",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Stock",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook leeks 10 minutes.",
+    "Add potatoes and stock 30 minutes.",
+    "Add sausage 25 minutes."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Filets de Perche",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried lake perch fillets.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Perch fillets",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Dredge.",
+    "Fry 3 minutes per side.",
+    "Serve with lemon."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Berner Platte",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Platter of meats, sauerkraut and beans.",
+   "prepMin": 30,
+   "cookMin": 120,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Pork",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sauerkraut",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sausage",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    }
+   ],
+   "steps": [
+    "Simmer meats 90 minutes.",
+    "Cook sauerkraut.",
+    "Serve together."
+   ],
+   "kcalPerServing": 900
+  },
+  {
+   "name": "St. Galler Bratwurst",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "grill",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Veal bratwurst with onion sauce.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Bratwurst",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Stock",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry sausage 12 minutes.",
+    "Make sauce 8 minutes.",
+    "Serve."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Spätzli",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Egg dumplings.",
+   "prepMin": 10,
+   "cookMin": 8,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix batter.",
+    "Press into boiling water 4 minutes.",
+    "Toss in butter."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Maluns",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried grated potato crumbs.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil and grate.",
+    "Fry 20 minutes.",
+    "Serve with apple sauce."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Rüeblitorte",
+   "aliases": [
+    "Carrot Cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Swiss carrot almond cake.",
+   "prepMin": 25,
+   "cookMin": 45,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Carrots",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ground almonds",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Beat.",
+    "Fold.",
+    "Bake 45 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Zopf",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Sunday braided butter bread.",
+   "prepMin": 40,
+   "cookMin": 35,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough, prove 1 hour.",
+    "Braid.",
+    "Bake 35 minutes at 200C."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Nusstorte",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Engadin walnut caramel tart.",
+   "prepMin": 40,
+   "cookMin": 35,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make dough.",
+    "Make filling 10 minutes.",
+    "Bake 35 minutes."
+   ],
+   "kcalPerServing": 460
+  },
+  {
+   "name": "Meringues mit Doppelrahm",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Meringues with thick cream.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Egg whites",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Double cream",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Whip.",
+    "Bake 90 minutes at 100C.",
+    "Top with cream."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Basler Läckerli",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Honey spice biscuits.",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 20,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Candied peel",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Almonds",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Warm honey.",
+    "Mix.",
+    "Bake 25 minutes."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Älplerrösti",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Rösti with bacon and cheese.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cheese",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Bacon",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "meat"
+    }
+   ],
+   "steps": [
+    "Parboil and grate.",
+    "Fry 15 minutes.",
+    "Add cheese."
+   ],
+   "kcalPerServing": 560
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Whey Drink",
+   "aliases": [
+    "Molke"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Whey with fruit.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Whey",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix.",
+    "Chill.",
+    "Serve."
+   ],
+   "kcalPerServing": 60,
+   "isHot": false
+  },
+  {
+   "name": "Swiss Hot Chocolate",
+   "aliases": [
+    "Schoggi"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Rich hot chocolate.",
+   "prepMin": 5,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat 4 minutes.",
+    "Melt chocolate.",
+    "Whisk."
+   ],
+   "kcalPerServing": 320,
+   "isHot": true
+  },
+  {
+   "name": "Apfelschorle",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Apple juice with sparkling water.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Apple juice",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sparkling water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "slice",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Pour.",
+    "Mix.",
+    "Serve."
+   ],
+   "kcalPerServing": 60,
+   "isHot": false
+  },
+  {
+   "name": "Holunderblütensirup",
+   "aliases": [
+    "Elderflower Syrup"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Elderflower syrup.",
+   "prepMin": 15,
+   "cookMin": 5,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Elderflowers",
+     "amount": 20,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil syrup.",
+    "Steep 24 hours.",
+    "Dilute."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Café Crème",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Long coffee with cream.",
+   "prepMin": 3,
+   "cookMin": 3,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Coffee",
+     "amount": 15,
+     "unit": "g",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cream",
+     "amount": 20,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Brew.",
+    "Add cream.",
+    "Serve."
+   ],
+   "kcalPerServing": 40,
+   "isHot": true
+  }
+ ]
+}

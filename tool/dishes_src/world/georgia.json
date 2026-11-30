@@ -1,0 +1,1594 @@
+{
+ "foods": [
+  {
+   "name": "Khachapuri Adjaruli",
+   "aliases": [
+    "Adjarian Khachapuri"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "baked",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Boat-shaped cheese bread with a runny egg yolk and butter in the middle.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sulguni or mozzarella",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Feta",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dry yeast",
+     "amount": 5,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make a dough with flour, yeast, warm water and salt and rise 1 hour.",
+    "Shape into boats and fill with mixed cheeses.",
+    "Bake at 240C for 15 minutes.",
+    "Add an egg yolk and butter, bake 3 more minutes and stir at the table."
+   ],
+   "kcalPerServing": 820,
+   "signature": true
+  },
+  {
+   "name": "Khinkali",
+   "aliases": [
+    "Georgian Dumplings"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "pork",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Pleated dumplings filled with spiced meat and broth, eaten by hand.",
+   "prepMin": 50,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced beef and pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead flour and water into a stiff dough and rest 30 minutes.",
+    "Mix meat, onion, spices and 150 ml cold water.",
+    "Fill rolled rounds and pleat at the top.",
+    "Boil 12 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Chakhokhbili",
+   "aliases": [
+    "Georgian Chicken Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken stewed in its own juices with tomatoes, onion and fresh herbs.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Blue fenugreek",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown chicken 10 minutes.",
+    "Add onions and cook 8 minutes.",
+    "Add tomatoes and spices and simmer covered 30 minutes.",
+    "Stir in garlic and herbs."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Lobio",
+   "aliases": [
+    "Georgian Bean Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Red kidney beans stewed with onion, walnuts and herbs, served with cornbread.",
+   "prepMin": 15,
+   "cookMin": 75,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Red kidney beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Blue fenugreek",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak beans overnight and boil 60 minutes.",
+    "Fry onion 8 minutes.",
+    "Mash part of the beans and combine with onion, ground walnuts, garlic and spices.",
+    "Simmer 10 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Pkhali",
+   "aliases": [
+    "Spinach Walnut Pâté"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold appetiser balls of spinach or beetroot mixed with walnut paste and garlic.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Spinach",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Wine vinegar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pomegranate seeds",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blanch spinach 3 minutes, squeeze dry and chop.",
+    "Grind walnuts with garlic, herbs and vinegar.",
+    "Mix and shape into balls.",
+    "Chill 1 hour and top with pomegranate."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Khachapuri Imeruli",
+   "aliases": [
+    "Imeretian Cheese Bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Round cheese-filled bread from Imereti.",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Imeretian cheese or feta",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain yoghurt",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dry yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make a yoghurt dough, rise 1 hour.",
+    "Mix cheese with egg.",
+    "Fill dough, roll flat.",
+    "Bake at 220C 25 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Satsivi",
+   "aliases": [
+    "Walnut Chicken"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "impressive"
+   ],
+   "spiceLevel": 1,
+   "description": "Cold poached chicken in a spiced walnut sauce.",
+   "prepMin": 25,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ground coriander",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Fenugreek",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Wine vinegar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Poach chicken 40 minutes.",
+    "Grind walnuts with garlic and spices, thin with stock.",
+    "Simmer sauce 10 minutes, add vinegar.",
+    "Pour over sliced chicken and cool."
+   ],
+   "kcalPerServing": 600
+  },
+  {
+   "name": "Mtsvadi",
+   "aliases": [
+    "Georgian Skewers"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "grill",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Skewered pork grilled over coals with onion.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork shoulder",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cut pork into 4 cm cubes and marinate with onion 2 hours.",
+    "Thread onto skewers.",
+    "Grill 20 minutes turning often."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Chikhirtma",
+   "aliases": [
+    "Chicken Egg Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Chicken soup thickened with egg and vinegar.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Wine vinegar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Flour",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer chicken and onions 40 minutes.",
+    "Whisk eggs, vinegar and flour with ladle of broth.",
+    "Stir in and cook 10 minutes without boiling.",
+    "Add herbs."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Kharcho",
+   "aliases": [
+    "Beef Walnut Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "beef",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Beef soup with rice, walnuts and tkemali plum sauce.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tkemali",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer beef in 1.5 litres water 60 minutes.",
+    "Add onions, rice and ground walnuts 20 minutes.",
+    "Stir in tkemali and garlic."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Badrijani Nigvzit",
+   "aliases": [
+    "Aubergine Walnut Rolls"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried aubergine slices rolled with garlicky walnut paste.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Aubergines",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pomegranate seeds",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Slice and fry aubergines 3 minutes per side.",
+    "Grind walnuts with garlic and a little water.",
+    "Spread on slices and roll.",
+    "Top with pomegranate."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Ajapsandali",
+   "aliases": [
+    "Georgian Vegetable Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Aubergine, tomato and pepper stew with fresh herbs.",
+   "prepMin": 20,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Aubergines",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peppers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry aubergine 8 minutes.",
+    "Add onion and peppers 8 minutes.",
+    "Add tomatoes and simmer 20 minutes.",
+    "Stir in herbs."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Chakapuli",
+   "aliases": [
+    "Lamb and Tarragon Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "lamb"
+   ],
+   "spiceLevel": 1,
+   "description": "Spring lamb simmered with tarragon and sour green plums.",
+   "prepMin": 15,
+   "cookMin": 75,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb shoulder",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tarragon",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sour green plums or tkemali",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown the lamb in a dry pot 10 minutes.",
+    "Add sliced onions and 300 ml water and simmer covered 45 minutes.",
+    "Add plums, tarragon, garlic and coriander and cook 20 minutes."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Tolma",
+   "aliases": [
+    "Stuffed Vine Leaves"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Vine leaves wrapped around spiced meat and rice.",
+   "prepMin": 40,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Vine leaves",
+     "amount": 30,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Herbs",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix filling.",
+    "Roll in leaves.",
+    "Simmer 45 minutes in stock."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Shkmeruli",
+   "aliases": [
+    "Garlic Chicken"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Crisp-fried chicken simmered in a creamy garlic and milk sauce.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken, halved",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 12,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Flatten the chicken and fry skin-side down in butter 15 minutes per side.",
+    "Crush the garlic with salt and add with the milk.",
+    "Simmer 10 minutes until the sauce thickens."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Lobiani",
+   "aliases": [
+    "Bean Bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Bread stuffed with spiced mashed red beans.",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Red beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dry yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough, rise 1 hour.",
+    "Mash beans with fried onion and herbs.",
+    "Fill and flatten.",
+    "Bake at 200C 25 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Kubdari",
+   "aliases": [
+    "Svan Meat Bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "beef",
+    "pork",
+    "baked"
+   ],
+   "spiceLevel": 1,
+   "description": "Meat-filled bread from Svaneti.",
+   "prepMin": 40,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef and pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Svan salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fill dough with spiced meat.",
+    "Flatten into rounds.",
+    "Bake at 220C 30 minutes."
+   ],
+   "kcalPerServing": 550
+  },
+  {
+   "name": "Churchkhela",
+   "aliases": [
+    "Walnut Candle Candy"
+   ],
+   "category": "dessert",
+   "tags": [
+    "vegan",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Walnuts on string dipped in thickened grape juice.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Walnuts",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Grape juice",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook juice with flour and sugar 15 minutes.",
+    "Dip strings of nuts.",
+    "Dry 5 days."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Gozinaki",
+   "aliases": [
+    "Walnut Honey Brittle"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Walnuts set in honey served at New Year.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Walnuts",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Toast walnuts 8 minutes.",
+    "Boil honey 5 minutes.",
+    "Mix and press, cool."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Mchadi",
+   "aliases": [
+    "Georgian Cornbread"
+   ],
+   "category": "bread",
+   "tags": [
+    "gluten-free",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Simple cornmeal bread fried in a pan.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix cornmeal and water.",
+    "Shape patties.",
+    "Fry 7 minutes per side."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Shotis Puri",
+   "aliases": [
+    "Georgian Tone Bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegan",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Canoe-shaped bread baked in a clay oven.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Bread flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 320,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Dry yeast",
+     "amount": 5,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough, rise 1.5 hours.",
+    "Shape.",
+    "Bake at 250C 20 minutes."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Elarji",
+   "aliases": [
+    "Cornmeal with Cheese"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Cornmeal cooked with melted sulguni into a stringy dish.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sulguni cheese",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Bring the salted water to the boil and whisk in the cornmeal.",
+    "Cook 15 minutes, stirring.",
+    "Add shredded cheese and stir 3 minutes until stretchy."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Ghomi",
+   "aliases": [
+    "Georgian Cornmeal Porridge"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft white cornmeal porridge served with cheese.",
+   "prepMin": 5,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White cornmeal",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 900,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sulguni cheese",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the water with salt and whisk in the cornmeal.",
+    "Cook on low heat 25 minutes, stirring often.",
+    "Top slices of cheese on the hot porridge."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Nadughi",
+   "aliases": [
+    "Fresh Cheese with Mint"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh Georgian curd cheese mixed with mint.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fresh curd cheese",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Crumble the cheese in a bowl.",
+    "Mix with chopped mint and salt.",
+    "Chill 20 minutes."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Chashushuli",
+   "aliases": [
+    "Beef and Tomato Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Spicy beef stew with tomatoes, onion and fresh herbs.",
+   "prepMin": 15,
+   "cookMin": 70,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown beef 10 minutes.",
+    "Add onions, tomatoes, chilli and 100 ml water.",
+    "Simmer covered 50 minutes.",
+    "Stir in garlic and coriander for the last 5 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Pelamushi",
+   "aliases": [
+    "Grape Pudding"
+   ],
+   "category": "dessert",
+   "tags": [
+    "vegan",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick grape juice and cornflour pudding.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Grape juice",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cornflour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer juice 5 minutes.",
+    "Whisk in cornflour and cook 10 minutes.",
+    "Chill with walnuts."
+   ],
+   "kcalPerServing": 200
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Tarkhuna",
+   "aliases": [
+    "Tarragon Soda"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Bright green tarragon lemonade, a Georgian summer classic.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tarragon",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soda water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blend tarragon with sugar and a little water.",
+    "Strain, add lemon juice.",
+    "Top with soda water and ice."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  },
+  {
+   "name": "Mtsvane Tea",
+   "aliases": [
+    "Georgian Green Tea"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Light Georgian green tea.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Green tea leaves",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat water to just below boiling.",
+    "Steep the tea 3 minutes.",
+    "Strain and serve with honey."
+   ],
+   "kcalPerServing": 5,
+   "isHot": true
+  },
+  {
+   "name": "Lagidze Water",
+   "aliases": [
+    "Lagidze Soda"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Soda with natural syrup, such as pear, tarragon or cream.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Natural fruit syrup",
+     "amount": 40,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sparkling water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pour the syrup into a tall glass.",
+    "Add ice and top with sparkling water.",
+    "Stir gently."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  },
+  {
+   "name": "Kompot",
+   "aliases": [
+    "Georgian Compote"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Cooked fruit drink of seasonal fruit and sugar.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Mixed fruits",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Wash and chop the fruits.",
+    "Simmer in water with sugar 15 minutes.",
+    "Cool and chill 2 hours."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  }
+ ]
+}

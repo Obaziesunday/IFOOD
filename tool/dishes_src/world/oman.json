@@ -1,0 +1,1415 @@
+{
+ "foods": [
+  {
+   "name": "Shuwa",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "festive",
+    "impressive"
+   ],
+   "spiceLevel": 1,
+   "description": "Spiced lamb slow-cooked for hours, traditionally in an underground oven for Eid.",
+   "prepMin": 30,
+   "cookMin": 240,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb shoulder",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Ground cumin",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ground coriander",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix spices, garlic, vinegar and oil into a paste and rub on the lamb.",
+    "Marinate for 12 hours.",
+    "Wrap in foil and bake at 150C for 4 hours until falling apart."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Majboos",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Omani spiced rice with chicken, fragrant with dried lime.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Basmati rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken pieces",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried limes (loomi)",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baharat",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown the chicken for 10 minutes.",
+    "Add onion, tomato, dried limes, baharat and 800 ml water and simmer for 20 minutes.",
+    "Add soaked rice and cook for 20 minutes."
+   ],
+   "kcalPerServing": 580,
+   "signature": true
+  },
+  {
+   "name": "Harees",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "comfort",
+    "chicken",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "A silky porridge of wheat and meat, a Ramadan staple.",
+   "prepMin": 10,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cracked wheat",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken thighs",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ghee",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer chicken and wheat in water for 3 hours, stirring occasionally.",
+    "Shred the chicken and beat the porridge smooth.",
+    "Top with melted ghee."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Mishkak",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "beef",
+    "grill",
+    "street-food",
+    "quick"
+   ],
+   "spiceLevel": 1,
+   "description": "Marinated meat skewers grilled over charcoal and served with flatbread.",
+   "prepMin": 15,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef or lamb, cubed",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ground coriander",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix garlic, vinegar, spices and oil.",
+    "Marinate meat for 2 hours.",
+    "Thread on skewers and grill for 10 to 12 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Omani Halwa",
+   "aliases": [
+    "Halwa"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert",
+    "vegetarian",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "A glossy, sticky sweet of cornflour, sugar, ghee and cardamom with nuts.",
+   "prepMin": 10,
+   "cookMin": 50,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Cornflour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ghee",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ground cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Almonds",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rosewater",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Dissolve cornflour and sugar in 1 litre water.",
+    "Cook, stirring, for 40 minutes, adding ghee gradually.",
+    "Stir in cardamom and almonds, then set for 3 hours."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Mashuai",
+   "aliases": [
+    "Mashuai Fish"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood",
+    "rice"
+   ],
+   "spiceLevel": 1,
+   "description": "Spiced grilled kingfish served over lemon-scented rice, a Dhofar and coastal favourite.",
+   "prepMin": 20,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Kingfish steaks",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Basmati rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate fish with garlic, turmeric, lemon juice and salt for 20 minutes.",
+    "Fry onion until golden, add rice and water and simmer for 15 minutes.",
+    "Pan-fry or grill fish for 4 minutes per side and serve over the rice."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Shorbat Adas",
+   "aliases": [
+    "Lentil Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegetarian",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Smooth red lentil soup with cumin and lime.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Red lentils",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Soften onion, carrot and garlic for 5 minutes.",
+    "Add lentils, cumin and water and simmer for 25 minutes.",
+    "Blend and finish with lime."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Madrouba",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "comfort",
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Soft porridge-like rice and chicken or fish cooked until creamy, common in Ramadan.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ghee",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Brown onion and chicken in ghee for 8 minutes.",
+    "Add tomato, turmeric and water and simmer for 30 minutes.",
+    "Add rice and cook for 25 minutes, mashing until creamy."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Mushaltat",
+   "aliases": [
+    "Omani Flaky Bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin layered flatbread griddled with ghee.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ghee",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead dough and rest for 30 minutes.",
+    "Roll very thin, brush with ghee and fold into layers.",
+    "Cook on a hot griddle for 3 minutes per side."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Khubz Rakhal",
+   "aliases": [
+    "Rakhal",
+    "Ragag"
+   ],
+   "category": "bread",
+   "tags": [
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Paper-thin Omani bread cooked on a convex griddle.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk the flour, water, salt and sugar into a smooth, pourable batter and rest 20 minutes.",
+    "Heat a flat or upturned pan over medium heat and brush with oil.",
+    "Spread a ladle of batter thinly across the pan.",
+    "Cook about 1 to 2 minutes until the edges lift and the surface is dry; do not flip.",
+    "Stack and keep covered with a cloth."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Mishkak Chicken",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "chicken",
+    "grill",
+    "street-food"
+   ],
+   "spiceLevel": 2,
+   "description": "Spice-marinated skewers grilled over charcoal and served with bread.",
+   "prepMin": 20,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken breast",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ground turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cut the chicken into 3 cm cubes.",
+    "Mix garlic, chilli, turmeric, cumin, lemon juice, oil and salt and coat the chicken; marinate 1 hour.",
+    "Thread onto skewers.",
+    "Grill over medium-high heat 10 to 12 minutes, turning every 3 minutes, until charred and cooked through.",
+    "Serve with flatbread."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Qourma",
+   "aliases": [
+    "Omani Lamb Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Slow-cooked lamb with tomato and aromatic spices.",
+   "prepMin": 15,
+   "cookMin": 75,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb shoulder",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Baharat spice mix",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dried lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown the diced lamb in oil in batches, 8 minutes.",
+    "Soften the sliced onion 6 minutes in the same pot, add garlic and baharat for 1 minute.",
+    "Add chopped tomatoes, dried lime and 500 ml water.",
+    "Cover and simmer gently for 75 minutes until tender.",
+    "Serve with rice or bread."
+   ],
+   "kcalPerServing": 510
+  },
+  {
+   "name": "Samak Mashwi",
+   "aliases": [
+    "Grilled Fish"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Whole fish rubbed with chilli and lemon and grilled.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Whole sea bream",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ground turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Scale and gut the fish and score the sides 3 times.",
+    "Mash garlic with chilli, turmeric, salt, oil and lemon juice and rub in and inside; marinate 20 minutes.",
+    "Heat the grill to high.",
+    "Grill 8 to 10 minutes per side until the flesh flakes.",
+    "Serve with lemon wedges."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Kalia Samak",
+   "aliases": [
+    "Fish Curry"
+   ],
+   "category": "stew",
+   "tags": [
+    "fish",
+    "seafood",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Omani fish stewed in tomato, tamarind and chilli.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fish fillet",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tamarind paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soften onion and garlic in oil for 5 minutes.",
+    "Add tomato, chilli, tamarind and 300 ml water and simmer 10 minutes.",
+    "Add fish and cook for 8 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Luqaimat",
+   "aliases": [
+    "Omani Dumplings"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried dough balls drenched in date syrup.",
+   "prepMin": 70,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Warm water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Date syrup",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix a loose batter and prove for 1 hour.",
+    "Drop spoonfuls into 180C oil and fry for 3 minutes until golden.",
+    "Drizzle with date syrup."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Khabeesa",
+   "aliases": [
+    "Halwa Pudding"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Toasted flour and ghee pudding sweetened with sugar and cardamom.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ghee",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ground cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Rose water",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Saffron",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Dissolve the sugar in the water with saffron and cardamom and keep warm.",
+    "Toast the flour in the ghee over medium heat for 10 minutes until golden and nutty.",
+    "Pour in the syrup gradually, stirring hard to avoid lumps.",
+    "Cook 8 minutes until thick and glossy, then stir in rose water.",
+    "Serve warm."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Chebab",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Saffron and cardamom pancakes served with date syrup.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Saffron",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Date syrup",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Whisk a thick batter with flour, egg, milk and spices.",
+    "Cook spoonfuls in butter for 2 minutes per side.",
+    "Serve with date syrup."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Thareed",
+   "aliases": [
+    "Omani Thareed"
+   ],
+   "category": "stew",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Lamb and vegetable stew poured over torn bread.",
+   "prepMin": 15,
+   "cookMin": 70,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Baharat",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Flatbread",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Brown lamb and onion for 8 minutes.",
+    "Add spices and water and simmer for 40 minutes.",
+    "Add vegetables and cook 20 minutes then pour over the bread."
+   ],
+   "kcalPerServing": 470
+  },
+  {
+   "name": "Arsiya",
+   "aliases": [
+    "Arsia"
+   ],
+   "category": "rice",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Soft spiced rice and meat porridge-style dish from Oman, served at celebrations.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 5,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ghee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Brown lamb and onion in ghee for 10 minutes.",
+    "Add spices and 1 litre water and simmer for 35 minutes.",
+    "Add rice and cook for 20 minutes until soft and cohesive."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Bint Al Sahn",
+   "aliases": [
+    "Honey Cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Layered, sweet yeasted flatbread cake brushed with ghee and honey.",
+   "prepMin": 60,
+   "cookMin": 30,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Warm milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ghee",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Honey",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead a dough from flour, eggs, yeast, milk and cardamom and prove for 40 minutes.",
+    "Roll thin, layer with ghee and bake at 190C for 30 minutes.",
+    "Drizzle with honey."
+   ],
+   "kcalPerServing": 420
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Omani Kahwa",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "quick"
+   ],
+   "description": "Light cardamom and saffron coffee served with dates.",
+   "prepMin": 2,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ground Arabic coffee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 750,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ground cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Saffron",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the water with cardamom and saffron for 3 minutes.",
+    "Add coffee and simmer for 5 minutes.",
+    "Strain and serve in small cups."
+   ],
+   "kcalPerServing": 15,
+   "isHot": true
+  },
+  {
+   "name": "Laban",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Cold salted buttermilk to cool the Gulf heat.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Plain yoghurt",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cold water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Dried mint",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ice cubes",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Whisk the yoghurt and water until smooth and thin.",
+    "Season with salt.",
+    "Chill 30 minutes.",
+    "Serve over ice with dried mint."
+   ],
+   "kcalPerServing": 60,
+   "isHot": false
+  },
+  {
+   "name": "Karak Chai",
+   "aliases": [
+    "Omani Karak"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong spiced tea boiled with evaporated milk.",
+   "prepMin": 3,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea leaves",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Evaporated milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cardamom pods",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the water with crushed cardamom for 2 minutes.",
+    "Add the tea and simmer 3 minutes.",
+    "Pour in the milk and sugar and simmer 4 minutes more, until deep golden.",
+    "Strain into glasses."
+   ],
+   "kcalPerServing": 150,
+   "isHot": true
+  }
+ ]
+}

@@ -2,10 +2,8 @@
 """Merge world-country sources into the app's bundled data.
 
 - tool/world_meta/<id>.json      -> assets/data/countries.json (after the 10 Signature countries)
-- Draft dishes for non-Signature countries live in tool/unverified_catalog/world/<id>.json and are
-  merged into tool/unverified_catalog/world_catalog.json. They are NOT bundled into the app: only
-  verified Signature recipes ship. Countries without them show "Coming Soon".
-Re-run after adding or editing any world country.
+Re-run after adding or editing any world country, then run tool/build_dishes.py (which adds
+dish counts, language and Signature dish to countries.json and writes assets/data/dishes.json).
 """
 import json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
@@ -25,7 +23,6 @@ for c in countries:
     c['region'] = REGIONS[c['id']]
 countries.sort(key=lambda c: c['order'])
 
-os.makedirs(D('tool/unverified_catalog/world'), exist_ok=True)
 missing = []
 world = []
 for iso, name in WORLD:
@@ -45,9 +42,5 @@ for n, c in enumerate(world):
     c['order'] = 100 + n
 json.dump(countries + world, open(D('assets/data/countries.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
-merged = {}
-for f in sorted(os.listdir(D('tool/unverified_catalog/world'))):
-    if f.endswith('.json'):
-        merged[f[:-5]] = json.load(open(D('tool/unverified_catalog/world', f), encoding='utf-8'))
-json.dump(merged, open(D('tool/unverified_catalog/world_catalog.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-print(f'countries: {len(countries)} signature + {len(world)} world; catalogs merged: {len(merged)}; missing meta: {missing[:10]}{"…" if len(missing) > 10 else ""} ({len(missing)})')
+print(f'countries: {len(countries)} signature + {len(world)} world; missing meta: {missing[:10]} ({len(missing)})')
+print('Now run: python3 tool/build_dishes.py')

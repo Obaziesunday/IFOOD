@@ -1,0 +1,2363 @@
+{
+ "foods": [
+  {
+   "name": "Moussaka",
+   "aliases": [
+    "Moussaka"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "baked",
+    "comfort",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Layers of fried aubergine, spiced beef and potato topped with golden béchamel.",
+   "prepMin": 45,
+   "cookMin": 75,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Aubergines",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato passata",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Béchamel sauce",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 6,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Slice and fry or roast aubergines and potatoes 15 minutes.",
+    "Cook mince with onion, passata and cinnamon 25 minutes.",
+    "Layer potatoes, aubergine and meat in a dish.",
+    "Top with béchamel and bake at 180C 40 minutes."
+   ],
+   "kcalPerServing": 620,
+   "signature": true
+  },
+  {
+   "name": "Souvlaki",
+   "aliases": [
+    "Pork Souvlaki"
+   ],
+   "category": "street",
+   "tags": [
+    "pork",
+    "grill",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Skewered marinated pork grilled and served in pita with tzatziki.",
+   "prepMin": 20,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork shoulder",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oregano",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pita breads",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Cut pork into 3 cm cubes and marinate with lemon, oil, oregano and garlic 2 hours.",
+    "Thread onto skewers.",
+    "Grill 10 to 12 minutes, turning.",
+    "Serve in warm pita."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Greek Salad",
+   "aliases": [
+    "Horiatiki"
+   ],
+   "category": "salad",
+   "tags": [
+    "vegetarian",
+    "healthy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Tomatoes, cucumber, onion, olives and feta dressed with olive oil and oregano.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tomatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Kalamata olives",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Feta",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oregano",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cut tomatoes and cucumber into chunks and slice the onion.",
+    "Toss with olives and oil.",
+    "Top with a slab of feta and oregano."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Spanakopita",
+   "aliases": [
+    "Spinach Pie"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp filo pie filled with spinach, feta and dill.",
+   "prepMin": 30,
+   "cookMin": 45,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Filo pastry",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Spinach",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Feta",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 80,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Wilt spinach 3 minutes and squeeze dry.",
+    "Mix with feta, egg, onions and dill.",
+    "Layer filo with oil in a tin, add filling and cover with more filo.",
+    "Bake at 180C 45 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Gemista",
+   "aliases": [
+    "Stuffed Tomatoes and Peppers"
+   ],
+   "category": "main",
+   "tags": [
+    "vegan",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Tomatoes and peppers stuffed with herbed rice and baked with potatoes.",
+   "prepMin": 30,
+   "cookMin": 75,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Large tomatoes",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peppers",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Short-grain rice",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mint and parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 6,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cut tops off vegetables and scoop out tomato pulp.",
+    "Cook onion in oil 5 minutes and mix with rice, pulp and herbs.",
+    "Fill vegetables, add potato wedges around.",
+    "Bake at 180C 75 minutes."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Pastitsio",
+   "aliases": [
+    "Baked Pasta with Meat"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked tubular pasta with spiced meat sauce and béchamel.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Bucatini or penne",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato passata",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Béchamel",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Kefalotyri",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Cook pasta 9 minutes.",
+    "Simmer meat, onion, passata and cinnamon 25 minutes.",
+    "Layer with pasta and béchamel.",
+    "Bake at 180C 40 minutes."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Gyros",
+   "aliases": [
+    "Pork Gyros Pita"
+   ],
+   "category": "street",
+   "tags": [
+    "pork",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Roasted sliced meat wrapped in pita with tzatziki, tomato and onion.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork shoulder, sliced",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pita breads",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Tzatziki",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oregano",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Marinate pork with oregano and oil 2 hours.",
+    "Grill or pan-fry 15 minutes.",
+    "Fill pita with meat, vegetables and tzatziki."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Kleftiko",
+   "aliases": [
+    "Slow-roast Lamb"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "baked",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Lamb slow-baked with lemon, garlic and herbs in a sealed parcel.",
+   "prepMin": 20,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Leg of lamb",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oregano",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rub lamb with oil, garlic, lemon and oregano.",
+    "Wrap with potatoes in paper and foil.",
+    "Bake at 160C 3 hours."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Stifado",
+   "aliases": [
+    "Beef and Onion Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Beef simmered with pearl onions, tomato, vinegar and cinnamon.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pearl onions",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Red wine vinegar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown beef 10 minutes.",
+    "Add tomato paste, vinegar, cinnamon, 400 ml water.",
+    "Simmer 90 minutes.",
+    "Add onions last 30 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Fasolada",
+   "aliases": [
+    "White Bean Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegan",
+    "healthy",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "National bean soup with tomato, carrots and celery.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "White beans",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Celery",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato passata",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 5,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak beans overnight, boil 20 minutes and drain.",
+    "Simmer with vegetables, passata and 1.5 litres water 60 minutes.",
+    "Finish with oil."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Avgolemono",
+   "aliases": [
+    "Egg-Lemon Chicken Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Chicken and rice soup thickened with egg and lemon.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken breast",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lemons",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer chicken and carrot in 1.5 litres water 25 minutes.",
+    "Add rice 15 minutes.",
+    "Whisk eggs and lemon, add hot broth and stir in."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Dolmades",
+   "aliases": [
+    "Stuffed Vine Leaves"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Vine leaves filled with herbed rice.",
+   "prepMin": 45,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Vine leaves",
+     "amount": 40,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Short-grain rice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook onion in oil 5 minutes, mix with rice and herbs.",
+    "Roll in leaves.",
+    "Simmer in water and lemon 45 minutes."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Keftedes",
+   "aliases": [
+    "Greek Meatballs"
+   ],
+   "category": "snack",
+   "tags": [
+    "beef",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Herbed beef meatballs flavoured with mint and oregano.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Stale bread",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak bread in water and squeeze dry.",
+    "Mix with beef, grated onion, egg, mint and salt.",
+    "Shape into walnut-sized balls.",
+    "Fry in oil 12 minutes, turning."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Tzatziki",
+   "aliases": [
+    "Tzatziki"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "healthy",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Strained yoghurt with grated cucumber and garlic.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Greek yoghurt",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Grate and squeeze cucumber.",
+    "Mix all.",
+    "Chill 30 minutes."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Melitzanosalata",
+   "aliases": [
+    "Smoky Aubergine Dip"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Smoky roasted aubergine dip with garlic, lemon and olive oil.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Aubergines",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Roast whole aubergines at 220C for 40 minutes until collapsed.",
+    "Scoop out the flesh and drain 5 minutes.",
+    "Mash with garlic, lemon and oil and season."
+   ],
+   "kcalPerServing": 120
+  },
+  {
+   "name": "Taramosalata",
+   "aliases": [
+    "Fish Roe Dip"
+   ],
+   "category": "side",
+   "tags": [
+    "fish"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy dip of carp roe, bread, lemon and olive oil.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Tarama",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Stale bread",
+     "amount": 3,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak the bread 5 minutes and squeeze dry.",
+    "Blend with tarama, lemon juice and onion.",
+    "Drizzle in oil slowly until creamy, about 2 minutes."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Saganaki",
+   "aliases": [
+    "Fried Cheese"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "fried",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Pan-fried cheese with lemon.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Kefalograviera",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Dredge wet cheese in flour.",
+    "Fry 2 minutes per side.",
+    "Squeeze lemon."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Gigantes Plaki",
+   "aliases": [
+    "Baked Giant Beans"
+   ],
+   "category": "main",
+   "tags": [
+    "vegan",
+    "healthy",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Giant white beans baked in tomato sauce.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Gigantes beans",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 5,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak overnight and boil 45 minutes.",
+    "Mix with sauce.",
+    "Bake at 180C 45 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Fava",
+   "aliases": [
+    "Santorini Fava"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Smooth purée of yellow split peas topped with onion and olive oil.",
+   "prepMin": 10,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Yellow split peas",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer peas with half the onion in 900 ml water 40 minutes, skimming.",
+    "Blend smooth with 3 tbsp oil and lemon juice.",
+    "Top with raw chopped onion and oil."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Loukoumades",
+   "aliases": [
+    "Honey Doughnuts"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp dough balls soaked in honey.",
+   "prepMin": 60,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dry yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make batter, rise 1 hour.",
+    "Fry spoonfuls 3 minutes.",
+    "Drizzle with honey and cinnamon."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Baklava",
+   "aliases": [
+    "Greek Baklava"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Layered filo with nuts and syrup.",
+   "prepMin": 40,
+   "cookMin": 45,
+   "servings": 16,
+   "ingredients": [
+    {
+     "name": "Filo pastry",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Honey",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Layer filo with butter and nuts.",
+    "Bake at 170C 45 minutes.",
+    "Pour syrup."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Galaktoboureko",
+   "aliases": [
+    "Custard Filo Pie"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Semolina custard in filo.",
+   "prepMin": 40,
+   "cookMin": 45,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Filo",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Semolina",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Cook custard 10 minutes.",
+    "Layer in filo.",
+    "Bake at 180C 40 minutes.",
+    "Add syrup."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Bougatsa",
+   "aliases": [
+    "Custard Pastry"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm custard pastry.",
+   "prepMin": 30,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Filo",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Semolina",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make custard 8 minutes.",
+    "Wrap in filo.",
+    "Bake at 180C 30 minutes."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Tiropita",
+   "aliases": [
+    "Cheese Pie"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp filo pie filled with feta and egg.",
+   "prepMin": 25,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Filo pastry",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Feta",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix crumbled feta with eggs.",
+    "Layer half the filo sheets brushed with butter in a tin.",
+    "Add filling and top with remaining filo.",
+    "Bake at 180C for 40 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Revithia",
+   "aliases": [
+    "Baked Chickpeas"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Chickpeas slow-baked in a clay pot with onion, lemon and olive oil.",
+   "prepMin": 15,
+   "cookMin": 130,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried chickpeas",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 5,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak chickpeas overnight.",
+    "Put in an ovenproof pot with onions, oil and 1 litre water.",
+    "Bake covered at 170C 2 hours.",
+    "Finish with lemon juice."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Kolokithokeftedes",
+   "aliases": [
+    "Courgette Fritters"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Courgette and feta fritters with mint.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Courgettes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Feta",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Grate courgettes, salt and squeeze dry.",
+    "Mix with feta, egg, flour and mint.",
+    "Fry spoonfuls in oil 3 minutes per side."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Soutzoukakia",
+   "aliases": [
+    "Smyrna Meatballs"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Cumin-scented oval meatballs in tomato sauce.",
+   "prepMin": 25,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Ground cumin",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato passata",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Stale bread",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix beef, cumin, soaked bread and garlic and shape into sausages.",
+    "Fry 8 minutes.",
+    "Simmer in passata 25 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Briam",
+   "aliases": [
+    "Greek Roast Vegetables"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Oven-roasted potatoes, courgettes, aubergine and tomato in olive oil.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Courgettes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Aubergine",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 5,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Slice all the vegetables.",
+    "Mix with oil, oregano and salt in a roasting dish.",
+    "Bake at 190C 60 minutes, stirring once."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Kalamari Tiganito",
+   "aliases": [
+    "Fried Calamari"
+   ],
+   "category": "snack",
+   "tags": [
+    "seafood",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp fried squid rings served with lemon.",
+   "prepMin": 15,
+   "cookMin": 8,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Squid rings",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Pat the squid dry and dust with seasoned flour.",
+    "Fry in 180C oil in batches for 2 minutes.",
+    "Drain and serve with lemon."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Psari Plaki",
+   "aliases": [
+    "Baked Fish with Tomato"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Fish fillets baked under tomato, onion and parsley.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish fillets",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry sliced onion in oil 5 minutes.",
+    "Layer in a dish with fish and tomato slices.",
+    "Bake at 190C for 30 minutes.",
+    "Sprinkle with parsley."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Tsoureki",
+   "aliases": [
+    "Easter Bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "sweet",
+    "festive",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Braided brioche scented with mahleb and mastic.",
+   "prepMin": 60,
+   "cookMin": 35,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dry yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead all into a soft dough and rise 1.5 hours.",
+    "Divide in 3 and braid.",
+    "Rise 45 minutes.",
+    "Bake at 180C 35 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Kourabiedes",
+   "aliases": [
+    "Almond Shortbread"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Buttery almond cookies dusted with icing sugar.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 20,
+   "ingredients": [
+    {
+     "name": "Butter",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 350,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Almonds",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Icing sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Beat butter until pale 5 minutes.",
+    "Mix in flour and chopped almonds.",
+    "Shape crescents.",
+    "Bake at 170C 20 minutes and dust with icing sugar."
+   ],
+   "kcalPerServing": 130
+  },
+  {
+   "name": "Melomakarona",
+   "aliases": [
+    "Honey Cookies"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Olive-oil cookies soaked in honey syrup and topped with walnuts.",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 20,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Orange juice",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix flour, oil and juice into a dough.",
+    "Shape ovals.",
+    "Bake at 180C 25 minutes.",
+    "Dip in warm honey and sprinkle with walnuts."
+   ],
+   "kcalPerServing": 140
+  },
+  {
+   "name": "Rizogalo",
+   "aliases": [
+    "Greek Rice Pudding"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy rice pudding flavoured with cinnamon.",
+   "prepMin": 5,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Whole milk",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil rice in 200 ml water 10 minutes.",
+    "Add milk and sugar and simmer 30 minutes, stirring.",
+    "Chill and dust with cinnamon."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Horta Vrasta",
+   "aliases": [
+    "Boiled Greens"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Wild greens boiled and dressed with olive oil and lemon.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Mixed greens",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Wash and chop greens.",
+    "Boil in salted water 12 minutes and drain.",
+    "Dress with oil and lemon."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Koulouri",
+   "aliases": [
+    "Sesame Bread Ring"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "street-food",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Sesame-crusted bread ring sold on street corners.",
+   "prepMin": 40,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sesame seeds",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dry yeast",
+     "amount": 5,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 240,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make a dough and rise 1 hour.",
+    "Shape ropes into rings and dip in sesame.",
+    "Bake at 220C 20 minutes."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Halva Simigdalenios",
+   "aliases": [
+    "Semolina Halva"
+   ],
+   "category": "dessert",
+   "tags": [
+    "vegan",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Semolina halva with cinnamon and nuts.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Coarse semolina",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 120,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil sugar and water 5 minutes for a syrup.",
+    "Toast semolina in oil 8 minutes.",
+    "Pour syrup in carefully and stir 5 minutes.",
+    "Set in a mould and dust with cinnamon."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Youvetsi",
+   "aliases": [
+    "Lamb with Orzo"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Lamb baked with orzo in tomato sauce.",
+   "prepMin": 15,
+   "cookMin": 100,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Orzo",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato passata",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown lamb with onion 10 minutes.",
+    "Add passata and 400 ml water and bake covered at 180C 60 minutes.",
+    "Stir in orzo and bake 30 minutes."
+   ],
+   "kcalPerServing": 620
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Frappé",
+   "aliases": [
+    "Greek Frappé"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Foamy iced instant coffee shaken with sugar and water.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Instant coffee",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cold water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Shake the coffee, sugar and 50 ml water for 30 seconds until foamy.",
+    "Pour over ice.",
+    "Top with cold water."
+   ],
+   "kcalPerServing": 60,
+   "isHot": false
+  },
+  {
+   "name": "Mountain Tea",
+   "aliases": [
+    "Tsai tou Vounou"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Herbal tea from dried ironwort (Sideritis) with honey.",
+   "prepMin": 2,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Dried mountain tea",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Bring the water to the boil in a small pot.",
+    "Add the dried mountain tea and simmer for 5 minutes.",
+    "Strain into cups and sweeten with honey."
+   ],
+   "kcalPerServing": 10,
+   "isHot": true
+  },
+  {
+   "name": "Greek Coffee",
+   "aliases": [
+    "Ellinikos Kafes"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Finely ground coffee brewed in a small briki.",
+   "prepMin": 2,
+   "cookMin": 4,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Finely ground Greek coffee",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 75,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Stir coffee, sugar and water in a briki.",
+    "Heat gently until foam rises, about 4 minutes.",
+    "Pour into a cup and let the grounds settle."
+   ],
+   "kcalPerServing": 5,
+   "isHot": true
+  },
+  {
+   "name": "Freddo Espresso",
+   "aliases": [
+    "Freddo Espresso"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Iced double espresso shaken with ice.",
+   "prepMin": 3,
+   "cookMin": 1,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Double espresso",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pull a double espresso.",
+    "Shake with ice and sugar 15 seconds.",
+    "Pour into a glass over fresh ice."
+   ],
+   "kcalPerServing": 10,
+   "isHot": false
+  },
+  {
+   "name": "Salepi",
+   "aliases": [
+    "Sahlep"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm thick sahlep milk drink with cinnamon.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Sahlep powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk sahlep and sugar into cold milk.",
+    "Heat 10 minutes, whisking until thick.",
+    "Serve with cinnamon."
+   ],
+   "kcalPerServing": 180,
+   "isHot": true
+  }
+ ]
+}

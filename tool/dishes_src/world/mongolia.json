@@ -1,0 +1,923 @@
+{
+ "foods": [
+  {
+   "name": "Buuz",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Steamed mutton dumplings.",
+   "prepMin": 50,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Minced mutton",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fill.",
+    "Steam 25 minutes."
+   ],
+   "kcalPerServing": 460,
+   "signature": true
+  },
+  {
+   "name": "Khuushuur",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "lamb",
+    "street-food",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried meat pastry.",
+   "prepMin": 40,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Minced mutton",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fill.",
+    "Fry 3 minutes per side."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Tsuivan",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Steamed noodles with meat.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour noodles",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mutton",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry meat.",
+    "Steam noodles 20 minutes."
+   ],
+   "kcalPerServing": 540
+  },
+  {
+   "name": "Aaruul",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Dried curds.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain yoghurt",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cheesecloth",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Hang the yoghurt in cheesecloth to drain for 12 hours.",
+    "Cut the curd into pieces and dry in the sun or a low oven at 60C for 6 hours."
+   ],
+   "kcalPerServing": 120
+  },
+  {
+   "name": "Bansh",
+   "aliases": [
+    "Boiled dumplings"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb"
+   ],
+   "spiceLevel": 0,
+   "description": "Small boiled meat dumplings, often served in milk tea.",
+   "prepMin": 40,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Mutton mince",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Make dough with flour, water and salt.",
+    "Mix the mince with onion and fill small dumplings.",
+    "Boil 10 minutes."
+   ],
+   "kcalPerServing": 390
+  },
+  {
+   "name": "Khorkhog",
+   "aliases": [
+    "Mongolian hot stone mutton"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Chunks of mutton cooked with hot stones in a sealed vessel with potato and carrot.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Mutton on the bone",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potato",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Layer meat, vegetables and hot stones in a pot with 200 ml water.",
+    "Cook covered over low heat 90 minutes."
+   ],
+   "kcalPerServing": 600
+  },
+  {
+   "name": "Boodog",
+   "aliases": [
+    "Mongolian roast goat"
+   ],
+   "category": "main",
+   "tags": [
+    "goat",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Goat cooked inside its own skin with hot stones, a festive nomad dish.",
+   "prepMin": 40,
+   "cookMin": 90,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Goat",
+     "amount": 3,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Season the meat and onions and seal in a roasting bag.",
+    "Roast with hot stones or oven at 170C for 90 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Guriltai Shol",
+   "aliases": [
+    "Noodle soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "lamb",
+    "soup"
+   ],
+   "spiceLevel": 0,
+   "description": "Hearty mutton and homemade noodle soup with onion and potatoes.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Mutton",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil the mutton 25 minutes.",
+    "Add the vegetables and cook 10 minutes.",
+    "Add cut noodles and cook 5 minutes."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Shöl",
+   "aliases": [
+    "Mongolian mutton soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "lamb",
+    "soup"
+   ],
+   "spiceLevel": 0,
+   "description": "Plain mutton broth with onion and dill.",
+   "prepMin": 10,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Mutton",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer the mutton 45 minutes.",
+    "Add potato and onion, cook 15 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Tsagaan Idee",
+   "aliases": [
+    "Dairy dish"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Mix of fresh milk products like curds and cream served with bread.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Yogurt",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Bread",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Prepare and measure all the ingredients.",
+    "Serve the milk products with bread."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Niislel Salad",
+   "aliases": [
+    "Capital salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Beef, potato, carrot and pickles with mayonnaise.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pickles",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Mayonnaise",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil beef, potato, carrot and egg.",
+    "Dice and mix with pickles and mayonnaise."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Boortsog",
+   "aliases": [
+    "Mongolian fried biscuits"
+   ],
+   "category": "snack",
+   "tags": [
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried dough pastries dusted with sugar, eaten with milk tea.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix and rest the dough.",
+    "Cut into shapes and fry 4 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Ul Boov",
+   "aliases": [
+    "Shoe sole cookie"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Large decorated shortbread stacked at the Lunar New Year.",
+   "prepMin": 40,
+   "cookMin": 25,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Raisins",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix dough, shape ovals and press patterns.",
+    "Bake 25 minutes at 180C."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Eezgii",
+   "aliases": [
+    "Dried milk curd"
+   ],
+   "category": "snack",
+   "tags": [
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Hard dried milk curd, a nomad snack.",
+   "prepMin": 10,
+   "cookMin": 180,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yogurt",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Heat milk and curdle with yogurt.",
+    "Drain, press and dry 3 hours."
+   ],
+   "kcalPerServing": 120
+  },
+  {
+   "name": "Byaslag",
+   "aliases": [
+    "Mongolian cheese"
+   ],
+   "category": "snack",
+   "tags": [
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft fresh cheese from curdled milk.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Heat milk and add lemon.",
+    "Drain the curds."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Chanasan Makh",
+   "aliases": [
+    "Boiled meat"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb"
+   ],
+   "spiceLevel": 0,
+   "description": "Plain boiled mutton served with broth and potatoes.",
+   "prepMin": 10,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Mutton",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the meat 50 minutes.",
+    "Add potato and onion and cook 10 minutes."
+   ],
+   "kcalPerServing": 480
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Suutei Tsai",
+   "aliases": [
+    "Mongolian salted milk tea"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Salted milk tea cooked with green tea and sometimes millet.",
+   "prepMin": 3,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green tea",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the tea in water 4 minutes.",
+    "Add milk and salt and simmer 5 minutes."
+   ],
+   "kcalPerServing": 90,
+   "isHot": true
+  },
+  {
+   "name": "Tarag",
+   "aliases": [
+    "Mongolian yogurt"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Soured yogurt drink.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Yogurt",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Prepare and measure all the ingredients.",
+    "Mix and chill."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  },
+  {
+   "name": "Sea Buckthorn Juice",
+   "aliases": [
+    "Chatsargana juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Tart orange berry drink.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sea buckthorn berries",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer berries 10 minutes.",
+    "Strain, sweeten and chill."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  }
+ ]
+}

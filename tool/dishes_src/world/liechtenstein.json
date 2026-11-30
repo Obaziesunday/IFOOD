@@ -1,0 +1,872 @@
+{
+ "foods": [
+  {
+   "name": "Käsknöpfle",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Small cheese dumplings with fried onions, the national dish.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cheese",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Beat the batter and rest for 10 minutes.",
+    "Press into boiling water for 5 minutes.",
+    "Layer with cheese and onions fried for 10 minutes."
+   ],
+   "kcalPerServing": 580,
+   "signature": true
+  },
+  {
+   "name": "Ribel",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Corn semolina crumbled and fried, eaten with milk coffee.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Corn semolina",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cook the semolina in milk and water for 15 minutes.",
+    "Fry in butter for 10 minutes."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Saure Suppe (Sour Tripe Soup)",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "beef",
+    "soup"
+   ],
+   "spiceLevel": 0,
+   "description": "A sour, hearty beef soup.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Stock",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer beef for 1 hour.",
+    "Thicken with flour for 10 minutes.",
+    "Finish with vinegar."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Rösti",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp grated potato cake.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Parboil potatoes for 10 minutes and grate.",
+    "Fry in butter for 12 minutes per side."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Apple Strudel",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Flaky pastry rolled around cinnamon apples.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Apples",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Puff pastry",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Raisins",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix the filling.",
+    "Roll up in pastry.",
+    "Bake at 190C for 40 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Sauerkäse (Sour Cheese)",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "A tangy low-fat cheese marinated with oil, vinegar and onion, eaten with potatoes or bread.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sauerkäse",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chives",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Rye bread",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Slice the cheese and arrange on a plate.",
+    "Dress with oil, vinegar, sliced onion and chives.",
+    "Serve with rye bread."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Leberknödelsuppe (Liver Dumpling Soup)",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Clear beef broth with liver dumplings.",
+   "prepMin": 30,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef liver minced",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Stale bread",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef broth",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix liver, soaked bread, egg, onion and parsley.",
+    "Shape dumplings and rest 10 minutes.",
+    "Simmer in broth for 20 minutes."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Kaiserschmarrn",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Shredded fluffy pancake with raisins and icing sugar.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Raisins",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk flour, yolks, milk and sugar and fold in whipped whites.",
+    "Pour into a hot buttered pan with raisins and cook 4 minutes.",
+    "Flip, tear into pieces and cook 4 minutes more."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Gschwellti mit Käse",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Jacket potatoes served with local cheese.",
+   "prepMin": 5,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Alpine cheese",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Pickles",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil the unpeeled potatoes for 25 minutes.",
+    "Serve with cheese, butter and pickles."
+   ],
+   "kcalPerServing": 460
+  },
+  {
+   "name": "Fleischkäse",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A baked finely ground meatloaf served sliced with potato salad.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Minced pork and beef",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Marjoram",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix everything in a food processor until fine.",
+    "Pack into a loaf tin.",
+    "Bake at 170C for 50 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Wiener Schnitzel",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "fried",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Breaded veal or pork cutlet served in Liechtenstein restaurants.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Veal or pork cutlets",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Pound the cutlets thin.",
+    "Coat in flour, egg and crumbs.",
+    "Fry in butter for 3 minutes per side."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Gemüsesuppe (Vegetable Soup)",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Alpine vegetable soup with barley.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Mixed vegetables",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Barley",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable stock",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer barley in stock for 15 minutes.",
+    "Add vegetables and cook 15 minutes.",
+    "Add parsley."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Zwetschgenkuchen (Plum Tart)",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Yeast cake topped with halved plums and cinnamon sugar.",
+   "prepMin": 30,
+   "cookMin": 35,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dried yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plums",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead a dough from flour, yeast, milk, butter and 30 g sugar and prove for 1 hour.",
+    "Roll into a tray and cover with plums.",
+    "Sprinkle sugar and cinnamon and bake at 190C for 35 minutes."
+   ],
+   "kcalPerServing": 260
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Apple Juice Spritzer",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Apple juice with sparkling water.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Apple juice",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sparkling water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Pour the apple juice over ice.",
+    "Top up with sparkling water and serve at once."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false,
+   "category": "drink"
+  },
+  {
+   "name": "Hot Chocolate",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Rich Alpine hot chocolate.",
+   "prepMin": 5,
+   "cookMin": 6,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 70,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cream",
+     "amount": 30,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Heat milk for 3 minutes.",
+    "Melt chocolate in for 3 minutes."
+   ],
+   "kcalPerServing": 290,
+   "isHot": true,
+   "category": "drink"
+  },
+  {
+   "name": "Kräutertee (Alpine Herbal Tea)",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Infusion of mountain herbs like mint, chamomile and thyme.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Mixed dried herbs",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Steep herbs in hot water for 5 minutes.",
+    "Strain and sweeten."
+   ],
+   "kcalPerServing": 30,
+   "isHot": true
+  },
+  {
+   "name": "Holunderblüten-Spritzer (Elderflower Spritzer)",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Elderflower syrup with sparkling water.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Elderflower syrup",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sparkling water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Mint",
+     "amount": 2,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pour syrup over ice and top with water.",
+    "Garnish with mint."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  }
+ ]
+}

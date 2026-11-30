@@ -1,0 +1,713 @@
+{
+ "foods": [
+  {
+   "name": "Pap with Beef Stew",
+   "aliases": [
+    "Sishwala with Beef Stew"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Stiff maize porridge served with tender beef simmered with onion, tomato and carrots.",
+   "prepMin": 15,
+   "cookMin": 110,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Maize meal",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef stewing meat",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown beef in oil for 10 minutes.",
+    "Add onion, tomato, carrots, salt and 300 ml water and simmer 90 minutes.",
+    "Boil 1 litre salted water and sprinkle in maize meal.",
+    "Cook 20 minutes covered on low heat and serve with the stew."
+   ],
+   "kcalPerServing": 620,
+   "signature": true
+  },
+  {
+   "name": "Sidvudvu",
+   "aliases": [
+    "Pumpkin Porridge"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian",
+    "comfort",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft Swazi porridge of maize meal cooked with pumpkin.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pumpkin",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Maize meal",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 700,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil diced pumpkin in the water for 15 minutes and mash.",
+    "Stir in maize meal and salt.",
+    "Cook on low heat for 12 minutes stirring often."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Umncweba",
+   "aliases": [
+    "Dried Meat"
+   ],
+   "category": "snack",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Salted, spiced beef strips air-dried like biltong, eaten as a snack or cooked in stews.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef topside",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coarse salt",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ground coriander",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cut beef into 2 cm strips along the grain.",
+    "Rub with salt, coriander, pepper and vinegar and rest 6 hours.",
+    "Hang in a ventilated place for 4 to 5 days until dry."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Tindlubu",
+   "aliases": [
+    "Boiled Groundnuts"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh groundnuts boiled in salted water, a classic Swazi snack.",
+   "prepMin": 5,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Raw groundnuts in shell",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coarse salt",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rinse the groundnuts well under running water.",
+    "Boil in the salted water for 40 minutes until soft.",
+    "Drain and serve warm in their shells."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Chicken and Vegetable Stew",
+   "aliases": [
+    "Swazi Chicken Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken simmered with potatoes, carrots and cabbage in tomato and onion gravy.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown chicken in a pot for 8 minutes.",
+    "Add chopped onion and tomato and cook 5 minutes.",
+    "Add potatoes, carrots and 300 ml water and simmer 25 minutes.",
+    "Add cabbage and cook 10 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Sishwala",
+   "aliases": [
+    "Swazi Stiff Porridge"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegan",
+    "gluten-free",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Stiff maize meal porridge, the everyday staple eaten with stews and greens.",
+   "prepMin": 5,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Maize meal",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 900,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil water with salt.",
+    "Sprinkle in maize meal gradually while stirring.",
+    "Cover and cook on low heat 20 minutes, stirring now and then."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Umbidvo Wetintsanga",
+   "aliases": [
+    "Pumpkin Leaves with Peanuts"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Pumpkin leaves simmered with ground peanuts, onion and tomato.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pumpkin leaves",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ground roasted peanuts",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry onion and tomato in oil 6 minutes.",
+    "Add chopped leaves and 100 ml water and cook 12 minutes.",
+    "Stir in peanuts and cook 5 minutes."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Tinkhobe",
+   "aliases": [
+    "Dried Maize and Beans"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegan",
+    "healthy",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-cooked dried maize kernels with beans, a traditional Swazi staple.",
+   "prepMin": 10,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried maize kernels",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dried beans",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak maize and beans overnight.",
+    "Boil in fresh water for 90 minutes until tender.",
+    "Fry onion in oil 5 minutes and stir in with salt."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Emasi",
+   "aliases": [
+    "Sour Milk"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "dairy",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick soured milk eaten alone or poured over porridge.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Whole milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Maize meal",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Leave milk covered at room temperature 24 hours until thick and tangy.",
+    "Stir and chill.",
+    "Serve with maize meal porridge or alone."
+   ],
+   "kcalPerServing": 120
+  },
+  {
+   "name": "Ligusha",
+   "aliases": [
+    "Wild Greens Stew"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Leafy wild greens cooked with onion and tomato.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Wild greens or spinach",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry onion and tomato in oil 5 minutes.",
+    "Add greens and cook 12 minutes.",
+    "Season with salt."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Boerewors",
+   "aliases": [
+    "Braai Sausage"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "pork",
+    "grill",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Coiled spiced sausage grilled over coals at a braai.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Boerewors coil",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Prick the sausage lightly and brush with oil.",
+    "Grill over medium coals 20 minutes, turning often.",
+    "Rest 3 minutes before cutting."
+   ],
+   "kcalPerServing": 450
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Emahewu",
+   "aliases": [
+    "Amahewu"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Mildly sour fermented maize meal drink, drunk daily in Eswatini.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Maize meal",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Wheat flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook maize meal in water for 20 minutes.",
+    "Cool, add flour and sugar and ferment covered 24 hours.",
+    "Serve chilled."
+   ],
+   "kcalPerServing": 130,
+   "isHot": false
+  },
+  {
+   "name": "Rooibos Tea",
+   "aliases": [
+    "Rooibos Tea"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Caffeine-free red bush tea drunk hot or cold.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Rooibos tea bags",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pour boiling water over the bags.",
+    "Steep 5 minutes.",
+    "Sweeten with honey."
+   ],
+   "kcalPerServing": 5,
+   "isHot": true
+  },
+  {
+   "name": "Marula Juice",
+   "aliases": [
+    "Umganu Juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh juice of the marula fruit, a regional favourite served unfermented.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Marula pulp",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Scoop the pulp from the peeled fruit.",
+    "Blend with the water and sugar for 1 minute.",
+    "Strain and chill for 1 hour before serving."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  }
+ ]
+}

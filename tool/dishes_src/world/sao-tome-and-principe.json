@@ -1,0 +1,710 @@
+{
+ "foods": [
+  {
+   "name": "Calulu de Peixe",
+   "aliases": [
+    "Calulu"
+   ],
+   "category": "stew",
+   "tags": [
+    "seafood",
+    "fish",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Fish stewed with okra, tomato, aubergine, leafy greens and palm oil, the national dish.",
+   "prepMin": 25,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Smoked or fresh fish",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Okra",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Aubergine",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spinach or cassava leaves",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red palm oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion, garlic and tomato in palm oil for 8 minutes.",
+    "Add aubergine, okra and 400 ml water and simmer for 15 minutes.",
+    "Add the fish and greens and cook gently for 20 minutes until thick."
+   ],
+   "kcalPerServing": 420,
+   "signature": true
+  },
+  {
+   "name": "Calulu de Galinha",
+   "aliases": [
+    "Chicken Calulu"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "The same palm oil and okra stew made with chicken pieces.",
+   "prepMin": 25,
+   "cookMin": 55,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Okra",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spinach",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red palm oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown the chicken in palm oil for 8 minutes.",
+    "Add onion, garlic, tomato and 300 ml water; simmer for 25 minutes.",
+    "Add okra and spinach and cook for 15 minutes more."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Muzonguê",
+   "aliases": [
+    "Muzongue"
+   ],
+   "category": "stew",
+   "tags": [
+    "fish",
+    "seafood"
+   ],
+   "spiceLevel": 2,
+   "description": "Fish simmered in palm oil with green banana and pepper.",
+   "prepMin": 20,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fish steaks",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Green bananas",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red palm oil",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onion and chilli in palm oil for 5 minutes.",
+    "Add peeled sliced green bananas and 300 ml water; simmer for 15 minutes.",
+    "Add the fish and cook for 12 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Peixe Assado com Fruta-Pão",
+   "aliases": [
+    "Roast Fish with Breadfruit"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "grill"
+   ],
+   "spiceLevel": 0,
+   "description": "Grilled fish served with roasted breadfruit.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Whole fish",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Breadfruit",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rub the fish with garlic, lime and oil.",
+    "Roast the breadfruit wedges for 30 minutes at 200C.",
+    "Grill the fish for 8 minutes per side."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Izaquente",
+   "aliases": [
+    "Izaquente"
+   ],
+   "category": "rice",
+   "tags": [
+    "comfort",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Cooked corn and beans stew with palm oil.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried maize",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beans",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Red palm oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak the maize and beans overnight.",
+    "Simmer for 60 minutes until tender.",
+    "Stir in fried onion, palm oil and salt."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Banana Frita",
+   "aliases": [
+    "Fried Plantain with Egg"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "fried",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried plantain served with fried eggs.",
+   "prepMin": 5,
+   "cookMin": 12,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ripe plantain",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Slice plantain on the diagonal.",
+    "Fry in hot oil for 3 minutes per side.",
+    "Fry the eggs for 3 minutes and serve."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Feijão de Coco",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Beans simmered with coconut milk.",
+   "prepMin": 10,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried beans",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak beans overnight and boil for 40 minutes.",
+    "Fry onion and garlic for 4 minutes and add to beans.",
+    "Pour in the coconut milk and simmer for 10 minutes."
+   ],
+   "kcalPerServing": 390
+  },
+  {
+   "name": "Matabala",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Mashed boiled taro or cassava served with fish.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Taro or cassava",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Red palm oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Peel and cut the taro.",
+    "Boil for 25 minutes until soft.",
+    "Mash with palm oil and salt."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Fruta-Pão Frita",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp fried breadfruit slices.",
+   "prepMin": 10,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Breadfruit",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Peel and cut breadfruit into thick slices.",
+    "Fry in hot oil for 6 minutes per side.",
+    "Salt and serve."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Cocada",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert"
+   ],
+   "spiceLevel": 0,
+   "description": "Chewy coconut candy.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Grated coconut",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil sugar and water for 5 minutes.",
+    "Add coconut and cook for 15 minutes, stirring.",
+    "Drop spoonfuls on greased tray; cool for 30 minutes."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Bolo de Mandioca",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "baked",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Cassava cake with coconut.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Grated cassava",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix all ingredients.",
+    "Pour into a greased tin.",
+    "Bake at 180C for 40 minutes."
+   ],
+   "kcalPerServing": 320
+  }
+ ],
+ "drinks": [
+  {
+   "name": "São Tomé Coffee",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong locally grown coffee.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the water.",
+    "Brew coffee for 4 minutes.",
+    "Strain and sweeten."
+   ],
+   "kcalPerServing": 5,
+   "isHot": true
+  },
+  {
+   "name": "Cacau Quente",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot cocoa from local cacao.",
+   "prepMin": 5,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Cocoa",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat milk for 4 minutes.",
+    "Whisk in cocoa and sugar.",
+    "Simmer for 3 minutes."
+   ],
+   "kcalPerServing": 260,
+   "isHot": true
+  },
+  {
+   "name": "Sumo de Maracujá",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Passion fruit juice.",
+   "prepMin": 8,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Passion fruit",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Scoop the pulp.",
+    "Blend with water for 30 seconds and strain.",
+    "Sweeten and chill for 1 hour."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  }
+ ]
+}

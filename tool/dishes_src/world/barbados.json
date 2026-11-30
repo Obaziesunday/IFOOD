@@ -1,0 +1,904 @@
+{
+ "foods": [
+  {
+   "name": "Cou-Cou and Flying Fish",
+   "aliases": [
+    "Coucou"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Cornmeal and okra cou-cou served with steamed flying fish in a spiced tomato gravy.",
+   "prepMin": 20,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Okra",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flying fish fillets",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 2,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Marinate fish in lime, thyme and seasoning for 20 minutes.",
+    "Boil sliced okra in 600 ml water for 10 minutes.",
+    "Stir in cornmeal and beat 8 minutes until smooth, then shape with butter.",
+    "Simmer onion and tomato for 8 minutes, add fish and steam 8 minutes."
+   ],
+   "kcalPerServing": 480,
+   "signature": true
+  },
+  {
+   "name": "Pudding and Souse",
+   "aliases": [
+    "Souse"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Pickled pork in lime and cucumber with steamed sweet potato pudding, a Saturday tradition.",
+   "prepMin": 40,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pork",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet potato",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bird pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 2,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil pork 60 minutes until tender, then slice.",
+    "Marinate in lime juice, onion, cucumber and pepper 1 hour.",
+    "Steam seasoned grated sweet potato in a loaf tin for 60 minutes.",
+    "Serve slices with souse."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Macaroni Pie",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked macaroni and cheddar with ketchup and mustard.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Macaroni",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cheddar",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Evaporated milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Mustard",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ketchup",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil macaroni for 8 minutes.",
+    "Mix with cheese, milk, eggs, mustard and onion.",
+    "Bake at 180C for 30 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Fish Cakes",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fish",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 2,
+   "description": "Salt cod fritters with thyme and pepper.",
+   "prepMin": 25,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Salt cod",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Bird pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak and boil cod 15 minutes, flake.",
+    "Mix with flour, egg, onion and herbs.",
+    "Fry spoonfuls 3 minutes per side."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Conkies",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Spiced cornmeal, coconut and pumpkin steamed in banana leaf for Independence Day.",
+   "prepMin": 40,
+   "cookMin": 60,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet potato",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spice mix",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 10,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix grated vegetables, coconut, cornmeal, sugar and spices.",
+    "Wrap portions in banana leaf.",
+    "Steam 60 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Bajan Fried Chicken",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Seasoned fried chicken, a Bajan weekend staple.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Flour",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate chicken in garlic and herbs 1 hour.",
+    "Dredge in flour.",
+    "Fry 22 minutes until golden."
+   ],
+   "kcalPerServing": 600
+  },
+  {
+   "name": "Bajan Cutter",
+   "aliases": [
+    "Cutters"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Salt bread roll with ham, cheese and lettuce.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Salt bread rolls",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Ham",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cheddar",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lettuce",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Split the salt bread rolls.",
+    "Layer ham, cheese and lettuce inside."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Roasted Breadfruit",
+   "aliases": [
+    "Breadfruit"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Roasted breadfruit mashed with butter.",
+   "prepMin": 10,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Breadfruit",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Roast whole breadfruit at 200C for 50 minutes.",
+    "Peel and mash."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Rice and Peas",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice cooked with pigeon peas and coconut milk.",
+   "prepMin": 10,
+   "cookMin": 35,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pigeon peas",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Thyme",
+     "amount": 2,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer peas 20 minutes.",
+    "Add rice, milk, 400 ml water.",
+    "Cook covered 20 minutes."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Bajan Coconut Bread",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet coconut loaf.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix.",
+    "Bake at 180C for 45 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Bajan Black Cake",
+   "aliases": [
+    "Black cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Dark Christmas fruit cake soaked in fruit juice and browning.",
+   "prepMin": 40,
+   "cookMin": 120,
+   "servings": 16,
+   "ingredients": [
+    {
+     "name": "Mixed dried fruit",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Spice mix",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Grape juice",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Soak fruit in juice overnight.",
+    "Beat butter, sugar, eggs.",
+    "Combine and bake at 150C for 2 hours."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Flying Fish Sandwich",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "fish",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Fried flying fish in a salt bread roll.",
+   "prepMin": 10,
+   "cookMin": 6,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Flying fish",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Salt bread",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Flour",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Hot sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Season fish.",
+    "Dredge and fry 3 minutes per side.",
+    "Fill rolls."
+   ],
+   "kcalPerServing": 460
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Mauby",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Bittersweet drink of mauby bark with spices and sugar.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Mauby bark",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cloves",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer bark and spices 20 minutes.",
+    "Strain, sweeten, chill."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Falernum Soda",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Alcohol-free falernum syrup with soda.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Falernum syrup",
+     "amount": 40,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Soda water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fill a glass with ice and add falernum syrup.",
+    "Top with soda water and a squeeze of lime."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  },
+  {
+   "name": "Sea Moss Drink",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Sea moss blended with milk and nutmeg.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sea moss",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "spices"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer sea moss in 500 ml water for 15 minutes.",
+    "Blend with milk, sugar and nutmeg and chill for 1 hour."
+   ],
+   "kcalPerServing": 180,
+   "isHot": false
+  },
+  {
+   "name": "Sorrel",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Hibiscus drink.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Sorrel",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Steep sorrel and ginger in boiling water for 8 hours.",
+    "Strain, sweeten and chill."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  }
+ ]
+}

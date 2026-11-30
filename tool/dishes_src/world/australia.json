@@ -1,0 +1,1317 @@
+{
+ "foods": [
+  {
+   "name": "Meat Pie",
+   "aliases": [
+    "Aussie meat pie"
+   ],
+   "category": "snack",
+   "tags": [
+    "beef",
+    "baked",
+    "comfort",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Flaky pastry pie filled with minced beef gravy, eaten with tomato sauce.",
+   "prepMin": 30,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef stock",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Shortcrust pastry",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Puff pastry",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Worcestershire sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown onion and beef for 10 minutes.",
+    "Add flour, stock and sauce and simmer 15 minutes.",
+    "Fill pastry cases, top with puff lids.",
+    "Bake at 200C for 25 minutes."
+   ],
+   "kcalPerServing": 480,
+   "signature": true
+  },
+  {
+   "name": "Lamingtons",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked",
+    "dessert"
+   ],
+   "spiceLevel": 0,
+   "description": "Sponge cubes dipped in chocolate icing and rolled in coconut.",
+   "prepMin": 40,
+   "cookMin": 30,
+   "servings": 16,
+   "ingredients": [
+    {
+     "name": "Sponge cake",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Icing sugar",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cocoa",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 120,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Desiccated coconut",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cut cooled sponge into 16 squares.",
+    "Mix icing sugar, cocoa, butter and milk.",
+    "Dip squares and roll in coconut."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Chicken Parmigiana",
+   "aliases": [
+    "Parma"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Breaded chicken schnitzel with napoli sauce, ham and cheese.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken breast",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Napoli sauce",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ham",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cheddar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Slice and crumb the chicken.",
+    "Pan-fry 4 minutes each side.",
+    "Top with sauce, ham, cheese.",
+    "Bake at 200C for 15 minutes."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Pavlova",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked",
+    "dessert",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp meringue with soft centre topped with cream and fruit.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Egg whites",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Caster sugar",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cornflour",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cream",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Passionfruit",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Strawberries",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Whisk whites to soft peaks, add sugar gradually.",
+    "Fold in cornflour and vinegar and shape.",
+    "Bake at 120C for 90 minutes.",
+    "Cool and top with cream and fruit."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Damper",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Soda bread traditionally baked in campfire ashes.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Self-raising flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Rub butter into flour.",
+    "Add liquid and form a dough.",
+    "Bake at 200C for 30 minutes."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Vegemite Toast",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "quick",
+    "vegan",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot buttered toast spread thinly with Vegemite.",
+   "prepMin": 2,
+   "cookMin": 3,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Bread",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Butter",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vegemite",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Toast the bread.",
+    "Butter, then spread a thin layer of Vegemite."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Sausage Sizzle",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "pork",
+    "grill",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Barbecued sausage in white bread with onions and sauce.",
+   "prepMin": 5,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef sausages",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "White bread",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato sauce",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onions 10 minutes.",
+    "Grill sausages 12 minutes.",
+    "Serve in bread with onion and sauce."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Anzac Biscuits",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Oat and coconut biscuits with golden syrup.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 20,
+   "ingredients": [
+    {
+     "name": "Rolled oats",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 125,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Golden syrup",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bicarbonate",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix oats, flour, coconut and sugar.",
+    "Melt butter and syrup.",
+    "Combine and bake at 170C for 15 minutes."
+   ],
+   "kcalPerServing": 120
+  },
+  {
+   "name": "Barramundi",
+   "aliases": [
+    "Grilled barramundi"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood",
+    "grill",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Pan-fried barramundi fillet with lemon and herbs.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Barramundi fillets",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Season the fish.",
+    "Fry skin-side down 5 minutes.",
+    "Flip and cook 3 minutes.",
+    "Serve with lemon butter."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Fish and Chips",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "fried",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Battered fish with thick chips.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish fillets",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beer-free soda water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cut potatoes into chips.",
+    "Fry chips for 8 minutes.",
+    "Dip fish in batter and fry 6 minutes."
+   ],
+   "kcalPerServing": 780
+  },
+  {
+   "name": "Lamb Roast",
+   "aliases": [
+    "Sunday roast lamb"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "baked",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-roasted lamb leg with potatoes and rosemary.",
+   "prepMin": 20,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb leg",
+     "amount": 2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Rosemary",
+     "amount": 4,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Stud lamb with garlic and rosemary.",
+    "Roast at 180C for 2 hours.",
+    "Roast potatoes alongside."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Barbecued Prawns",
+   "aliases": [
+    "Shrimp on the barbie"
+   ],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "grill",
+    "quick"
+   ],
+   "spiceLevel": 1,
+   "description": "Garlic butter prawns grilled in their shells.",
+   "prepMin": 10,
+   "cookMin": 6,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "King prawns",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Butterfly prawns.",
+    "Grill 3 minutes per side.",
+    "Dress with garlic butter."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Kangaroo Steak",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "grill"
+   ],
+   "spiceLevel": 0,
+   "description": "Lean kangaroo fillet seared and rested.",
+   "prepMin": 10,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Kangaroo fillet",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Native pepperberry",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Season the meat.",
+    "Sear 3 minutes each side.",
+    "Rest 5 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Sausage Rolls",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "pork",
+    "baked",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Puff pastry rolls filled with seasoned sausage mince.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Puff pastry",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Pork mince",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix mince, onion, crumbs.",
+    "Roll in pastry and slice.",
+    "Bake at 200C for 25 minutes."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Fairy Bread",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "quick",
+    "sweet",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Buttered white bread covered with hundreds and thousands.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White bread",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sprinkles",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Butter bread.",
+    "Cover with sprinkles.",
+    "Cut into triangles."
+   ],
+   "kcalPerServing": 130
+  },
+  {
+   "name": "Pumpkin Soup",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "vegetarian",
+    "comfort",
+    "soup"
+   ],
+   "spiceLevel": 0,
+   "description": "Smooth roast pumpkin soup.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pumpkin",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Stock",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cream",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Roast pumpkin 25 minutes.",
+    "Sauté onion.",
+    "Simmer with stock 10 minutes.",
+    "Blend."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Chiko Roll",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Deep-fried rolled snack of cabbage, beef and barley.",
+   "prepMin": 40,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Spring roll wrapper",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef mince",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Barley",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Celery",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook mince, cabbage, barley 15 minutes.",
+    "Fill wrappers and roll.",
+    "Deep fry 8 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Lemon Myrtle Cheesecake",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked cheesecake flavoured with Australian lemon myrtle.",
+   "prepMin": 30,
+   "cookMin": 50,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Cream cheese",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Biscuit crumbs",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lemon myrtle",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Press crumbs and butter into a tin.",
+    "Beat filling.",
+    "Bake at 160C for 50 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Golden Syrup Dumplings",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft dumplings poached in golden syrup sauce.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Self-raising flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 120,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Golden syrup",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Make dumplings from flour, butter, milk.",
+    "Simmer syrup and water.",
+    "Poach dumplings for 20 minutes."
+   ],
+   "kcalPerServing": 410
+  },
+  {
+   "name": "Tim Tam Slam",
+   "aliases": [
+    "Tim Tam"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Chocolate biscuit used as a straw for hot milk.",
+   "prepMin": 2,
+   "cookMin": 1,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Chocolate biscuit",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Hot milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Bite corners.",
+    "Dip and sip the milk through."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Passionfruit Slice",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Biscuit slice with passionfruit cream.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Biscuit base",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Condensed milk",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Passionfruit",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Press base.",
+    "Mix condensed milk, butter, pulp.",
+    "Chill 4 hours."
+   ],
+   "kcalPerServing": 240
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Lemon Lime and Bitters",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Lemonade and lime cordial with dashes of alcohol-free bitters.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Lemonade",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lime cordial",
+     "amount": 30,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Bitters (alcohol-free)",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Pour lime cordial and bitters into a tall glass.",
+    "Add ice and top with lemonade, stir briefly."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  },
+  {
+   "name": "Iced Coffee",
+   "aliases": [
+    "Aussie iced coffee"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold coffee with milk and ice cream.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Cold coffee",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ice cream",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Brew strong coffee and chill for 30 minutes.",
+    "Pour over ice with milk and top with a scoop of ice cream."
+   ],
+   "kcalPerServing": 220,
+   "isHot": false
+  },
+  {
+   "name": "Flat White",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Espresso with silky microfoam milk.",
+   "prepMin": 5,
+   "cookMin": 3,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Espresso",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pull a double shot of espresso into a cup.",
+    "Steam milk for 40 seconds to a velvety microfoam and pour over the shot."
+   ],
+   "kcalPerServing": 80,
+   "isHot": true
+  },
+  {
+   "name": "Milo",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Malted chocolate powder drink.",
+   "prepMin": 2,
+   "cookMin": 2,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Milo powder",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Hot milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Spoon Milo powder into a mug and add a splash of hot milk.",
+    "Stir into a paste, then top up with hot milk and stir for 30 seconds."
+   ],
+   "kcalPerServing": 190,
+   "isHot": true
+  }
+ ]
+}

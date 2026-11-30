@@ -1,0 +1,1312 @@
+{
+ "foods": [
+  {
+   "name": "Halloumi Grill",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "grill",
+    "dairy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Grilled halloumi cheese, squeaky, salty and golden.",
+   "prepMin": 5,
+   "cookMin": 6,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Halloumi",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Watermelon",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Slice the halloumi.",
+    "Grill for 3 minutes per side.",
+    "Serve with lemon and watermelon."
+   ],
+   "kcalPerServing": 420,
+   "signature": true
+  },
+  {
+   "name": "Souvlaki",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "grill"
+   ],
+   "spiceLevel": 0,
+   "description": "Skewered grilled pork, lemon and oregano.",
+   "prepMin": 20,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork loin",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oregano",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Pitta bread",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate the pork cubes in lemon, oil and oregano for 1 hour.",
+    "Thread onto skewers.",
+    "Grill for 12 minutes, turning.",
+    "Serve in pitta."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Kleftiko",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "baked",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-baked lamb with potatoes, lemon and herbs.",
+   "prepMin": 20,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb leg",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oregano",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rub the lamb with garlic, oregano, lemon and oil.",
+    "Wrap in parchment and foil with potatoes.",
+    "Bake at 160C for 3 hours until falling apart."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Loukoumades",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried",
+    "dessert"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried dough puffs with honey and cinnamon.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Warm water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix the batter and rest for 45 minutes.",
+    "Drop spoonfuls into hot oil and fry for 4 minutes until golden.",
+    "Drizzle with honey and cinnamon."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Sheftalia",
+   "aliases": [
+    "Cypriot sausage"
+   ],
+   "category": "street",
+   "tags": [
+    "pork",
+    "grill",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Minced pork and lamb with onion and parsley wrapped in caul fat and grilled.",
+   "prepMin": 25,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Caul fat",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix mince with onion and parsley.",
+    "Wrap into small parcels in caul fat.",
+    "Grill for 12 to 15 minutes."
+   ],
+   "kcalPerServing": 470
+  },
+  {
+   "name": "Stifado",
+   "aliases": [
+    "Beef stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Beef braised with small onions, tomatoes and cinnamon.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Small onions",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown beef for 10 minutes.",
+    "Add onions, tomatoes, garlic, cinnamon and 300 ml water.",
+    "Simmer for 1.5 hours."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Afelia",
+   "aliases": [
+    "Pork with coriander seeds"
+   ],
+   "category": "main",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 1,
+   "description": "Pork cubes simmered with crushed coriander seed and red wine alternative.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork shoulder",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coriander seeds",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Grape juice",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown pork for 10 minutes.",
+    "Add crushed coriander and grape juice.",
+    "Simmer covered for 50 minutes."
+   ],
+   "kcalPerServing": 550
+  },
+  {
+   "name": "Tavas",
+   "aliases": [
+    "Lamb and onion casserole"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "baked"
+   ],
+   "spiceLevel": 1,
+   "description": "Lamb baked in a clay dish with onions, tomatoes and cinnamon.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb shoulder",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Layer lamb, onions and tomatoes in a clay dish.",
+    "Add 200 ml water and cinnamon.",
+    "Bake at 180C for 2 hours."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Loukanika",
+   "aliases": [
+    "Cypriot sausages"
+   ],
+   "category": "main",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 1,
+   "description": "Smoked pork sausages scented with coriander.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Loukanika sausage",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pan-fry the sausages 12 minutes.",
+    "Serve with lemon."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Tashinopita",
+   "aliases": [
+    "Tahini pie"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegan",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Rolled yeast bread filled with tahini, cinnamon and sugar.",
+   "prepMin": 60,
+   "cookMin": 25,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tahini",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough and rise 1 hour.",
+    "Spread with tahini mix and roll.",
+    "Bake at 190C for 25 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Koupepia",
+   "aliases": [
+    "Stuffed vine leaves"
+   ],
+   "category": "main",
+   "tags": [
+    "rice"
+   ],
+   "spiceLevel": 1,
+   "description": "Vine leaves filled with rice, mince and herbs.",
+   "prepMin": 40,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Vine leaves",
+     "amount": 40,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix filling.",
+    "Roll in leaves.",
+    "Simmer in water and lemon for 45 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Hummus",
+   "aliases": [
+    "Cypriot hummus"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Chickpeas blended with tahini, lemon and garlic.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chickpeas",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tahini",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 1,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend everything until smooth.",
+    "Serve with olive oil."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Tahini Dip",
+   "aliases": [
+    "Tahini sauce"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Tahini loosened with lemon and garlic.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tahini",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 1,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Crush the garlic with a pinch of salt and squeeze the lemon juice.",
+    "Whisk the tahini with the lemon juice and garlic, then add the water a little at a time, whisking for about 3 minutes until smooth and creamy.",
+    "Season to taste and rest for 10 minutes before serving with pitta."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Cyprus Salad",
+   "aliases": [
+    "Horiatiki",
+    "Village salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "vegetarian",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Tomato, cucumber, onion and olives with feta and olive oil.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tomato",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Feta",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Chop vegetables.",
+    "Top with feta and dress with oil."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Fasolia",
+   "aliases": [
+    "Black-eyed peas"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Black-eyed peas cooked with olive oil, lemon and greens.",
+   "prepMin": 10,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Black-eyed peas",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chard",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer peas 30 minutes.",
+    "Add chard for 10 minutes.",
+    "Dress with oil and lemon."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Pourgouri",
+   "aliases": [
+    "Bulgur pilaf"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Cracked wheat cooked with vermicelli and onion.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Bulgur",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Fry onion 5 minutes.",
+    "Add bulgur and water.",
+    "Cook 15 minutes."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Trahana Soup",
+   "aliases": [
+    "Tarhana soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Fermented wheat and yogurt soup with halloumi.",
+   "prepMin": 5,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Trahana",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Stock",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Halloumi",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil stock.",
+    "Stir in trahana for 15 minutes.",
+    "Top with halloumi."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Avgolemono",
+   "aliases": [
+    "Lemon-egg soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Chicken and rice soup finished with egg and lemon.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken stock",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer rice in stock for 15 minutes.",
+    "Whisk eggs and lemon and temper in."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Kolokotes",
+   "aliases": [
+    "Pumpkin pies"
+   ],
+   "category": "snack",
+   "tags": [
+    "baked",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Pastry pockets with pumpkin, bulgur and raisins.",
+   "prepMin": 40,
+   "cookMin": 35,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bulgur",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook filling.",
+    "Fill dough.",
+    "Bake 180C for 30 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Glyko tou Koutaliou",
+   "aliases": [
+    "Spoon sweets"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Preserved fruit sweets in syrup.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Green walnuts or figs",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer fruit in syrup for 50 minutes.",
+    "Cool in the syrup."
+   ],
+   "kcalPerServing": 140
+  },
+  {
+   "name": "Soutzoukos",
+   "aliases": [
+    "Grape and nut candy"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Almond strings dipped in thick grape must.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Almonds",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Grape juice",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Reduce juice with flour 25 minutes.",
+    "Dip strung almonds.",
+    "Dry for days."
+   ],
+   "kcalPerServing": 160
+  },
+  {
+   "name": "Daktyla",
+   "aliases": [
+    "Syrup pastry"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried pastry fingers filled with nuts in syrup.",
+   "prepMin": 30,
+   "cookMin": 30,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Phyllo",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fill and roll phyllo.",
+    "Bake 180C for 25 minutes.",
+    "Pour over syrup."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Zalatina",
+   "aliases": [
+    "Pork jelly"
+   ],
+   "category": "snack",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold set pork terrine.",
+   "prepMin": 20,
+   "cookMin": 180,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Pork head meat",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer 3 hours.",
+    "Set in a mold."
+   ],
+   "kcalPerServing": 230
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Soumada",
+   "aliases": [
+    "Almond drink"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Almond-flavoured syrup diluted with cold water.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Soumada syrup",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Dilute syrup.",
+    "Serve over ice."
+   ],
+   "kcalPerServing": 170,
+   "isHot": false
+  },
+  {
+   "name": "Cyprus Coffee",
+   "aliases": [
+    "Greek coffee"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Finely ground coffee boiled in a small pot.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Fine coffee",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Heat all slowly until foam rises.",
+    "Pour and let settle."
+   ],
+   "kcalPerServing": 30,
+   "isHot": true
+  },
+  {
+   "name": "Lemonade Cyprus",
+   "aliases": [
+    "Cypriot lemonade"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh lemonade.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lemons",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix and chill."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  },
+  {
+   "name": "Rose Water Drink",
+   "aliases": [
+    "Triantafyllo drink"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Rose water with sugar and water.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rose water",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix and chill."
+   ],
+   "kcalPerServing": 60,
+   "isHot": false
+  }
+ ]
+}

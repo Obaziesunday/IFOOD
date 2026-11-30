@@ -4,7 +4,6 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../core/l10n.dart';
-import '../core/theme.dart';
 import '../models/country.dart';
 import '../state/content_provider.dart';
 import 'home_screen.dart';
@@ -17,8 +16,11 @@ Future<Country?> pickCountry(BuildContext context) => Navigator.of(context)
 
 /// Every country in the world: searchable, filterable by region, paginated.
 class AllCountriesScreen extends StatefulWidget {
-  const AllCountriesScreen({super.key, this.pickMode = false});
+  const AllCountriesScreen({super.key, this.pickMode = false, this.asTab = false});
   final bool pickMode;
+
+  /// Shown as the "Countries" tab of the bottom bar (no back arrow).
+  final bool asTab;
   @override
   State<AllCountriesScreen> createState() => _AllCountriesScreenState();
 }
@@ -89,7 +91,7 @@ class _AllCountriesScreenState extends State<AllCountriesScreen> {
     final t = Theme.of(context);
     final total = context.read<ContentProvider>().countries.length;
     return Scaffold(
-      appBar: AppBar(title: Text(context.tr(widget.pickMode ? 'pick_a_country_title' : 'all_countries_title', {'n': total}))),
+      appBar: AppBar(automaticallyImplyLeading: !widget.asTab, title: Text(context.tr(widget.pickMode ? 'pick_a_country_title' : 'all_countries_title', {'n': total}))),
       body: CustomScrollView(controller: _scroll, slivers: [
         SliverToBoxAdapter(
           child: Padding(
@@ -165,14 +167,8 @@ class _AllCountriesScreenState extends State<AllCountriesScreen> {
                     child: Text(c.flagEmoji, style: const TextStyle(fontSize: 24)),
                   ),
                   title: Text(c.localizedName(context.lang), style: t.textTheme.titleSmall),
-                  subtitle: Text('${c.greeting} · ${c.greetingMeaning}', maxLines: 1, overflow: TextOverflow.ellipsis),
-                  trailing: c.signature
-                      ? Container(
-                          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
-                          decoration: BoxDecoration(color: kBrandSecondary.withValues(alpha: 0.25), borderRadius: BorderRadius.circular(8)),
-                          child: Text('⭐ ${context.tr('badge_signature')}', style: t.textTheme.labelSmall),
-                        )
-                      : Text('⏳ ${context.tr('badge_coming_soon')}', style: t.textTheme.labelSmall),
+                  subtitle: Text(countryDishLine(context, c), maxLines: 2, overflow: TextOverflow.ellipsis),
+                  trailing: const Icon(Icons.chevron_right_rounded),
                   onTap: () => _open(c),
                 ),
               );
@@ -183,3 +179,9 @@ class _AllCountriesScreenState extends State<AllCountriesScreen> {
     );
   }
 }
+
+/// "24 dishes • Signature: Jollof Rice"
+String countryDishLine(BuildContext context, Country c) => [
+      context.tr('n_dishes', {'n': c.dishCount}),
+      if (c.signatureDishName != null) context.tr('signature_colon', {'dish': c.signatureDishName!}),
+    ].join(' • ');

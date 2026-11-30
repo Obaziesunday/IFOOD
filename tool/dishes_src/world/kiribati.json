@@ -1,0 +1,647 @@
+{
+ "foods": [
+  {
+   "name": "Fish in Coconut Cream",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Reef fish baked with taro leaves and coconut cream, a staple island combination.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Taro leaves",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Reef fish fillets",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Wrap leaves with coconut cream, onion and garlic in foil.",
+    "Bake at 180C for 60 minutes."
+   ],
+   "kcalPerServing": 380,
+   "signature": true
+  },
+  {
+   "name": "Grilled Fish with Coconut",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "grill",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh reef fish grilled and served with grated coconut.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Whole reef fish",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Grated coconut",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Rub the fish with salt and lime.",
+    "Grill for 15 minutes, turning once.",
+    "Serve with coconut and onion."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Breadfruit",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Starchy breadfruit roasted or boiled as a staple.",
+   "prepMin": 10,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Breadfruit",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Roast the breadfruit for 45 minutes.",
+    "Peel, slice and serve with coconut cream."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Rice with Fish and Taro",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "fish",
+    "rice"
+   ],
+   "spiceLevel": 0,
+   "description": "A simple plate of rice, fish and boiled taro.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fish fillet",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Taro",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the taro for 20 minutes.",
+    "Cook the rice for 15 minutes.",
+    "Poach the fish in coconut milk for 8 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Coconut Pudding",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "vegan",
+    "sweet",
+    "dessert"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft coconut and pandanus pudding.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cornflour",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Grated coconut",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat coconut milk with sugar for 5 minutes.",
+    "Add the cornflour and cook for 8 minutes.",
+    "Chill for 2 hours."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Babai (Giant Swamp Taro)",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled or baked giant swamp taro, the prized staple of the atolls.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Giant swamp taro or taro",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Peel and cut the taro into chunks.",
+    "Boil for 60 minutes until tender, or bake wrapped in leaves.",
+    "Serve with coconut cream."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Kamaimai (Coconut Sap Syrup)",
+   "aliases": [
+    "Te Kamaimai"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "A thick sweet syrup made by boiling down fresh coconut toddy sap, eaten with breadfruit or pandanus.",
+   "prepMin": 5,
+   "cookMin": 120,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Fresh coconut sap or coconut water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Coconut meat",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer the fresh unfermented sap for 2 hours until syrupy.",
+    "Cool and serve in spoonfuls over coconut or breadfruit."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Pandanus Paste (Te Kabubu)",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "A dried, preserved sweet pandanus fruit paste that stores for months.",
+   "prepMin": 30,
+   "cookMin": 120,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Pandanus fruit",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sea salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil and strain the pandanus juice for 30 minutes.",
+    "Reduce slowly over low heat for 90 minutes until thick.",
+    "Spread out and dry."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Grilled Tuna with Lime",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood",
+    "grill",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh-caught tuna grilled over coconut husk fire with lime.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tuna steaks",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Rub the tuna with salt and coconut oil.",
+    "Grill for 4 minutes per side.",
+    "Serve with lime."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Kiribati Fish Soup",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "fish",
+    "seafood"
+   ],
+   "spiceLevel": 0,
+   "description": "Light fish and coconut broth with local greens.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Reef fish",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spinach",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer the onion and water for 5 minutes.",
+    "Add the fish and coconut milk and simmer for 15 minutes.",
+    "Add greens for 3 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Coconut Crab",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled or baked coconut crab, a festive delicacy on the outer islands.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Coconut crab",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the crab in salted water for 30 minutes.",
+    "Crack the shell.",
+    "Serve with warmed garlic coconut milk."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Pit-Roasted Pork",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "festive",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Pork wrapped in leaves and baked on hot stones in an earth oven for feasts.",
+   "prepMin": 60,
+   "cookMin": 180,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Pork shoulder",
+     "amount": 3,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rub the pork with salt and wrap in banana leaves.",
+    "Roast on hot stones or in a covered 160C oven for 3 hours.",
+    "Serve with coconut milk."
+   ],
+   "kcalPerServing": 560
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Fresh Coconut Water",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Straight from the young coconut.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Young coconut",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Open the coconut.",
+    "Add a squeeze of lime."
+   ],
+   "kcalPerServing": 45,
+   "isHot": false,
+   "category": "drink"
+  },
+  {
+   "name": "Coconut Milk Drink",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "sweet",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweetened coconut milk, a simple island refreshment.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Stir the coconut milk, water and sugar until dissolved.",
+    "Chill for 20 minutes and serve."
+   ],
+   "kcalPerServing": 170,
+   "isHot": false,
+   "category": "drink"
+  }
+ ]
+}

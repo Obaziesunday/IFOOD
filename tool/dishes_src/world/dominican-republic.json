@@ -1,0 +1,1213 @@
+{
+ "foods": [
+  {
+   "name": "La Bandera Dominicana",
+   "aliases": [
+    "La bandera",
+    "Rice, beans and stewed meat"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "The Dominican national plate: white rice, red beans, stewed meat, salad and fried plantain.",
+   "prepMin": 25,
+   "cookMin": 70,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Red beans",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sofrito",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Green plantains",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage salad",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer beans 60 minutes with sofrito.",
+    "Stew chicken with onion and tomato 35 minutes.",
+    "Cook rice.",
+    "Fry plantains and plate everything."
+   ],
+   "kcalPerServing": 750,
+   "signature": true
+  },
+  {
+   "name": "Sancocho",
+   "aliases": [
+    "Sancocho dominicano"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "chicken",
+    "comfort",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Seven-meat root vegetable stew with yuca, plantain, yautía and corn.",
+   "prepMin": 30,
+   "cookMin": 120,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pork",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Yuca",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green plantains",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Yautía",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Corn cobs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown meats.",
+    "Add water and simmer 60 minutes.",
+    "Add roots and corn 40 minutes.",
+    "Finish with cilantro."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Mangú",
+   "aliases": [
+    "Mangu",
+    "Mashed plantain"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled green plantains mashed with butter and topped with pickled red onion.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green plantains",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Red onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil plantains 20 minutes.",
+    "Mash with butter and cooking water.",
+    "Top with onion sautéed in vinegar."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Pollo Guisado",
+   "aliases": [
+    "Stewed chicken"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken stewed in tomato, onion and peppers.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bell pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oregano",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown chicken.",
+    "Add vegetables and paste and 300 ml water.",
+    "Simmer 35 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Habichuelas con Dulce",
+   "aliases": [
+    "Sweet creamed beans"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Lent dessert of sweet red beans with coconut milk, sweet potato and milk.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Red beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sweet potato",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Evaporated milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cook beans 60 minutes and blend.",
+    "Add milk and potato and sugar, simmer 30 minutes.",
+    "Serve with cookies."
+   ],
+   "kcalPerServing": 390
+  },
+  {
+   "name": "Mofongo",
+   "aliases": [
+    "Mofongo dominicano"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried green plantain mashed with garlic and chicharrón.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green plantains",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chicharrón",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry plantain 5 minutes.",
+    "Mash with garlic, pork and oil in a mortar.",
+    "Shape."
+   ],
+   "kcalPerServing": 600
+  },
+  {
+   "name": "Tres Golpes",
+   "aliases": [
+    "Three hits"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Mangú with fried egg, cheese and salami.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Mangú",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fried cheese",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salami",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Fry cheese and salami.",
+    "Fry eggs.",
+    "Serve with mangú."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Chicharrón de Pollo",
+   "aliases": [
+    "Fried chicken bites"
+   ],
+   "category": "snack",
+   "tags": [
+    "chicken",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Marinated fried chicken pieces.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate 30 minutes.",
+    "Dust.",
+    "Fry 12 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Locrio",
+   "aliases": [
+    "Locrio de pollo"
+   ],
+   "category": "rice",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Dominican one-pot rice with chicken and annatto.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Annatto",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown chicken with onion and paste.",
+    "Add rice and water 700 ml.",
+    "Cook 25 minutes."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Moro de Guandules",
+   "aliases": [
+    "Moro with pigeon peas"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice cooked with pigeon peas and coconut milk.",
+   "prepMin": 10,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pigeon peas",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sofrito",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook sofrito and peas.",
+    "Add rice and coconut milk, 400 ml water.",
+    "Simmer 25 minutes."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Pica Pollo",
+   "aliases": [
+    "Dominican fried chicken"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Crisp Dominican fried chicken with tostones.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate.",
+    "Dredge.",
+    "Fry 12 minutes."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Chivo Guisado",
+   "aliases": [
+    "Goat stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "goat"
+   ],
+   "spiceLevel": 1,
+   "description": "Slow-stewed goat in a tomato and oregano sauce.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Goat meat",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oregano",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate.",
+    "Brown.",
+    "Simmer 100 minutes."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Pastelón de Plátano Maduro",
+   "aliases": [
+    "Plantain lasagna"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Layers of sweet plantain with minced beef and cheese.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Ripe plantains",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cheese",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sofrito",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry plantain.",
+    "Layer with picadillo and cheese.",
+    "Bake at 190C for 30 minutes."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Yaniqueques",
+   "aliases": [
+    "Johnny cakes"
+   ],
+   "category": "street",
+   "tags": [
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp fried dough from the beach stalls.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix dough.",
+    "Roll thin.",
+    "Fry 3 minutes."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Quipe",
+   "aliases": [
+    "Dominican kibbeh"
+   ],
+   "category": "snack",
+   "tags": [
+    "beef",
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Cracked-wheat and beef croquettes from Lebanese immigrants.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Bulgur",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak bulgur.",
+    "Mix with beef and onion.",
+    "Shape and fry 5 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Arepa Dominicana",
+   "aliases": [
+    "Cornmeal sweet cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked cornmeal and coconut cake.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix batter.",
+    "Bake 45 minutes at 180C."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Dulce de Leche Cortada",
+   "aliases": [
+    "Curdled milk sweet"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Curdled milk caramelised with sugar and cinnamon.",
+   "prepMin": 5,
+   "cookMin": 60,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Combine in a pot.",
+    "Simmer 60 minutes stirring until thick."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Majarete",
+   "aliases": [
+    "Corn pudding"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Cornmeal and coconut milk pudding.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Fresh corn",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Blend corn and milk.",
+    "Simmer 25 minutes.",
+    "Chill."
+   ],
+   "kcalPerServing": 280
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Morir Soñando",
+   "aliases": [
+    "Dying dream"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Orange juice shaken with milk and sugar over ice.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Orange juice",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "cup",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Mix all.",
+    "Serve over ice."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Jugo de Chinola",
+   "aliases": [
+    "Passion fruit juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh passion fruit juice.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Passion fruit",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend with a little water.",
+    "Strain and sweeten."
+   ],
+   "kcalPerServing": 120
+  },
+  {
+   "name": "Jugo de Tamarindo",
+   "aliases": [
+    "Tamarind drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Tamarind pulp juice.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 6,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Tamarind pulp",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer pulp with water 10 minutes.",
+    "Strain and chill 1 hour."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Avena Fría",
+   "aliases": [
+    "Cold oat drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Oat milk with cinnamon.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Oats",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer oats, milk and cinnamon 12 minutes.",
+    "Blend, strain and chill."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Café Dominicano",
+   "aliases": [
+    "Dominican coffee"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong sweet coffee.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the water.",
+    "Add coffee, steep 3 minutes and sweeten."
+   ],
+   "kcalPerServing": 60
+  }
+ ]
+}

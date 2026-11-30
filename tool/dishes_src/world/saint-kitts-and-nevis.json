@@ -1,0 +1,1011 @@
+{
+ "foods": [
+  {
+   "name": "Stewed Saltfish with Spicy Plantains",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "comfort"
+   ],
+   "spiceLevel": 2,
+   "description": "The national dish: salted cod stewed with tomatoes and peppers, with spicy fried plantain.",
+   "prepMin": 20,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Salted cod, soaked",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ripe plantains",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak cod overnight, boil for 10 minutes, and flake.",
+    "Fry onion and tomatoes with scotch bonnet for 8 minutes, add cod, cook 10 minutes.",
+    "Fry plantain slices for 3 minutes per side."
+   ],
+   "kcalPerServing": 480,
+   "signature": true
+  },
+  {
+   "name": "Goat Water",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "goat",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "The national stew of goat with breadfruit, dumplings and cloves.",
+   "prepMin": 25,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Goat meat",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Breadfruit",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Whole cloves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Hot pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Brown the goat in a pot 10 minutes.",
+    "Add the onion, tomatoes, thyme, cloves and water.",
+    "Simmer 75 minutes until tender.",
+    "Add breadfruit and pepper and cook 20 minutes."
+   ],
+   "kcalPerServing": 460
+  },
+  {
+   "name": "Conch Fritters",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "seafood",
+    "fried",
+    "street-food",
+    "quick"
+   ],
+   "spiceLevel": 1,
+   "description": "Crisp conch fritters with peppers and onion.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Conch meat minced",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Green bell pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix conch with chopped pepper and onion.",
+    "Stir in flour, egg, baking powder, salt and 100 ml water.",
+    "Heat oil to 175C.",
+    "Fry spoonfuls 3 minutes per side."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Johnny Cakes",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "fried",
+    "vegetarian",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Golden fried dough rounds, split and filled or served with saltfish.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix dry ingredients and water into a dough, rest for 10 minutes.",
+    "Shape into rounds.",
+    "Fry for 3 minutes per side."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Coconut Rice and Peas",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Fluffy rice cooked in coconut milk with pigeon peas.",
+   "prepMin": 10,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Long grain rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pigeon peas, cooked",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 1,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Fry onion for 3 minutes.",
+    "Add rice, peas, thyme, coconut milk and water.",
+    "Cover and cook for 25 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Pepper Pot",
+   "aliases": [
+    "Kittitian Pepperpot"
+   ],
+   "category": "stew",
+   "tags": [
+    "pork",
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 2,
+   "description": "Slow-simmered stew of meat and vegetables with cassareep and hot pepper.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cassareep",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 4,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown the meats 10 minutes.",
+    "Add cassareep, onion, thyme, chilli, cinnamon and water.",
+    "Simmer 100 minutes until tender."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Stewed Pork with Dumplings",
+   "aliases": [
+    "Pork and Dumplings"
+   ],
+   "category": "stew",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Salted pork stewed with spinners.",
+   "prepMin": 20,
+   "cookMin": 80,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Salted pork",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer pork with onion, thyme and tomato 50 minutes.",
+    "Roll flour and water dumplings.",
+    "Add and cook 15 minutes."
+   ],
+   "kcalPerServing": 610
+  },
+  {
+   "name": "Cook-up Rice",
+   "aliases": [
+    "Cookup"
+   ],
+   "category": "rice",
+   "tags": [
+    "comfort",
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "One-pot rice with pigeon peas, chicken and coconut milk.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pigeon peas",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown chicken 8 minutes.",
+    "Add peas, onion, thyme, milk and water.",
+    "Add rice and simmer 25 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Fried Jackfish",
+   "aliases": [
+    "Fried Jack Fish"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Small jack fish seasoned and fried.",
+   "prepMin": 15,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Jackfish",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh thyme",
+     "amount": 2,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Clean the fish and season with garlic, thyme, lime and salt 20 minutes.",
+    "Dredge in flour.",
+    "Heat oil to 175C.",
+    "Fry 5 minutes per side."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Saltfish Cakes",
+   "aliases": [
+    "Fish Cakes"
+   ],
+   "category": "snack",
+   "tags": [
+    "fish",
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Fried saltfish fritters with scallion and pepper.",
+   "prepMin": 30,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Saltfish soaked",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh thyme",
+     "amount": 2,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the fish 10 minutes and flake.",
+    "Mix with flour, onions, thyme, minced pepper, baking powder and 150 ml water.",
+    "Heat oil to 175C.",
+    "Fry spoonfuls 3 minutes per side."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Coconut Tart",
+   "aliases": [
+    "Coconut Turnover"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Pastry turnover filled with spiced grated coconut.",
+   "prepMin": 40,
+   "cookMin": 25,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Coconut",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Make dough.",
+    "Cook coconut with sugar 8 minutes.",
+    "Fill and bake 20 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Callaloo Soup",
+   "aliases": [
+    "Kittitian Callaloo"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Dasheen leaf soup with okra and coconut.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Callaloo leaves",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Okra",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salted pork",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    }
+   ],
+   "steps": [
+    "Simmer the pork in 600 ml water 15 minutes.",
+    "Add onion, garlic, okra and callaloo.",
+    "Cook 25 minutes and add coconut milk and thyme.",
+    "Cook 5 minutes and blend roughly."
+   ],
+   "kcalPerServing": 220
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Ginger Beer",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Zingy, alcohol-free fresh ginger beer.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Ginger, peeled",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Limes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blend ginger with 500 ml water and strain.",
+    "Boil sugar with remaining water for 5 minutes.",
+    "Combine, add lime juice and chill."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Soursop Juice",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Creamy soursop pulp blended with milk and a little sugar.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ripe soursops",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Remove seeds from the pulp.",
+    "Blend with water and sugar.",
+    "Strain and serve over ice."
+   ],
+   "kcalPerServing": 150,
+   "isHot": false
+  },
+  {
+   "name": "Mauby",
+   "aliases": [
+    "Mauby Drink"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Bittersweet spiced bark drink.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Mauby bark",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Aniseed",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the bark, cinnamon and aniseed in water 15 minutes.",
+    "Cool and strain.",
+    "Stir in sugar.",
+    "Chill 2 hours."
+   ],
+   "kcalPerServing": 100,
+   "isHot": false
+  },
+  {
+   "name": "Sea Moss Drink",
+   "aliases": [
+    "Irish Moss"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Seaweed, milk and nutmeg drink.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried sea moss",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Whole milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ground nutmeg",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Rinse and soak the moss 1 hour.",
+    "Boil in the water 20 minutes.",
+    "Blend with milk, sugar and nutmeg.",
+    "Chill 1 hour."
+   ],
+   "kcalPerServing": 190,
+   "isHot": false
+  },
+  {
+   "name": "Sorrel Drink",
+   "aliases": [
+    "Hibiscus Drink"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Hibiscus and ginger Christmas drink.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried sorrel",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Whole cloves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil the water with ginger and cloves 5 minutes.",
+    "Add the sorrel and steep 15 minutes.",
+    "Strain and sweeten.",
+    "Chill 2 hours."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  }
+ ]
+}

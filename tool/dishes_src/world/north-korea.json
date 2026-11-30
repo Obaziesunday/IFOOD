@@ -1,0 +1,1609 @@
+{
+ "foods": [
+  {
+   "name": "Pyongyang Naengmyeon",
+   "aliases": [
+    "Naengmyeon"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "refreshing"
+   ],
+   "spiceLevel": 1,
+   "description": "Cold buckwheat noodles in a chilled, tangy beef and radish broth, the signature dish of Pyongyang.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Buckwheat noodles",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cold beef broth",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Korean radish, sliced",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Hard-boiled egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pear, sliced",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mustard",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer beef bones in water for 60 minutes, strain and chill the broth.",
+    "Season the cold broth with vinegar and salt.",
+    "Boil noodles for 3 minutes, rinse in cold water.",
+    "Top with radish, pear and egg, and pour on the broth."
+   ],
+   "kcalPerServing": 420,
+   "signature": true
+  },
+  {
+   "name": "Bibimbap",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "healthy",
+    "rice",
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Rice topped with seasoned vegetables, beef and egg, mixed with gochujang.",
+   "prepMin": 25,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cooked rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef, thin strips",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Spinach",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Gochujang",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blanch spinach and sprouts for 2 minutes each and season with sesame oil.",
+    "Stir-fry carrot for 3 minutes and beef for 5 minutes.",
+    "Fry the eggs for 3 minutes.",
+    "Arrange over rice with gochujang and mix before eating."
+   ],
+   "kcalPerServing": 540
+  },
+  {
+   "name": "Pyongyang Mandu",
+   "aliases": [
+    "Mandu"
+   ],
+   "category": "street",
+   "tags": [
+    "pork",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Large steamed dumplings stuffed with pork, tofu and kimchi.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Firm tofu",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Kimchi, chopped",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead flour with 120 ml water and rest for 20 minutes.",
+    "Mix pork, crumbled tofu, kimchi, garlic and soy.",
+    "Roll rounds, fill and seal.",
+    "Steam for 15 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Kimchi",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "spicy",
+    "quick"
+   ],
+   "spiceLevel": 2,
+   "description": "Spicy, tangy fermented napa cabbage, found on every Korean table.",
+   "prepMin": 30,
+   "cookMin": 0,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Napa cabbage",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coarse salt",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Gochugaru chilli flakes",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger, grated",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Salt the cabbage and leave for 2 hours, then rinse and drain.",
+    "Mix chilli, garlic, ginger and fish sauce into a paste.",
+    "Rub between the leaves, pack into a jar and ferment at room temperature for 2 days, then chill."
+   ],
+   "kcalPerServing": 30
+  },
+  {
+   "name": "Tteokguk",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Clear beef broth with sliced rice cakes, eaten to welcome the new year.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sliced rice cakes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef brisket",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer the beef with garlic in water for 30 minutes, then shred.",
+    "Soak the rice cakes for 20 minutes and add to the broth for 6 minutes.",
+    "Pour in beaten eggs and cook for 1 minute. Top with beef and spring onion."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Pyongyang Onban",
+   "aliases": [
+    "Rice in broth"
+   ],
+   "category": "rice",
+   "tags": [
+    "soup"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm rice served in a clear beef and chicken broth with mushrooms and sliced meat.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chicken broth",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Shiitake mushroom",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer beef in broth 25 minutes and slice.",
+    "Add mushrooms and soy.",
+    "Ladle over rice with onion."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Hamhung Naengmyeon",
+   "aliases": [
+    "Hamhung cold noodles"
+   ],
+   "category": "main",
+   "tags": [
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Chewy starch noodles in a spicy gochujang dressing with raw fish or beef.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sweet potato starch noodles",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Gochujang",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pear",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sesame oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil noodles 4 minutes and rinse cold.",
+    "Mix sauce with gochujang, pear, vinegar and oil.",
+    "Toss with noodles and top with egg and cucumber."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Dak Gomtang",
+   "aliases": [
+    "Chicken soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "chicken",
+    "soup"
+   ],
+   "spiceLevel": 0,
+   "description": "Rich clear chicken soup with garlic, ginger and spring onion.",
+   "prepMin": 15,
+   "cookMin": 75,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 8,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil chicken, garlic and ginger in water 60 minutes.",
+    "Shred and return to soup with rice for 12 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Oi Naengguk",
+   "aliases": [
+    "Cold cucumber soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegetarian",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled cucumber soup with vinegar and sesame.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cucumber",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sesame seeds",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cold water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Slice cucumber thin.",
+    "Mix with other ingredients and chill 30 minutes."
+   ],
+   "kcalPerServing": 40
+  },
+  {
+   "name": "Bossam Kimchi",
+   "aliases": [
+    "Kaesong wrapped kimchi"
+   ],
+   "category": "side",
+   "tags": [
+    "spicy",
+    "vegan"
+   ],
+   "spiceLevel": 2,
+   "description": "Kaesong specialty kimchi of cabbage leaves wrapped around fish, fruit and nuts.",
+   "prepMin": 40,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Napa cabbage",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pear",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chestnut",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli powder",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Salt the cabbage 4 hours.",
+    "Fill leaves with pear, chestnut and chilli paste.",
+    "Wrap and ferment 3 days."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Mul Kimchi",
+   "aliases": [
+    "Water kimchi"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Mild non-spicy radish and cabbage kimchi in brine.",
+   "prepMin": 30,
+   "cookMin": 0,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Radish",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Napa cabbage",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pear",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Salt vegetables and add to brine with pear and garlic.",
+    "Ferment 2 days."
+   ],
+   "kcalPerServing": 30
+  },
+  {
+   "name": "Sundae",
+   "aliases": [
+    "Korean blood sausage"
+   ],
+   "category": "street",
+   "tags": [
+    "pork",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Steamed sausage of pork, noodles and vegetables.",
+   "prepMin": 40,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pig intestine",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Glass noodles",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fill the casing and tie.",
+    "Steam 30 minutes.",
+    "Slice and serve."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Jeon",
+   "aliases": [
+    "Savoury pancake"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Battered fried pancakes with vegetables or fish.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Zucchini",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Slice and dredge zucchini.",
+    "Dip in egg and pan fry 3 minutes per side."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Bindaetteok",
+   "aliases": [
+    "Mung bean pancake"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Crispy pancakes of ground mung beans with pork and kimchi.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Mung beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Kimchi",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend soaked beans.",
+    "Mix with fillings.",
+    "Fry 4 minutes per side."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Japchae",
+   "aliases": [
+    "Glass noodle stir-fry"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet potato noodles stir-fried with vegetables and beef.",
+   "prepMin": 25,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Glass noodles",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Spinach",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sesame oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil noodles 6 minutes.",
+    "Stir-fry vegetables and beef.",
+    "Toss together with soy and oil."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Songpyeon",
+   "aliases": [
+    "Rice cakes"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Half-moon rice cakes filled with sesame or chestnut, steamed on pine needles.",
+   "prepMin": 60,
+   "cookMin": 30,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Rice flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sesame seeds",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "spices"
+    },
+    {
+     "name": "Honey",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pine needles",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Make dough with hot water.",
+    "Fill and shape.",
+    "Steam on pine needles 25 minutes."
+   ],
+   "kcalPerServing": 160
+  },
+  {
+   "name": "Yakgwa",
+   "aliases": [
+    "Honey cookie"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried honey ginger cookies.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Honey",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sesame oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ginger",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix dough.",
+    "Mould and fry 8 minutes.",
+    "Soak in honey syrup."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Gaeseong Jopyeon",
+   "aliases": [
+    "Rice cake with fruit"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Layered steamed rice cake with jujube.",
+   "prepMin": 40,
+   "cookMin": 30,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Rice flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Jujube",
+     "amount": 10,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Prepare and measure all the ingredients.",
+    "Mix and steam 30 minutes."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Kimbap",
+   "aliases": [
+    "Korean rice roll"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Seaweed rice rolls filled with vegetables and egg.",
+   "prepMin": 30,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Seaweed",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sesame oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Season rice with oil.",
+    "Fill seaweed with strips.",
+    "Roll and slice."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Doenjang Jjigae",
+   "aliases": [
+    "Soybean paste stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 1,
+   "description": "Stew of soybean paste with tofu and vegetables.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Doenjang",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tofu",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Zucchini",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Dissolve paste in water.",
+    "Add vegetables and simmer 15 minutes.",
+    "Add tofu 5 minutes."
+   ],
+   "kcalPerServing": 130
+  },
+  {
+   "name": "Kimchi Jjigae",
+   "aliases": [
+    "Kimchi stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "pork",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Spicy stew of aged kimchi with pork and tofu.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Kimchi",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tofu",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Gochugaru",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Fry pork and kimchi 6 minutes.",
+    "Add water and simmer 20 minutes.",
+    "Add tofu 5 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Haemul Pajeon",
+   "aliases": [
+    "Seafood pancake"
+   ],
+   "category": "snack",
+   "tags": [
+    "seafood",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Scallion pancake with seafood.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Spring onion",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Squid",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Prawns",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix batter.",
+    "Fry 5 minutes per side."
+   ],
+   "kcalPerServing": 270
+  },
+  {
+   "name": "Hotteok",
+   "aliases": [
+    "Sweet pancake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Yeast pancake filled with brown sugar and nuts.",
+   "prepMin": 90,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 180,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Rise dough 1 hour.",
+    "Fill and press.",
+    "Fry 3 minutes per side."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Dotorimuk",
+   "aliases": [
+    "Acorn jelly salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 1,
+   "description": "Acorn jelly with soy-sesame dressing.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Acorn jelly",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sesame oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Gochugaru",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Prepare and measure all the ingredients.",
+    "Slice jelly and dress."
+   ],
+   "kcalPerServing": 90
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Sikhye",
+   "aliases": [
+    "Sweet rice punch"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled sweet malt and rice drink.",
+   "prepMin": 20,
+   "cookMin": 240,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Malt powder",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cooked rice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ginger",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Steep malt in water.",
+    "Add rice and keep warm 4 hours.",
+    "Strain, boil with sugar 10 minutes and chill."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  },
+  {
+   "name": "Boricha",
+   "aliases": [
+    "Barley tea"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Toasted barley tea.",
+   "prepMin": 1,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Toasted barley",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil barley in water 10 minutes.",
+    "Strain."
+   ],
+   "kcalPerServing": 10,
+   "isHot": true
+  },
+  {
+   "name": "Sujeonggwa",
+   "aliases": [
+    "Cinnamon punch"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold cinnamon and ginger persimmon drink.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cinnamon",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ginger",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dried persimmon",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer cinnamon and ginger 25 minutes.",
+    "Sweeten and chill with persimmon."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Omija Tea",
+   "aliases": [
+    "Omija-cha"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Five-flavour berry tea.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Omija",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Steep berries.",
+    "Strain, sweeten and chill."
+   ],
+   "kcalPerServing": 60,
+   "isHot": false
+  }
+ ]
+}

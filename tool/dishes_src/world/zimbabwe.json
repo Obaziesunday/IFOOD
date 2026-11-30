@@ -1,0 +1,648 @@
+{
+ "foods": [
+  {
+   "name": "Sadza with Beef Stew",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Maize porridge with beef stew.",
+   "prepMin": 20,
+   "cookMin": 100,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White maize meal",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown beef 10 minutes.",
+    "Add onion, tomatoes and water.",
+    "Simmer 80 minutes.",
+    "Cook sadza 15 minutes."
+   ],
+   "kcalPerServing": 650,
+   "signature": true
+  },
+  {
+   "name": "Muriwo une Dovi",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Greens in peanut butter sauce.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Collard greens",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil greens 10 minutes.",
+    "Cook onion and tomato 5 minutes.",
+    "Stir in peanut butter 5 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Mazondo",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Beef trotters stewed.",
+   "prepMin": 20,
+   "cookMin": 240,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef trotters",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil 2 hours.",
+    "Add vegetables.",
+    "Cook 90 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Boerewors",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "grill",
+    "pork",
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Spiced coiled beef sausage grilled.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Boerewors",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Prick sausage.",
+    "Grill over medium heat 20 minutes.",
+    "Serve with onion."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Mapopo Candy",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Green papaya cooked in sugar syrup until translucent, a traditional sweet.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Green papaya",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Peel, seed and cut the papaya into 2 cm cubes; blanch for 5 minutes.",
+    "Boil the sugar, water and lemon juice for 5 minutes.",
+    "Add papaya and simmer 50 minutes until translucent.",
+    "Cool and drain on a rack."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Mupunga Unedovi",
+   "aliases": [
+    "Peanut Butter Rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice with peanut butter.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil rice 15 minutes.",
+    "Stir in peanut butter.",
+    "Cook 8 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Mbambaira",
+   "aliases": [
+    "Boiled Sweet Potatoes"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled sweet potatoes.",
+   "prepMin": 5,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sweet potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Wash potatoes.",
+    "Boil 25 minutes.",
+    "Serve warm."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Nyama Yemombe",
+   "aliases": [
+    "Oxtail Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Slow-braised oxtail stew.",
+   "prepMin": 20,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Oxtail",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown oxtail 15 minutes.",
+    "Add vegetables and water.",
+    "Simmer 150 minutes."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Kapenta Matemba",
+   "aliases": [
+    "Kapenta"
+   ],
+   "category": "main",
+   "tags": [
+    "fish"
+   ],
+   "spiceLevel": 1,
+   "description": "Dried fish with tomato relish.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Kapenta",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry fish 5 minutes.",
+    "Cook onion and tomato 8 minutes.",
+    "Add fish 5 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Mopane Worms",
+   "aliases": [
+    "Madora"
+   ],
+   "category": "snack",
+   "tags": [
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Dried mopane worms fried or stewed.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Mopane worms",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak worms 30 minutes.",
+    "Fry onion and tomato 8 minutes.",
+    "Add worms 15 minutes."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Bota",
+   "aliases": [
+    "Maize Porridge"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin maize porridge with peanut butter.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Maize meal",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil meal 15 minutes.",
+    "Stir in peanut butter.",
+    "Serve hot."
+   ],
+   "kcalPerServing": 180
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Maheu",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Non-alcoholic maize drink.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Maize meal",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook meal 20 minutes.",
+    "Add sugar.",
+    "Chill 4 hours."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  },
+  {
+   "name": "Ginger Tea",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot ginger tea.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Fresh ginger",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Slice ginger.",
+    "Simmer 10 minutes.",
+    "Add sugar."
+   ],
+   "kcalPerServing": 50,
+   "isHot": true
+  },
+  {
+   "name": "Mazoe Orange Crush",
+   "aliases": [
+    "Orange Squash"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Orange squash drink.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Orange squash",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 850,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Pour squash into jug.",
+    "Add water and ice.",
+    "Chill 15 minutes."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  }
+ ]
+}

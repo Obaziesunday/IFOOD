@@ -1,0 +1,607 @@
+{
+ "foods": [
+  {
+   "name": "Skoudehkaris",
+   "aliases": [
+    "Skoudehkaris",
+    "Skoudehkharis"
+   ],
+   "category": "rice",
+   "tags": [
+    "lamb",
+    "comfort",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Djibouti's national dish of spiced rice cooked with lamb, tomatoes, cumin, cardamom and cinnamon.",
+   "prepMin": 20,
+   "cookMin": 75,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Basmati rice",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown lamb with onion 12 minutes.",
+    "Add tomato, garlic and spices and 700 ml water and simmer 45 minutes.",
+    "Add rice and cook 20 minutes."
+   ],
+   "kcalPerServing": 650,
+   "signature": true
+  },
+  {
+   "name": "Fah-Fah",
+   "aliases": [
+    "Fahfah",
+    "Soupe djiboutienne"
+   ],
+   "category": "soup",
+   "tags": [
+    "goat",
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 2,
+   "description": "Spicy boiled goat or beef soup with potatoes, chilli and lime, eaten with lahoh.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Goat meat",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer meat 60 minutes in 1.5 litres water.",
+    "Add potatoes and spices and cook 25 minutes.",
+    "Finish with coriander and lime."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Lahoh",
+   "aliases": [
+    "Canjeero",
+    "Laxoox"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Spongy pancake-like flatbread cooked on one side, eaten with honey or sauces.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 450,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Yeast",
+     "amount": 5,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk batter and ferment 1 hour.",
+    "Pour on hot pan.",
+    "Cook covered 2 minutes until holes appear."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Mahamri",
+   "aliases": [
+    "Mandazi djiboutien"
+   ],
+   "category": "bread",
+   "tags": [
+    "fried",
+    "sweet",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Cardamom coconut fried bread triangles.",
+   "prepMin": 60,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead dough and prove 45 minutes.",
+    "Roll and cut triangles.",
+    "Fry 3 minutes per side."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Grilled Red Snapper",
+   "aliases": [
+    "Poisson grillé"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Whole red snapper marinated in garlic, lemon and spices and grilled.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Red snapper",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Score fish and rub with marinade.",
+    "Rest 20 minutes.",
+    "Grill 10 minutes per side."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Sabaayad",
+   "aliases": [
+    "Somali flatbread"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Layered pan-fried flatbread.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ghee",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Make dough, rest 30 minutes.",
+    "Roll with ghee and fold.",
+    "Fry 3 minutes per side."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Maraq",
+   "aliases": [
+    "Maraq soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "lamb"
+   ],
+   "spiceLevel": 1,
+   "description": "Lamb broth with vegetables.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Combine everything in a pot with 1 litre water.",
+    "Simmer for 60 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Cambuulo",
+   "aliases": [
+    "Adzuki bean porridge"
+   ],
+   "category": "main",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Cooked adzuki beans with sesame oil and sugar.",
+   "prepMin": 10,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Adzuki beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sesame oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak beans overnight.",
+    "Simmer 90 minutes.",
+    "Serve with oil and sugar."
+   ],
+   "kcalPerServing": 420
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Shaah Cadays",
+   "aliases": [
+    "Somali spiced tea"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "dairy",
+    "caffeinated"
+   ],
+   "spiceLevel": 1,
+   "description": "Black tea with milk, cardamom, cinnamon and cloves.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil water with spices 5 minutes.",
+    "Add tea 3 minutes.",
+    "Add milk and sugar and strain."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Jus de Mangue",
+   "aliases": [
+    "Mango juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "sweet",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh blended mango juice.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Mango",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend and strain.",
+    "Chill."
+   ],
+   "kcalPerServing": 120
+  },
+  {
+   "name": "Qaxwo",
+   "aliases": [
+    "Djiboutian coffee"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Spiced coffee with ginger and cardamom.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ginger",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil spices and coffee 4 minutes.",
+    "Strain."
+   ],
+   "kcalPerServing": 60
+  }
+ ]
+}

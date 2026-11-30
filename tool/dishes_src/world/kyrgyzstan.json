@@ -1,0 +1,987 @@
+{
+ "foods": [
+  {
+   "name": "Beshbarmak",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "festive",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled meat with noodles and onions.",
+   "prepMin": 40,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer meat for 2 hours.",
+    "Roll and cut dough, boil noodles for 8 minutes.",
+    "Top with meat and onions."
+   ],
+   "kcalPerServing": 640,
+   "signature": true
+  },
+  {
+   "name": "Lagman",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Hand-pulled noodles in a meat and vegetable sauce.",
+   "prepMin": 40,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Peppers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Pull noodles and boil for 4 minutes.",
+    "Fry beef and vegetables for 15 minutes.",
+    "Add water and simmer for 30 minutes and pour over noodles."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Oromo",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Steamed rolled meat and potato pie.",
+   "prepMin": 60,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Lamb",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Roll thin dough and spread with filling.",
+    "Roll up and coil in a steamer.",
+    "Steam for 60 minutes."
+   ],
+   "kcalPerServing": 500
+  },
+  {
+   "name": "Boorsok",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Golden fried dough pieces.",
+   "prepMin": 60,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dried yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil for frying",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Prove the dough for 45 minutes.",
+    "Cut into diamonds and fry for 4 minutes."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Plov",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice with lamb and carrot.",
+   "prepMin": 20,
+   "cookMin": 70,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown lamb for 10 minutes.",
+    "Add carrot and water for 25 minutes.",
+    "Add rice and cook covered for 30 minutes."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Manty",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Large steamed dumplings stuffed with chopped lamb and onion.",
+   "prepMin": 60,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lamb fat",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead flour, water and salt into a dough and rest 30 minutes.",
+    "Mix diced lamb, onions, fat and spices.",
+    "Roll circles, fill and pleat.",
+    "Steam for 45 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Samsa",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "baked",
+    "lamb"
+   ],
+   "spiceLevel": 1,
+   "description": "Baked pastry with lamb and onion filling.",
+   "prepMin": 40,
+   "cookMin": 35,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Puff pastry",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Lamb",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix diced lamb, onions, cumin and salt.",
+    "Fill pastry squares and fold.",
+    "Glaze and bake at 200C for 30 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Shorpo",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Rich lamb and vegetable soup.",
+   "prepMin": 20,
+   "cookMin": 100,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb on the bone",
+     "amount": 900,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer the lamb for 60 minutes.",
+    "Add whole onions, carrots and tomatoes and cook 20 minutes.",
+    "Add potatoes and cook 20 minutes more."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Ashlan-fu",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "vegetarian",
+    "refreshing"
+   ],
+   "spiceLevel": 2,
+   "description": "Cold spicy noodles with jellied starch, vinegar and chilli, a Dungan dish popular at Karakol.",
+   "prepMin": 40,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Noodles",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Starch jelly",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil the noodles for 5 minutes and chill.",
+    "Slice the jelly and a thin omelette.",
+    "Toss with vinegar, chilli oil and garlic."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Jarkop",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "comfort",
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Layered beef, potato and onion braised in a pot.",
+   "prepMin": 20,
+   "cookMin": 80,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Layer the beef, onions, carrots and potatoes in a pot.",
+    "Add 150 ml water and cook covered over low heat for 80 minutes."
+   ],
+   "kcalPerServing": 470
+  },
+  {
+   "name": "Kuurdak",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Fried meat and offal with onion and potato.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb or beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry the meat for 15 minutes.",
+    "Add onions and cook for 8 minutes.",
+    "Add potatoes and a little water and cover for 15 minutes."
+   ],
+   "kcalPerServing": 500
+  },
+  {
+   "name": "Chuchuk",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Horse meat sausage boiled and sliced.",
+   "prepMin": 30,
+   "cookMin": 150,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Horse meat and fat",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 5,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Natural casing",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "meat"
+    }
+   ],
+   "steps": [
+    "Season the meat with salt, garlic and pepper.",
+    "Stuff into the casing.",
+    "Simmer for 2 hours 30 minutes."
+   ],
+   "kcalPerServing": 410
+  },
+  {
+   "name": "Tushpara",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Small meat dumplings in clear broth.",
+   "prepMin": 60,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef broth",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Make dough with flour, water and salt and rest 30 minutes.",
+    "Mix meat with grated onion and fill small squares.",
+    "Simmer in broth for 8 minutes and add dill."
+   ],
+   "kcalPerServing": 390
+  },
+  {
+   "name": "Tokoch",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Round flat bread baked in a tandoor or oven.",
+   "prepMin": 80,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dried yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Knead the dough and prove for 1 hour.",
+    "Shape into discs and dimple.",
+    "Bake at 240C for 18 minutes."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Kaymak",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick clotted cream served with bread and honey.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Clotted cream",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Honey",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bread",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Spread bread with the cream.",
+    "Drizzle with honey."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Kurut",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Salty dried cheese balls.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Strained yoghurt",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix and shape balls.",
+    "Dry at 50C for 8 hours."
+   ],
+   "kcalPerServing": 60
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Kyrgyz Milk Tea",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Black tea with milk.",
+   "prepMin": 3,
+   "cookMin": 8,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil the tea for 5 minutes.",
+    "Add milk and heat for 3 minutes."
+   ],
+   "kcalPerServing": 70,
+   "isHot": true,
+   "category": "drink"
+  },
+  {
+   "name": "Chalap",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "A refreshing drink of sour milk or yoghurt, water and salt with herbs.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Yoghurt",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cold water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Whisk yoghurt, water and salt.",
+    "Add diced cucumber and dill.",
+    "Serve cold."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  },
+  {
+   "name": "Dried Fruit Compote (Kompot)",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "sweet",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold stewed dried apricots and apples.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried apricots",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dried apples",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer fruit, sugar and water for 20 minutes.",
+    "Cool and chill for 2 hours."
+   ],
+   "kcalPerServing": 100,
+   "isHot": false
+  }
+ ]
+}

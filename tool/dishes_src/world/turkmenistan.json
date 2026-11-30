@@ -1,0 +1,748 @@
+{
+ "foods": [
+  {
+   "name": "Plov",
+   "aliases": [
+    "Palaw"
+   ],
+   "category": "rice",
+   "tags": [
+    "beef",
+    "comfort",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Turkmen pilaf of rice, lamb or beef, carrots and onions cooked in oil.",
+   "prepMin": 20,
+   "cookMin": 75,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb or beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Heat the oil and brown the cubed meat for 10 minutes.",
+    "Add sliced onions and fry for 8 minutes until golden.",
+    "Add carrots in strips, cumin and salt and cook for 10 minutes.",
+    "Layer washed rice on top, add water just above the rice and cook uncovered for 15 minutes.",
+    "Cover, steam on low heat for 25 minutes and mix before serving."
+   ],
+   "kcalPerServing": 640,
+   "signature": true
+  },
+  {
+   "name": "Manty",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Steamed dumplings stuffed with spiced minced lamb and onion.",
+   "prepMin": 45,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced lamb",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Knead flour, water and salt into a firm dough and rest for 30 minutes.",
+    "Mix minced lamb with chopped onion, pepper and salt.",
+    "Roll the dough thin, cut into squares and fill each with meat, pinching the corners together.",
+    "Steam the dumplings for 40 minutes and serve with melted butter."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Chorba",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Hearty lamb and vegetable soup with potatoes, tomatoes and herbs.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb on the bone",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cover the lamb with 2 litres of water, bring to a boil and skim.",
+    "Simmer for 60 minutes.",
+    "Add chopped onion, carrots and tomatoes and simmer for 10 minutes.",
+    "Add potatoes and cook for 20 minutes more.",
+    "Season and serve with chopped cilantro."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Ishlekli",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Round baked pie filled with chopped meat, onion and fat.",
+   "prepMin": 40,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 180,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead a dough with flour, water, salt and butter and rest for 30 minutes.",
+    "Mix finely chopped beef with onion, pepper and salt.",
+    "Roll two rounds of dough, spread filling over one, cover and seal the edges.",
+    "Bake at 200 C for 40 minutes until golden."
+   ],
+   "kcalPerServing": 610
+  },
+  {
+   "name": "Gutap",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin fried or baked flatbread stuffed with greens, pumpkin or minced meat.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spinach",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Make a smooth dough from flour, water and salt and rest for 30 minutes.",
+    "Wilt chopped spinach and onion with salt for 5 minutes.",
+    "Roll the dough thin, fill half, fold and seal.",
+    "Cook each on a dry or oiled pan for 3 minutes per side."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Dograma",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Turkmen dish of torn flatbread soaked in lamb broth with meat and onion.",
+   "prepMin": 20,
+   "cookMin": 80,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Flatbread",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the lamb in water for 70 minutes until tender.",
+    "Slice onions and soften them in a ladle of the broth for 5 minutes.",
+    "Tear the flatbread into pieces and place in bowls.",
+    "Top with shredded lamb and onion, pour hot broth over and season with pepper."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Yarma",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Turkmen soup of cracked wheat simmered with meat.",
+   "prepMin": 15,
+   "cookMin": 70,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cracked wheat",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer the lamb in 1.5 litres of water for 40 minutes.",
+    "Add wheat, onion and carrot.",
+    "Simmer for 30 minutes until the wheat is soft and the soup thick.",
+    "Season with salt."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Kuurdak",
+   "aliases": [
+    "Kovurdak"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Fried lamb and onions, a traditional shepherd dish.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb with fat",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cut the lamb into small pieces and fry in its own fat for 15 minutes.",
+    "Add sliced onions and cook for 10 minutes.",
+    "Add diced potatoes, pepper and salt and cook for 10 minutes more."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Pakhlava",
+   "aliases": [
+    "Baklava"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert",
+    "baked",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Layered phyllo pastry with nuts soaked in sugar syrup.",
+   "prepMin": 40,
+   "cookMin": 40,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Phyllo",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Layer buttered phyllo sheets in a tray, sprinkling nuts after each few layers.",
+    "Cut into diamonds and bake at 180 C for 40 minutes.",
+    "Boil sugar, water and lemon for 10 minutes.",
+    "Pour cool syrup over hot pastry and let it soak for 2 hours."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Chekdirme",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Lamb stir-fried with onions and tomatoes, served with bread.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown lamb pieces in oil for 10 minutes.",
+    "Add onions and cook for 8 minutes.",
+    "Add tomatoes, cumin and salt and simmer for 12 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Shashlyk",
+   "aliases": [
+    "Shashlik"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "grill",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Skewered marinated lamb grilled over coals.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cube the lamb and marinate with sliced onion, vinegar, pepper and salt for 2 hours.",
+    "Thread onto skewers.",
+    "Grill over hot coals for 12 minutes, turning often."
+   ],
+   "kcalPerServing": 480
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Green Tea",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Everyday Turkmen tea drunk throughout the day.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Green tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Heat water to 80 C.",
+    "Steep the tea for 4 minutes and serve without milk."
+   ],
+   "kcalPerServing": 0,
+   "isHot": true
+  },
+  {
+   "name": "Ayran",
+   "aliases": [
+    "Chal"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Cool salted yogurt drink.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Yogurt",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cold water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk yogurt, water and salt until smooth.",
+    "Chill for 30 minutes and serve."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  }
+ ]
+}

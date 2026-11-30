@@ -1,0 +1,1488 @@
+{
+ "foods": [
+  {
+   "name": "Tavče Gravče",
+   "aliases": [
+    "Tavche gravche"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort",
+    "baked"
+   ],
+   "spiceLevel": 1,
+   "description": "The national dish: baked white beans with peppers and paprika in a clay dish.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried white beans",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Paprika",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Dried mint",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak the beans overnight and boil for 60 minutes until tender.",
+    "Fry onion and pepper in oil for 8 minutes, add paprika and mint.",
+    "Combine with the beans and a little water and bake at 200C for 30 minutes."
+   ],
+   "kcalPerServing": 420,
+   "signature": true
+  },
+  {
+   "name": "Ajvar",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 1,
+   "description": "A smoky roasted red pepper and aubergine spread.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Red peppers",
+     "amount": 2,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Aubergine",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Roast the peppers and aubergine at 220C for 45 minutes, then peel.",
+    "Mash or mince the flesh.",
+    "Cook in oil with garlic for 15 minutes, stirring, then add vinegar and salt."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Shopska Salad",
+   "aliases": [
+    "Šopska"
+   ],
+   "category": "salad",
+   "tags": [
+    "vegetarian",
+    "healthy",
+    "dairy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Tomato and cucumber salad blanketed with grated white cheese.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tomatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumbers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sirene white cheese",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Chop tomatoes and cucumbers.",
+    "Dress with oil, vinegar and salt.",
+    "Grate the cheese generously on top."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Burek",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Flaky filo pie filled with minced meat or cheese, a bakery breakfast.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Filo pastry",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Yogurt",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Fry mince and onion for 10 minutes with pepper.",
+    "Layer filo with oil and filling in a tray.",
+    "Bake at 200C for 35 minutes until golden."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Selsko Meso",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Village-style pork with mushrooms and peppers baked in a clay pot.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork shoulder, cubed",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Mushrooms",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown the pork in oil for 10 minutes.",
+    "Add onion, pepper and mushrooms and cook for 5 minutes.",
+    "Add paprika and 200 ml water, cover and bake at 180C for 45 minutes."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Turli Tava",
+   "aliases": [
+    "Vegetable and meat casserole"
+   ],
+   "category": "main",
+   "tags": [
+    "baked",
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Baked casserole of meat and vegetables in a clay dish.",
+   "prepMin": 25,
+   "cookMin": 75,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Aubergine",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pepper",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Potato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Okra",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Layer meat and vegetables in a dish.",
+    "Add 200 ml water.",
+    "Bake 70 minutes at 190C."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Pastrmajlija",
+   "aliases": [
+    "Macedonian pizza-boat"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Oval bread topped with marinated pork pieces and egg.",
+   "prepMin": 120,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Pork",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rise dough.",
+    "Top with pork and bake 20 minutes at 230C.",
+    "Crack egg on top."
+   ],
+   "kcalPerServing": 630
+  },
+  {
+   "name": "Skopski Kebapi",
+   "aliases": [
+    "Kebapche"
+   ],
+   "category": "street",
+   "tags": [
+    "beef",
+    "grill",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Grilled beef sausages served with onion and bread.",
+   "prepMin": 20,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef mince",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Flatbread",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Mix and shape sausages.",
+    "Grill 12 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Polneti Piperki",
+   "aliases": [
+    "Stuffed peppers"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Peppers stuffed with mince and rice and baked.",
+   "prepMin": 30,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pepper",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Beef mince",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix the filling.",
+    "Fill peppers.",
+    "Bake 45 minutes at 190C."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Sarma",
+   "aliases": [
+    "Cabbage rolls"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Pickled cabbage leaves stuffed with mince and rice.",
+   "prepMin": 40,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pickled cabbage leaves",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef mince",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fill leaves.",
+    "Roll and simmer 80 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Mućkalica",
+   "aliases": [
+    "Pork stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 2,
+   "description": "Spicy stew of pork, peppers and tomato.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pepper",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry pork 10 minutes.",
+    "Add vegetables and cook 30 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Zelnik",
+   "aliases": [
+    "Cabbage pie"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Layered filo pie with greens and cheese.",
+   "prepMin": 40,
+   "cookMin": 45,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Filo",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Leek",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spinach",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Feta",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix filling.",
+    "Layer with filo.",
+    "Bake 45 minutes at 190C."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Pindjur",
+   "aliases": [
+    "Pepper and eggplant spread"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Roasted pepper, aubergine and tomato relish.",
+   "prepMin": 30,
+   "cookMin": 45,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Pepper",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "spices"
+    },
+    {
+     "name": "Aubergine",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 80,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Roast vegetables, peel and chop.",
+    "Simmer with oil and garlic 40 minutes."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Tarator",
+   "aliases": [
+    "Yogurt cucumber soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegetarian",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold soup of yogurt, cucumber and walnuts.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Yogurt",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Prepare and measure all the ingredients.",
+    "Mix all and chill 20 minutes."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Urnebes",
+   "aliases": [
+    "Spicy cheese salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "vegetarian",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Spicy salad of white cheese, peppers and garlic.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Feta",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Chilli",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Prepare and measure all the ingredients.",
+    "Mash all together."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Malidzano",
+   "aliases": [
+    "Eggplant dip"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Roasted aubergine and pepper dip.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Aubergine",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pepper",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Prepare and measure all the ingredients.",
+    "Roast vegetables, peel and mash with garlic and oil."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Mekici",
+   "aliases": [
+    "Fried dough"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Pillowy fried dough served with feta or jam.",
+   "prepMin": 60,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Yoghurt",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rise dough 40 minutes.",
+    "Fry 3 minutes per side."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Palačinki",
+   "aliases": [
+    "Macedonian crepes"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "dessert"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin crepes with jam or walnuts.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Jam",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make batter and fry 2 minutes per side.",
+    "Fill."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Tulumbi",
+   "aliases": [
+    "Syrup fingers"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried dough in syrup.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry piped dough 5 minutes.",
+    "Soak in syrup."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Baklava",
+   "aliases": [
+    "Macedonian baklava"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Phyllo with walnuts and syrup.",
+   "prepMin": 40,
+   "cookMin": 40,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Phyllo",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Layer and bake 40 minutes at 180C.",
+    "Add syrup."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Ravanija",
+   "aliases": [
+    "Semolina cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft semolina cake soaked in syrup.",
+   "prepMin": 20,
+   "cookMin": 35,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Semolina",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yogurt",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Bake 30 minutes at 180C.",
+    "Pour syrup."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Banitsa",
+   "aliases": [
+    "Cheese pie"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Layered filo pie with eggs and cheese.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Filo",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Feta",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yogurt",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix and layer.",
+    "Bake 40 minutes at 190C."
+   ],
+   "kcalPerServing": 370
+  },
+  {
+   "name": "Grav so Kiselo Zelje",
+   "aliases": [
+    "Beans with sauerkraut"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Beans stewed with pickled cabbage.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sauerkraut",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer beans 60 minutes.",
+    "Add rest and cook 30 minutes."
+   ],
+   "kcalPerServing": 280
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Ayran",
+   "aliases": [
+    "Yogurt drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Salted yogurt drink.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Yogurt",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Prepare and measure all the ingredients.",
+    "Whisk and chill."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Mountain Tea",
+   "aliases": [
+    "Planinski čaj",
+    "Sideritis"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Herbal tea of Balkan mountain flowers.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Sideritis",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Prepare and measure all the ingredients.",
+    "Steep 5 minutes."
+   ],
+   "kcalPerServing": 20,
+   "isHot": true
+  },
+  {
+   "name": "Boza",
+   "aliases": [
+    "Macedonian boza"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick sweet millet drink.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Millet flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Prepare and measure all the ingredients.",
+    "Cook, cool and chill."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  },
+  {
+   "name": "Salep",
+   "aliases": [
+    "Sahlab"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot milk drink with orchid starch and cinnamon.",
+   "prepMin": 5,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cornflour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Prepare and measure all the ingredients.",
+    "Heat milk with starch and sugar 6 minutes."
+   ],
+   "kcalPerServing": 180,
+   "isHot": true
+  }
+ ]
+}

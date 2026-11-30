@@ -1,0 +1,1121 @@
+{
+ "foods": [
+  {
+   "name": "Sopa Paraguaya",
+   "aliases": [
+    "Paraguayan soup"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "baked",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Despite its name, a moist cornbread of cheese and onion, Paraguay's national dish.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh cheese",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Cook onions in butter for 8 minutes.",
+    "Mix with cornmeal, crumbled cheese, eggs and milk.",
+    "Bake at 200C for 40 minutes until golden."
+   ],
+   "kcalPerServing": 360,
+   "signature": true
+  },
+  {
+   "name": "Chipa",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "baked",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Chewy cheese-and-cassava-starch rolls, sold hot from baskets in every town.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Cassava starch",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cheese, grated",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix all ingredients into a firm dough.",
+    "Shape into rings or rolls.",
+    "Bake at 200C for 25 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Bori Bori",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Chicken soup with cornmeal and cheese dumplings.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cornmeal",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cheese, grated",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer the chicken with onion and pepper for 30 minutes.",
+    "Mix cornmeal, cheese and a little water into a dough; roll small balls.",
+    "Drop into the soup and cook for 15 minutes."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Asado Paraguayo",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "grill",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Barbecued beef ribs and sausage, a weekend ritual.",
+   "prepMin": 10,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef ribs",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sausages",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coarse salt",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Season ribs with salt.",
+    "Grill over embers for 80 minutes, turning occasionally.",
+    "Add sausages for the last 20 minutes."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Mbejú",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "gluten-free",
+    "dairy",
+    "vegetarian",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft pan-cooked cassava starch and cheese pancake.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cassava starch",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cheese, grated",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix starch, cheese, milk and salt into a crumbly mixture.",
+    "Spread in a hot buttered pan.",
+    "Cook for 4 minutes per side."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Vorí Vorí",
+   "aliases": [
+    "Vori Vori"
+   ],
+   "category": "soup",
+   "tags": [
+    "comfort",
+    "chicken"
+   ],
+   "spiceLevel": 0,
+   "description": "Chicken soup with small cornmeal-cheese dumplings.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cornmeal",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh cheese",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil chicken with onion and tomato for 25 minutes.",
+    "Mix cornmeal and cheese into small balls.",
+    "Add to broth and cook 15 minutes."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "So'o Yosopy",
+   "aliases": [
+    "Soyo Yosopy"
+   ],
+   "category": "soup",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Minced beef soup thickened with rice or noodles.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green bell pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Brown the beef with onion and garlic 8 minutes.",
+    "Add chopped tomato and pepper and cook 4 minutes.",
+    "Pour in the water and bring to a boil.",
+    "Add the rice and simmer 20 minutes.",
+    "Season and add parsley."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Chipa Guasu",
+   "aliases": [
+    "Chipa Guazú"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh corn and cheese cake baked until golden.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Fresh corn kernels",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh cheese",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Whole milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Blend the corn with the milk until coarse.",
+    "Soften the chopped onion in butter 5 minutes.",
+    "Mix with the cheese, eggs and salt.",
+    "Pour into a buttered dish and bake at 180C for 45 minutes until golden."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Chipa So'o",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "baked",
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Cheese bread rings stuffed with spiced meat.",
+   "prepMin": 45,
+   "cookMin": 30,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Cassava starch",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cheese",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lard",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook beef with onion for 10 minutes.",
+    "Knead starch, cheese, egg, milk and lard into a dough.",
+    "Wrap around meat and bake at 200C for 25 minutes."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Mandi'o Chyryry",
+   "aliases": [
+    "Mandioca Frita"
+   ],
+   "category": "side",
+   "tags": [
+    "fried",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried cassava with scrambled egg.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cassava",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Peel the cassava and boil in salted water 15 minutes; cut into sticks.",
+    "Fry in oil 6 minutes until golden and drain.",
+    "Soften chopped onion in a pan 4 minutes.",
+    "Add the cassava and the beaten eggs and scramble 3 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Milanesa",
+   "aliases": [
+    "Milanesa Paraguaya"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Breaded beef cutlets, often with mashed cassava.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef cutlets",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mashed cassava",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Pound the cutlets thin and rub with garlic and salt.",
+    "Dip in beaten egg and then crumbs.",
+    "Heat oil in a pan over medium-high heat.",
+    "Fry 4 minutes per side until golden.",
+    "Serve with lemon and mashed cassava."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Albóndigas Paraguayas",
+   "aliases": [
+    "Albondigas"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Beef meatballs in tomato sauce.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato passata",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix the beef with grated onion, egg, crumbs, garlic, parsley and salt.",
+    "Roll into 16 balls.",
+    "Brown in a little oil 6 minutes.",
+    "Add passata and 100 ml water and simmer 20 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Kivevé",
+   "aliases": [
+    "Kiveve"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Pumpkin purée with cornmeal and cheese.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pumpkin",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cornmeal",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh cheese",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Whole milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Peel and cube the pumpkin and boil 15 minutes.",
+    "Mash it smooth.",
+    "Stir in the milk and whisk in the cornmeal.",
+    "Cook 10 minutes, stirring, then fold in butter and cheese."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Avati Mbaipy",
+   "aliases": [
+    "Mbaipy He-ê"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet cornmeal pudding with milk and sugar.",
+   "prepMin": 5,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Whole milk",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ground cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Heat the milk with the sugar until steaming.",
+    "Slowly whisk in the cornmeal.",
+    "Cook 20 minutes, stirring, until thick.",
+    "Stir in butter and cinnamon."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Pastel Mandi'o",
+   "aliases": [
+    "Pastel Mandi'o"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried cassava dough turnovers filled with beef.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cassava",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the cassava 20 minutes, mash and knead with the egg and salt.",
+    "Cook the beef with onion and cumin 10 minutes.",
+    "Roll the dough thin, cut circles and fill with meat.",
+    "Fold and seal, then fry 5 minutes until golden."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Pollo a la Parrilla",
+   "aliases": [
+    "Pollo a la Parrilla"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "grill"
+   ],
+   "spiceLevel": 0,
+   "description": "Grilled marinated chicken with cassava.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken legs",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried oregano",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix garlic, lime juice, oregano, oil and salt and rub into the chicken.",
+    "Marinate 1 hour.",
+    "Grill over medium coals 40 minutes, turning every 10 minutes, until the juices run clear.",
+    "Rest 5 minutes."
+   ],
+   "kcalPerServing": 450
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Tereré",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "caffeinated",
+    "quick"
+   ],
+   "description": "Ice-cold yerba mate, steeped with fresh herbs, sipped all day.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Yerba mate",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice-cold water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Fresh mint",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Fill a guampa with yerba mate.",
+    "Add ice and mint.",
+    "Pour cold water over and sip through a bombilla."
+   ],
+   "kcalPerServing": 5,
+   "isHot": false
+  },
+  {
+   "name": "Mate Cocido",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "quick"
+   ],
+   "description": "Hot yerba mate tea, sweetened and often served with milk.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Yerba mate",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil the water.",
+    "Add the yerba mate and steep 3 minutes.",
+    "Strain and sweeten, adding warm milk if liked."
+   ],
+   "kcalPerServing": 50,
+   "isHot": true
+  },
+  {
+   "name": "Mosto",
+   "aliases": [
+    "Sugarcane Juice"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Freshly pressed sugarcane juice.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Sugarcane",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice cubes",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Fresh mint",
+     "amount": 2,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Peel and cut the cane.",
+    "Press it through a juicer.",
+    "Add lime juice and serve over ice with mint."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  }
+ ]
+}

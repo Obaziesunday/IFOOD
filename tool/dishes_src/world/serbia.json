@@ -1,0 +1,1399 @@
+{
+ "foods": [
+  {
+   "name": "Ćevapi",
+   "aliases": [
+    "Cevapi"
+   ],
+   "category": "street",
+   "tags": [
+    "grill",
+    "street-food",
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Small grilled minced meat sausages served in lepinja with onion.",
+   "prepMin": 15,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Minced lamb",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Baking soda",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lepinja bread",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix meats with garlic, soda and salt; rest 1 hour.",
+    "Shape into small fingers.",
+    "Grill 10 to 12 minutes, serve in bread with onion."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Pljeskavica",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "grill",
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Large grilled spiced meat patty, Serbia's burger.",
+   "prepMin": 15,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lepinja bread",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Mix meats, grated onion, paprika and salt.",
+    "Form flat patties.",
+    "Grill 5 to 6 minutes per side."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Sarma",
+   "aliases": [
+    "Sarma"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Sour cabbage leaves rolled around minced meat and rice.",
+   "prepMin": 60,
+   "cookMin": 120,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Sour cabbage leaves",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced pork and beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked ribs",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Paprika",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix meat, rice, onion and paprika.",
+    "Roll into cabbage leaves.",
+    "Layer with ribs and simmer for 2 hours."
+   ],
+   "kcalPerServing": 420,
+   "signature": true
+  },
+  {
+   "name": "Prebranac",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked white beans with onion and paprika.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried white beans",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 80,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bay leaf",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak beans overnight and boil for 50 minutes.",
+    "Fry onions slowly for 15 minutes with paprika.",
+    "Mix with beans and bake at 190C for 40 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Gibanica",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "baked",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Layered cheese and egg filo pie.",
+   "prepMin": 25,
+   "cookMin": 45,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Filo pastry",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Feta or white cheese",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sparkling water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yoghurt",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix cheese, eggs, yoghurt and water.",
+    "Layer filo with filling and oil.",
+    "Bake at 200C for 45 minutes."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Karađorđeva Šnicla",
+   "aliases": [
+    "Karadjordjeva"
+   ],
+   "category": "main",
+   "tags": [
+    "fried",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Rolled breaded veal or pork cutlet filled with kajmak.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Veal or pork cutlets",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Kajmak or cream cheese",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pound cutlets thin and roll around kajmak.",
+    "Coat in flour, egg and crumbs.",
+    "Fry 8 minutes, turning once."
+   ],
+   "kcalPerServing": 780
+  },
+  {
+   "name": "Punjene Paprike",
+   "aliases": [
+    "Stuffed Peppers"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Peppers stuffed with minced meat and rice, simmered in tomato.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Peppers",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced meat",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Passata",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix meat, rice, onion and paprika.",
+    "Fill peppers.",
+    "Simmer in passata for 60 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Đuveč",
+   "aliases": [
+    "Djuvec"
+   ],
+   "category": "rice",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Baked rice with vegetables, peppers and tomatoes.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Peppers",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onion, pepper and carrot 8 minutes.",
+    "Add rice, tomato, paprika and 500 ml water.",
+    "Bake at 190C for 35 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Burek",
+   "aliases": [
+    "Sirnica"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Coiled filo pastry pie with cheese or meat.",
+   "prepMin": 40,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Filo pastry",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sparkling water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Fry meat and onion 12 minutes.",
+    "Fill, roll and coil filo.",
+    "Bake at 200C for 35 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Proja",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Cornbread with cheese.",
+   "prepMin": 10,
+   "cookMin": 35,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Feta",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yoghurt",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix dry ingredients.",
+    "Add eggs, yoghurt and crumbled cheese.",
+    "Bake at 200C for 35 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Srpska Salata",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Simple salad of tomato, cucumber, onion and pepper.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tomato",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Chop vegetables.",
+    "Toss with oil, vinegar and salt.",
+    "Rest 10 minutes."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Ajvar",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Roasted red pepper and aubergine relish.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Red peppers",
+     "amount": 2,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Aubergine",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Roast peppers and aubergine at 230C for 40 minutes.",
+    "Peel and mash.",
+    "Cook with oil for 20 minutes."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Urnebes Salata",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "spicy",
+    "vegetarian"
+   ],
+   "spiceLevel": 2,
+   "description": "Spicy salad of white cheese, peppers and garlic.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White cheese",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Hot pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pepper",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Crumble cheese.",
+    "Mix with chopped pepper, garlic and oil.",
+    "Chill 20 minutes."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Riblja Čorba",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "fish"
+   ],
+   "spiceLevel": 1,
+   "description": "Paprika-spiced river fish soup.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Carp or river fish",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer onion, tomato, paprika for 20 minutes.",
+    "Add fish and potato.",
+    "Cook 30 minutes."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Pasulj",
+   "aliases": [
+    "Pasulj Čorba"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Hearty bean soup with smoked meat.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried white beans",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Smoked ribs",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak beans overnight.",
+    "Simmer with ribs and vegetables 90 minutes.",
+    "Season with paprika."
+   ],
+   "kcalPerServing": 390
+  },
+  {
+   "name": "Teleća Čorba",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Veal soup with vegetables.",
+   "prepMin": 15,
+   "cookMin": 75,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Veal",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer veal 45 minutes.",
+    "Add vegetables and cook 25 minutes.",
+    "Finish with parsley."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Sremski Ražnjići",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "grill",
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Skewered pork with onion and bacon.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Bacon",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cut into cubes.",
+    "Thread with bacon and onion.",
+    "Grill 18 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Kačamak",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Cornmeal porridge with kajmak.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Kajmak",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil water.",
+    "Stir in cornmeal.",
+    "Cook 20 minutes and top with kajmak."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Palačinke",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin pancakes with jam or Nutella.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Jam",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk batter.",
+    "Fry thin pancakes 2 minutes per side.",
+    "Fill with jam."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Krempita",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Vanilla custard slice with puff pastry.",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Puff pastry",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Milk",
+     "amount": 750,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cornstarch",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg yolks",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Bake pastry at 200C for 20 minutes.",
+    "Cook cream with milk, yolks and starch for 10 minutes.",
+    "Layer and chill 3 hours."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Tulumbe",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "fried",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried choux dough fingers soaked in syrup.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook dough 5 minutes and beat in eggs.",
+    "Fry for 8 minutes.",
+    "Soak in syrup."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Vanilice",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Vanilla jam sandwich cookies.",
+   "prepMin": 30,
+   "cookMin": 12,
+   "servings": 20,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Jam",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vanilla",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough and chill 30 minutes.",
+    "Bake 12 minutes at 180C.",
+    "Sandwich with jam."
+   ],
+   "kcalPerServing": 100
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Jogurt",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold drinkable yoghurt.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Yoghurt",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk everything.",
+    "Chill for 30 minutes.",
+    "Serve."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  },
+  {
+   "name": "Domaća Kafa",
+   "aliases": [
+    "Serbian Coffee"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Unfiltered coffee in a džezva.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Fine coffee",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil water.",
+    "Add coffee.",
+    "Rest 2 minutes."
+   ],
+   "kcalPerServing": 5,
+   "isHot": true
+  },
+  {
+   "name": "Kompot",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Home-made fruit cordial.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plums or sour cherries",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer fruit and sugar for 20 minutes.",
+    "Cool.",
+    "Chill 2 hours."
+   ],
+   "kcalPerServing": 100,
+   "isHot": false
+  },
+  {
+   "name": "Bazga Sok",
+   "aliases": [
+    "Elderflower Juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Elderflower cordial drink.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Elderflowers",
+     "amount": 20,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil sugar and water 5 minutes.",
+    "Add flowers and lemon.",
+    "Steep 24 hours and strain."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  }
+ ]
+}

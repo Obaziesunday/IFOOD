@@ -32,6 +32,35 @@ class ChatTurn {
   const ChatTurn.ifee(this.reply) : userText = null;
   final String? userText;
   final AssistantReply? reply;
+
+  /// Saved chat history (recipes are stored by id).
+  Map<String, dynamic> toJson() => userText != null
+      ? {'u': userText}
+      : {
+          'text': reply!.text,
+          'key': reply!.textKey,
+          'args': reply!.args.map((k, v) => MapEntry(k, v is num ? v : '$v')),
+          'lines': reply!.lines,
+          'recipes': [for (final r in reply!.recipes) r.id],
+          'actions': [for (final a in reply!.actions) a.name],
+          'cloud': reply!.fromCloud,
+        };
+
+  static Future<ChatTurn> fromJson(Map<String, dynamic> j, Future<List<Recipe>> Function(List<String>) recipes) async {
+    if (j['u'] != null) return ChatTurn.user('${j['u']}');
+    return ChatTurn.ifee(AssistantReply(
+      text: '${j['text'] ?? ''}',
+      textKey: j['key'] as String?,
+      args: Map<String, Object?>.from(j['args'] as Map? ?? const {}),
+      lines: [for (final l in (j['lines'] as List? ?? const [])) '$l'],
+      recipes: await recipes([for (final id in (j['recipes'] as List? ?? const [])) '$id']),
+      actions: [
+        for (final a in (j['actions'] as List? ?? const []))
+          ...AssistantAction.values.where((x) => x.name == a),
+      ],
+      fromCloud: j['cloud'] == true,
+    ));
+  }
 }
 
 /// IFOOD AI. With Firebase set up it asks Claude (the `assistant` Cloud Function);

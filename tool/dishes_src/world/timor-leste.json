@@ -1,0 +1,708 @@
+{
+ "foods": [
+  {
+   "name": "Ikan Pepes",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Fish steamed in banana leaf with herbs.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fish",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Banana leaf",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix fish with ingredients.",
+    "Wrap in leaf.",
+    "Steam 25 minutes."
+   ],
+   "kcalPerServing": 320,
+   "signature": true
+  },
+  {
+   "name": "Batar Da'an",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "healthy",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Maize, beans and pumpkin stew.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried corn",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Kidney beans",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak corn and beans overnight 8 hours.",
+    "Boil 35 minutes.",
+    "Add pumpkin and aromatics 15 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Sautéed Water Spinach",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Water spinach quickly stir-fried with garlic and chili, a common side with rice.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Water spinach",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red chili",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cut the spinach into 8 cm lengths and slice the garlic and chilies.",
+    "Heat the oil in a wok and fry the garlic and chilies for 30 seconds.",
+    "Add the spinach and salt and stir-fry over high heat 3 minutes until just wilted."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Sweet Potato and Bean Soup",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "vegan",
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Simple soup of sweet potato and red beans simmered with onion and garlic.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Red kidney beans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sweet potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak the beans overnight and drain.",
+    "Boil the beans in 1.5 litres of water for 30 minutes.",
+    "Saute onion and garlic in oil for 5 minutes and add to the pot.",
+    "Add cubed sweet potato and cook 15 minutes until soft; season with salt."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Katupa",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice cooked in woven coconut-leaf pouches, a staple served with grilled meat and stews.",
+   "prepMin": 30,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Short-grain rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut leaves",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Wash the rice and mix with salt.",
+    "Fill coconut-leaf pouches about two-thirds full and close tightly.",
+    "Boil in plenty of water for 90 minutes until firm.",
+    "Cool, unwrap and slice."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Ikan Sabuko",
+   "aliases": [
+    "Fish with Tamarind"
+   ],
+   "category": "stew",
+   "tags": [
+    "fish",
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Fish simmered with tamarind and turmeric.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tamarind paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chili",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry garlic and chili 2 minutes.",
+    "Add tomatoes, turmeric, tamarind and 300 ml water and simmer 8 minutes.",
+    "Add fish and cook 10 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Tukir",
+   "aliases": [
+    "Tukir Ai-Manas"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 1,
+   "description": "Stir-fried leafy greens with garlic, shallot and chili.",
+   "prepMin": 10,
+   "cookMin": 8,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Leafy greens",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Shallots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red chili",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Wash and chop the greens.",
+    "Fry the garlic, shallots and chilies in oil for 2 minutes.",
+    "Add the greens and cook over high heat 5 minutes with a splash of water."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Ikan Tuna Assada",
+   "aliases": [
+    "Grilled Tuna"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "grill",
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Tuna steaks marinated in lime, garlic and chili, then grilled.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tuna steaks",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Limes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chili",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix lime juice, minced chili, garlic, salt and oil.",
+    "Marinate the tuna for 30 minutes.",
+    "Grill over high heat for 4 minutes per side."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Pastel de Atum",
+   "aliases": [
+    "Tuna Pastry"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "street-food",
+    "fish"
+   ],
+   "spiceLevel": 1,
+   "description": "Fried pastry parcels filled with spiced tuna.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Canned tuna",
+     "amount": 2,
+     "unit": "can",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chili",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Make a dough from flour, water and salt and rest 20 minutes.",
+    "Mix tuna with sauteed onion and chili.",
+    "Fill rounds, fold and deep fry 4 minutes until golden."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Ikan Bakar",
+   "aliases": [
+    "Grilled Fish Timor"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Whole fish grilled over coals with chili salt.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Whole fish",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chili",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Score the fish and rub with garlic, chili and salt.",
+    "Grill 8-10 minutes per side.",
+    "Serve with lime."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Feijoada Timor",
+   "aliases": [
+    "Bean Pork Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Portuguese-influenced bean and pork stew.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Red beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chorizo",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak beans overnight.",
+    "Brown pork and chorizo 10 minutes with onion and garlic.",
+    "Add beans and water and simmer 75 minutes; add cabbage for the last 10."
+   ],
+   "kcalPerServing": 560
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Timorese Coffee",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong black coffee from Timorese highland beans.",
+   "prepMin": 3,
+   "cookMin": 6,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ground Timorese coffee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Bring the water to a boil and remove from heat for 30 seconds.",
+    "Stir in the coffee and let it steep for 4 minutes.",
+    "Strain into cups and add sugar if desired."
+   ],
+   "kcalPerServing": 10,
+   "isHot": true
+  },
+  {
+   "name": "Coconut Water",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh coconut water straight from a green coconut with a squeeze of lime.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Green coconuts",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Chill the coconuts for 1 hour.",
+    "Cut the tops open and pour the water into glasses.",
+    "Add lime juice and a little ice."
+   ],
+   "kcalPerServing": 50,
+   "isHot": false
+  }
+ ]
+}

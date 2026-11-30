@@ -236,7 +236,7 @@ class _RescueScreenState extends State<RescueScreen> {
         if (p != null) ...[
           const SizedBox(height: 20),
           if (_guessed && _guesses.isNotEmpty) _diagnosisCard(context, _guesses[_guessIndex]),
-          _FixCard(problem: p, variant: rescueVariant(p, widget.recipe ?? session.recipe)),
+          _FixCard(problem: p, variant: rescueVariant(p, widget.recipe ?? session.recipe), recipe: widget.recipe ?? session.recipe),
           if (_guessed && _guesses.isNotEmpty && !_confirmed) ...[
             const SizedBox(height: 12),
             Text(context.tr('rescue_is_this_right'), style: t.textTheme.titleMedium, textAlign: TextAlign.center),
@@ -325,9 +325,10 @@ List<Widget> _allergyWarnings(BuildContext context, List<String> steps) {
 }
 
 class _FixCard extends StatelessWidget {
-  const _FixCard({required this.problem, required this.variant});
+  const _FixCard({required this.problem, required this.variant, this.recipe});
   final String problem;
   final String variant;
+  final Recipe? recipe;
 
   @override
   Widget build(BuildContext context) {
@@ -344,7 +345,11 @@ class _FixCard extends StatelessWidget {
       child: Padding(
         padding: const EdgeInsets.all(18),
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Text(context.tr('rescue_can_it_be_saved'), style: t.textTheme.labelLarge),
+          Text(context.tr('rescue_what_went_wrong'), style: t.textTheme.titleMedium),
+          const SizedBox(height: 6),
+          Text(context.tr('rescue_why_$problem'), style: t.textTheme.bodyLarge),
+          const Divider(height: 28),
+          Text(context.tr('rescue_save_or_start'), style: t.textTheme.labelLarge),
           const SizedBox(height: 4),
           Row(children: [
             Icon(save == 'yes' ? Icons.check_circle_rounded : Icons.info_rounded, color: color),
@@ -383,6 +388,38 @@ class _FixCard extends StatelessWidget {
             decoration: BoxDecoration(color: t.colorScheme.surfaceContainerLow, borderRadius: BorderRadius.circular(14)),
             child: Text('👀 ${context.tr('rescue_look_$problem')}', style: t.textTheme.bodyMedium),
           ),
+          const SizedBox(height: 16),
+          Text(context.tr('rescue_save_or_start'), style: t.textTheme.titleMedium),
+          const SizedBox(height: 8),
+          Row(children: [
+            Expanded(
+              child: FilledButton.icon(
+                onPressed: () {
+                  ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(context.tr('rescue_saving_it'))));
+                  Navigator.of(context).maybePop();
+                },
+                icon: const Icon(Icons.healing_rounded),
+                label: Text(context.tr('rescue_save_it')),
+              ),
+            ),
+            const SizedBox(width: 10),
+            Expanded(
+              child: OutlinedButton.icon(
+                onPressed: () {
+                  final r = recipe;
+                  if (r == null) {
+                    Navigator.of(context).maybePop();
+                    return;
+                  }
+                  final session = context.read<CookSessionProvider>();
+                  session.start(r, chef: session.chefMode);
+                  Navigator.of(context).maybePop();
+                },
+                icon: const Icon(Icons.restart_alt_rounded),
+                label: Text(context.tr('rescue_start_again')),
+              ),
+            ),
+          ]),
         ]),
       ),
     );

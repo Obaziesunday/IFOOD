@@ -1,0 +1,1579 @@
+{
+ "foods": [
+  {
+   "name": "Arepas",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Griddled corn cakes with cheese.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pre-cooked cornmeal",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Warm water",
+     "amount": 450,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Mozzarella",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix dough 3 minutes.",
+    "Shape cakes.",
+    "Griddle 6 minutes per side.",
+    "Fill with cheese."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Pabellón Criollo",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "rice",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Shredded beef, black beans, rice and plantain.",
+   "prepMin": 20,
+   "cookMin": 150,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flank steak",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Black beans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ripe plantains",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer beef 120 minutes and shred.",
+    "Cook beans 30 minutes.",
+    "Cook rice 18 minutes.",
+    "Fry plantains 5 minutes."
+   ],
+   "kcalPerServing": 780,
+   "signature": true
+  },
+  {
+   "name": "Hallacas",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Christmas parcels in banana leaf.",
+   "prepMin": 90,
+   "cookMin": 90,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Olives",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cook filling 30 minutes.",
+    "Wrap.",
+    "Boil 90 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Cachapas",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet fresh-corn pancakes folded over white cheese.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fresh corn kernels",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pre-cooked cornmeal",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "White cheese",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Blend the corn with cornmeal, sugar and salt into a thick batter, 1 minute.",
+    "Cook 1/3 cup scoops on a buttered griddle 3 minutes per side.",
+    "Fold over slices of cheese and serve warm."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Tequeños",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Cheese sticks in pastry.",
+   "prepMin": 30,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "White cheese",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough.",
+    "Wrap cheese.",
+    "Fry 4 minutes."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Empanadas Venezolanas",
+   "aliases": [
+    "Empanadas"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Fried cornmeal turnovers with cheese, beef or shredded meat.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Pre-cooked cornmeal",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "White cheese",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix cornmeal, water and salt into a dough and rest 10 minutes.",
+    "Fill rounds with cheese and fold.",
+    "Fry 3 minutes per side."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Reina Pepiada",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Arepa filled with chicken and avocado salad.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Arepas",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Chicken breast",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Avocado",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mayonnaise",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Poach chicken 20 minutes and shred.",
+    "Mash avocado with mayonnaise and cilantro and mix in chicken.",
+    "Stuff into split arepas."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Arepa Domino",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Arepa stuffed with black beans and salty white cheese.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Arepas",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Cooked black beans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "White cheese",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Warm the beans for 5 minutes, mashing lightly.",
+    "Toast the arepas 3 minutes per side.",
+    "Split and fill with beans and grated cheese."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Asado Negro",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Beef roast braised in caramelized dark sugar sauce.",
+   "prepMin": 20,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef roast",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef broth",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Caramelize sugar until very dark, 8 minutes.",
+    "Add the roast and brown it on all sides.",
+    "Add vegetables and broth and braise covered 2 hours."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Pollo en Salsa",
+   "aliases": [
+    "Pollo Guisado"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Stewed chicken with peppers and onions.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bell pepper",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown chicken 10 minutes.",
+    "Add vegetables and 200 ml water.",
+    "Simmer 30 minutes."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Sancocho",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort",
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Hearty soup of meat, yuca, corn and plantain.",
+   "prepMin": 25,
+   "cookMin": 100,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef ribs",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Yuca",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Corn",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plantain",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer ribs 60 minutes.",
+    "Add yuca, corn, potatoes and plantain, cook 35 minutes.",
+    "Add cilantro."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Mondongo",
+   "aliases": [
+    "Tripe Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Tripe soup with vegetables and corn.",
+   "prepMin": 30,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef tripe",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Corn on the cob",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Clean the tripe and cut into squares.",
+    "Simmer in 2 litres water with onion for 90 minutes.",
+    "Add vegetables and corn and cook 40 minutes.",
+    "Add cilantro and rest 5 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Caraotas Negras",
+   "aliases": [
+    "Black Beans"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-cooked sweet-savory black beans.",
+   "prepMin": 15,
+   "cookMin": 100,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Black beans",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bell pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak beans overnight.",
+    "Simmer 80 minutes.",
+    "Add sauteed seasonings and cook 15 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Arroz con Coco",
+   "aliases": [
+    "Coconut Rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Coconut rice from the coast.",
+   "prepMin": 5,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Rinse the rice.",
+    "Boil milk, water, sugar and salt.",
+    "Add rice, cover and simmer 20 minutes.",
+    "Rest 5 minutes and fluff."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Pescado Frito",
+   "aliases": [
+    "Fried Fish"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "fried",
+    "seafood"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried whole fish with tostones.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Whole fish",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Flour",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Dust fish in flour.",
+    "Fry 6 minutes per side.",
+    "Serve with lime."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Tostones",
+   "aliases": [
+    "Patacones"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Twice-fried green plantain discs.",
+   "prepMin": 10,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green plantains",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Peel and cut plantains into 3 cm chunks.",
+    "Fry 3 minutes at 170C.",
+    "Smash flat and fry 3 minutes per side; salt."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Perico",
+   "aliases": [
+    "Huevos Perico"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "quick",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Scrambled eggs with tomato, onion and pepper.",
+   "prepMin": 5,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bell pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Dice vegetables and saute in butter 4 minutes.",
+    "Pour in beaten eggs.",
+    "Scramble 3 minutes."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Cachapas con Queso",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet corn pancakes with white cheese.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Corn",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cornmeal",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "White cheese",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Blend corn with cornmeal and sugar.",
+    "Cook pancakes 3 minutes per side.",
+    "Fill with cheese."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Pasticho",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "baked",
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Venezuelan lasagna.",
+   "prepMin": 30,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lasagna sheets",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato sauce",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bechamel",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Mozzarella",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Cook beef in tomato sauce 15 minutes.",
+    "Layer with sheets and bechamel.",
+    "Bake at 180C for 35 minutes."
+   ],
+   "kcalPerServing": 610
+  },
+  {
+   "name": "Pan de Jamón",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "festive",
+    "baked",
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Christmas bread rolled with ham, olives and raisins.",
+   "prepMin": 40,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ham",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Olives",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make dough and rise 1 hour.",
+    "Roll flat and fill with ham, olives and raisins.",
+    "Roll up and bake at 180C for 40 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Bollos Pelones",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Cornmeal dumplings in meat stew.",
+   "prepMin": 25,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer pork 20 minutes.",
+    "Add tomatoes and onion.",
+    "Drop in dumplings and cook 15 minutes."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Quesillo",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Venezuelan flan with condensed milk.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Egg",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Condensed milk",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Caramelize sugar in a mold.",
+    "Blend remaining and pour in.",
+    "Bake in a water bath at 170C for 45 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Tres Leches",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Sponge soaked in three milks.",
+   "prepMin": 30,
+   "cookMin": 35,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Sponge cake",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Condensed milk",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Evaporated milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Heavy cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Bake the sponge 30 minutes at 175C and prick.",
+    "Pour the mixed milks over.",
+    "Chill 4 hours."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Golfeados",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet rolls with cinnamon and panela glaze.",
+   "prepMin": 40,
+   "cookMin": 25,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Panela",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Anise",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make dough and rise 1 hour.",
+    "Roll up with panela filling.",
+    "Bake at 190C for 25 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Dulce de Lechosa",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Green papaya in cinnamon syrup.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Green papaya",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Panela",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon sticks",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cloves",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Peel and shred papaya; blanch 10 minutes.",
+    "Simmer with panela, cinnamon and cloves 50 minutes.",
+    "Cool before serving."
+   ],
+   "kcalPerServing": 210
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Papelón con Limón",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Sugarcane block drink with lime.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Papelón",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Limes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Dissolve papelón in 500 ml hot water 5 minutes.",
+    "Add water and lime juice.",
+    "Chill and serve over ice."
+   ],
+   "kcalPerServing": 100,
+   "isHot": false
+  },
+  {
+   "name": "Chicha Venezolana",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice milk drink with cinnamon.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Condensed milk",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil rice in water 35 minutes.",
+    "Blend with milk and condensed milk.",
+    "Chill 2 hours; sprinkle cinnamon."
+   ],
+   "kcalPerServing": 230,
+   "isHot": false
+  },
+  {
+   "name": "Merengada",
+   "aliases": [
+    "Fruit Milkshake"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Fruit and milk shake.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Fruit",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Chop fruit.",
+    "Blend with milk, sugar and ice 40 seconds.",
+    "Serve cold."
+   ],
+   "kcalPerServing": 180,
+   "isHot": false
+  },
+  {
+   "name": "Avena",
+   "aliases": [
+    "Oat Drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled oat drink.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rolled oats",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak oats in 200 ml milk 5 minutes.",
+    "Blend with the rest.",
+    "Strain and chill 1 hour."
+   ],
+   "kcalPerServing": 180,
+   "isHot": false
+  },
+  {
+   "name": "Guarapo",
+   "aliases": [
+    "Cane Juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh cane juice.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Sugarcane",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Limes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Peel the cane.",
+    "Press through a juicer.",
+    "Add lime and ice."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  },
+  {
+   "name": "Café con Leche",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Coffee and hot milk.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Strong coffee",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Whole milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat the milk 3 minutes to steaming.",
+    "Pour with coffee.",
+    "Stir in sugar."
+   ],
+   "kcalPerServing": 80,
+   "isHot": true
+  }
+ ]
+}

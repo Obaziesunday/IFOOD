@@ -1,0 +1,757 @@
+{
+ "foods": [
+  {
+   "name": "Ambuyat",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "gluten-free",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Sticky sago starch rolled with bamboo chopsticks and dipped in sour sauces.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sago starch",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Boiling water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Binjai or lime sauce",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fried vegetables",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix starch with cold water.",
+    "Pour boiling water over while stirring 2 minutes until translucent and sticky.",
+    "Twirl onto chopsticks and dip in sauce."
+   ],
+   "kcalPerServing": 250,
+   "signature": true
+  },
+  {
+   "name": "Nasi Katok",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "chicken",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 2,
+   "description": "Rice with fried chicken and sambal, a cheap late-night meal.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken thighs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sambal",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook rice 15 minutes.",
+    "Fry chicken 15 minutes.",
+    "Serve with fried egg, cucumber and sambal."
+   ],
+   "kcalPerServing": 700
+  },
+  {
+   "name": "Beef Rendang",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Beef slow-cooked in coconut milk and spices until dry.",
+   "prepMin": 25,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Galangal",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Kaffir lime leaves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Toasted coconut",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer beef, coconut milk and paste 60 minutes.",
+    "Add leaves and reduce 1 hour more stirring.",
+    "Stir in toasted coconut."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Soto Brunei",
+   "aliases": [
+    "Soto"
+   ],
+   "category": "soup",
+   "tags": [
+    "chicken",
+    "soup"
+   ],
+   "spiceLevel": 1,
+   "description": "Light chicken and spice soup with rice cake and vegetables.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Ginger",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Rice cake ketupat",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fried shallots",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer chicken with ginger and lemongrass in 1.5 litres water 35 minutes.",
+    "Shred chicken.",
+    "Serve with sprouts, rice cake and shallots."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Kuih Cincin",
+   "aliases": [
+    "Cincin cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Ring-shaped fried rice flour cookies in palm sugar.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Rice flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Palm sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil sugar syrup.",
+    "Mix dough.",
+    "Fry rings 4 minutes.",
+    "Coat in syrup."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Nasi Lemak",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "street-food",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Coconut rice with sambal, anchovies, egg and peanuts.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Anchovies",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Peanuts",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sambal",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pandan",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cook rice with coconut milk and pandan 20 minutes.",
+    "Fry anchovies and peanuts 3 minutes.",
+    "Serve with egg and sambal."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Udang Sambal",
+   "aliases": [
+    "Prawn sambal"
+   ],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Prawns cooked in a chilli paste.",
+   "prepMin": 15,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Prawns",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Chilli paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tamarind",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry paste 4 minutes.",
+    "Add prawns and tamarind and cook 6 minutes."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Kelupis",
+   "aliases": [
+    "Glutinous rice in nipah leaf"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Glutinous rice cooked in coconut milk and steamed in nipah leaf parcels.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Glutinous rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Banana or nipah leaves",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak rice 2 hours.",
+    "Mix with coconut milk and salt.",
+    "Wrap in leaves and steam 40 minutes."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Kuih Kapit",
+   "aliases": [
+    "Love letters"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin coconut cookies pressed in a mould and folded.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 20,
+   "ingredients": [
+    {
+     "name": "Rice flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vanilla",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk batter and rest 20 minutes.",
+    "Cook in a hot mould 40 seconds per cookie.",
+    "Fold while warm."
+   ],
+   "kcalPerServing": 70
+  },
+  {
+   "name": "Ikan Bakar",
+   "aliases": [
+    "Grilled fish"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood",
+    "grill",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Whole fish brushed with chilli, lime and turmeric paste and grilled.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Whole fish",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Chilli paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Rub paste inside and outside.",
+    "Rest 30 minutes.",
+    "Grill 10 minutes per side."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Bubur Pedas",
+   "aliases": [
+    "Spicy porridge"
+   ],
+   "category": "soup",
+   "tags": [
+    "spicy",
+    "comfort"
+   ],
+   "spiceLevel": 2,
+   "description": "Rice porridge with vegetables, dried fish and chilli.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Dried anchovies",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Long beans",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer rice and lemongrass 25 minutes.",
+    "Add vegetables, paste and anchovies.",
+    "Cook 12 minutes."
+   ],
+   "kcalPerServing": 260
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Teh Tarik",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Pulled milk tea.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Condensed milk",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Hot water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Brew tea in hot water 4 minutes and strain.",
+    "Add condensed milk and pour between two cups to froth 1 minute."
+   ],
+   "kcalPerServing": 130,
+   "isHot": true
+  },
+  {
+   "name": "Air Cincau",
+   "aliases": [
+    "Grass jelly drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Grass jelly in syrup.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Grass jelly",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Palm sugar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Cube jelly and place in glasses.",
+    "Dissolve sugar in warm water, pour over with ice."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Air Sirap Selasih",
+   "aliases": [
+    "Basil seed drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Rose syrup with basil seeds.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Rose syrup",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Basil seeds",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Soak basil seeds in water 10 minutes until swollen.",
+    "Stir in syrup and water and serve with ice."
+   ],
+   "kcalPerServing": 100,
+   "isHot": false
+  }
+ ]
+}

@@ -1,0 +1,1516 @@
+{
+ "foods": [
+  {
+   "name": "Irish Stew",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Lamb, potatoes and onions slow-cooked with nothing fancy, just good ingredients.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb neck",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lamb stock",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Layer the lamb, onions and carrots in a heavy pot with thyme.",
+    "Add the stock and simmer for 1 hour 15 minutes.",
+    "Add the sliced potatoes and cook for 45 minutes."
+   ],
+   "kcalPerServing": 520,
+   "signature": true
+  },
+  {
+   "name": "Colcannon",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Mashed potato with cabbage, spring onions and plenty of butter.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green cabbage",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil the potatoes for 20 minutes and mash.",
+    "Cook the shredded cabbage in butter for 6 minutes.",
+    "Mix the cabbage, spring onions and warm milk into the mash."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Soda Bread",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "A quick, rustic loaf raised with baking soda and buttermilk.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bicarbonate of soda",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Buttermilk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix the dry ingredients, then stir in the buttermilk to a soft dough.",
+    "Shape into a round and cut a cross on top.",
+    "Bake at 200C for 40 minutes."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Boxty",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian",
+    "comfort",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Traditional Irish potato pancakes, crisp outside and soft inside.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Raw potatoes",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mashed potato",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Buttermilk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Grate the raw potato and squeeze dry.",
+    "Mix with the mash, flour and buttermilk.",
+    "Fry spoonfuls in butter for 4 minutes per side."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Coddle",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A Dublin one-pot of sausages, bacon and potatoes in a light broth.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork sausages",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Back bacon",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Layer the sausages, bacon, onions and potatoes in a pot.",
+    "Add water to cover and simmer gently for 1 hour.",
+    "Scatter with parsley and serve."
+   ],
+   "kcalPerServing": 550
+  },
+  {
+   "name": "Champ",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Mashed potatoes with spring onions and plenty of butter, from Northern Ireland.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 900,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the potatoes for 20 minutes.",
+    "Simmer the chopped spring onions in the milk for 4 minutes.",
+    "Mash the potatoes with the milk, onions and butter."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Full Irish Breakfast",
+   "aliases": [
+    "Ulster Fry"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried eggs, rashers, sausages, black and white pudding, tomato and soda bread.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Pork sausages",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Back bacon rashers",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "meat"
+    },
+    {
+     "name": "Black pudding",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "meat"
+    },
+    {
+     "name": "White pudding",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "meat"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soda bread",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Fry the sausages for 12 minutes and the rashers for 5 minutes.",
+    "Fry the black and white pudding for 3 minutes per side.",
+    "Fry the tomato halves for 3 minutes and the eggs for 3 minutes.",
+    "Serve with soda bread."
+   ],
+   "kcalPerServing": 950
+  },
+  {
+   "name": "Bacon and Cabbage",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled bacon joint served with cabbage, potatoes and parsley sauce.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Bacon joint",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 900,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak the bacon for 2 hours and simmer for 75 minutes.",
+    "Add the cabbage for the last 15 minutes and boil the potatoes for 20 minutes.",
+    "Make a parsley sauce from butter, flour, milk and parsley for 8 minutes.",
+    "Slice and serve."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Seafood Chowder",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "seafood",
+    "fish",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A creamy Irish chowder of smoked haddock, salmon and shellfish.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Smoked haddock",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Salmon",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Mussels",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Fish stock",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Soften the onion in butter for 5 minutes and add diced potatoes and stock.",
+    "Simmer for 12 minutes, then add the fish and mussels and cook for 6 minutes.",
+    "Stir in cream and heat for 3 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Potato and Leek Soup",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A thick, creamy soup of potato and leek.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Leeks",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vegetable stock",
+     "amount": 900,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Soften the leeks in butter for 8 minutes.",
+    "Add the potatoes and stock and simmer for 20 minutes.",
+    "Blend and stir in milk."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Nettle Soup",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "vegetarian",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "A spring soup of young nettle tops, potato and onion.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Young nettle tops",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable stock",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Soften the onion in butter for 6 minutes.",
+    "Add potatoes and stock and simmer for 15 minutes.",
+    "Add the nettles, cook for 3 minutes and blend."
+   ],
+   "kcalPerServing": 160
+  },
+  {
+   "name": "Shepherd's Pie",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Minced lamb in gravy under a golden mash topping.",
+   "prepMin": 25,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Minced lamb",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef stock",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown the lamb with onion and carrot for 12 minutes, add stock and paste and simmer for 20 minutes.",
+    "Boil the potatoes for 20 minutes and mash with butter.",
+    "Top the meat with mash and bake at 200C for 25 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Spiced Beef",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Cured and slow-cooked beef flavoured with juniper and allspice, a Christmas tradition in Cork.",
+   "prepMin": 30,
+   "cookMin": 180,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Beef silverside",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Allspice",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Juniper berries",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Rub the beef with the spice and salt mix and refrigerate for 5 days, turning daily.",
+    "Rinse, cover with water and simmer for 3 hours.",
+    "Press under a weight, chill and slice thinly."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Crubeens",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled and breadcrumbed pigs' trotters, a traditional pub food.",
+   "prepMin": 20,
+   "cookMin": 180,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pig trotters",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer the trotters with onion for 3 hours until tender.",
+    "Cool, coat in egg and breadcrumbs.",
+    "Fry for 5 minutes until golden."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Fish and Chips",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "fish",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Battered cod and thick-cut chips from Irish chippers.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cod fillets",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sparkling water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Oil",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cut and fry the chips at 160C for 8 minutes, then again at 190C for 4 minutes.",
+    "Whisk flour, water and salt into a batter.",
+    "Dip the fish and fry for 7 minutes until golden.",
+    "Serve with vinegar."
+   ],
+   "kcalPerServing": 780
+  },
+  {
+   "name": "Potato Farls",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Griddled soft potato bread triangles, part of the Ulster fry.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Mashed potato",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter melted",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix the warm mash with flour, butter and salt.",
+    "Roll into a circle and cut into quarters.",
+    "Cook on a dry pan for 4 minutes per side."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Porridge (Irish Oatmeal)",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "healthy",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-cooked steel-cut oats with milk and honey.",
+   "prepMin": 2,
+   "cookMin": 25,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Steel-cut oats",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer the oats in water with salt for 20 minutes.",
+    "Stir in milk and cook 5 minutes.",
+    "Serve with honey."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Barmbrack",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "sweet",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "A tea-soaked fruit loaf traditionally eaten at Halloween.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Mixed dried fruit",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Strong tea",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 350,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Mixed spice",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak the fruit in the hot tea overnight.",
+    "Mix in flour, sugar, egg, spice and baking powder.",
+    "Bake in a lined loaf tin at 170C for 60 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Scones with Jam and Cream",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Light butter scones served with jam and whipped cream.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Self-raising flour",
+     "amount": 350,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Strawberry jam",
+     "amount": 6,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Rub butter into the flour and sugar.",
+    "Mix in the milk and egg to a soft dough, cut rounds.",
+    "Bake at 220C for 12 minutes and serve with jam and cream."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Irish Apple Cake",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A moist cake of cooking apples served warm with custard.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Cooking apples",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 125,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cloves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix flour, butter and sugar to crumbs and bind with egg and milk.",
+    "Layer the dough with sliced apples and cloves in a tin.",
+    "Bake at 180C for 50 minutes."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Bread and Butter Pudding",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "comfort",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Buttered bread baked in a vanilla custard with sultanas.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "White bread",
+     "amount": 8,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 70,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sultanas",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Butter the bread and layer in a dish with sultanas.",
+    "Whisk milk, eggs and sugar and pour over, resting for 15 minutes.",
+    "Bake at 170C for 40 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Carrageen Moss Pudding",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "A light set milk pudding made with dried seaweed.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried carrageen moss",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vanilla",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak the moss for 10 minutes and simmer in the milk for 20 minutes.",
+    "Strain, whisk in the egg, sugar and vanilla.",
+    "Chill for 3 hours to set."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Smoked Salmon on Brown Bread",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fish",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Irish smoked salmon with buttered brown soda bread and lemon.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Smoked salmon",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Brown soda bread",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Butter the brown bread.",
+    "Layer the salmon on top with lemon juice and dill."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Cottage Pie",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Minced beef in rich gravy under mashed potato.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef stock",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Worcestershire sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown the beef with onion and carrot for 12 minutes, add stock and Worcestershire and simmer 20 minutes.",
+    "Mash boiled potatoes with butter.",
+    "Top and bake at 200C for 25 minutes."
+   ],
+   "kcalPerServing": 560
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Irish Breakfast Tea",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong Assam-style black tea with milk.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea bags",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Pour boiling water over the tea bags and steep for 4 minutes.",
+    "Add milk and serve."
+   ],
+   "kcalPerServing": 40,
+   "isHot": true,
+   "category": "drink"
+  },
+  {
+   "name": "Buttermilk",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold cultured buttermilk, a traditional farmhouse drink.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Buttermilk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Chill the buttermilk.",
+    "Serve over ice with a pinch of salt."
+   ],
+   "kcalPerServing": 100,
+   "isHot": false
+  },
+  {
+   "name": "Hot Lemon and Honey",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "A soothing hot drink of lemon, honey and cloves, the alcohol-free version of a hot toddy.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cloves",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat the water with cloves for 3 minutes.",
+    "Stir in lemon juice and honey."
+   ],
+   "kcalPerServing": 70,
+   "isHot": true
+  }
+ ]
+}

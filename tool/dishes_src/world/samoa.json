@@ -1,0 +1,977 @@
+{
+ "foods": [
+  {
+   "name": "Oka",
+   "aliases": [
+    "Oka i'a"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood",
+    "refreshing",
+    "healthy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Raw fish cured in lime juice and finished with coconut cream, Samoa's take on ceviche.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fresh tuna, diced",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Limes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate the fish in lime juice for 10 minutes.",
+    "Add onion, tomato and cucumber.",
+    "Fold in the coconut cream and serve chilled."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Palusami",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Taro leaves filled with coconut cream and onion, baked in parcels.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Taro leaves or spinach bunches",
+     "amount": 16,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Foil",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix coconut cream, onion and salt.",
+    "Spoon into bundles of leaves and wrap in foil.",
+    "Bake at 180C for 40 minutes."
+   ],
+   "kcalPerServing": 260,
+   "signature": true
+  },
+  {
+   "name": "Panikeke",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried",
+    "vegetarian",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried banana pancakes, a sweet Samoan treat.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ripe bananas",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Whole milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mash the bananas.",
+    "Mix with flour, sugar, baking powder and milk into a thick batter.",
+    "Heat oil to 170C.",
+    "Fry spoonfuls 3 minutes per side until golden."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Sapasui",
+   "aliases": [
+    "Samoan chop suey"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Samoan glass-noodle stir-fry with beef and soy, a potluck staple.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Glass noodles",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef, sliced",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ginger, grated",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak noodles for 10 minutes.",
+    "Fry beef with ginger for 5 minutes, add onion and carrot for 5 minutes.",
+    "Add noodles and soy, toss for 4 minutes."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Koko Alaisa",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "sweet",
+    "breakfast",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm cocoa rice pudding in coconut milk.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cocoa beans roasted",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the rice in the water 25 minutes until very soft.",
+    "Grate the cocoa into the pot.",
+    "Add sugar and simmer 10 minutes.",
+    "Stir in coconut cream."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Fa'ausi",
+   "aliases": [
+    "Faausi"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Coconut caramel sauce over baked taro or bananas.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Coconut cream",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cornflour",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Taro",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil taro 20 minutes.",
+    "Simmer cream and sugar 8 minutes thickening with cornflour.",
+    "Pour over taro."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Fa'alifu Fa'i",
+   "aliases": [
+    "Green Banana in Coconut Cream"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled green bananas in coconut cream.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green bananas",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil the green bananas in water 20 minutes.",
+    "Peel and cut in pieces.",
+    "Heat the cream with salt 5 minutes.",
+    "Pour over the bananas."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Fa'alifu Talo",
+   "aliases": [
+    "Taro in Coconut Cream"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled taro with coconut cream.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Taro",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Peel and cube the taro.",
+    "Boil 30 minutes until soft.",
+    "Heat the cream with salt 5 minutes.",
+    "Simmer the taro in it 5 minutes."
+   ],
+   "kcalPerServing": 390
+  },
+  {
+   "name": "Pani Popo",
+   "aliases": [
+    "Coconut Buns"
+   ],
+   "category": "bread",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft bread rolls baked in sweet coconut sauce.",
+   "prepMin": 90,
+   "cookMin": 25,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Knead dough and prove 1 hour.",
+    "Arrange rolls in pan, pour sweetened cream over.",
+    "Bake 25 minutes at 180C."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Supo Esi",
+   "aliases": [
+    "Ripe Banana Soup"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Ripe banana soup with coconut milk.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ripe bananas",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ground nutmeg",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mash the bananas in water.",
+    "Simmer 10 minutes.",
+    "Add coconut milk and sugar and cook 8 minutes.",
+    "Dust with nutmeg."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Pisupo",
+   "aliases": [
+    "Corned Beef and Taro"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Tinned corned beef pan-fried with onion served with taro.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Corned beef",
+     "amount": 2,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Taro",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Peel and boil the taro 25 minutes.",
+    "Fry sliced onion in oil 6 minutes.",
+    "Add the corned beef and pepper and fry 8 minutes.",
+    "Serve with taro."
+   ],
+   "kcalPerServing": 490
+  },
+  {
+   "name": "Lu Pulu",
+   "aliases": [
+    "Corned Beef in Taro Leaves"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Corned beef, onion and coconut cream wrapped in taro leaves.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Corned beef",
+     "amount": 2,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Taro leaves",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix the beef with the onions.",
+    "Fold into packets of 2 taro leaves with coconut cream.",
+    "Wrap in foil.",
+    "Bake at 180C for 60 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Pua'a Umu",
+   "aliases": [
+    "Earth Oven Pork"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Pork wrapped in leaves and cooked in an earth oven.",
+   "prepMin": 30,
+   "cookMin": 180,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Pork shoulder",
+     "amount": 2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rub the pork with salt, pepper and garlic.",
+    "Wrap in banana leaves and foil.",
+    "Roast at 160C for 3 hours.",
+    "Rest 15 minutes and serve with coconut cream."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Fish in Coconut Cream",
+   "aliases": [
+    "I'a i Le Popo"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood"
+   ],
+   "spiceLevel": 0,
+   "description": "Fish simmered in coconut cream with onion.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fish fillets",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak the fish in lime juice and salt 10 minutes.",
+    "Simmer the onion in cream 5 minutes.",
+    "Add the fish and cook 10 minutes.",
+    "Garnish with spring onion."
+   ],
+   "kcalPerServing": 380
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Koko Samoa",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "quick"
+   ],
+   "description": "Traditional hot cocoa made from roasted Samoan cacao.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Cocoa beans roasted",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grind the beans to a paste.",
+    "Boil the water and whisk in the paste.",
+    "Simmer 10 minutes and sweeten.",
+    "Strain and serve hot."
+   ],
+   "kcalPerServing": 130,
+   "isHot": true
+  },
+  {
+   "name": "Coconut Water",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Chilled young coconut water.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Young coconuts",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice cubes",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Mint",
+     "amount": 2,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Chill the coconuts 1 hour.",
+    "Cut open and pour the water.",
+    "Add lime juice and serve over ice."
+   ],
+   "kcalPerServing": 45,
+   "isHot": false
+  },
+  {
+   "name": "Vaisalo",
+   "aliases": [
+    "Papaya Pudding Drink"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Ripe papaya and coconut drink.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ripe papaya",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Crushed ice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Peel and seed the papaya.",
+    "Blend with the milk, sugar and ice 40 seconds.",
+    "Serve at once."
+   ],
+   "kcalPerServing": 190,
+   "isHot": false
+  },
+  {
+   "name": "Otai",
+   "aliases": [
+    "Samoan Fruit Drink"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Watermelon, coconut and pineapple drink.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Watermelon",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pineapple",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice cubes",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Scoop and blend the watermelon and pineapple.",
+    "Mix with coconut milk and sugar.",
+    "Chill 30 minutes and serve over ice."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  }
+ ]
+}

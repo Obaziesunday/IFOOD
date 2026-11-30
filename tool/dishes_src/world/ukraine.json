@@ -1,0 +1,1298 @@
+{
+ "foods": [
+  {
+   "name": "Borshch",
+   "aliases": [
+    "Borscht"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Ukrainian beet soup with cabbage, potatoes and meat, served with sour cream.",
+   "prepMin": 25,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef on the bone",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Beets",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer the beef in 2 litres water for 60 minutes and skim.",
+    "Saute grated beets, carrot, onion and tomato paste for 12 minutes.",
+    "Add potatoes to the broth and cook for 10 minutes.",
+    "Add shredded cabbage and the beet mixture and simmer for 15 minutes.",
+    "Serve with sour cream."
+   ],
+   "kcalPerServing": 320,
+   "signature": true
+  },
+  {
+   "name": "Varenyky",
+   "aliases": [
+    "Pierogi"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled dumplings filled with potato, cheese, cabbage or cherries.",
+   "prepMin": 40,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead flour, egg, water and salt into a dough and rest for 30 minutes.",
+    "Mash boiled potatoes with fried onion.",
+    "Cut dough rounds, fill and seal.",
+    "Boil for 5 minutes after they float and toss in butter."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Holubtsi",
+   "aliases": [
+    "Golubtsi"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "rice",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Cabbage rolls stuffed with rice and minced meat, stewed in tomato sauce.",
+   "prepMin": 40,
+   "cookMin": 60,
+   "servings": 5,
+   "ingredients": [
+    {
+     "name": "Cabbage",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced pork and beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato sauce",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Blanch cabbage leaves for 5 minutes.",
+    "Mix meat, par-cooked rice, onion and salt.",
+    "Roll in the leaves.",
+    "Stew in tomato sauce for 50 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Chicken Kyiv",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "fried",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Breaded chicken breast filled with garlic herb butter.",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken breasts",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Butter",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Flour",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix soft butter with garlic and dill and chill for 1 hour.",
+    "Flatten the breasts and wrap around cold butter.",
+    "Coat in flour, egg and breadcrumbs.",
+    "Deep fry for 8 minutes, then bake at 180 C for 15 minutes."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Syrnyky",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian",
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried cottage cheese pancakes served with sour cream or jam.",
+   "prepMin": 15,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Farmer cheese",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vanilla",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix the cheese, egg, flour, sugar and vanilla.",
+    "Shape into small patties.",
+    "Fry in oil for 3 minutes per side until golden."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Deruny",
+   "aliases": [
+    "Draniki"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Crispy potato pancakes.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Grate potatoes and onion and squeeze out liquid.",
+    "Mix with egg, flour and salt.",
+    "Fry spoonfuls in oil for 4 minutes per side."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Salo",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "pork",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Cured pork fatback with garlic, eaten on rye bread.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Pork fatback",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Salt",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Bay leaves",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Rub fat with salt, garlic and pepper.",
+    "Pack in a container with bay leaves and cure in the fridge for 5 days.",
+    "Slice thinly and serve on rye bread."
+   ],
+   "kcalPerServing": 500
+  },
+  {
+   "name": "Banosh",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Hutsul cornmeal porridge with sour cream, bacon and cheese.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Bacon",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Brynza cheese",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer the sour cream for 10 minutes.",
+    "Whisk in cornmeal gradually and cook for 20 minutes stirring.",
+    "Fry bacon and sprinkle on top with crumbled cheese."
+   ],
+   "kcalPerServing": 510
+  },
+  {
+   "name": "Kasha",
+   "aliases": [
+    "Hrechana Kasha"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Buckwheat porridge cooked with onions and butter.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Buckwheat",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Toast buckwheat in a dry pan for 3 minutes.",
+    "Add boiling water and salt and cover.",
+    "Simmer for 15 minutes and rest for 5.",
+    "Fry onions until golden for 8 minutes and stir in."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Kapusniak",
+   "aliases": [
+    "Kapusnyak"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Sauerkraut soup with pork and potatoes.",
+   "prepMin": 15,
+   "cookMin": 70,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Sauerkraut",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked pork ribs",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Millet",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer the ribs in 2 litres water for 40 minutes.",
+    "Add sauerkraut, potatoes, millet and sauteed onion and carrot.",
+    "Cook for 25 minutes."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Okroshka",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "refreshing",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold soup of diced vegetables, eggs and sausage in kvass or kefir.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Kefir",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cucumbers",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Radishes",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil potatoes and eggs and cool.",
+    "Dice everything and mix in a bowl.",
+    "Pour over cold kefir and chill for 30 minutes."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Kholodets",
+   "aliases": [
+    "Studen"
+   ],
+   "category": "side",
+   "tags": [
+    "beef",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Meat in savoury jelly.",
+   "prepMin": 30,
+   "cookMin": 240,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Pork trotters",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bay leaves",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer trotters with onion, carrot and bay in 2 litres water for 4 hours.",
+    "Remove bones, shred the meat and add garlic.",
+    "Pour into dishes and chill for 6 hours until set."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Pampushky",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Yeast garlic rolls served with borshch.",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead dough and let rise for 1 hour.",
+    "Shape rolls and rise for 20 minutes.",
+    "Bake at 200 C for 20 minutes.",
+    "Brush with garlic oil."
+   ],
+   "kcalPerServing": 170
+  },
+  {
+   "name": "Medovyk",
+   "aliases": [
+    "Honey Cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Honey layer cake with sour cream filling.",
+   "prepMin": 60,
+   "cookMin": 40,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Baking soda",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Heat honey, sugar and butter then add baking soda.",
+    "Mix with eggs and flour into a dough and divide into 8.",
+    "Bake each thin layer at 180 C for 6 minutes.",
+    "Layer with sweetened sour cream and chill for 8 hours."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Nalysnyky",
+   "aliases": [
+    "Blintzes"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin crepes rolled with cottage cheese filling.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Farmer cheese",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk flour, milk and eggs to a thin batter.",
+    "Cook thin crepes for 1 minute each side.",
+    "Fill with sweetened cheese and roll."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Kutia",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Wheat berry, honey and poppy seed dish served at Christmas Eve.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Wheat berries",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Poppy seeds",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil wheat berries for 90 minutes until soft.",
+    "Steep poppy seeds in hot water and grind.",
+    "Mix with honey, nuts and raisins."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Pyrizhky",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "baked",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Small baked buns with sweet or savoury filling.",
+   "prepMin": 40,
+   "cookMin": 25,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make yeast dough and rise for 1 hour.",
+    "Saute cabbage for 15 minutes for the filling.",
+    "Fill rounds, seal and glaze with egg.",
+    "Bake at 190 C for 25 minutes."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Zrazy",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Rolled beef or potato patties stuffed with mushroom or egg.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Mushrooms",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook mushrooms with onion for 8 minutes.",
+    "Pound beef slices thin and fill with mushrooms.",
+    "Roll and brown in oil for 8 minutes.",
+    "Cover with water and braise for 30 minutes."
+   ],
+   "kcalPerServing": 450
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Uzvar",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Dried fruit compote of apples, pears and prunes, traditionally served at Christmas.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried apples",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried pears",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Prunes",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Rinse the fruit.",
+    "Simmer in water for 30 minutes.",
+    "Sweeten with honey and steep for 2 hours."
+   ],
+   "kcalPerServing": 110,
+   "isHot": true
+  },
+  {
+   "name": "Kompot",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Fruit boiled in sweetened water and served cold.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Mixed berries",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Bring water and sugar to a boil.",
+    "Add fruit and simmer for 10 minutes.",
+    "Cool and chill."
+   ],
+   "kcalPerServing": 100,
+   "isHot": false
+  },
+  {
+   "name": "Kvas",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Lightly fermented rye bread drink (very low alcohol).",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rye bread",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 1,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Toast rye bread and steep in hot water for 4 hours.",
+    "Strain, add sugar and yeast and ferment for 12 hours.",
+    "Chill."
+   ],
+   "kcalPerServing": 60,
+   "isHot": false
+  },
+  {
+   "name": "Kisel",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick fruit drink thickened with starch.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Berries",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potato starch",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer berries and sugar in water for 8 minutes.",
+    "Stir in starch dissolved in cold water.",
+    "Cook for 2 minutes and cool."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  }
+ ]
+}

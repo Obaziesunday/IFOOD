@@ -1,0 +1,507 @@
+{
+ "foods": [
+  {
+   "name": "Lap Lap",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegan",
+    "baked",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "National dish of grated root paste baked with coconut cream in leaves.",
+   "prepMin": 40,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Taro root",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Pork belly",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    }
+   ],
+   "steps": [
+    "Grate taro and mix with coconut cream and salt.",
+    "Lay on leaves with pork pieces and fold into parcels.",
+    "Bake at 180C 90 minutes."
+   ],
+   "kcalPerServing": 520,
+   "signature": true
+  },
+  {
+   "name": "Simboro",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Taro and coconut parcels boiled in leaves.",
+   "prepMin": 30,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Taro",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Island cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Grate taro and mix with coconut cream and salt.",
+    "Wrap with cabbage in leaves.",
+    "Boil 40 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Tuluk",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Pounded root paste packed with meat and steamed in leaves.",
+   "prepMin": 40,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Yam",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Grate yam.",
+    "Wrap with beef in leaves.",
+    "Steam 60 minutes."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Fish in Coconut",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Fish simmered in coconut milk with greens.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Island cabbage",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Heat the milk and salt 5 minutes.",
+    "Add fish 10 minutes.",
+    "Add cabbage 4 minutes."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Island Cabbage",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Leafy island cabbage cooked in coconut cream.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Island cabbage",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Chop the leaves.",
+    "Cook onion 3 minutes.",
+    "Add leaves and cream, cook 6 minutes."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Coconut Crab",
+   "aliases": [
+    "Kakamba"
+   ],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "impressive"
+   ],
+   "spiceLevel": 1,
+   "description": "Large land crab steamed or boiled in coconut milk.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Coconut crab",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer garlic and coconut milk 5 minutes.",
+    "Add crab pieces and cook covered 25 minutes.",
+    "Serve with lime."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Laplap Chicken",
+   "aliases": [
+    "Lap Lap Nakavika"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Grated root paste baked with chicken and coconut cream in leaves.",
+   "prepMin": 40,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Taro root",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chicken",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Grate roots and mix with coconut cream and salt.",
+    "Layer in banana leaves with chicken.",
+    "Bake at 180C for 90 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Nalot",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Pounded taro, banana and coconut pudding.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Taro",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ripe bananas",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil taro 25 minutes and mash.",
+    "Mix with bananas and cream.",
+    "Wrap in leaves and bake 15 minutes at 180C."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Boiled Taro",
+   "aliases": [
+    "Taro"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Plain boiled taro.",
+   "prepMin": 5,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Taro",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Peel taro and cut.",
+    "Boil in salted water 30 minutes.",
+    "Drain."
+   ],
+   "kcalPerServing": 250
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Vanuatu Coffee",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Local highland coffee.",
+   "prepMin": 3,
+   "cookMin": 6,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Hot water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil water, rest 30 seconds.",
+    "Steep coffee 4 minutes.",
+    "Strain."
+   ],
+   "kcalPerServing": 10,
+   "isHot": true
+  },
+  {
+   "name": "Coconut Water",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh coconut water.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Green coconuts",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Chill coconuts.",
+    "Open and pour.",
+    "Add lime."
+   ],
+   "kcalPerServing": 50,
+   "isHot": false
+  }
+ ]
+}

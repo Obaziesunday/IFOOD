@@ -1,0 +1,1106 @@
+{
+ "foods": [
+  {
+   "name": "Bobotie",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Cape Malay baked spiced minced meat topped with an egg custard.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bread",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Apricot jam",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bay leaves",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak bread in milk then squeeze out.",
+    "Fry onion and mince 10 minutes with curry powder.",
+    "Mix in bread, jam and salt and press into a dish.",
+    "Whisk eggs with remaining milk, pour over and add bay leaves.",
+    "Bake at 180C for 35 minutes until set."
+   ],
+   "kcalPerServing": 480,
+   "signature": true
+  },
+  {
+   "name": "Boerewors Roll",
+   "aliases": [
+    "Boerie Roll"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "beef",
+    "pork",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Coiled South African farmer sausage grilled and served in a soft roll.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Boerewors",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Bread rolls",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato relish",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grill the boerewors over medium heat for 18 minutes turning often.",
+    "Fry sliced onion for 8 minutes.",
+    "Fill rolls with sausage, onion and relish."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Bunny Chow",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "spicy",
+    "comfort"
+   ],
+   "spiceLevel": 2,
+   "description": "Hollowed-out bread loaf filled with Durban-style curry.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Bread loaf",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Chicken thighs",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion and curry powder for 5 minutes.",
+    "Add chicken, garlic, tomato and 300 ml water.",
+    "Add potato and simmer 35 minutes.",
+    "Hollow out the quartered loaf and fill with curry."
+   ],
+   "kcalPerServing": 680
+  },
+  {
+   "name": "Pap and Chakalaka",
+   "aliases": [
+    "Pap en Vleis"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Stiff maize porridge served with a spicy vegetable relish.",
+   "prepMin": 10,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Maize meal",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Baked beans",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Green pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil water and stir in maize meal then cook covered 25 minutes.",
+    "Fry onion, pepper and grated carrot 8 minutes with curry powder.",
+    "Add beans and simmer 10 minutes.",
+    "Serve pap with chakalaka."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Melktert",
+   "aliases": [
+    "Milk Tart"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "baked",
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Cinnamon-dusted milk custard tart in sweet pastry.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Short pastry",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cornflour",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Line a tin with pastry and blind bake at 180C for 15 minutes.",
+    "Heat milk, whisk with eggs, sugar and cornflour and stir 8 minutes until thick.",
+    "Stir in butter, pour into the shell.",
+    "Bake 20 minutes and dust with cinnamon."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Braai",
+   "aliases": [
+    "Braaivleis"
+   ],
+   "category": "main",
+   "tags": [
+    "grill",
+    "beef",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "South African barbecue of lamb chops, steak and boerewors over wood coals.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb chops",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Boerewors",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Season chops with garlic, salt and oil.",
+    "Burn wood to coals for 40 minutes.",
+    "Grill chops and sausage 5 minutes per side."
+   ],
+   "kcalPerServing": 600
+  },
+  {
+   "name": "Potjiekos",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "comfort",
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Layered meat and vegetable stew slowly cooked in a three-legged cast iron pot over coals.",
+   "prepMin": 25,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 900,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potato",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Stock",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown beef with onion 12 minutes.",
+    "Add garlic and stock and simmer 90 minutes without stirring.",
+    "Layer carrot, potato and cabbage on top.",
+    "Cook 40 minutes more."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Sosaties",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "grill"
+   ],
+   "spiceLevel": 2,
+   "description": "Cape Malay skewers of marinated lamb with dried apricots.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 900,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried apricots",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Apricot jam",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix curry powder, jam and vinegar and marinate lamb 4 hours.",
+    "Thread lamb, onion and apricots on skewers.",
+    "Grill 12 minutes turning."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Biltong",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "beef",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Air-dried spiced beef strips.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Beef silverside",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coriander seed",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cut beef into thick strips and marinate in vinegar for 1 hour.",
+    "Rub with crushed coriander, salt and pepper and rest overnight.",
+    "Hang to dry in a ventilated space 4 days."
+   ],
+   "kcalPerServing": 160
+  },
+  {
+   "name": "Bredie",
+   "aliases": [
+    "Tomato Bredie"
+   ],
+   "category": "stew",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Cape slow-cooked mutton and tomato stew.",
+   "prepMin": 15,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Mutton",
+     "amount": 900,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown mutton with onion 10 minutes.",
+    "Add tomatoes, cinnamon and chilli.",
+    "Simmer covered 90 minutes.",
+    "Add potatoes and cook 20 minutes."
+   ],
+   "kcalPerServing": 490
+  },
+  {
+   "name": "Vetkoek",
+   "aliases": [
+    "Amagwinya"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Deep-fried yeast dough buns filled with mince or jam.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead flour, yeast, sugar and water and rest 1 hour.",
+    "Shape into balls.",
+    "Fry at 170C for 8 minutes.",
+    "Fill with browned seasoned mince."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Malva Pudding",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "baked",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Spongy apricot-jam pudding soaked in a hot cream sauce.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Apricot jam",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cream",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Beat egg, sugar and jam, then add flour and milk.",
+    "Bake at 180C for 35 minutes.",
+    "Heat cream, butter and sugar and pour over hot pudding."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Koeksisters",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "fried",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Plaited doughnuts dunked in cold syrup.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix dough with flour, butter, egg and water and rest 2 hours.",
+    "Plait strips.",
+    "Boil sugar and water for 10 minutes and chill.",
+    "Fry 3 minutes and dip in syrup."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Chakalaka and Beans",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Spicy South African vegetable relish with baked beans.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Baked beans",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion and curry powder 4 minutes.",
+    "Add vegetables and tomato and cook 10 minutes.",
+    "Add beans and simmer 5 minutes."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Samp and Beans",
+   "aliases": [
+    "Umngqusho"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Cracked maize cooked with sugar beans, a Xhosa staple.",
+   "prepMin": 15,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Samp",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar beans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Soak samp and beans overnight.",
+    "Boil gently 2 hours until soft.",
+    "Stir in butter and salt."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Hertzoggies",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "baked",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Jam tartlets topped with coconut meringue.",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Short pastry",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Apricot jam",
+     "amount": 6,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg white",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Desiccated coconut",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Line tartlet tins and add jam.",
+    "Whip whites with sugar and fold in coconut.",
+    "Top and bake at 180C for 20 minutes."
+   ],
+   "kcalPerServing": 200
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Rooibos Tea",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Caffeine-free red bush tea from the Cederberg.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Rooibos tea bags",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pour boiling water on tea bags.",
+    "Steep 5 minutes and add honey."
+   ],
+   "kcalPerServing": 5,
+   "isHot": true
+  },
+  {
+   "name": "Ginger Beer",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Non-alcoholic spicy ginger drink.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ginger",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Grate ginger and soak with sugar and water 30 minutes.",
+    "Strain and add lemon juice.",
+    "Chill and serve."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Mageu",
+   "aliases": [
+    "Amahewu"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Fermented maize drink popular in townships.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Maize meal",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil maize and water 15 minutes.",
+    "Cool, add sugar and rest 1 hour."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  }
+ ]
+}

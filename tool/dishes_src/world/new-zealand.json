@@ -1,0 +1,1305 @@
+{
+ "foods": [
+  {
+   "name": "Meat Pie",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "The Kiwi bakery classic of minced beef and gravy in flaky pastry.",
+   "prepMin": 25,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef stock",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Puff pastry",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Brown the mince and onion for 8 minutes.",
+    "Stir in flour and stock and simmer for 15 minutes; cool.",
+    "Fill a pastry-lined tin, cover with pastry, brush with egg.",
+    "Bake at 200C for 25 minutes."
+   ],
+   "kcalPerServing": 520,
+   "signature": true
+  },
+  {
+   "name": "Hāngī-style Roast Dinner",
+   "aliases": [
+    "Hangi"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Oven version of the traditional earth-oven feast with pork, chicken and kumara.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pork shoulder",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chicken thighs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Kumara",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Wrap the meats in foil and roast at 180C for 90 minutes.",
+    "Add the root vegetables and pumpkin in foil for the last 50 minutes.",
+    "Add the cabbage for the last 15 minutes and serve."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Pavlova",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert",
+    "baked",
+    "impressive",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "A crisp-shelled, marshmallowy meringue topped with cream and fruit.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Egg whites",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Caster sugar",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cornflour",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "White vinegar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Whipped cream",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Kiwi fruit",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Whisk the whites to stiff peaks, adding sugar gradually for 8 minutes.",
+    "Fold in cornflour and vinegar, shape on a tray.",
+    "Bake at 120C for 90 minutes, then cool in the oven.",
+    "Top with cream and kiwi."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Fish and Chips",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "fish",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Golden battered fish and chunky chips, a Kiwi takeaway tradition.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish fillets",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cold sparkling water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cut potatoes into chips and fry for 12 minutes until golden.",
+    "Whisk flour and sparkling water into a batter.",
+    "Dip the fish and fry at 180C for 6 minutes.",
+    "Serve with lemon."
+   ],
+   "kcalPerServing": 720
+  },
+  {
+   "name": "Whitebait Fritters",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "fish",
+    "seafood",
+    "fried",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "A prized seasonal delicacy cooked into light, egg-bound fritters.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Whitebait",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix whitebait, eggs and flour.",
+    "Fry spoonfuls in butter for 2 minutes per side.",
+    "Serve with lemon."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Boil-up",
+   "aliases": [
+    "Māori boil up"
+   ],
+   "category": "stew",
+   "tags": [
+    "comfort",
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Māori one-pot of pork bones, potatoes, kumara and watercress cooked in broth and served with doughboys.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pork bones",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potato",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Kumara",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Watercress",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer the pork bones in 2 litres of water for 60 minutes.",
+    "Add potatoes and kumara and cook for 20 minutes.",
+    "Mix flour, baking powder, salt and water into a dough, drop spoonfuls into the pot and cook 10 minutes, then stir in watercress."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Rēwena Paraoa",
+   "aliases": [
+    "Māori potato bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Traditional Māori sourdough-style bread leavened with a fermented potato starter.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil and mash the potato and mix with sugar and yeast to a starter, resting 12 hours.",
+    "Knead with flour, salt and water and rise for 60 minutes.",
+    "Bake at 200 C for 40 minutes."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Fry Bread",
+   "aliases": [
+    "Parāoa parai"
+   ],
+   "category": "bread",
+   "tags": [
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Māori fried dough puffs served with butter and jam or alongside savoury dishes.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix flour, baking powder and salt, then stir in milk to a soft dough.",
+    "Shape into rounds.",
+    "Fry in hot oil for 3 minutes per side until golden."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Lamb Roast",
+   "aliases": [
+    "Roast lamb with mint sauce"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Sunday roast of New Zealand lamb with rosemary and mint sauce.",
+   "prepMin": 15,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb leg",
+     "amount": 2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Rosemary",
+     "amount": 4,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mint sauce",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Stud lamb with garlic and rosemary and rub with oil and salt.",
+    "Roast at 180 C for 2 hours with the potatoes alongside.",
+    "Rest 15 minutes and carve; serve with mint sauce."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Cheese Roll",
+   "aliases": [
+    "Southland cheese roll"
+   ],
+   "category": "snack",
+   "tags": [
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Southland snack of bread slices rolled around an onion and cheese mix, toasted until golden.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Bread",
+     "amount": 12,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Cheddar cheese",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Evaporated milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion soup powder",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix cheese, grated onion, milk and soup powder to a paste.",
+    "Roll spread on flattened bread slices.",
+    "Brush with butter and grill for 5 minutes per side."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Pāua Fritters",
+   "aliases": [
+    "Paua fritters"
+   ],
+   "category": "street",
+   "tags": [
+    "seafood",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fritters of minced pāua (abalone) in a light batter, a coastal favourite.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pāua minced",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix flour, egg, milk and salt into batter and fold in the pāua.",
+    "Fry spoonfuls in oil for 3 minutes per side.",
+    "Serve with lemon."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Green-lipped Mussels",
+   "aliases": [
+    "Kūtai"
+   ],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "quick"
+   ],
+   "spiceLevel": 1,
+   "description": "Steamed New Zealand green-lipped mussels with garlic, white wine-free broth and herbs.",
+   "prepMin": 10,
+   "cookMin": 8,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Mussels",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish stock",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Soften onion and garlic in butter for 3 minutes.",
+    "Add stock and mussels, cover and steam for 6 minutes until open.",
+    "Scatter parsley and serve."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Kūmara Salad",
+   "aliases": [
+    "Kumara salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "vegetarian",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Roasted sweet potato with rocket, feta and a honey dressing.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Kumara",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Rocket",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Feta cheese",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Roast the kumara cubes with oil at 200 C for 25 minutes.",
+    "Whisk honey, lemon and oil.",
+    "Toss with rocket and feta."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Mince and Cheese Pie",
+   "aliases": [
+    "Mince and cheese pie"
+   ],
+   "category": "street",
+   "tags": [
+    "comfort",
+    "beef",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "New Zealand bakery pie filled with minced beef and melted cheese.",
+   "prepMin": 25,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cheddar cheese",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Puff pastry",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Beef stock",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Flour",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown mince and onion for 8 minutes, add flour and stock and simmer 10 minutes.",
+    "Cool, add cheese and fill a pastry case, cover with lid.",
+    "Bake at 200 C for 25 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "ANZAC Biscuits",
+   "aliases": [
+    "Anzac biscuits"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Oat and coconut biscuits made with golden syrup, tied to the ANZAC tradition.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 20,
+   "ingredients": [
+    {
+     "name": "Rolled oats",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Desiccated coconut",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Golden syrup",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking soda",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix oats, flour, coconut and sugar.",
+    "Melt butter with syrup and baking soda and stir into the dry mix.",
+    "Bake spoonfuls at 160 C for 15 minutes."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Afghan Biscuits",
+   "aliases": [
+    "Afghans"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Chocolate cornflake cookies topped with chocolate icing and a walnut.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 16,
+   "ingredients": [
+    {
+     "name": "Butter",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 75,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Flour",
+     "amount": 175,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cocoa powder",
+     "amount": 25,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cornflakes",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 16,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Beat butter and sugar, mix in flour and cocoa, then fold in cornflakes.",
+    "Bake dollops at 180 C for 15 minutes.",
+    "Ice with melted chocolate and top with a walnut half."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Lolly Cake",
+   "aliases": [
+    "Lolly cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "No-bake log of crushed biscuits, condensed milk and fruit-flavoured sweets rolled in coconut.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Malt biscuits",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sweetened condensed milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Fruit puffs",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Desiccated coconut",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Crush biscuits and mix with melted butter and condensed milk.",
+    "Fold in the sweets and shape into a log.",
+    "Roll in coconut and chill for 2 hours."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Pikelets",
+   "aliases": [
+    "Kiwi pikelets"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Small thick pancakes served with butter, jam and cream.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Whisk flour, sugar, baking powder, egg and milk.",
+    "Fry spoonfuls in butter for 2 minutes per side."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Hokey Pokey Ice Cream",
+   "aliases": [
+    "Hokey pokey"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Vanilla ice cream with crunchy honeycomb toffee pieces, a Kiwi favourite.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cream",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg yolk",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Honeycomb",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat milk and cream, whisk with yolks and sugar and cook 8 minutes until thick.",
+    "Chill and churn.",
+    "Fold in broken honeycomb and freeze 4 hours."
+   ],
+   "kcalPerServing": 260
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Hokey Pokey Milkshake",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "quick"
+   ],
+   "description": "Vanilla ice cream with crunchy honeycomb, New Zealand's iconic flavour.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Vanilla ice cream",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honeycomb toffee",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend the milk and ice cream.",
+    "Fold in the crushed honeycomb and serve."
+   ],
+   "kcalPerServing": 380,
+   "isHot": false
+  },
+  {
+   "name": "Flat White",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy",
+    "quick"
+   ],
+   "description": "The velvety espresso-and-microfoam coffee beloved across New Zealand.",
+   "prepMin": 2,
+   "cookMin": 3,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Espresso",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar, to taste",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pull a double espresso.",
+    "Steam the milk to a thin velvety foam and pour over."
+   ],
+   "kcalPerServing": 120,
+   "isHot": true
+  },
+  {
+   "name": "Feijoa Juice",
+   "aliases": [
+    "Feijoa smoothie"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Juice of feijoas, a fragrant fruit grown in New Zealand.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Feijoa",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Scoop the flesh and blend with water and honey."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Hot Chocolate",
+   "aliases": [
+    "NZ hot chocolate"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Milky hot chocolate often served with a marshmallow fish.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Warm milk for 4 minutes.",
+    "Whisk in chocolate until smooth."
+   ],
+   "kcalPerServing": 220,
+   "isHot": true
+  }
+ ]
+}

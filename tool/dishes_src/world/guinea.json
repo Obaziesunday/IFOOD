@@ -1,0 +1,821 @@
+{
+ "foods": [
+  {
+   "name": "Riz Gras",
+   "aliases": [
+    "Guinean Fat Rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "chicken",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "One-pot rice cooked in tomato and onion with meat, vegetables and palm oil, served at celebrations.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Long-grain rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken or beef",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown meat in oil 10 minutes.",
+    "Add onions and tomato paste and cook 8 minutes.",
+    "Add vegetables and 800 ml water and boil 15 minutes.",
+    "Stir in rice and cook covered 25 minutes."
+   ],
+   "kcalPerServing": 640,
+   "signature": true
+  },
+  {
+   "name": "Poulet Yassa",
+   "aliases": [
+    "Chicken Yassa"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken marinated in lemon and mustard and simmered with caramelised onions.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 900,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemons",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mustard",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate chicken in lemon, mustard and garlic 2 hours.",
+    "Grill 15 minutes.",
+    "Cook sliced onions in oil 15 minutes.",
+    "Add chicken and marinade and simmer 20 minutes."
+   ],
+   "kcalPerServing": 470
+  },
+  {
+   "name": "Sauce Feuille",
+   "aliases": [
+    "Leaf Sauce"
+   ],
+   "category": "stew",
+   "tags": [
+    "healthy",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Cassava or potato leaves pounded and simmered with fish and palm oil.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cassava or sweet potato leaves",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked fish",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil leaves 30 minutes and drain.",
+    "Fry onion in palm oil 5 minutes.",
+    "Add leaves, fish, chilli and 200 ml water.",
+    "Simmer 25 minutes."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Fouti",
+   "aliases": [
+    "Millet or Fonio Porridge"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft millet porridge served with milk or sauce.",
+   "prepMin": 5,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Millet flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Whisk flour into cold water.",
+    "Cook on medium heat 20 minutes, stirring.",
+    "Serve with milk and sugar."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Mafé",
+   "aliases": [
+    "Guinean Peanut Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Beef and vegetables simmered in a thick peanut sauce.",
+   "prepMin": 20,
+   "cookMin": 80,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 180,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sweet potatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown beef and onion 10 minutes.",
+    "Add tomato paste and 700 ml water, simmer 40 minutes.",
+    "Stir in peanut butter and vegetables.",
+    "Cook 25 minutes."
+   ],
+   "kcalPerServing": 590
+  },
+  {
+   "name": "Kansiyé",
+   "aliases": [
+    "Chicken Peanut Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken in peanut sauce.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown chicken and onion 8 minutes.",
+    "Add tomato and chilli and 400 ml water, simmer 20 minutes.",
+    "Stir in peanut butter and cook 15 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Sauce Graine",
+   "aliases": [
+    "Palm Nut Sauce"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Palm nut sauce with chicken or fish.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Palm nut cream",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown chicken with onion 8 minutes.",
+    "Add palm nut cream, chilli and 300 ml water.",
+    "Simmer 45 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Soupe Kandia",
+   "aliases": [
+    "Okra Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "healthy"
+   ],
+   "spiceLevel": 2,
+   "description": "Okra soup with palm oil and smoked fish.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Okra",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked fish",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion in palm oil 5 minutes.",
+    "Add sliced okra, fish and 800 ml water.",
+    "Simmer 30 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Fonio",
+   "aliases": [
+    "Steamed Fonio"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegan",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Light steamed fonio grain served with sauces.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fonio",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 450,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Rinse the fonio in a sieve.",
+    "Pour over boiling salted water and cover 5 minutes.",
+    "Steam 5 minutes and fluff with a fork."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Poisson Braisé",
+   "aliases": [
+    "Grilled Fish"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Grilled fish with onion sauce.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Whole fish",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate fish 30 minutes.",
+    "Grill 12 minutes per side.",
+    "Serve with fried onions."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Beignets",
+   "aliases": [
+    "Guinean Beignets"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried dough balls sold in the morning.",
+   "prepMin": 60,
+   "cookMin": 10,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dry yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix flour, sugar, yeast and 250 ml warm water and rise 1 hour.",
+    "Heat oil to 180C.",
+    "Drop spoonfuls and fry 3 minutes per side."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Sauce Gombo",
+   "aliases": [
+    "Okra Sauce"
+   ],
+   "category": "stew",
+   "tags": [
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Okra stew with smoked fish and palm oil.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Okra",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked fish",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry chopped tomatoes in palm oil 5 minutes.",
+    "Add sliced okra, fish and 300 ml water.",
+    "Simmer 30 minutes."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Tô",
+   "aliases": [
+    "Millet Tô"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegan",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Stiff millet porridge eaten with sauces.",
+   "prepMin": 5,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Millet flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the salted water.",
+    "Whisk in the flour gradually.",
+    "Cook 20 minutes, stirring hard with a wooden spoon."
+   ],
+   "kcalPerServing": 230
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Bissap",
+   "aliases": [
+    "Hibiscus Drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled hibiscus drink flavoured with mint.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried hibiscus flowers",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil flowers 10 minutes.",
+    "Strain, add sugar and mint.",
+    "Chill."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Jus de Gingembre",
+   "aliases": [
+    "Ginger Juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan",
+    "spicy"
+   ],
+   "spiceLevel": 1,
+   "description": "Spicy sweet ginger drink.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fresh ginger",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Peel and blend the ginger with water.",
+    "Strain, add sugar and lemon juice.",
+    "Chill 1 hour."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  },
+  {
+   "name": "Jus de Bouye",
+   "aliases": [
+    "Baobab Juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy baobab fruit juice.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Baobab powder",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk the powder into the water.",
+    "Strain and sweeten.",
+    "Chill 1 hour."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  }
+ ]
+}

@@ -1,0 +1,1327 @@
+{
+ "foods": [
+  {
+   "name": "Dal Bhat",
+   "aliases": [
+    "Dal Bhat Tarkari"
+   ],
+   "category": "main",
+   "tags": [
+    "vegan",
+    "healthy",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Nepal's daily plate: lentil soup, rice and seasonal vegetables.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Yellow lentils",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Basmati rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ghee",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ginger, grated",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil the lentils with turmeric in 1 litre of water for 25 minutes until soft.",
+    "Cook the rice for 15 minutes.",
+    "Heat ghee, fry cumin, ginger and tomato for 5 minutes, and pour over the dal."
+   ],
+   "kcalPerServing": 480,
+   "signature": true
+  },
+  {
+   "name": "Momo",
+   "aliases": [
+    "Chicken momo"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Nepal's famous steamed dumplings, filled with spiced meat and served with tomato achar.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced chicken",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger, grated",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ground cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Knead the flour with 120 ml water into a dough and rest for 20 minutes.",
+    "Mix the mince with onion, garlic, ginger, cumin and coriander.",
+    "Roll small rounds, fill and pleat.",
+    "Steam for 15 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Thukpa",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "A warming Himalayan noodle soup with vegetables and spices.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Wheat noodles",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken breast, sliced",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garam masala",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry onion, garlic and garam masala for 4 minutes.",
+    "Add chicken, carrot and 1 litre water and simmer for 20 minutes.",
+    "Add noodles and cook for 6 minutes."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Aloo Tama",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "vegetarian",
+    "vegan"
+   ],
+   "spiceLevel": 2,
+   "description": "A tangy Nepali curry of potatoes and fermented bamboo shoots.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes, cubed",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bamboo shoots",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black-eyed peas, cooked",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cumin seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry the cumin and turmeric in oil for 1 minute.",
+    "Add tomatoes and cook for 5 minutes.",
+    "Add potatoes, bamboo shoots, beans and 300 ml water and simmer for 25 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Sel Roti",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "sweet",
+    "fried",
+    "vegetarian",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "A ring-shaped rice bread fried for festivals like Tihar.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ghee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ground cardamom",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix flour, sugar, cardamom, ghee and milk into a smooth thick batter.",
+    "Heat the oil.",
+    "Pour rings of batter into the oil and fry for 3 minutes per side until golden."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Dhido",
+   "aliases": [
+    "Dhindo"
+   ],
+   "category": "main",
+   "tags": [
+    "vegan",
+    "gluten-free",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick traditional porridge of buckwheat or millet flour stirred in boiling water, eaten with gundruk or lentil soup.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Buckwheat flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 900,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ghee",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Bring the water and salt to a boil.",
+    "Add the flour in a steady stream and stir hard with a wooden spoon for 10 minutes until a thick smooth mass forms.",
+    "Shape into a mound, drizzle with ghee and serve hot with soup or curry."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Gundruk Soup",
+   "aliases": [
+    "Gundruk ko Jhol"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Tangy soup made from fermented dried leafy greens, tomato and spices.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Gundruk dried fermented greens",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger, grated",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Soak the gundruk in warm water for 10 minutes and squeeze dry.",
+    "Fry garlic, ginger and tomato in oil for 5 minutes.",
+    "Add gundruk, turmeric and water and simmer for 20 minutes. Season with salt."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Chatamari",
+   "aliases": [
+    "Newari rice crepe",
+    "Nepali pizza"
+   ],
+   "category": "snack",
+   "tags": [
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Thin Newari rice-flour crepe topped with spiced minced meat or egg.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced chicken",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk rice flour with 300 ml water into a thin batter and rest for 10 minutes.",
+    "Fry the mince with onion, tomato and cumin for 8 minutes.",
+    "Pour a thin crepe in a hot pan, cook 2 minutes, top with mince and egg and cook covered for 3 minutes more."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Yomari",
+   "aliases": [
+    "Newari steamed dumpling"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Steamed fish-shaped rice-flour dumplings filled with molasses and sesame, made for the Yomari Punhi festival.",
+   "prepMin": 40,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Jaggery",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sesame seeds",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Hot water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ghee",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead rice flour with hot water into a soft dough and rest 15 minutes.",
+    "Mix jaggery, sesame and ghee for the filling.",
+    "Fill, shape into pointed dumplings and steam for 20 minutes."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Sekuwa",
+   "aliases": [
+    "Nepali grilled meat"
+   ],
+   "category": "street",
+   "tags": [
+    "grill",
+    "party",
+    "spicy",
+    "goat"
+   ],
+   "spiceLevel": 2,
+   "description": "Marinated chunks of goat or pork roasted over charcoal with Nepali spices.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Goat meat",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Ginger garlic paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Chilli powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Mustard oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix the meat with paste, spices, oil, lemon and salt and marinate for 2 hours.",
+    "Thread on skewers.",
+    "Grill over hot coals or under a grill for 20 minutes, turning, until charred and cooked through."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Choila",
+   "aliases": [
+    "Newari choyla"
+   ],
+   "category": "main",
+   "tags": [
+    "spicy",
+    "beef"
+   ],
+   "spiceLevel": 3,
+   "description": "Newari spiced grilled buffalo or chicken salad dressed with mustard oil, ginger and chilli.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken thigh",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Mustard oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ginger, grated",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green chilli",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fenugreek seeds",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Grill or pan-sear the chicken for 15 minutes until charred and cooked, then shred.",
+    "Heat mustard oil with fenugreek and pour over ginger, garlic and chilli.",
+    "Toss everything together with spring onion and salt."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Sukuti",
+   "aliases": [
+    "Dried meat"
+   ],
+   "category": "snack",
+   "tags": [
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Dried spiced meat, fried or roasted and tossed with onion, chilli and lime.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried meat",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green chilli",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mustard oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak the dried meat for 10 minutes then boil for 15 minutes until tender and shred.",
+    "Fry in mustard oil for 5 minutes until crisp.",
+    "Toss with onion, chilli, cumin and lime juice."
+   ],
+   "kcalPerServing": 270
+  },
+  {
+   "name": "Aloo Achar",
+   "aliases": [
+    "Nepali potato pickle salad"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Cold boiled potato salad with sesame, chilli and lime.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potato",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sesame seeds",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Green chilli",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mustard oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the potatoes for 15 minutes, cool and cube.",
+    "Toast the sesame in a dry pan for 2 minutes and grind.",
+    "Toss with chilli, lime juice, oil, turmeric and coriander."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Kwati",
+   "aliases": [
+    "Mixed sprouted bean soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Soup of nine sprouted beans cooked with ginger and spices, eaten at Janai Purnima.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Mixed sprouted beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ghee",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil the sprouted beans in the water for 30 minutes.",
+    "Fry garlic, ginger, cumin and turmeric in ghee for 2 minutes.",
+    "Add to the beans and simmer 15 minutes, season and serve."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Bara",
+   "aliases": [
+    "Wo"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 1,
+   "description": "Newari lentil pancake, pan-fried and sometimes topped with egg or mince.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Black lentils soaked",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend the soaked lentils with ginger, cumin and salt into a thick batter.",
+    "Heat oil and spoon batter into 8 cm rounds.",
+    "Fry 3 minutes per side until golden."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Kheer",
+   "aliases": [
+    "Nepali rice pudding"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dairy",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy rice pudding simmered in milk with sugar, cardamom and nuts.",
+   "prepMin": 5,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Basmati rice",
+     "amount": 70,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cashew nuts",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer rice in the milk for 40 minutes, stirring often.",
+    "Add sugar, cardamom, nuts and raisins and cook 5 minutes.",
+    "Serve warm or chilled."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Sandheko Aloo",
+   "aliases": [
+    "Spiced potato salad"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "quick"
+   ],
+   "spiceLevel": 2,
+   "description": "Boiled potatoes tossed in mustard oil, lemon and chilli.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potato",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mustard oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil the potatoes for 15 minutes, peel and cube.",
+    "Toss with oil, lemon, chilli, cumin and coriander."
+   ],
+   "kcalPerServing": 160
+  },
+  {
+   "name": "Tarkari",
+   "aliases": [
+    "Vegetable curry"
+   ],
+   "category": "main",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Everyday Nepali mixed vegetable curry with turmeric, cumin and tomato.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cauliflower",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peas",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry cumin and tomato in oil for 5 minutes.",
+    "Add vegetables, turmeric, salt and 200 ml water.",
+    "Cover and cook for 20 minutes until tender."
+   ],
+   "kcalPerServing": 140
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Masala Chai",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy",
+    "quick"
+   ],
+   "description": "Sweet spiced milk tea, brewed on every Nepali street corner.",
+   "prepMin": 3,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ground ginger",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cardamom pods",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil water with the spices for 3 minutes.",
+    "Add tea and milk and simmer for 4 minutes.",
+    "Strain and sweeten."
+   ],
+   "kcalPerServing": 130,
+   "isHot": true
+  },
+  {
+   "name": "Sweet Lassi",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Cool, creamy yogurt drink with a hint of cardamom.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Plain yogurt",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cold water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ground cardamom",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk yogurt, water and sugar until frothy.",
+    "Add cardamom and chill before serving."
+   ],
+   "kcalPerServing": 180,
+   "isHot": false
+  },
+  {
+   "name": "Butter Tea",
+   "aliases": [
+    "Su Cha",
+    "Cha Süma"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Salty Himalayan tea churned with yak or cow butter.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea leaves",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Butter",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the tea in the water for 5 minutes and strain.",
+    "Churn or blend with butter, milk and salt until frothy."
+   ],
+   "kcalPerServing": 150,
+   "isHot": true
+  },
+  {
+   "name": "Nepali Lemon Tea",
+   "aliases": [
+    "Lemu Chiya"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Black tea with lemon and sugar, a common trekker's drink.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea bag",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Steep the tea in hot water for 4 minutes.",
+    "Add lemon juice and sugar."
+   ],
+   "kcalPerServing": 45,
+   "isHot": true
+  }
+ ]
+}

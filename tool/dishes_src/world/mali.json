@@ -1,0 +1,1015 @@
+{
+ "foods": [
+  {
+   "name": "Jollof Rice (Zaame)",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Tomato rice.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 3,
+     "unit": "cup",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Stock",
+     "amount": 700,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry paste 8 minutes.",
+    "Add rice and stock, cook 30 minutes."
+   ],
+   "kcalPerServing": 500
+  },
+  {
+   "name": "Fakoye",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Jute leaf sauce with fish.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Jute leaves",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked fish",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer onion and fish 15 minutes.",
+    "Add leaves 20 minutes."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Maafe",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Peanut stew with beef.",
+   "prepMin": 15,
+   "cookMin": 75,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sweet potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown beef for 10 minutes.",
+    "Add the rest and 700 ml water for 1 hour."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Fonio with Vegetables",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Fonio grain with vegetables.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fonio",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Steam fonio 5 minutes.",
+    "Fry vegetables 5 minutes and mix."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Tigadèguènan",
+   "aliases": [
+    "Tigadege na",
+    "Peanut butter sauce"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Malian peanut stew of chicken or beef simmered in a rich tomato and groundnut sauce, served over rice.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet potato",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown the chicken with the onion and garlic for 10 minutes.",
+    "Stir in the tomato paste and peanut butter diluted with 800 ml water.",
+    "Simmer for 25 minutes, add the potato and cabbage and cook 15 minutes more."
+   ],
+   "kcalPerServing": 520,
+   "signature": true
+  },
+  {
+   "name": "Riz Gras",
+   "aliases": [
+    "Malian fat rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Rice cooked in a tomato and vegetable broth with meat, served for celebrations.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown the beef in oil for 10 minutes and add the onion and tomato paste.",
+    "Add 1 litre of water and the vegetables and simmer for 20 minutes.",
+    "Remove the vegetables, add the rice to the broth and cook covered for 20 minutes."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Toh",
+   "aliases": [
+    "Tô",
+    "Millet porridge"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick stiff porridge of millet or sorghum flour, the staple eaten with sauces.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Millet flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the water with salt.",
+    "Whisk in the flour gradually and stir vigorously for 10 minutes until very thick and smooth."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Gombo Sauce",
+   "aliases": [
+    "Okra sauce",
+    "Sauce gombo"
+   ],
+   "category": "stew",
+   "tags": [
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Slippery okra sauce cooked with dried fish or meat and eaten with toh.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Okra",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried fish",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Saute the onion and tomato in oil for 8 minutes.",
+    "Add the chopped okra, dried fish, chilli and 300 ml water.",
+    "Simmer for 20 minutes until thick."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Brochettes",
+   "aliases": [
+    "Dibi"
+   ],
+   "category": "street",
+   "tags": [
+    "beef",
+    "grill",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Charcoal-grilled skewers of beef or mutton seasoned with onion and spices, sold on every street corner.",
+   "prepMin": 20,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Groundnut oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cayenne pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cut the beef into cubes and marinate with the spices for 30 minutes.",
+    "Thread on skewers.",
+    "Grill for 10 to 12 minutes turning often."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Poulet Yassa",
+   "aliases": [
+    "Chicken in onion sauce"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken marinated in lemon and mustard, smothered in caramelised onions.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mustard",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Marinate the chicken with lemon, mustard, onion and garlic for 1 hour.",
+    "Grill the chicken for 10 minutes per side.",
+    "Cook the onions with the marinade for 25 minutes and add the chicken."
+   ],
+   "kcalPerServing": 470
+  },
+  {
+   "name": "Fonio Pilaf",
+   "aliases": [
+    "Fonio"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegan",
+    "gluten-free",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Fonio, an ancient West African grain, steamed until fluffy.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fonio",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the water with the salt and oil.",
+    "Stir in the fonio, cover and remove from the heat for 5 minutes.",
+    "Fluff with a fork."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Dégué",
+   "aliases": [
+    "Millet yogurt dessert"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet dessert of millet couscous mixed with fermented milk and sugar.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Millet couscous",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yogurt",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vanilla",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Steam the millet for 15 minutes and cool.",
+    "Stir through the yogurt, sugar and vanilla and chill."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Galettes de Mil",
+   "aliases": [
+    "Millet cakes"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried small cakes of millet flour sweetened lightly.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Millet flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix flour, sugar, baking powder and water into a thick batter.",
+    "Fry spoonfuls in hot oil for 3 minutes per side."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Beignets Maliens",
+   "aliases": [
+    "Mali doughnuts",
+    "Fried dough"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Deep-fried dough balls eaten at breakfast or as a snack.",
+   "prepMin": 90,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix the dough and let it rise for 1 hour.",
+    "Fry spoonfuls in hot oil for 4 minutes until golden."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Bouille de Mil",
+   "aliases": [
+    "Millet porridge"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet breakfast porridge of millet flour cooked with milk and sugar.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Millet flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Whisk the flour with the water.",
+    "Heat the milk and stir in the mixture.",
+    "Cook for 12 minutes and sweeten."
+   ],
+   "kcalPerServing": 220
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Bissap",
+   "aliases": [
+    "Hibiscus drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled drink brewed from dried hibiscus flowers with sugar and mint.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried hibiscus",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil the hibiscus in water for 10 minutes.",
+    "Strain, sweeten, add mint and chill."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  },
+  {
+   "name": "Gingembre",
+   "aliases": [
+    "Ginger juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "spicy"
+   ],
+   "spiceLevel": 1,
+   "description": "Spicy ginger drink sweetened with sugar.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Ginger",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blend the ginger with the water.",
+    "Strain, add sugar and lemon and chill."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Jus de Baobab",
+   "aliases": [
+    "Bouye"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy drink from baobab fruit pulp, sugar and milk.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Baobab powder",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Dissolve the baobab pulp in water.",
+    "Strain, sweeten, add milk and chill."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  },
+  {
+   "name": "Malian Green Tea",
+   "aliases": [
+    "Attaya"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong sweet green tea brewed in three rounds and served in small glasses.",
+   "prepMin": 2,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green tea",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 6,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil the tea in water for 5 minutes.",
+    "Pour back and forth to foam it with the sugar and mint."
+   ],
+   "kcalPerServing": 60,
+   "isHot": true
+  }
+ ]
+}

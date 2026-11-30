@@ -1,0 +1,838 @@
+{
+ "foods": [
+  {
+   "name": "Caldo de Mancarra",
+   "aliases": [
+    "Peanut Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Peanut soup with chicken, tomato and palm oil, served over rice.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown chicken and onion in palm oil 8 minutes.",
+    "Add tomato, chilli and 800 ml water, simmer 20 minutes.",
+    "Whisk in peanut butter and cook 20 minutes."
+   ],
+   "kcalPerServing": 540,
+   "signature": true
+  },
+  {
+   "name": "Jollof Bissau",
+   "aliases": [
+    "Arroz Jollof",
+    "Jollof Rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "comfort",
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Tomato rice cooked with chicken and vegetables.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown chicken in oil 8 minutes.",
+    "Add onions and tomato paste 8 minutes.",
+    "Add carrots and 700 ml water, boil 10 minutes.",
+    "Add rice and cook covered 25 minutes."
+   ],
+   "kcalPerServing": 550
+  },
+  {
+   "name": "Ostras de Mangal",
+   "aliases": [
+    "Mangrove Oysters"
+   ],
+   "category": "snack",
+   "tags": [
+    "seafood"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh mangrove oysters steamed or grilled with lime.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Mangrove oysters",
+     "amount": 24,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Scrub oysters.",
+    "Grill or steam 8 minutes until open.",
+    "Serve with lime and chilli."
+   ],
+   "kcalPerServing": 130
+  },
+  {
+   "name": "Arroz de Peixe",
+   "aliases": [
+    "Fish Rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "fish"
+   ],
+   "spiceLevel": 1,
+   "description": "Rice cooked with fish and tomato.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fish",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onion and tomato 8 minutes.",
+    "Add fish and 600 ml water, simmer 10 minutes.",
+    "Add rice and cook 20 minutes."
+   ],
+   "kcalPerServing": 470
+  },
+  {
+   "name": "Chabéu",
+   "aliases": [
+    "Palm Oil Chicken"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "National dish of chicken stewed in palm oil with vegetables, served with rice.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Aubergine",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Okra",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown chicken and onion in palm oil 10 minutes.",
+    "Add vegetables, chilli and 300 ml water.",
+    "Simmer 45 minutes."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Caldo de Peixe",
+   "aliases": [
+    "Fish Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "fish"
+   ],
+   "spiceLevel": 1,
+   "description": "Fish and cassava soup with tomato and chilli.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fish",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cassava",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer cassava, tomato and onion in 1 litre water 15 minutes.",
+    "Add fish and chilli.",
+    "Cook 15 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Yassa de Frango",
+   "aliases": [
+    "Chicken Yassa"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken in onion and lemon sauce.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 900,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemons",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mustard",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate 1 hour.",
+    "Grill 15 minutes.",
+    "Simmer with onions 30 minutes."
+   ],
+   "kcalPerServing": 470
+  },
+  {
+   "name": "Fundi",
+   "aliases": [
+    "Fonio"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegan",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Steamed fonio served with sauces.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fonio",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 450,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Pour boiling salted water over fonio.",
+    "Cover 5 minutes.",
+    "Steam 5 minutes."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Cuscuz de Mandioca",
+   "aliases": [
+    "Cassava Couscous"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Steamed grated cassava.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cassava",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Peel and grate the cassava and squeeze out the liquid.",
+    "Mix with salt.",
+    "Steam 30 minutes."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Feijão com Óleo de Palma",
+   "aliases": [
+    "Beans in Palm Oil"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 1,
+   "description": "Beans cooked with palm oil.",
+   "prepMin": 10,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Black-eyed beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer beans in water 45 minutes.",
+    "Add oil, onion and chilli.",
+    "Cook 10 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Caril de Camarão",
+   "aliases": [
+    "Shrimp Curry"
+   ],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Shrimp in curry sauce.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Shrimp",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion 5 minutes.",
+    "Add curry and coconut milk, simmer 8 minutes.",
+    "Add shrimp 5 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Banana Frita",
+   "aliases": [
+    "Fried Banana"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried plantain slices.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plantains",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Slice plantains.",
+    "Fry 3 minutes per side.",
+    "Drain and salt."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Peixe Grelhado",
+   "aliases": [
+    "Grilled Fish"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Fish grilled with lemon and garlic.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Whole fish",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Score the fish and rub with crushed garlic, lemon juice, oil and salt.",
+    "Rest for 20 minutes.",
+    "Grill over medium heat for 10 minutes per side until the flesh flakes."
+   ],
+   "kcalPerServing": 300
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Sumo de Caju",
+   "aliases": [
+    "Cashew Apple Juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet tangy juice from fresh cashew apples.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cashew apples",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Chop apples and blend with water.",
+    "Strain and sweeten.",
+    "Chill 1 hour."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Ginger Tea",
+   "aliases": [
+    "Chá de Gengibre"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "vegan",
+    "spicy"
+   ],
+   "spiceLevel": 1,
+   "description": "Hot tea of fresh ginger with sugar.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Fresh ginger",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Slice ginger.",
+    "Simmer in water 10 minutes.",
+    "Strain and sweeten."
+   ],
+   "kcalPerServing": 40,
+   "isHot": true
+  },
+  {
+   "name": "Sumo de Gengibre",
+   "aliases": [
+    "Ginger Juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 1,
+   "description": "Sweet ginger drink.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ginger",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend ginger with water.",
+    "Strain and sweeten.",
+    "Chill 1 hour."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  },
+  {
+   "name": "Sumo de Tamarindo",
+   "aliases": [
+    "Tamarind Juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet-sour tamarind drink.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tamarind pulp",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil pulp in water 10 minutes.",
+    "Strain and sweeten.",
+    "Chill."
+   ],
+   "kcalPerServing": 100,
+   "isHot": false
+  }
+ ]
+}

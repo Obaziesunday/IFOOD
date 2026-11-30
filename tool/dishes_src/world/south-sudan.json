@@ -1,0 +1,658 @@
+{
+ "foods": [
+  {
+   "name": "Kisra",
+   "aliases": [
+    "Kissra"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin fermented sorghum flatbread.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Sorghum flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Ferment batter 24 hours.",
+    "Heat griddle.",
+    "Cook 2 minutes per side."
+   ],
+   "kcalPerServing": 180,
+   "signature": true
+  },
+  {
+   "name": "Bamia",
+   "aliases": [
+    "Bamya"
+   ],
+   "category": "stew",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Okra stew with meat and tomato.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Okra",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lamb",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown lamb and onion 10 minutes.",
+    "Add tomato and water; simmer 35 minutes.",
+    "Add okra 15 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Ful Medames",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegan",
+    "breakfast"
+   ],
+   "spiceLevel": 1,
+   "description": "Fava beans with oil and lemon.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fava beans",
+     "amount": 2,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat 10 minutes.",
+    "Mash.",
+    "Add lemon and oil."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Asida",
+   "aliases": [
+    "Aseeda"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "comfort",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Sorghum or wheat porridge dough.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sorghum flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 700,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil water.",
+    "Stir flour 12 minutes.",
+    "Serve with stew."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Grilled Tilapia",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "grill"
+   ],
+   "spiceLevel": 0,
+   "description": "Nile tilapia grilled whole.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tilapia",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rub fish.",
+    "Grill 10 minutes per side.",
+    "Serve with lemon."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Mullah",
+   "aliases": [
+    "Mulah"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Meat stew in tomato and dried okra sauce.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried okra",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown meat.",
+    "Add tomato and water 50 minutes.",
+    "Season."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Peanut Stew with Greens",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Greens in peanut sauce.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Spinach",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion.",
+    "Add tomato, spinach and water 10 minutes.",
+    "Stir in peanut butter 8 minutes."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Chicken in Groundnut Sauce",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken simmered in peanut sauce.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown chicken 8 minutes.",
+    "Add onion, tomato and water 25 minutes.",
+    "Add peanut butter 15 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Mandazi",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "sweet",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Lightly sweet fried dough triangles.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix dough.",
+    "Roll and cut.",
+    "Fry 3 minutes per side."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Tamia",
+   "aliases": [
+    "Falafel"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Fava bean fritters.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fava beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak 8 hours.",
+    "Blend with onion and spices.",
+    "Fry 5 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Gurasa",
+   "aliases": [
+    "Gorasa"
+   ],
+   "category": "bread",
+   "tags": [],
+   "spiceLevel": 0,
+   "description": "Thick Sudanese-style pancake bread.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Yeast",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make batter and rest 30 minutes.",
+    "Cook on a hot griddle.",
+    "3 minutes per side."
+   ],
+   "kcalPerServing": 200
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Karkadé",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Hibiscus drink.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried hibiscus",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil 10 minutes.",
+    "Strain and sweeten.",
+    "Chill."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Spiced Tea",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 1,
+   "description": "Tea with ginger and cloves.",
+   "prepMin": 3,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cloves",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil spices 5 minutes.",
+    "Add tea.",
+    "Steep 3 minutes."
+   ],
+   "kcalPerServing": 50,
+   "isHot": true
+  },
+  {
+   "name": "Tamarind Juice",
+   "aliases": [
+    "Aradaib"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet tamarind drink.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Tamarind",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak and simmer 10 minutes.",
+    "Strain.",
+    "Chill 1 hour."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  }
+ ]
+}

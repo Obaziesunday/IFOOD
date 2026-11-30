@@ -1,0 +1,858 @@
+{
+ "foods": [
+  {
+   "name": "Matoke",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Steamed and mashed green plantain served with a sauce.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green bananas (matoke)",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Peel the matoke and wrap in banana leaves or foil.",
+    "Steam over water for 40 minutes.",
+    "Fry onion and tomato in oil for 8 minutes into a sauce.",
+    "Mash the bananas and serve with the sauce."
+   ],
+   "kcalPerServing": 350,
+   "signature": true
+  },
+  {
+   "name": "Rolex",
+   "aliases": [
+    "Rolled Eggs"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "quick",
+    "breakfast"
+   ],
+   "spiceLevel": 1,
+   "description": "Chapati rolled around a fried egg omelette with vegetables.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Chapati",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk eggs with chopped onion, tomato, cabbage and salt.",
+    "Cook as a thin omelette for 3 minutes.",
+    "Place on warm chapati and roll tightly."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Luwombo",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "comfort",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken or beef stew steamed in banana leaves, traditional Buganda dish.",
+   "prepMin": 30,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Groundnut paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix chicken with onion, tomato, groundnut paste and salt.",
+    "Wrap in softened banana leaves and tie.",
+    "Steam in a covered pot for 90 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Posho and Beans",
+   "aliases": [
+    "Ugali"
+   ],
+   "category": "main",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Stiff maize meal served with a pot of stewed beans.",
+   "prepMin": 10,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Maize flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dried beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak the beans overnight and boil for 50 minutes.",
+    "Fry onion and tomato and add to beans.",
+    "Stir the maize flour into 1 litre boiling water, cook for 10 minutes into a firm mass.",
+    "Serve together."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Chapati",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Layered pan-fried flatbread.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Wheat flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Warm water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix a dough and knead for 5 minutes then rest 20 minutes.",
+    "Roll thin, brush with oil, coil and roll again.",
+    "Cook each on a hot pan for 2 minutes per side."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Groundnut Sauce",
+   "aliases": [
+    "Ebinyebwa"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Peanut sauce served with matoke or sweet potato.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Groundnuts",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Roast and grind the groundnuts.",
+    "Cook onion and tomato for 8 minutes.",
+    "Add the ground nuts and 300 ml water and simmer for 20 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Muchomo",
+   "aliases": [
+    "Nyama Choma"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "beef",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Grilled skewered meat sold at roadsides.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef or goat",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cut the meat into cubes and season.",
+    "Thread onto skewers.",
+    "Grill for 15 minutes turning occasionally."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Katogo",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Matoke cooked together with beef or offal or beans.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green bananas",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown beef in oil for 8 minutes.",
+    "Add onion and tomato and cook for 5 minutes.",
+    "Add peeled sliced matoke and 300 ml water.",
+    "Simmer covered for 30 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Malakwang",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Sour sorrel leaves cooked with groundnut paste.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sorrel leaves",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Groundnut paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil leaves for 10 minutes.",
+    "Add sauteed onion and groundnut paste.",
+    "Simmer for 10 minutes."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Kikomando",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Chapati cut into pieces served with beans.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Chapati",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook beans with onion until thick for 15 minutes.",
+    "Cut chapati into pieces.",
+    "Pour beans over chapati."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Mandazi",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "fried",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Lightly sweet fried dough, eaten with tea.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix dough ingredients and rest 1 hour.",
+    "Roll and cut into triangles.",
+    "Fry in hot oil for 3 minutes per side."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Fish Stew",
+   "aliases": [
+    "Tilapia Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "fish",
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Nile perch cooked with tomato and onion.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Nile perch",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Sweat onion in oil for 5 minutes.",
+    "Add tomatoes and cook for 8 minutes.",
+    "Add fish and simmer for 12 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Sim Sim Balls",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "sweet",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Sesame and sugar brittle balls.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Sesame seeds",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Toast sesame for 5 minutes.",
+    "Caramelise sugar with water for 5 minutes.",
+    "Mix and shape into balls while warm."
+   ],
+   "kcalPerServing": 170
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Ugandan Tea",
+   "aliases": [
+    "Chai"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Milk tea with ginger.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ginger",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil ginger and tea for 5 minutes.",
+    "Add milk and sugar and heat for 3 minutes."
+   ],
+   "kcalPerServing": 100,
+   "isHot": true
+  },
+  {
+   "name": "Passion Fruit Juice",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh passion fruit pulp juice.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Passion fruits",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Scoop pulp and blend briefly with water.",
+    "Strain and sweeten and chill."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Ugandan Ginger Juice",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Spicy ginger drink.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ginger",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blend ginger with water and strain.",
+    "Add sugar and lemon and chill for 1 hour."
+   ],
+   "kcalPerServing": 60,
+   "isHot": false
+  },
+  {
+   "name": "Mubisi",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet banana juice, served fresh unfermented.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ripe bananas",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Mash bananas with water and strain through a cloth.",
+    "Serve chilled the same day."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  }
+ ]
+}

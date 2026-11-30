@@ -1,0 +1,1519 @@
+{
+ "foods": [
+  {
+   "name": "Svíčková",
+   "aliases": [
+    "Svíčková na smetaně"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "festive",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Beef sirloin braised in a root-vegetable cream sauce, served with bread dumplings and cranberries.",
+   "prepMin": 40,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef sirloin",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Celeriac",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley root",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cranberry sauce",
+     "amount": 6,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown beef then braise with vegetables, spices and a little vinegar for 2 hours.",
+    "Blend the vegetables with the cream into a smooth sauce.",
+    "Slice beef and serve with dumplings and cranberries."
+   ],
+   "kcalPerServing": 780,
+   "signature": true
+  },
+  {
+   "name": "Guláš",
+   "aliases": [
+    "Czech goulash",
+    "Hovězí guláš"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Slow-cooked beef and onion stew with paprika, served with bread dumplings.",
+   "prepMin": 20,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef shin",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Caraway",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lard",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook onions slowly in lard 20 minutes.",
+    "Add beef, paprika, caraway, tomato paste and water.",
+    "Simmer 2 hours until tender."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Smažený Sýr",
+   "aliases": [
+    "Fried cheese"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Breaded deep-fried Edam or Hermelín served with tartar sauce and fries.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Edam cheese",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tartar sauce",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cut cheese into thick slices.",
+    "Bread twice in flour, egg, crumbs.",
+    "Fry 3 minutes per side."
+   ],
+   "kcalPerServing": 720
+  },
+  {
+   "name": "Bramboračka",
+   "aliases": [
+    "Potato soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Bohemian potato and mushroom soup with marjoram and caraway.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried mushrooms",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Marjoram",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Caraway",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak mushrooms.",
+    "Simmer vegetables with mushrooms 25 minutes.",
+    "Add marjoram and garlic."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Trdelník",
+   "aliases": [
+    "Chimney cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Rolled and baked sweet dough dusted with cinnamon sugar and walnuts.",
+   "prepMin": 120,
+   "cookMin": 25,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make yeast dough and prove 1 hour.",
+    "Wrap strips around rolling pins.",
+    "Bake at 180C for 25 minutes rolled in sugar and walnuts."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Vepřo Knedlo Zelo",
+   "aliases": [
+    "Roast pork, dumplings, sauerkraut"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "The Czech national plate: roast pork with bread dumplings and sauerkraut.",
+   "prepMin": 40,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pork shoulder",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sauerkraut",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bread dumplings",
+     "amount": 12,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Caraway",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Rub pork with garlic and caraway.",
+    "Roast at 170C for 2 hours.",
+    "Warm sauerkraut and serve with dumplings."
+   ],
+   "kcalPerServing": 740
+  },
+  {
+   "name": "Knedlíky",
+   "aliases": [
+    "Bread dumplings"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Sliced steamed yeast dumplings for sauces.",
+   "prepMin": 90,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Stale bread",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Mix dough and prove 1 hour.",
+    "Shape rolls.",
+    "Boil 25 minutes and slice."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Bramborák",
+   "aliases": [
+    "Potato pancake"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Crisp potato pancakes seasoned with garlic and marjoram.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Marjoram",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grate potatoes and drain.",
+    "Mix with other ingredients.",
+    "Fry 5 minutes per side."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Kulajda",
+   "aliases": [
+    "Dill and mushroom soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy South Bohemian soup with potato, mushrooms, dill and poached egg.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mushrooms",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer potato and mushrooms 20 minutes.",
+    "Add cream, dill, vinegar.",
+    "Poach eggs 3 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Česnečka",
+   "aliases": [
+    "Garlic soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Bohemian garlic soup with croutons and cheese.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Garlic",
+     "amount": 8,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Stock",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bread",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Cheese",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Simmer garlic, potato in stock 15 minutes.",
+    "Toast croutons.",
+    "Serve with cheese."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Řízek",
+   "aliases": [
+    "Wiener schnitzel Czech style"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Breaded fried pork or veal cutlet with potato salad.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork loin",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Flour",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lard",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pound cutlets thin.",
+    "Bread.",
+    "Fry 4 minutes per side."
+   ],
+   "kcalPerServing": 720
+  },
+  {
+   "name": "Bramborový Salát",
+   "aliases": [
+    "Czech potato salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Christmas potato salad with pickles, carrots, peas and mayonnaise.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pickles",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peas",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mayonnaise",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil potatoes and carrots 20 minutes.",
+    "Dice with pickles, peas and eggs.",
+    "Mix with mayo."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Smažený Kapr",
+   "aliases": [
+    "Fried carp"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "fried",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Christmas Eve breaded carp.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Carp fillets",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Flour",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lard",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Bread fillets.",
+    "Fry 5 minutes per side."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Tlačenka",
+   "aliases": [
+    "Head cheese"
+   ],
+   "category": "snack",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Pressed pork head cheese with vinegar and onion.",
+   "prepMin": 30,
+   "cookMin": 150,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Pork head",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Allspice",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil meat 2 hours.",
+    "Chop, pack into tin.",
+    "Chill and serve with vinegar and onion."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Utopenci",
+   "aliases": [
+    "Pickled sausages"
+   ],
+   "category": "snack",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 1,
+   "description": "Sausages pickled in vinegar, onion and chilli.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Sausages",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Allspice",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Slice sausages and layer with onion.",
+    "Cover with seasoned vinegar.",
+    "Chill 3 days."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Zelňačka",
+   "aliases": [
+    "Sauerkraut soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Smoked pork and sauerkraut soup.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sauerkraut",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked pork",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer all 40 minutes.",
+    "Season."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Pečená Kachna",
+   "aliases": [
+    "Roast duck"
+   ],
+   "category": "main",
+   "tags": [
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Roast duck with red cabbage and dumplings, for feasts.",
+   "prepMin": 30,
+   "cookMin": 150,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Duck",
+     "amount": 2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Red cabbage",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Caraway",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Apple",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Season duck with caraway.",
+    "Roast at 170C for 2.5 hours.",
+    "Braise cabbage with apple 40 minutes."
+   ],
+   "kcalPerServing": 860
+  },
+  {
+   "name": "Houskové Knedlíky s Houbami",
+   "aliases": [
+    "Dumplings with mushroom sauce"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Bread dumplings in creamy forest mushroom sauce.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Bread dumplings",
+     "amount": 12,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Mushrooms",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion and mushrooms 10 minutes.",
+    "Add cream 10 minutes.",
+    "Serve over dumplings."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Koláče",
+   "aliases": [
+    "Czech kolaches"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet yeast buns with poppy, quark or plum jam.",
+   "prepMin": 120,
+   "cookMin": 20,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plum jam",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make dough and prove 1 hour.",
+    "Shape and fill with jam.",
+    "Bake 20 minutes at 190C."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Buchty",
+   "aliases": [
+    "Buchty s tvarohem"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Fluffy filled yeast buns.",
+   "prepMin": 120,
+   "cookMin": 30,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Quark",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough.",
+    "Fill with sweet quark.",
+    "Bake 30 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Palačinky",
+   "aliases": [
+    "Czech crepes"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin crepes with jam and cream.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Jam",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Whisk batter.",
+    "Fry thin crepes 1 minute per side.",
+    "Fill and fold."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Ovocné Knedlíky",
+   "aliases": [
+    "Fruit dumplings"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft dough wrapped around plums or strawberries and served with quark and butter.",
+   "prepMin": 40,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Quark",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plums",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix dough.",
+    "Wrap fruit.",
+    "Boil 8 minutes and serve with butter."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Vánočka",
+   "aliases": [
+    "Christmas braided bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "festive",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Rich braided yeast bread with raisins and almonds.",
+   "prepMin": 180,
+   "cookMin": 40,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Raisins",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Almonds",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough and prove 1.5 hours.",
+    "Braid.",
+    "Bake 40 minutes at 180C."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Chlebíčky",
+   "aliases": [
+    "Open sandwiches"
+   ],
+   "category": "snack",
+   "tags": [
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Small open sandwiches with potato salad, ham, egg.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Baguette",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Ham",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Potato salad",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Slice bread.",
+    "Top with salad, ham and egg."
+   ],
+   "kcalPerServing": 180
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Kofola",
+   "aliases": [
+    "Czech cola"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Herbal cola drink popular in Czechia.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 1,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Herbal cola",
+     "amount": 330,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "slice",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Chill the bottle for 2 hours.",
+    "Pour over ice with a lemon slice."
+   ],
+   "kcalPerServing": 140
+  },
+  {
+   "name": "Svařená Voda s Medem",
+   "aliases": [
+    "Hot honey water"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot water with honey and lemon.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Heat water.",
+    "Add honey and lemon."
+   ],
+   "kcalPerServing": 60
+  },
+  {
+   "name": "Bezinkový Sirup",
+   "aliases": [
+    "Elderflower cordial"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "sweet",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Elderflower cordial diluted with water.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 10,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Elderflowers",
+     "amount": 20,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemons",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil water and sugar then steep flowers and lemon 24 hours.",
+    "Strain."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Horká Čokoláda",
+   "aliases": [
+    "Czech hot chocolate"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick hot chocolate.",
+   "prepMin": 3,
+   "cookMin": 8,
+   "servings": 2,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cornstarch",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat milk.",
+    "Melt chocolate.",
+    "Thicken."
+   ],
+   "kcalPerServing": 260
+  }
+ ]
+}

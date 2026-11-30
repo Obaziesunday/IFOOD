@@ -1,0 +1,2107 @@
+{
+ "foods": [
+  {
+   "name": "Sarmale",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Pickled cabbage rolls with pork and rice, simmered long and slow.",
+   "prepMin": 40,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pickled cabbage",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix pork, rice, fried onion and paprika.",
+    "Roll into cabbage leaves.",
+    "Pack in a pot with tomato paste and water and simmer for 2 hours."
+   ],
+   "kcalPerServing": 420,
+   "signature": true
+  },
+  {
+   "name": "Mămăligă cu Brânză și Smântână",
+   "aliases": [
+    "Mamaliga"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort",
+    "dairy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Cornmeal polenta with salty cheese and sour cream, the Carpathian staple.",
+   "prepMin": 5,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Brânză cheese",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil salted water, rain in the cornmeal and stir for 20 minutes.",
+    "Stir in butter.",
+    "Serve with cheese and sour cream."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Mici",
+   "aliases": [
+    "Mititei"
+   ],
+   "category": "street",
+   "tags": [
+    "beef",
+    "grill",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Skinless grilled sausages scented with garlic and spices, eaten with mustard.",
+   "prepMin": 20,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Baking soda",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix meats with crushed garlic, soda, pepper and paprika.",
+    "Chill for 4 hours.",
+    "Shape into rolls and grill for 10 to 12 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Ciorbă de Perișoare",
+   "aliases": [
+    "Ciorba de perisoare"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Sour soup with meatballs and vegetables, finished with lovage.",
+   "prepMin": 25,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Minced pork",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peppers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Borș (sour liquid) or lemon juice",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer vegetables in 1.5 litres water for 15 minutes.",
+    "Mix mince and rice, roll into balls and add.",
+    "Cook 20 minutes, add sour liquid and simmer 5 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Papanași",
+   "aliases": [
+    "Papanasi"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert",
+    "fried",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried cheese doughnuts crowned with sour cream and cherry jam.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fresh curd cheese",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cherry jam",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix cheese, eggs, flour and sugar into a dough.",
+    "Shape into rings and balls.",
+    "Fry for 4 minutes per side. Top with sour cream and jam."
+   ],
+   "kcalPerServing": 540
+  },
+  {
+   "name": "Ciorbă de Burtă",
+   "aliases": [
+    "Tripe Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Soured creamy tripe soup with garlic and vinegar.",
+   "prepMin": 30,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef tripe",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg yolks",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 5,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil tripe with vegetables 90 minutes and slice.",
+    "Thicken with cream and yolks.",
+    "Serve with garlic and vinegar."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Ciorbă de Văcuță",
+   "aliases": [
+    "Beef Sour Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Beef and vegetable soup soured with borș.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bell pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Borș",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lovage",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer beef 60 minutes.",
+    "Add veg 20 minutes.",
+    "Add borș and lovage 5 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Ciorbă de Fasole cu Afumătură",
+   "aliases": [
+    "Bean Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Bean soup with smoked pork in a bread bowl.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried white beans",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Smoked pork ribs",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Borș or lemon juice",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak the beans overnight and drain.",
+    "Simmer with the ribs and 2 litres water 60 minutes.",
+    "Add onion, carrot and tomato paste and cook 25 minutes.",
+    "Add borș and thyme and cook 5 minutes."
+   ],
+   "kcalPerServing": 440
+  },
+  {
+   "name": "Ciorbă Rădăuțeană",
+   "aliases": [
+    "Radauti Chicken Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 0,
+   "description": "Chicken soup with garlic cream.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsnip",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "White vinegar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg yolk",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Simmer the chicken with carrot and parsnip in 2 litres water 45 minutes.",
+    "Shred the chicken and return to the soup.",
+    "Mash garlic with vinegar and mix with cream and yolk.",
+    "Temper with hot broth and stir in off the heat."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Supă de Găluște",
+   "aliases": [
+    "Dumpling Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Chicken soup with semolina dumplings.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Semolina",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Fresh parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Simmer the chicken with carrots in 2 litres water 40 minutes.",
+    "Mix semolina, egg, butter and salt and rest 15 minutes.",
+    "Drop teaspoons into the simmering soup.",
+    "Cook 10 minutes and add parsley."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Tochitură Moldovenească",
+   "aliases": [
+    "Tochitura"
+   ],
+   "category": "main",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Pork stew with sausage served on polenta.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sausage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Polenta",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Brown meats.",
+    "Simmer 30 minutes.",
+    "Serve over polenta with egg."
+   ],
+   "kcalPerServing": 720
+  },
+  {
+   "name": "Drob de Miel",
+   "aliases": [
+    "Lamb Haggis"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Easter lamb organ loaf.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb liver",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Lamb heart",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bread",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil the offal 15 minutes and mince.",
+    "Soak the bread and squeeze.",
+    "Mix with chopped herbs, 3 eggs, salt and pepper.",
+    "Pour into a greased dish, top with the remaining egg and bake at 180C for 45 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Ostropel",
+   "aliases": [
+    "Chicken Ostropel"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Chicken in garlic tomato sauce.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Ripe tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 8,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Hot chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown the chicken in oil 8 minutes.",
+    "Add the onion and cook 4 minutes.",
+    "Add grated tomatoes, garlic and chilli and 100 ml water.",
+    "Simmer covered 30 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Mămăligă",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Cornmeal polenta.",
+   "prepMin": 5,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil the salted water.",
+    "Rain in the cornmeal, whisking.",
+    "Cook on low 25 minutes, stirring often.",
+    "Turn out, stir in butter and cut with a string."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Plăcinte Poale-n Brâu",
+   "aliases": [
+    "Cheese Pies"
+   ],
+   "category": "snack",
+   "tags": [
+    "baked",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Pastry rolls with cheese.",
+   "prepMin": 40,
+   "cookMin": 30,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh cheese",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Fresh dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter melted",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Knead flour, water, salt and 1 egg 8 minutes; rest 30 minutes.",
+    "Mix cheese, egg and dill.",
+    "Roll the dough thin, fill and roll up like envelopes.",
+    "Brush with butter and bake at 200C for 25 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Colțunași",
+   "aliases": [
+    "Romanian Dumplings"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Dumplings with cheese.",
+   "prepMin": 40,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh cheese",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Fresh dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Make a dough with flour, 1 egg, water and salt; rest 20 minutes.",
+    "Mix the cheese with the other egg and dill.",
+    "Cut circles, fill and seal.",
+    "Boil 6 minutes and serve with butter and cream."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Cozonac",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Walnut sweet bread.",
+   "prepMin": 180,
+   "cookMin": 45,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yeast",
+     "amount": 14,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cocoa",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Prove 1.5 hours.",
+    "Roll with filling.",
+    "Bake 45 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Clătite",
+   "aliases": [
+    "Romanian Crepes"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin crepes with jam.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Whole milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Apricot jam",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk flour, milk, eggs and sugar and rest 15 minutes.",
+    "Heat a buttered pan.",
+    "Cook thin crepes 1 minute per side.",
+    "Spread with jam and roll."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Gogoși",
+   "aliases": [
+    "Doughnuts"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Small fried doughnuts.",
+   "prepMin": 90,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Whole milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Instant yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Icing sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead flour, milk, yeast, egg and sugar 8 minutes; rise 1 hour.",
+    "Cut into pieces and shape.",
+    "Fry in 170C oil 3 minutes per side.",
+    "Dust with icing sugar."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Plăcintă cu Mere",
+   "aliases": [
+    "Apple Pie"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Apple cinnamon pie.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 350,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Apples",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ground cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Egg yolk",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Rub butter into flour with a pinch of salt, bind with 3 tbsp cold water and chill 30 minutes.",
+    "Grate the apples and mix with sugar and cinnamon.",
+    "Line a tin, fill, and cover with the remaining dough; brush with yolk.",
+    "Bake at 190C for 40 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Zacuscă",
+   "aliases": [
+    "Roasted Vegetable Spread"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Roasted aubergine and pepper spread.",
+   "prepMin": 30,
+   "cookMin": 120,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Aubergines",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red peppers",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onions",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bay leaves",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Roast the aubergines and peppers at 230C for 40 minutes, peel and chop.",
+    "Fry the onions in oil 10 minutes.",
+    "Add the vegetables, paste and bay and cook 90 minutes, stirring.",
+    "Jar while hot."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Salată de Boeuf",
+   "aliases": [
+    "Boeuf Salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Root vegetable and meat salad.",
+   "prepMin": 40,
+   "cookMin": 30,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cooked chicken",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pickled cucumbers",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Frozen peas",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Mayonnaise",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mustard",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil potatoes and carrots 20 minutes and the peas 3 minutes.",
+    "Dice everything finely.",
+    "Mix with mayonnaise, mustard and salt.",
+    "Chill 1 hour."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Salată de Vinete",
+   "aliases": [
+    "Aubergine Salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Smoked aubergine salad.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Aubergines",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Char the aubergines on a flame or at 230C for 30 minutes.",
+    "Peel and drain in a colander 15 minutes.",
+    "Chop finely with a wooden knife.",
+    "Whisk in the oil slowly with lemon and salt and mix with grated onion."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Salată de Roșii",
+   "aliases": [
+    "Tomato Salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Tomato and onion.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tomatoes",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh parsley",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Slice the tomatoes.",
+    "Slice the onion thinly.",
+    "Dress with oil and salt.",
+    "Rest 10 minutes and scatter parsley."
+   ],
+   "kcalPerServing": 100
+  },
+  {
+   "name": "Chiftele",
+   "aliases": [
+    "Romanian Meatballs"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried spiced meatballs.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Bread",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak the bread in water and squeeze.",
+    "Mix with pork, grated onion, egg, dill and seasoning.",
+    "Shape 12 patties and flour them.",
+    "Fry 6 minutes per side."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Ardei Umpluți",
+   "aliases": [
+    "Stuffed Peppers"
+   ],
+   "category": "main",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Peppers stuffed with rice and meat.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 5,
+   "ingredients": [
+    {
+     "name": "Bell peppers",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato juice",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix the pork, rice, onion, dill and salt.",
+    "Cut the tops off the peppers and stuff.",
+    "Pack in a pot with tomato juice.",
+    "Simmer covered 50 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Fasole Bătută",
+   "aliases": [
+    "Bean Paste"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Mashed bean spread.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cooked white beans",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mash the beans with the garlic and a little bean water.",
+    "Whisk in 1 tbsp oil.",
+    "Fry the sliced onion in the remaining oil 10 minutes with paprika.",
+    "Top the beans with the onion."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Ghiveci",
+   "aliases": [
+    "Vegetable Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Mixed vegetable casserole.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Aubergine",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Courgette",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peppers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Dice all vegetables.",
+    "Fry the onion and carrot in oil 5 minutes.",
+    "Add the rest with 150 ml water in a baking dish.",
+    "Bake at 190C for 50 minutes."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Tocană de Cartofi",
+   "aliases": [
+    "Potato Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Paprika potato stew.",
+   "prepMin": 10,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Smoked paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry the sliced onion in oil 8 minutes.",
+    "Add paprika and paste for 1 minute.",
+    "Add cubed potatoes and 300 ml water.",
+    "Simmer 25 minutes and add dill."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Langoși",
+   "aliases": [
+    "Fried Dough"
+   ],
+   "category": "street",
+   "tags": [
+    "fried",
+    "vegetarian",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried dough with garlic and cheese.",
+   "prepMin": 90,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Instant yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Warm milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Grated cheese",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Knead flour, yeast, milk and salt 8 minutes; rise 1 hour.",
+    "Stretch into discs.",
+    "Fry in 170C oil 3 minutes per side.",
+    "Rub with garlic and top with cream and cheese."
+   ],
+   "kcalPerServing": 420
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Socată",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Homemade elderflower drink, fresh and floral.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Elderflower heads",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemons",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Citric acid",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Dissolve the sugar in the water and add sliced lemons.",
+    "Add elderflowers and citric acid.",
+    "Cover and steep 24 hours.",
+    "Strain and chill."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Lapte cu Miere",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "dairy",
+    "quick"
+   ],
+   "description": "Warm milk with honey, a comforting bedtime drink.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Whole milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 5,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Heat the milk to just steaming, 4 minutes.",
+    "Stir in the honey.",
+    "Pour into cups and dust with cinnamon."
+   ],
+   "kcalPerServing": 160,
+   "isHot": true
+  },
+  {
+   "name": "Cafea",
+   "aliases": [
+    "Romanian Coffee"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Turkish-style coffee.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Combine the coffee, water and sugar in a cezve.",
+    "Heat slowly 3 minutes until foam rises.",
+    "Remove, settle 1 minute and pour."
+   ],
+   "kcalPerServing": 30,
+   "isHot": true
+  },
+  {
+   "name": "Ceai de Tei",
+   "aliases": [
+    "Linden Tea"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Linden flower tea.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Dried linden flowers",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "slice",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil the water.",
+    "Pour over the flowers.",
+    "Steep 8 minutes and strain.",
+    "Add honey and lemon."
+   ],
+   "kcalPerServing": 40,
+   "isHot": true
+  },
+  {
+   "name": "Compot de Vișine",
+   "aliases": [
+    "Sour Cherry Compote"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Sour cherry cooler.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Sour cherries",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the cherries, sugar and cinnamon in water 12 minutes.",
+    "Cool completely.",
+    "Chill 2 hours."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  }
+ ]
+}

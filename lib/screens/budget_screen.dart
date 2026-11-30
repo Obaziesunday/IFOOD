@@ -8,6 +8,7 @@ import '../services/allergy_checker.dart';
 import '../state/allergy_provider.dart';
 import '../core/units.dart';
 import '../models/plan.dart';
+import '../models/recipe.dart';
 import '../services/budget_planner.dart';
 import '../state/content_provider.dart';
 import '../state/library_provider.dart';
@@ -31,6 +32,47 @@ class _BudgetScreenState extends State<BudgetScreen> {
   int _tier = 0;
   Future<BudgetPlan>? _plan;
   bool _applied = false;
+  bool _week = false; // false = 3 meals under budget, true = full week plan
+  final _amount = TextEditingController();
+  Future<List<BudgetMeal>>? _meals;
+  double _asked = 0;
+
+  @override
+  void dispose() {
+    _amount.dispose();
+    super.dispose();
+  }
+
+  List<Recipe> _safe(List<Recipe> all) {
+    final allergy = context.read<AllergyProvider>().profile;
+    return allergy.isEmpty
+        ? all
+        : all.where((r) {
+            final h = AllergyChecker.recipeHits(r, allergy);
+            return h.definite.isEmpty && (!allergy.strict || h.possible.isEmpty);
+          }).toList();
+  }
+
+  void _findThree() {
+    final v = double.tryParse(_amount.text.replaceAll(',', '').trim());
+    if (v == null || v <= 0) {
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(context.tr('budget_enter_amount'))));
+      return;
+    }
+    FocusScope.of(context).unfocus();
+    final content = context.read<ContentProvider>();
+    final taste = context.read<TasteProvider>();
+    setState(() {
+      _asked = v;
+      _meals = content.allRecipes().then((all) => threeMealsUnder(
+            recipes: _safe(all),
+            budget: v,
+            servings: _family,
+            location: _shop,
+            preference: taste.score,
+          ));
+    });
+  }
 
   @override
   void initState() {
@@ -41,21 +83,103 @@ class _BudgetScreenState extends State<BudgetScreen> {
 
   String get _localMarket => _shop == 'gh' ? 'gh' : 'ng';
 
+  Widget _threeMealsForm(BuildContext context) {
+    final t = Theme.of(context);
+    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      Text(context.tr('your_budget'), style: t.textTheme.titleSmall),
+      const SizedBox(height: 6),
+      TextField(
+        controller: _amount,
+        keyboardType: const TextInputType.numberWithOptions(decimal: true),
+        textInputAction: TextInputAction.done,
+        onSubmitted: (_) => _findThree(),
+        decoration: InputDecoration(prefixText: '${currencySymbol(_shop)} ', hintText: context.tr('budget_amount_hint')),
+      ),
+      const SizedBox(height: 12),
+      Text(context.tr('currency'), style: t.textTheme.titleSmall),
+      const SizedBox(height: 6),
+      Wrap(spacing: 8, runSpacing: 8, children: [
+        for (final (code, label) in const [('uk', '£ GBP'), ('us', r'$ USD'), ('ng', '₦ NGN'), ('gh', 'GH₵ GHS')])
+          ChoiceChip(
+            label: Text(label),
+            selected: _shop == code,
+            onSelected: (_) => setState(() {
+              _shop = code;
+              _meals = null;
+            }),
+          ),
+      ]),
+      const SizedBox(height: 12),
+      Text(context.tr('servings'), style: t.textTheme.titleSmall),
+      Row(children: [
+        IconButton.filledTonal(onPressed: _family > 1 ? () => setState(() => _family--) : null, icon: const Icon(Icons.remove_rounded)),
+        Expanded(child: Text(context.tr('people_n', {'n': _family}), textAlign: TextAlign.center, style: t.textTheme.titleLarge)),
+        IconButton.filledTonal(onPressed: _family < 12 ? () => setState(() => _family++) : null, icon: const Icon(Icons.add_rounded)),
+      ]),
+      if (context.watch<AllergyProvider>().hasAllergies)
+        Padding(
+          padding: const EdgeInsets.only(top: 10),
+          child: Row(children: [
+            const Icon(Icons.health_and_safety_outlined, size: 18, color: Ds.blue),
+            const SizedBox(width: 6),
+            Expanded(child: Text(context.tr('budget_skips_allergens'), style: t.textTheme.bodySmall)),
+          ]),
+        ),
+      const SizedBox(height: 16),
+      SizedBox(
+        height: 56,
+        child: FilledButton.icon(onPressed: _findThree, icon: const Icon(Icons.savings_rounded), label: Text(context.tr('find_3_meals'))),
+      ),
+      if (_meals != null)
+        FutureBuilder<List<BudgetMeal>>(
+          future: _meals,
+          builder: (ctx, snap) {
+            if (snap.connectionState != ConnectionState.done) {
+              return const Padding(padding: EdgeInsets.all(20), child: Center(child: IfeeLoading(size: IfeeSize.medium)));
+            }
+            final meals = snap.data ?? const [];
+            if (meals.isEmpty) {
+              return Padding(
+                padding: const EdgeInsets.only(top: 16),
+                child: SoftCard(
+                  child: Row(children: [
+                    const IfeeIcon(pose: IfeePose.rescue, dimension: 64),
+                    const SizedBox(width: 10),
+                    Expanded(child: Text(context.tr('budget_too_small'))),
+                  ]),
+                ),
+              );
+            }
+            final total = meals.fold<double>(0, (a, m) => a + m.cost);
+            return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+              const SizedBox(height: 18),
+              Container(
+                padding: const EdgeInsets.all(16),
+                decoration: BoxDecoration(gradient: Ds.blueGradient, borderRadius: BorderRadius.circular(Ds.rCard)),
+                child: Text(
+                  context.tr('budget_total_line', {'total': formatMoney(total, _shop), 'budget': formatMoney(_asked, _shop)}),
+                  textAlign: TextAlign.center,
+                  style: const TextStyle(color: Colors.white, fontSize: 18, fontWeight: FontWeight.w700),
+                ),
+              ),
+              const SizedBox(height: 12),
+              for (final m in meals) _MealCost(meal: m, location: _shop),
+              Text(context.tr('budget_estimate_note'), style: t.textTheme.bodySmall, textAlign: TextAlign.center),
+            ]);
+          },
+        ),
+    ]);
+  }
+
   void _build() {
     final content = context.read<ContentProvider>();
     final taste = context.read<TasteProvider>();
     final budget = kBudgetTiers[_shop]![_tier];
-    final allergy = context.read<AllergyProvider>().profile;
     setState(() {
       _applied = false;
       _plan = content.allRecipes().then((all) => BudgetPlanner.build(
             // Never plan meals with the user's allergens (anaphylaxis: not even "may contain").
-            recipes: allergy.isEmpty
-                ? all
-                : all.where((r) {
-                    final h = AllergyChecker.recipeHits(r, allergy);
-                    return h.definite.isEmpty && (!allergy.strict || h.possible.isEmpty);
-                  }).toList(),
+            recipes: _safe(all),
             family: _family,
             location: _shop,
             budget: budget,
@@ -85,7 +209,7 @@ class _BudgetScreenState extends State<BudgetScreen> {
         label: context.tr('nav_planner'),
         onPressed: () {
           Navigator.of(context).popUntil((r) => r.isFirst);
-          Shell.goToTab(context, 1);
+          Shell.goToTab(context, 3);
         },
       ),
     ));
@@ -100,10 +224,21 @@ class _BudgetScreenState extends State<BudgetScreen> {
       appBar: AppBar(title: Text(context.tr('eat_on_a_budget'))),
       body: ListView(padding: const EdgeInsets.fromLTRB(20, 4, 20, 32), children: [
         Row(children: [
-          Expanded(child: Text(context.tr('budget_sub'), style: t.textTheme.bodyLarge)),
+          Expanded(child: Text(context.tr('budget_sub_3'), style: t.textTheme.bodyLarge)),
           const IfeeIcon(pose: IfeePose.bowl, dimension: 110),
         ]),
+        const SizedBox(height: 10),
+        SegmentedButton<bool>(
+          showSelectedIcon: false,
+          segments: [
+            ButtonSegment(value: false, label: Text(context.tr('budget_mode_3'))),
+            ButtonSegment(value: true, label: Text(context.tr('budget_mode_week'))),
+          ],
+          selected: {_week},
+          onSelectionChanged: (v) => setState(() => _week = v.first),
+        ),
         const SizedBox(height: 14),
+        if (!_week) _threeMealsForm(context) else ...[
         Text(context.tr('family_size'), style: t.textTheme.titleSmall),
         const SizedBox(height: 6),
         Row(children: [
@@ -178,6 +313,7 @@ class _BudgetScreenState extends State<BudgetScreen> {
               return _PlanView(plan: snap.data!, applied: _applied, onApply: () => _apply(snap.data!));
             },
           ),
+        ],
       ]),
     );
   }
@@ -341,3 +477,44 @@ class _PlanView extends StatelessWidget {
 }
 
 String titleCaseWord(String s) => s.isEmpty ? s : s[0].toUpperCase() + s.substring(1);
+
+/// One of the 3 meals with its cost breakdown.
+class _MealCost extends StatelessWidget {
+  const _MealCost({required this.meal, required this.location});
+  final BudgetMeal meal;
+  final String location;
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final r = meal.recipe;
+    final country = context.read<ContentProvider>().country(r.countryId);
+    final lines = [...meal.lines]..sort((a, b) => b.$2.compareTo(a.$2));
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 12),
+      child: SoftCard(
+        onTap: () => openRecipe(context, r),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Row(children: [
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(r.localizedTitle(context.lang), style: t.textTheme.titleMedium),
+                Text('${country?.flagEmoji ?? ''} ${country?.localizedName(context.lang) ?? ''} · ${timeLabel(context, r.totalMin)}',
+                    style: t.textTheme.bodySmall),
+              ]),
+            ),
+            Text(formatMoney(meal.cost, location), style: t.textTheme.titleMedium?.copyWith(color: Ds.blue, fontWeight: FontWeight.w800)),
+          ]),
+          const Divider(height: 18),
+          for (final (name, cost) in lines)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 3),
+              child: Row(children: [
+                Expanded(child: Text(name, style: t.textTheme.bodySmall)),
+                Text(formatMoney(cost, location), style: t.textTheme.bodySmall),
+              ]),
+            ),
+        ]),
+      ),
+    );
+  }
+}

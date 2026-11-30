@@ -1,0 +1,2060 @@
+{
+ "foods": [
+  {
+   "name": "Chicken Paprikash (Paprikás csirke)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken simmered in a velvety sweet-paprika and soured-cream sauce, served with nokedli.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken thighs",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet paprika",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lard or oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken stock",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soured cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry the finely chopped onions in the lard for 10 minutes until golden and soft.",
+    "Take off the heat, stir in the paprika, then add the chicken and stock.",
+    "Cover and simmer for 35 minutes until the chicken is tender.",
+    "Whisk the flour into the soured cream, stir it in and simmer gently for 5 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Goulash (Gulyásleves)",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "The classic Hungarian herdsmen's beef and paprika soup with potatoes.",
+   "prepMin": 20,
+   "cookMin": 100,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef shin",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet paprika",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soften the onions in oil for 8 minutes, then stir in the paprika off the heat.",
+    "Add the cubed beef, tomato and 1.5 litres of water and simmer for 1 hour 15 minutes.",
+    "Add the carrots and potatoes and simmer for 25 minutes more until tender."
+   ],
+   "kcalPerServing": 380,
+   "signature": true
+  },
+  {
+   "name": "Lángos",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Deep-fried yeast dough topped with garlic, soured cream and cheese, a fairground favourite.",
+   "prepMin": 90,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Strong bread flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Dried yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soured cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Grated cheese",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil for frying",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix the flour, yeast, milk and a pinch of salt into a soft dough and rest for 1 hour.",
+    "Stretch the dough into 4 discs and fry each for 2 minutes per side in hot oil.",
+    "Rub with crushed garlic and top with soured cream and cheese."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Stuffed Cabbage (Töltött káposzta)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Sour cabbage leaves wrapped around spiced pork and rice, simmered in paprika sauce.",
+   "prepMin": 40,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pickled cabbage leaves",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet paprika",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Smoked sausage",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Soured cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix the pork, rice, chopped onion and paprika for the filling.",
+    "Roll a spoonful into each cabbage leaf and pack them in a pot with the sausage.",
+    "Cover with water and simmer for 1 hour 30 minutes, then serve with soured cream."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Dobos Torte",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Five thin sponge layers with chocolate buttercream and a glossy caramel top.",
+   "prepMin": 60,
+   "cookMin": 40,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Icing sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Caster sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk eggs with icing sugar for 8 minutes, fold in the flour and bake thin layers for 8 minutes each at 200C.",
+    "Melt the chocolate, cool it and beat it into the butter for the filling.",
+    "Melt the caster sugar to caramel for 5 minutes, pour over one layer and stack with the filling."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Halászlé (Fisherman's Soup)",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "fish",
+    "comfort"
+   ],
+   "spiceLevel": 2,
+   "description": "A fiery paprika-red river fish soup from the Danube and Tisza regions, cooked with onions and carp.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Carp or mixed river fish",
+     "amount": 900,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet paprika",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Hot paprika paste",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer the sliced onions in the water with the fish heads and bones for 25 minutes, then strain the broth.",
+    "Return the broth to the pot with the paprika, tomato and green pepper and simmer for 10 minutes.",
+    "Add the fish pieces and hot paprika paste and poach gently for 12 minutes.",
+    "Serve hot with white bread."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Húsleves (Hungarian Meat Soup)",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A clear Sunday beef and vegetable soup with fine noodles.",
+   "prepMin": 15,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef shank on the bone",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsnip",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Celeriac",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fine soup noodles",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black peppercorns",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cover the beef with 2.5 litres cold water and bring to a simmer, skimming for 10 minutes.",
+    "Add the onion, peppercorns and vegetables and simmer gently for 2 hours.",
+    "Strain the broth, slice the vegetables and meat and keep warm.",
+    "Cook the noodles in the broth for 4 minutes and serve with the meat and vegetables."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Hideg Meggyleves (Cold Sour Cherry Soup)",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "sweet",
+    "refreshing",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "A chilled summer soup of sour cherries, cream and cinnamon.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sour cherries pitted",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 700,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soured cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer the cherries, sugar, cinnamon and water for 15 minutes.",
+    "Whisk the flour into the soured cream with a ladle of hot soup and stir back into the pot.",
+    "Bring to a boil for 2 minutes, then chill for at least 3 hours before serving."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Gombaleves (Mushroom Soup)",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "A creamy paprika-scented mushroom soup finished with soured cream and dill.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Mushrooms",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sweet paprika",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable stock",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soured cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry the chopped onion in butter for 6 minutes, add the paprika and mushrooms and cook for 10 minutes.",
+    "Stir in the flour, then the stock, and simmer for 15 minutes.",
+    "Stir in the soured cream and dill and heat gently for 2 minutes."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Jókai Bableves (Bean Soup)",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "A hearty smoked pork and bean soup, said to be a favourite of the writer Mór Jókai.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried beans soaked",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Smoked pork knuckle",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet paprika",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Soured cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer the beans and smoked knuckle in 2 litres of water for 60 minutes.",
+    "Add the carrots and onion and cook for 25 minutes more.",
+    "Whisk flour and soured cream with the paprika and stir into the soup, simmering for 5 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Pörkölt",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "The classic Hungarian meat stew made with plenty of onion and sweet paprika but little liquid.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 5,
+   "ingredients": [
+    {
+     "name": "Beef shin cubes",
+     "amount": 900,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet paprika",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lard or oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry the chopped onions in lard for 12 minutes until soft and golden.",
+    "Take off the heat, stir in paprika and garlic, then add the beef and 100 ml water.",
+    "Cover and cook gently for 90 minutes, adding the tomato and pepper for the last 20 minutes.",
+    "Serve with nokedli."
+   ],
+   "kcalPerServing": 460
+  },
+  {
+   "name": "Székelygulyás (Székely Goulash)",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "A pork and sauerkraut stew finished with soured cream, from Transylvanian Hungarian cuisine.",
+   "prepMin": 20,
+   "cookMin": 75,
+   "servings": 5,
+   "ingredients": [
+    {
+     "name": "Pork shoulder",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sauerkraut",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet paprika",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soured cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lard",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry the onion in lard for 8 minutes, stir in paprika and garlic, then add the pork cubes and brown for 5 minutes.",
+    "Add water to half cover and simmer for 40 minutes.",
+    "Add the sauerkraut and simmer for 25 minutes more, then serve with a spoon of soured cream."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Lecsó",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "vegetarian",
+    "quick"
+   ],
+   "spiceLevel": 1,
+   "description": "A summery stew of peppers, tomatoes and onions, often with sausage or eggs.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Yellow peppers",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry the sliced onion in oil for 6 minutes.",
+    "Add the paprika, sliced peppers and a pinch of salt and cook for 10 minutes.",
+    "Add the chopped tomatoes and simmer for 15 minutes until thick."
+   ],
+   "kcalPerServing": 130
+  },
+  {
+   "name": "Főzelék (Vegetable Stew)",
+   "aliases": [
+    "Pea Főzelék"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegetarian",
+    "comfort",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "A thickened vegetable stew, such as green pea or squash, a staple of Hungarian home cooking.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green peas",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry a pinch of flour with oil for 2 minutes to make a light roux and add the onion for 4 minutes.",
+    "Add the peas and water and simmer for 15 minutes.",
+    "Season with sugar and vinegar and cook for 3 minutes more."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Rakott Krumpli (Layered Potatoes)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "baked",
+    "comfort",
+    "pork"
+   ],
+   "spiceLevel": 1,
+   "description": "A baked casserole of potatoes, hard-boiled eggs, sausage and soured cream.",
+   "prepMin": 25,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Smoked sausage",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Soured cream",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Bacon",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    }
+   ],
+   "steps": [
+    "Boil the potatoes and eggs separately for 20 minutes and 10 minutes, then peel and slice.",
+    "Layer potatoes, egg, sausage and bacon in a buttered dish, spreading soured cream between layers.",
+    "Bake at 200C for 35 minutes until golden."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Rántott Hús (Breaded Cutlet)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "fried",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A thin breaded and fried pork cutlet, the Hungarian cousin of schnitzel.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork loin cutlets",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Pound the cutlets thin and season with salt.",
+    "Dredge in flour, then egg, then breadcrumbs.",
+    "Fry in hot oil for 3 to 4 minutes per side until golden and serve with lemon."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Töltött Paprika (Stuffed Peppers)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "rice",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Peppers stuffed with minced pork and rice and simmered in tomato sauce.",
+   "prepMin": 30,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green peppers",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato passata",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sweet paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix the pork, rice, grated onion, egg, paprika and salt.",
+    "Stuff the hollowed peppers and arrange in a pot.",
+    "Pour over the passata and simmer covered for 50 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Paprikás Krumpli (Paprika Potatoes)",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "comfort",
+    "pork"
+   ],
+   "spiceLevel": 1,
+   "description": "A frugal potato stew in paprika sauce with smoked sausage.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked sausage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet paprika",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry the onion in oil for 6 minutes, then stir in paprika.",
+    "Add diced potatoes, sausage slices, tomato and 500 ml water.",
+    "Simmer for 25 minutes until the potatoes are soft and the sauce is thick."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Nokedli (Galuska)",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Small soft egg dumplings that accompany stews and paprikás.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 120,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Beat the flour, eggs, water and salt into a thick sticky batter and rest for 10 minutes.",
+    "Press small pieces into boiling salted water and cook for 4 minutes until they float.",
+    "Drain and toss in butter."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Túrós Csusza",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort",
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Noodles tossed with fresh cottage cheese, soured cream and crispy bacon.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Egg noodles",
+     "amount": 350,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dry cottage cheese",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Bacon",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Soured cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the noodles for 8 minutes and drain.",
+    "Fry the diced bacon for 7 minutes until crisp.",
+    "Toss noodles with bacon and fat, the cheese and cream and serve warm."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Hortobágyi Palacsinta",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Savoury crepes filled with paprika chicken and covered in a creamy sauce.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Chicken breast",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet paprika",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Soured cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Whisk flour, eggs and milk and cook thin crepes for 1 minute per side.",
+    "Simmer the diced chicken with onion, paprika and a little water for 20 minutes, then shred.",
+    "Fill and roll the crepes, top with cream and bake at 180C for 10 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Kolbászos Rántotta (Sausage Scramble)",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "quick",
+    "pork"
+   ],
+   "spiceLevel": 1,
+   "description": "Scrambled eggs with fried Hungarian sausage and peppers, a common breakfast.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Csabai or smoked sausage",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Green pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Fry the sliced sausage for 4 minutes.",
+    "Add the chopped pepper and tomato and cook for 3 minutes.",
+    "Pour in the beaten eggs and stir gently for 3 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Kürtőskalács (Chimney Cake)",
+   "aliases": [
+    "Chimney Cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "street-food",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "A sweet spit-roasted yeast dough coil with a caramelised sugar crust.",
+   "prepMin": 60,
+   "cookMin": 25,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dried yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter melted",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix a soft dough from flour, milk, egg, yeast, 40 g sugar and 40 g butter and prove for 1 hour.",
+    "Roll into a long strip, wind around a greased rolling pin and brush with butter.",
+    "Roll in sugar and bake at 200C for 25 minutes, turning, until caramelised."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Somlói Galuska",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "A trifle of sponge, chocolate sauce, walnuts, raisins and whipped cream.",
+   "prepMin": 30,
+   "cookMin": 30,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Sponge cake",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cream",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rum flavouring",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cube the sponge and layer in a bowl with raisins and walnuts.",
+    "Melt chocolate with 100 ml cream and sugar for 5 minutes and pour over.",
+    "Top with whipped cream and chill for 1 hour."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Rétes (Hungarian Strudel)",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin pastry rolled around apple, sour cherry or poppy-seed fillings.",
+   "prepMin": 45,
+   "cookMin": 35,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Strudel dough",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Apples",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter melted",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Fry the breadcrumbs in a little butter for 3 minutes.",
+    "Mix grated apples, sugar and cinnamon.",
+    "Spread the stretched dough with crumbs and filling, roll up, brush with butter and bake at 190C for 35 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Szilvásgombóc (Plum Dumplings)",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Potato dough dumplings around a plum, rolled in buttered breadcrumbs and sugar.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plums",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mash the boiled potatoes with flour, egg and salt to a soft dough.",
+    "Wrap each plum in dough and simmer in water for 12 minutes.",
+    "Toast crumbs in butter for 3 minutes and roll the dumplings in crumbs and sugar."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Gundel Palacsinta",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Crepes filled with walnut-rum cream and topped with chocolate sauce.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Walnuts ground",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Cook thin crepes from flour, eggs and milk for 1 minute per side.",
+    "Mix ground walnuts with sugar and a little hot milk and fill the crepes.",
+    "Melt chocolate with cream for 4 minutes and pour over."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Eszterházy Torte",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "A layered almond meringue cake with vanilla cream and a fondant lattice.",
+   "prepMin": 60,
+   "cookMin": 40,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Ground almonds",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg whites",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg yolks",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Fondant",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk the whites with 100 g sugar and fold in almonds, then bake four thin rounds at 170C for 12 minutes each.",
+    "Cook milk, yolks and remaining sugar into a thick custard and beat in butter.",
+    "Sandwich layers with cream and decorate with fondant."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Pogácsa (Savoury Scones)",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "baked",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Small cheese or crackling scones eaten as a snack with soup or wine.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Grated cheese",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Soured cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dried yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rub butter into flour and mix in yeast, cheese, soured cream and egg.",
+    "Fold, roll and cut into rounds, then rest for 30 minutes.",
+    "Score tops, glaze with egg and bake at 200C for 20 minutes."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Zserbó",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Layers of apricot jam and walnut between thin pastry sheets, topped with chocolate.",
+   "prepMin": 40,
+   "cookMin": 30,
+   "servings": 16,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Apricot jam",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Walnuts ground",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg yolks",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make a dough from flour, butter, yolks and 50 g sugar and chill for 30 minutes.",
+    "Roll three sheets, bake at 180C for 15 minutes each and layer with jam and sugared walnuts.",
+    "Press under a weight and top with melted chocolate."
+   ],
+   "kcalPerServing": 280
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Bodzaszörp (Elderflower Cordial)",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "A fragrant summer cordial diluted with cold water.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Elderflower heads",
+     "amount": 20,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemons",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Dissolve the sugar in hot water, then cool for 30 minutes.",
+    "Add the flowers and sliced lemons and steep for 24 hours.",
+    "Strain, then dilute 1 part cordial to 5 parts cold water."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false,
+   "category": "drink"
+  },
+  {
+   "name": "Forró csokoládé (Hungarian Hot Chocolate)",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "sweet",
+    "dairy",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick, rich hot chocolate ladled out on cold days.",
+   "prepMin": 5,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cornflour",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Warm the milk for 3 minutes.",
+    "Whisk in the chocolate, sugar and cornflour and simmer for 5 minutes until thick."
+   ],
+   "kcalPerServing": 300,
+   "isHot": true,
+   "category": "drink"
+  },
+  {
+   "name": "Citromlé (Hungarian Lemonade)",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Homemade lemonade with fresh mint.",
+   "prepMin": 10,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lemons",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Dissolve the sugar in 200 ml hot water for 3 minutes.",
+    "Add lemon juice, remaining water and mint and chill for 1 hour."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Almalé (Fresh Apple Juice)",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh pressed apple juice, a common Hungarian refreshment.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Apples",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Juice the apples.",
+    "Add the lemon juice and serve over ice."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  }
+ ]
+}

@@ -1,0 +1,1395 @@
+{
+ "foods": [
+  {
+   "name": "Cepelinai",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Giant potato dumplings stuffed with meat, served with sour cream.",
+   "prepMin": 40,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bacon",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Grate the potatoes and squeeze.",
+    "Shape around seasoned pork.",
+    "Boil for 30 minutes and serve with bacon and cream."
+   ],
+   "kcalPerServing": 780,
+   "signature": true
+  },
+  {
+   "name": "Šaltibarščiai",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "vegetarian",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold pink beet soup.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beetroot",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Kefir",
+     "amount": 750,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil beet for 25 minutes.",
+    "Mix with kefir, cucumber, dill.",
+    "Chill for 1 hour."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Kugelis",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "comfort",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked potato pudding with bacon.",
+   "prepMin": 20,
+   "cookMin": 70,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bacon",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Grate potatoes.",
+    "Mix with other ingredients.",
+    "Bake at 190C for 1 hour."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Kibinai",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "baked",
+    "lamb"
+   ],
+   "spiceLevel": 0,
+   "description": "Crescent pastries with lamb filling, from Trakai.",
+   "prepMin": 50,
+   "cookMin": 30,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Butter",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Minced lamb",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make dough and chill 20 minutes.",
+    "Fill and seal.",
+    "Bake at 200C for 30 minutes."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Šakotis",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Tree cake made on a rotating spit.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 10,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Beat the batter.",
+    "Pour layers onto spit and bake for 1 hour."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Balandėliai (Cabbage Rolls)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Cabbage leaves stuffed with minced meat and rice and stewed in tomato-cream sauce.",
+   "prepMin": 40,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cabbage",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced pork and beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato passata",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Blanch cabbage leaves for 5 minutes.",
+    "Mix meat, cooked rice and onion and roll in leaves.",
+    "Simmer in passata for 50 minutes and serve with cream."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Žemaičių Blynai (Samogitian Pancakes)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Potato pancakes wrapped around minced meat filling and baked or fried.",
+   "prepMin": 40,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Grate potatoes, drain and mix with egg and salt.",
+    "Cook the pork with onion 10 minutes.",
+    "Wrap filling in flat potato rounds and fry for 5 minutes per side."
+   ],
+   "kcalPerServing": 500
+  },
+  {
+   "name": "Bulviniai Blynai (Potato Pancakes)",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "fried",
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp grated potato pancakes with sour cream.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Grate and drain the potatoes and onion.",
+    "Mix with egg, flour and salt.",
+    "Fry for 3 minutes per side."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Koldūnai (Lithuanian Dumplings)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Small meat-filled dumplings served in butter or broth.",
+   "prepMin": 60,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Minced beef and pork",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make a dough from flour, egg, water and salt and rest 30 minutes.",
+    "Mix meat with grated onion.",
+    "Fill small circles and boil for 6 minutes; serve with butter and cream."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Šaltanosiai",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Potato-dough dumplings with a meat filling, similar to cepelinai but smaller.",
+   "prepMin": 45,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato starch",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 350,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bacon",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Grate potatoes, drain, and mix with starch and salt.",
+    "Mix pork with onion for the filling.",
+    "Shape and boil for 25 minutes.",
+    "Serve with fried bacon and cream."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Skilandis",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "A smoked pork sausage in a pork stomach casing, a protected Lithuanian specialty.",
+   "prepMin": 60,
+   "cookMin": 180,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Pork shoulder",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pork fat",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Pork stomach casing",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "meat"
+    }
+   ],
+   "steps": [
+    "Cube the meat and mix with salt, garlic and pepper; cure for 24 hours.",
+    "Stuff into the casing and tie.",
+    "Smoke or bake low at 120C for 3 hours."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Vėdarai",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Potato-filled pork intestine baked until crisp.",
+   "prepMin": 60,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pork casing",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Bacon",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Marjoram",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Grate potatoes and mix with fried bacon, onion and marjoram.",
+    "Stuff into casing and tie.",
+    "Bake at 180C for 2 hours."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Karštieji Barščiai (Hot Beetroot Soup)",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot beet soup with meat and sour cream.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beetroot",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pork or beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Simmer the meat 30 minutes.",
+    "Add vegetables and cook for 25 minutes.",
+    "Serve with cream."
+   ],
+   "kcalPerServing": 270
+  },
+  {
+   "name": "Grybų Sriuba (Mushroom Soup)",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Dried-mushroom soup eaten on Christmas Eve.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried mushrooms",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Soak mushrooms for 1 hour and simmer 20 minutes.",
+    "Add potatoes, onion and carrot for 15 minutes.",
+    "Finish with cream."
+   ],
+   "kcalPerServing": 160
+  },
+  {
+   "name": "Kopūstų Sriuba (Cabbage Soup)",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Hearty sauerkraut and pork soup.",
+   "prepMin": 15,
+   "cookMin": 75,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Sauerkraut",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked pork",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bay leaf",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer pork in 1.5 litres water for 40 minutes.",
+    "Add everything else and cook for 30 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Silkė su Bulvėmis (Herring with Potatoes)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood"
+   ],
+   "spiceLevel": 0,
+   "description": "Pickled herring with boiled potatoes and onion.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Herring fillets",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil potatoes for 20 minutes.",
+    "Serve herring with sliced onion, cream and dill."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Kepta Duona (Fried Rye Bread)",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Rye bread sticks fried and rubbed with garlic, served with cheese sauce.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rye bread",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cheese",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cream",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Cut the bread into sticks and fry for 3 minutes.",
+    "Rub with garlic and serve with melted cheese cream."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Tinginys (Lazy Cake)",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "No-bake cake of crushed biscuits, cocoa and butter.",
+   "prepMin": 15,
+   "cookMin": 5,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Plain biscuits",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Condensed milk",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cocoa",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Melt butter with condensed milk and cocoa for 4 minutes.",
+    "Fold in broken biscuits and nuts.",
+    "Press into a mould and chill 4 hours."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Medutis (Honey Cake)",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Layered honey cake with sour cream.",
+   "prepMin": 45,
+   "cookMin": 40,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Baking soda",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook honey, sugar and eggs for 8 minutes and add flour and soda.",
+    "Bake 6 thin layers at 180C for 6 minutes each.",
+    "Layer with sweetened cream and rest 12 hours."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Spurgos (Lithuanian Doughnuts)",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Quark doughnuts fried and dusted with sugar.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Quark",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix everything into a dough.",
+    "Roll into balls.",
+    "Fry at 170C for 4 minutes."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Kūčiukai",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Small poppy-seed biscuits eaten on Christmas Eve.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Poppy seeds",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix a dough and roll into small pieces.",
+    "Bake at 180C for 20 minutes."
+   ],
+   "kcalPerServing": 120
+  },
+  {
+   "name": "Varškės Sūris (Lithuanian Curd Cheese)",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "vegetarian",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh curd cheese eaten with sour cream and honey.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Quark",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rye bread",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Mix quark and sour cream.",
+    "Serve with honey and rye bread."
+   ],
+   "kcalPerServing": 250
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Gira",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Lithuanian rye bread kvass.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rye bread",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Raisins",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Steep bread for 6 hours.",
+    "Strain and chill."
+   ],
+   "kcalPerServing": 60,
+   "isHot": false,
+   "category": "drink"
+  },
+  {
+   "name": "Herbal Tea",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "comfort",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Linden and mint herbal tea.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Linden flowers",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Steep for 8 minutes.",
+    "Add honey."
+   ],
+   "kcalPerServing": 10,
+   "isHot": true,
+   "category": "drink"
+  },
+  {
+   "name": "Aguonų Pienas (Poppy Seed Milk)",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "A sweet milk of ground poppy seeds eaten on Christmas Eve.",
+   "prepMin": 10,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Poppy seeds",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grind poppy seeds with hot water.",
+    "Strain and sweeten."
+   ],
+   "kcalPerServing": 140,
+   "isHot": false
+  },
+  {
+   "name": "Spanguolių Kisielius (Cranberry Kissel)",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm cranberry kissel.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cranberries",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potato starch",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer cranberries, sugar and water for 8 minutes and strain.",
+    "Whisk in starch and boil 2 minutes."
+   ],
+   "kcalPerServing": 110,
+   "isHot": true
+  }
+ ]
+}

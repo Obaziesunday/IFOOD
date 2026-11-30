@@ -2,9 +2,36 @@
 
 **Cook the world, with ingredients near you.** A Flutter app for picking a country, planning a week of meals and cooking step by step with a chef-like assistant. A Diaspora Pantry Engine swaps foreign ingredients for ones from your local supermarket.
 
+## What's new in v4.0
+
+- **All 195 countries are live.** Nothing says "Coming Soon". Every country opens to a page with its flag, greeting, "X dishes", its **Signature dish** (with "Cook This Signature") and every dish in five tabs: Soups & Stews, Rice & Grains, Meat & Fish, Street Food, Desserts & Drinks. Empty tabs are hidden, and there are Veggie, Budget, Allergy-safe and Quick filters.
+- **Every dish, no cap.** There are 5,648 dishes and drinks. Dishes live in `tool/dishes_src/` (the 10 launch countries in `<id>.json`, the other 185 in `world/<id>.json`, each with exactly one `"signature": true`). `python3 tool/build_dishes.py` writes them all into one file, `assets/data/dishes.json`. It also adds `language`, `dishCount`, `signatureDishId` and `signatureDishName` to `assets/data/countries.json`. Validate with `python3 tool/validate_world.py <batch.json>`. The curated Signature recipes of the 10 launch countries are unchanged.
+- **Each dish** has a name, country, category tab, illustrated image (no grey boxes), ingredients and steps (each step's timer is read from its text), time, difficulty (Easy / Medium / Hard), cost (Budget / Medium, from per-kg / per-piece estimates), **Taste Trust Score**, allergy tags, a one-line description and whether it is the Signature dish. The Taste Trust Score is an honest completeness score (exact amounts, timed steps, tips, nutrition, prices, translations, video). It is not a rating from cooks.
+- **Recipe page:** Cook This, Allergy Check and Save (plus Add to plan).
+- **Search** looks through every dish and drink in all 195 countries, plus the countries themselves. Filter by country, category, allergy-safe, budget, veggie and quick.
+- **Home, top to bottom:**
+  - The date, with Saved and the bell.
+  - "Good morning, [name]", "What do you want to cook today?" and Ifee waving.
+  - One search bar with an "Ask IFOOD AI" button inside it.
+  - One stats row: Dishes Cooked, Countries Cooked (N of 195) and Streak.
+  - Sticky feature tabs that filter Home. The active tab is a blue pill; the others are dark grey.
+  - A 2×2 grid of features, each with "Open →".
+  - Continue Cooking, or Popular This Week if you haven't cooked yet.
+  - Signature This Week.
+  - Explore Countries, with "View All 195 →".
+- **Bottom bar on every screen:** Home, Countries, a big blue **Ifee AI** button in the centre, Planner and Profile, all with labels. Pages open above it on a nested navigator; only Cook Mode and login cover it.
+- **Ifee AI** keeps your chat history, which survives a reload. "New chat" clears it.
+- **Fridge To Feast** shows Ifee's top 3 recipes first, each with "Uses X/Y of your ingredients".
+- **Eat On A Budget:** enter a budget, currency and servings to get 3 meals under that budget, each with an ingredient-by-ingredient cost and "Total: £X / Budget: £Y". Dishes with your allergens are skipped. The full-week plan is still there.
+- **Rescue My Dish** answers "What went wrong", gives the 3-step fix, and asks "Save it or Start again?".
+- **Brand colours:** a deep blue gradient (#1E3A8A → #2563EB), white cards and a soft shadow.
+- **Login:** Google and Apple sign-in are hidden until Firebase is connected, so there are no dead buttons. Email and Guest always work.
+
+**Content honesty:** the 185 non-launch countries' dishes were written as recipes from general knowledge and have not been verified by cooks from those countries. Small cuisines have short lists because dishes we weren't sure of were left out rather than invented. Many recipes are short (3–4 steps). Please have cooks review them before launch.
+
 ## What's new in v3.0
 
-- **All 195 countries, Signature-only.** Every recipe in the app is a Signature recipe; there are no Community labels and no unchecked recipes. The 10 launch countries have their verified Signature recipes. The other 185 can be searched and opened, with their flag, greeting and default measurement, and show "Coming Soon — We're verifying recipes with cooks from [country]" with a Request Dish button and a "Be the first to add a recipe" button (submissions are reviewed before anything goes live). Countries are listed through a paginated, searchable, region-filtered screen. New countries, and new Signature recipes (`type: "signature"`), added in Firestore appear without a code change. Unverified draft dishes are kept out of the app in `tool/unverified_catalog/` until cooks verify them.
+- **All 195 countries** listed through a paginated, searchable, region-filtered screen (superseded by v4.0: every country is now live with its dishes).
 - **Fridge To Feast:** photograph your fridge and the AI detects the ingredients, showing each one as a chip with a confidence % that you keep or delete. You can also tick or type ingredients by hand; this is the fallback when you're offline. It shows recipes with a 70%+ match, sorted by match, with missing items, Pantry Swaps and a "Cook Now — No Shopping Needed" badge.
 - **Eat On A Budget:** choose family size, shop (Tesco / Walmart / Local market) and budget. It builds a 7-day Lunch + Dinner plan grouped as "Buy Once, Cook 3 Times", with the total and per-meal cost, a priced shopping list and a zero-waste check. One tap puts it in the Planner.
 - **Rescue My Dish:** a button on Home and a big button in Cook Mode. Covers 8 problems, or you can photograph the pot to get a best-guess diagnosis with a confidence %, the evidence behind it and the 3-step fix, plus "Is this right? Yes / No". Answering No shows the next guess and its fix. Each answer says whether the dish can be saved and gives a 3-step fix with amounts, the time it takes and what the dish should look like. "Back to cooking" keeps your step and timer.
@@ -41,7 +68,7 @@
 ```bash
 flutter pub get
 flutter run                 # Android / iOS / Chrome
-flutter test                # 20 unit + content + widget tests
+flutter test                # 47 unit + content + widget tests
 python3 tool/validate_data.py   # checks all content JSON against docs/DATA_SCHEMA.md
 ```
 
@@ -102,7 +129,7 @@ Re-running the seeder computes these fields for you if you add the dish to the J
   1. *Claude vision (best):* deploy `functions/` (Firebase callable `vision`, model `claude-opus-5-5`) with `firebase functions:secrets:set ANTHROPIC_API_KEY`, then `cd functions && npm install && npm run deploy`. It recognises any ingredient and writes evidence for each pot diagnosis.
   2. *On-device (web, offline once cached):* TensorFlow.js COCO-SSD plus MobileNet, bundled in `web/vision/` and loaded only when a photo is taken. It recognises common fruit, vegetables and some other foods, so users add anything it missed. Pot diagnosis on the device uses colour, gloss and texture analysis.
   When neither is available, Fridge To Feast falls back to manual ticking. Android and iOS builds use tier 1 or manual ticking; the on-device models are web-only.
-- **Coming Soon countries:** country details are in `tool/world_meta/`; run `python3 tool/build_world.py` after editing. The unverified draft dishes in `tool/unverified_catalog/` are not shipped. To launch a country, have cooks verify its dishes, write them as full Signature recipes (see `docs/DATA_SCHEMA.md` §1), add `assets/data/recipes/<id>.json` and `assets/data/drinks/<id>.json`, and mark the country `"signature": true`.
+- **World countries:** country details are in `tool/world_meta/` and dishes in `tool/dishes_src/`. Run `python3 tool/build_world.py`, then `python3 tool/build_dishes.py`, after editing. To promote a country to fully curated, write its best dishes as full Signature recipes (see `docs/DATA_SCHEMA.md` §1) in `assets/data/recipes/<id>.json` and `assets/data/drinks/<id>.json`, and mark the country `"signature": true`.
 - **Prices:** dishes without exact costs are priced from per-kg / per-piece estimates by supermarket aisle.
 - **Platforms:** only web builds were compiled and exercised in a browser in the build environment. Android and iOS have not been built (there was no SDK there). Camera, microphone and speech permissions are declared in `AndroidManifest.xml` and `Info.plist`, but do a device pass before release.
 - **Timers:** they are anchored to the wall clock and persisted, so locking the screen or killing the app never resets them. There are no OS notifications while the app is backgrounded; alerts fire when you return.

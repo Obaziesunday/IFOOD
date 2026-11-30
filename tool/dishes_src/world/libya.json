@@ -1,0 +1,1118 @@
+{
+ "foods": [
+  {
+   "name": "Bazin",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Barley dough mound with lamb sauce, a Libyan classic.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Barley flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer lamb with paste and onion for 1 hour.",
+    "Add potatoes for 25 minutes.",
+    "Cook the barley dough with water for 20 minutes, stirring hard."
+   ],
+   "kcalPerServing": 600,
+   "signature": true
+  },
+  {
+   "name": "Shorba Libiya",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "lamb",
+    "soup"
+   ],
+   "spiceLevel": 1,
+   "description": "Spiced lamb and orzo soup.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Orzo",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chickpeas",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer lamb for 40 minutes.",
+    "Add orzo for 10 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Couscous with Lamb",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Steamed couscous with spiced lamb and vegetables.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Couscous",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Courgettes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chickpeas",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer lamb for 1 hour.",
+    "Add vegetables for 20 minutes.",
+    "Steam couscous for 15 minutes."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Mbakbaka",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Pasta in spicy tomato sauce with beef.",
+   "prepMin": 10,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pasta",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Harissa",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry beef and onion for 10 minutes.",
+    "Add paste, harissa and 500 ml water for 15 minutes.",
+    "Add pasta and cook for 10 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Asida",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet flour pudding with date syrup and butter.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Date syrup",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Cook flour in water for 12 minutes stirring hard.",
+    "Serve with butter and date syrup."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Usban",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Lamb tripe sausage stuffed with rice, liver and herbs, a festive Libyan specialty.",
+   "prepMin": 60,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb tripe or casing",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb liver",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Hot pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix rice, minced liver, herbs, paste and pepper.",
+    "Stuff into the cleaned casing.",
+    "Simmer in a tomato broth for 90 minutes and slice."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Madrouba",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Potatoes or pumpkin mashed with garlic, egg and tomato in a thick stew.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Hot pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry garlic and paste in oil for 4 minutes.",
+    "Add boiled mashed potatoes with water and cook for 15 minutes.",
+    "Stir in beaten eggs and cook 3 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Tajin Libi (Libyan Tagine)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "baked",
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Layered baked tagine of meat, tomato and eggs.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry the beef with onion for 12 minutes.",
+    "Layer with sliced potatoes in a dish and pour tomato paste with water over.",
+    "Top with eggs and bake at 190C for 45 minutes."
+   ],
+   "kcalPerServing": 460
+  },
+  {
+   "name": "Libyan Salad (Salata Libiya)",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "vegan",
+    "healthy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh tomato, cucumber and onion salad with olive oil.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tomatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumbers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Chop the vegetables.",
+    "Dress with oil, lemon and salt."
+   ],
+   "kcalPerServing": 120
+  },
+  {
+   "name": "Hassa Tamar (Date Porridge)",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "sweet",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Barley or wheat porridge sweetened with dates.",
+   "prepMin": 5,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Barley or wheat flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 700,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dates",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk the flour into boiling water and cook for 15 minutes.",
+    "Add chopped dates and stir 8 minutes.",
+    "Serve with oil."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Bsisa",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Toasted barley flour mixed with olive oil and eaten with dates or tea.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Toasted barley flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dates",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix flour with oil and water into a crumbly paste.",
+    "Serve with dates."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Mubattan",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Fried stuffed pastry pockets with potato and tuna.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tuna",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "fish"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make a dough from flour, water and salt.",
+    "Mix mashed potato, tuna, egg and parsley.",
+    "Fill circles, seal and fry for 3 minutes per side."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Maqrood",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Date-filled semolina pastries, fried or baked and dipped in honey.",
+   "prepMin": 45,
+   "cookMin": 20,
+   "servings": 16,
+   "ingredients": [
+    {
+     "name": "Semolina",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Date paste",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix semolina, flour, butter and water into a dough.",
+    "Fill with date paste and cut diamonds.",
+    "Fry for 3 minutes and dip in honey."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Sfinz",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "sweet",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Libyan fried dough rings, similar to doughnuts.",
+   "prepMin": 60,
+   "cookMin": 10,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dried yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead dough from flour, yeast, sugar and water and prove 1 hour.",
+    "Shape rings and fry for 2 minutes per side.",
+    "Drizzle with honey."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Ghreyba",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Buttery shortbread cookies with almonds.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 20,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Almonds",
+     "amount": 20,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vanilla",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix flour, butter, sugar and vanilla.",
+    "Shape and press an almond on each.",
+    "Bake at 170C for 15 minutes."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Rishta",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken and chickpea stew with hand-cut noodles.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chickpeas cooked",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Noodles",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown chicken with onion for 10 minutes.",
+    "Add paste, chickpeas and water and simmer for 40 minutes.",
+    "Add noodles for the last 10 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Libyan Fish Chermoula",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood",
+    "baked"
+   ],
+   "spiceLevel": 1,
+   "description": "Whole fish baked with a chermoula of garlic, cumin and coriander.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Whole fish",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix chermoula and rub on the fish.",
+    "Bake at 200C for 30 minutes."
+   ],
+   "kcalPerServing": 340
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Libyan Tea (Shahi Libi)",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong tea with peanuts, served in three rounds.",
+   "prepMin": 3,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil tea for 10 minutes.",
+    "Add sugar and mint and pour with foam."
+   ],
+   "kcalPerServing": 60,
+   "isHot": true,
+   "category": "drink"
+  },
+  {
+   "name": "Date Milk",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled dates blended with milk.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Dates",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Pit the dates and blend with the milk for 1 minute.",
+    "Chill for 30 minutes and dust with cinnamon."
+   ],
+   "kcalPerServing": 220,
+   "isHot": false,
+   "category": "drink"
+  },
+  {
+   "name": "Libyan Peanut Tea",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong sweet tea topped with crushed roasted peanuts.",
+   "prepMin": 3,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Roasted peanuts",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil tea and sugar for 8 minutes.",
+    "Serve in glasses topped with peanuts."
+   ],
+   "kcalPerServing": 80,
+   "isHot": true
+  },
+  {
+   "name": "Laban (Libyan Yoghurt Drink)",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold salted buttermilk-style drink.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Yoghurt",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cold water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk the yoghurt, water and salt until smooth.",
+    "Serve cold."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  }
+ ]
+}

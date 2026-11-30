@@ -1,0 +1,937 @@
+{
+ "foods": [
+  {
+   "name": "Poulet Moambe",
+   "aliases": [
+    "Moambe chicken"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 2,
+   "description": "Chicken in a rich palm nut sauce, widely called the national dish of the Congo.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Palm nut cream",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown the chicken in a pot for 8 minutes.",
+    "Add chopped onion, garlic and tomato and cook for 8 minutes.",
+    "Pour in the palm nut cream with 300 ml water and simmer for 30 minutes.",
+    "Season, add the chilli whole and serve with rice or chikwangue."
+   ],
+   "kcalPerServing": 640,
+   "signature": true
+  },
+  {
+   "name": "Saka Saka",
+   "aliases": [
+    "Pondu"
+   ],
+   "category": "side",
+   "tags": [
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Pounded cassava leaves stewed with garlic and onion, often with palm oil.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cassava leaves",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the cassava leaves in water for 20 minutes.",
+    "Add onion, garlic and palm oil.",
+    "Simmer for 40 minutes, stirring now and then, until very soft.",
+    "Season and serve with fufu or rice."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Liboke de Poisson",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "healthy"
+   ],
+   "spiceLevel": 2,
+   "description": "Fish steamed in banana or foil parcels with peppers and onion.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Whole fish",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Season the fish with salt, lemon and garlic.",
+    "Wrap with sliced onion, tomato and chilli in foil or banana leaf.",
+    "Grill or bake the parcels for 30 minutes, turning once halfway.",
+    "Serve with chikwangue or rice."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Chikwangue",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Fermented cassava dough steamed in leaf parcels and eaten with stews.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cassava dough",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead the cassava dough with a little water until smooth.",
+    "Shape into logs and wrap tightly in banana leaves.",
+    "Steam for 60 minutes and cool before slicing."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Makayabu",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "comfort"
+   ],
+   "spiceLevel": 2,
+   "description": "Salted dried fish stewed with tomatoes and onions in a Congolese classic.",
+   "prepMin": 20,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Salted fish",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak the salted fish in water for 4 hours, then drain.",
+    "Fry onions in palm oil for 8 minutes.",
+    "Add tomatoes, chilli and fish and simmer for 25 minutes.",
+    "Serve with rice or cassava."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Poulet Nyembwe",
+   "aliases": [
+    "Nyembwe chicken"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken stewed in a thick sauce of palm nut pulp, popular in Congo-Brazzaville and Gabon.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Palm nut cream",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown the chicken in a pot for 8 minutes.",
+    "Add chopped onion and garlic and cook for 5 minutes.",
+    "Add palm nut cream and 300 ml water and simmer for 40 minutes until thick.",
+    "Season and serve with rice or chikwangue."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Madesu",
+   "aliases": [
+    "Haricots rouges",
+    "Congolese beans"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "A stew of red or white beans cooked with onion, tomato and palm oil, eaten with rice or cassava.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried red beans",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak the beans overnight and drain.",
+    "Boil the beans in fresh water for 45 minutes until tender.",
+    "Fry onion, garlic and tomato in palm oil for 8 minutes.",
+    "Stir into the beans and simmer for 10 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Fufu de Manioc",
+   "aliases": [
+    "Foufou",
+    "Cassava fufu"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegan",
+    "gluten-free",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A smooth, stretchy dough of cassava flour stirred over heat and used to scoop up stews.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cassava flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Bring the water to a boil with the salt.",
+    "Gradually stir in the flour with a strong wooden spoon.",
+    "Cook and stir for 10 minutes until smooth and stiff.",
+    "Shape into balls and serve hot."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Brochettes de Boeuf",
+   "aliases": [
+    "Beef skewers"
+   ],
+   "category": "street",
+   "tags": [
+    "beef",
+    "grill",
+    "street-food",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Spicy marinated beef skewers grilled over charcoal at roadside stalls in Brazzaville.",
+   "prepMin": 20,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef sirloin",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cut the beef into cubes and marinate with grated onion, garlic, chilli, oil and salt for 30 minutes.",
+    "Thread onto skewers.",
+    "Grill for 10 to 12 minutes, turning often."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Poisson Braisé",
+   "aliases": [
+    "Grilled fish",
+    "Poisson grillé"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Whole fish marinated with garlic, lime and chilli, then grilled over charcoal and served with plantain or chikwangue.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Whole tilapia",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Score the fish and rub with garlic, lime juice, chilli, oil and salt.",
+    "Rest for 20 minutes.",
+    "Grill for 10 to 12 minutes per side until cooked through."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Fumbwa",
+   "aliases": [
+    "Mfumbwa"
+   ],
+   "category": "stew",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "A stew of wild fumbwa leaves cooked with smoked fish or meat and peanut paste.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fumbwa or spinach leaves",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked fish",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the leaves for 20 minutes and drain.",
+    "Fry onion in palm oil for 5 minutes.",
+    "Add leaves, smoked fish, peanut butter and 200 ml water.",
+    "Simmer for 25 minutes."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Banane Plantain Frite",
+   "aliases": [
+    "Fried plantain",
+    "Makemba"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Ripe plantain slices fried until caramelised and golden, a favourite side across the Congo.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ripe plantains",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Peel and slice the plantains on the diagonal.",
+    "Heat the oil in a pan.",
+    "Fry the slices for 3 to 4 minutes per side until golden.",
+    "Drain and sprinkle with salt."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Mikate",
+   "aliases": [
+    "Congolese doughnuts",
+    "Beignets"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "street-food",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft yeast doughnuts, often sold at breakfast with tea or coffee.",
+   "prepMin": 90,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dry yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Warm water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix flour, yeast, sugar, salt and warm water into a dough.",
+    "Cover and let rise for 1 hour.",
+    "Shape into balls and rest 15 minutes.",
+    "Fry in hot oil for 3 to 4 minutes per side until golden."
+   ],
+   "kcalPerServing": 280
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Jus de Gingembre",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "A zingy homemade ginger juice sold across Brazzaville.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ginger",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend the ginger with half the water and strain.",
+    "Add lemon juice, sugar and the remaining water.",
+    "Chill for 1 hour and serve over ice."
+   ],
+   "kcalPerServing": 60,
+   "isHot": false
+  },
+  {
+   "name": "Jus de Citronnelle",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Lemongrass infusion enjoyed hot with a little honey.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Lemongrass",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Bruise the lemongrass stalks and chop them.",
+    "Simmer in water for 10 minutes.",
+    "Strain and sweeten with honey."
+   ],
+   "kcalPerServing": 30,
+   "isHot": true
+  },
+  {
+   "name": "Jus de Bissap",
+   "aliases": [
+    "Hibiscus juice"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "A deep red chilled infusion of dried hibiscus petals, sweetened and sometimes flavoured with mint.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried hibiscus petals",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh mint",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil the water and steep the hibiscus for 10 minutes.",
+    "Strain and stir in sugar and mint.",
+    "Chill for 2 hours and serve over ice."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Jus de Corossol",
+   "aliases": [
+    "Soursop juice"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "A creamy, tangy juice made from soursop pulp, water and sugar.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Soursop pulp",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 750,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Remove seeds from the pulp.",
+    "Blend with water and sugar.",
+    "Strain and chill for 1 hour before serving."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  }
+ ]
+}

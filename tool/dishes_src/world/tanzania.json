@@ -1,0 +1,1539 @@
+{
+ "foods": [
+  {
+   "name": "Ugali na Sukuma",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Firm maize porridge with sautéed greens.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Maize flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Collard greens",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil water and stir in flour 10 minutes.",
+    "Fry onion and tomato 5 minutes.",
+    "Add greens and cook 8 minutes."
+   ],
+   "kcalPerServing": 380,
+   "signature": true
+  },
+  {
+   "name": "Pilau",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "beef",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Spiced rice with beef.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pilau masala",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown onion 10 minutes.",
+    "Add beef and spice 15 minutes.",
+    "Add rice and water 20 minutes."
+   ],
+   "kcalPerServing": 600
+  },
+  {
+   "name": "Mishkaki",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "grill",
+    "beef",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Marinated beef skewers grilled over charcoal until charred at the edges.",
+   "prepMin": 20,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef sirloin",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chili powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cut the beef into 3 cm cubes.",
+    "Mix garlic, ginger, lemon juice, chili, oil and salt and coat the meat; marinate for 2 hours.",
+    "Thread onto skewers.",
+    "Grill over hot coals for 10 to 12 minutes, turning every 3 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Zanzibar Pizza",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Stuffed fried dough parcel.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rest dough 15 minutes.",
+    "Fill with mince and egg and fold.",
+    "Fry 4 minutes per side."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Mandazi",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Lightly sweet, cardamom-scented fried dough triangles eaten for breakfast or with chai.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix flour, sugar, yeast and cardamom, add coconut milk and knead 8 minutes.",
+    "Rest the dough covered for 1 hour.",
+    "Roll 1 cm thick and cut into triangles.",
+    "Fry in 170C oil for 2 to 3 minutes per side until golden."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Nyama Choma",
+   "aliases": [
+    "Roast meat"
+   ],
+   "category": "main",
+   "tags": [
+    "grill",
+    "party",
+    "goat",
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Charcoal-grilled goat or beef served with kachumbari and ugali.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Goat meat",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Rub the meat with oil, garlic and salt and rest 1 hour.",
+    "Grill over charcoal for 30 minutes, turning often.",
+    "Squeeze lemon over and slice to serve."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Ugali",
+   "aliases": [
+    "Sima"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "gluten-free",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Stiff maize-meal porridge, the staple that accompanies stews and greens.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White maize flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Bring the water and salt to a boil in a heavy pot.",
+    "Whisk in about a third of the flour to make a thin porridge and cook 3 minutes.",
+    "Add the remaining flour in handfuls, stirring firmly with a wooden spoon for 8 to 10 minutes until stiff.",
+    "Shape into a mound with a wet bowl."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Wali wa Nazi",
+   "aliases": [
+    "Coconut Rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice cooked in coconut milk, a coastal staple.",
+   "prepMin": 5,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Rinse the rice.",
+    "Boil with coconut milk, water and salt, then cover and simmer on low for 20 minutes.",
+    "Rest 5 minutes and fluff."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Maharage ya Nazi",
+   "aliases": [
+    "Beans in Coconut"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Red beans simmered in coconut milk with tomato and spices.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Red kidney beans",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry onion and garlic for 5 minutes.",
+    "Add tomatoes and curry powder and cook 5 minutes.",
+    "Add beans and coconut milk and simmer 25 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Mchuzi wa Samaki",
+   "aliases": [
+    "Fish Curry"
+   ],
+   "category": "stew",
+   "tags": [
+    "fish",
+    "seafood",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Swahili coastal fish curry in coconut and tamarind.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tamarind paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onion and garlic for 5 minutes.",
+    "Add tomatoes, curry powder and tamarind and cook 8 minutes.",
+    "Add coconut milk and fish and simmer 10 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Ndizi Nyama",
+   "aliases": [
+    "Plantain Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Beef and green banana stew from Kilimanjaro region.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 5,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Green plantains",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown the beef with onion in oil for 10 minutes.",
+    "Add tomatoes and water and simmer 30 minutes.",
+    "Add peeled plantains and cook 20 minutes until tender."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Chipsi Mayai",
+   "aliases": [
+    "Chips Omelette"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "quick",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "French fries cooked into an omelette, a Dar es Salaam street classic.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry cut potatoes for 8 minutes until golden.",
+    "Beat the eggs with salt and pour over the chips in a pan.",
+    "Cook 4 minutes per side."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Mshikaki",
+   "aliases": [
+    "Mishkaki Beef"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "grill",
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Marinated beef skewers grilled over charcoal.",
+   "prepMin": 20,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chili powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Marinate cubed beef with the other ingredients for 2 hours.",
+    "Thread onto skewers.",
+    "Grill for 10 minutes turning often."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Urojo",
+   "aliases": [
+    "Zanzibar Mix"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "vegetarian"
+   ],
+   "spiceLevel": 2,
+   "description": "Zanzibar potato soup with fritters, bhajia and chutneys.",
+   "prepMin": 25,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tamarind paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chickpea flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chili",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil potatoes with turmeric for 20 minutes and mash into a thick soup.",
+    "Add tamarind and lemon juice.",
+    "Fry chickpea flour batter fritters for 5 minutes and serve on top."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Kachumbari",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "vegan",
+    "healthy",
+    "quick"
+   ],
+   "spiceLevel": 1,
+   "description": "Fresh tomato and onion relish with chili and lime, served with grilled meat.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tomatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green chili",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime juice",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Dice the tomatoes and slice the onion thinly.",
+    "Soak the onion in cold water for 5 minutes and drain.",
+    "Toss with minced chili, cilantro, lime juice and salt.",
+    "Let sit 10 minutes before serving."
+   ],
+   "kcalPerServing": 50
+  },
+  {
+   "name": "Chapati",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft layered pan-fried flatbread.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 220,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 5,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead dough from flour, water, salt and 1 tbsp oil and rest 30 minutes.",
+    "Roll thin, brush with oil, coil and roll again.",
+    "Cook on a hot pan 2 minutes each side."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Mtori",
+   "aliases": [
+    "Banana Soup Arusha"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy mashed banana and beef soup from the north.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green plantains",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer beef 30 minutes.",
+    "Add plantains, onion and carrot and cook 20 minutes.",
+    "Blend or mash until creamy."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Biryani ya Zanzibar",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "party",
+    "festive",
+    "chicken"
+   ],
+   "spiceLevel": 2,
+   "description": "Spiced layered rice with chicken, from the Swahili coast.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Basmati rice",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Yogurt",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garam masala",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 80,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry sliced onions until golden, 12 minutes, and set half aside.",
+    "Cook chicken with yogurt, tomatoes and garam masala for 25 minutes.",
+    "Boil rice 6 minutes, layer over chicken and steam on low for 25 minutes."
+   ],
+   "kcalPerServing": 720
+  },
+  {
+   "name": "Kuku wa Kupaka",
+   "aliases": [
+    "Coconut Chicken"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Grilled chicken in coconut and spice sauce.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate chicken with garlic, spices and lemon 1 hour.",
+    "Grill 20 minutes.",
+    "Simmer in coconut milk 15 minutes until thick."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Sambusa",
+   "aliases": [
+    "Samosa"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Fried pastry triangles filled with spiced mince.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Spring roll wrappers",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chili",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook mince with onion, chili and cumin for 10 minutes and cool.",
+    "Fold into triangles in wrappers.",
+    "Deep fry 3 minutes per side until golden."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Vitumbua",
+   "aliases": [
+    "Rice Pancakes"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Small coconut rice cakes cooked in a special pan.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix all with a little water into a batter and rest 1 hour.",
+    "Pour into a greased pan with holes.",
+    "Cook covered 3 minutes per side."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Kashata",
+   "aliases": [
+    "Coconut Candy"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Peanut or coconut brittle sweets.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Peanuts",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Toast the peanuts for 5 minutes.",
+    "Melt sugar with water for 6 minutes until amber.",
+    "Stir in peanuts and spread on a tray to set for 20 minutes."
+   ],
+   "kcalPerServing": 230
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Spiced Chai",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Milk tea simmered with ginger, cardamom and cloves.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Black tea leaves",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ginger",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cloves",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the water with crushed ginger, cardamom and cloves for 3 minutes.",
+    "Add the tea leaves and simmer 2 minutes.",
+    "Pour in the milk and sugar and bring just to a boil.",
+    "Strain into cups."
+   ],
+   "kcalPerServing": 120,
+   "isHot": true
+  },
+  {
+   "name": "Sugarcane Juice",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh pressed sugarcane juice served cold with lime and ginger.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Sugarcane",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Peel the cane and cut into short lengths.",
+    "Press through a juicer with the ginger.",
+    "Add lime juice and pour over ice."
+   ],
+   "kcalPerServing": 150,
+   "isHot": false
+  },
+  {
+   "name": "Uji",
+   "aliases": [
+    "Porridge"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet thin millet or maize porridge drink.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Millet flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 700,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix flour with a little cold water.",
+    "Boil remaining water, whisk in and simmer 10 minutes.",
+    "Add sugar and lemon."
+   ],
+   "kcalPerServing": 120,
+   "isHot": true
+  },
+  {
+   "name": "Fresh Passion Juice",
+   "aliases": [
+    "Juisi ya Pasheni"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh passion fruit juice, lightly sweetened.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Passion fruit",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Scoop out the pulp of the passion fruit.",
+    "Stir with water and sugar until the sugar dissolves.",
+    "Strain if desired and chill 30 minutes."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Tangawizi",
+   "aliases": [
+    "Ginger Drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 1,
+   "description": "Hot ginger drink sweetened with sugar and finished with lemon.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Fresh ginger",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Slice the ginger thinly.",
+    "Simmer in the water for 10 minutes.",
+    "Strain, add sugar and a squeeze of lemon."
+   ],
+   "kcalPerServing": 50,
+   "isHot": true
+  },
+  {
+   "name": "Kahawa Chungu",
+   "aliases": [
+    "Swahili Coffee"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Bitter Swahili coffee, boiled with cardamom and served in tiny cups.",
+   "prepMin": 3,
+   "cookMin": 10,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cardamom pods",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the water with the crushed cardamom for 2 minutes.",
+    "Add the coffee and sugar and simmer 3 minutes.",
+    "Let it settle 2 minutes and pour gently into small cups."
+   ],
+   "kcalPerServing": 10,
+   "isHot": true
+  }
+ ]
+}

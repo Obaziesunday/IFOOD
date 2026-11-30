@@ -1,0 +1,614 @@
+{
+ "foods": [
+  {
+   "name": "Callaloo Soup",
+   "aliases": [
+    "Dasheen leaf soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Dominica's national soup of dasheen leaves, coconut milk, okra and herbs, with salted meat.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dasheen leaves",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Okra",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salted pork",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer pork, onion, thyme 15 minutes.",
+    "Add leaves, okra and 600 ml water for 15 minutes.",
+    "Add coconut milk and blend partly, 10 minutes."
+   ],
+   "kcalPerServing": 280,
+   "signature": true
+  },
+  {
+   "name": "Stewed Chicken",
+   "aliases": [
+    "Dominican stewed chicken"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Browned chicken simmered in a seasoned tomato-herb gravy.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown chicken with caramelised sugar.",
+    "Add onion, garlic, thyme, tomato and 300 ml water.",
+    "Simmer 35 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Provisions with Saltfish",
+   "aliases": [
+    "Ground provisions and saltfish"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Boiled dasheen, yam and green banana served with sautéed salt cod.",
+   "prepMin": 20,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Salt cod",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Yam",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green bananas",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dasheen",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak cod.",
+    "Boil provisions 25 minutes.",
+    "Sauté cod with onion and tomato 10 minutes."
+   ],
+   "kcalPerServing": 550
+  },
+  {
+   "name": "Bakes",
+   "aliases": [
+    "Fried bakes"
+   ],
+   "category": "bread",
+   "tags": [
+    "fried",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Fluffy fried dough eaten with saltfish or cheese for breakfast.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix dough and rest 20 minutes.",
+    "Shape rounds.",
+    "Fry 3 minutes per side."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Crab Back",
+   "aliases": [
+    "Crab back"
+   ],
+   "category": "snack",
+   "tags": [
+    "seafood",
+    "baked"
+   ],
+   "spiceLevel": 2,
+   "description": "Land crab meat seasoned with herbs and spices, baked in the shell.",
+   "prepMin": 45,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Crab meat",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chive",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix crab, herbs, chilli, crumbs.",
+    "Fill shells.",
+    "Bake at 190C for 20 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Fish Broth",
+   "aliases": [
+    "Bouyon pwason"
+   ],
+   "category": "soup",
+   "tags": [
+    "fish",
+    "soup"
+   ],
+   "spiceLevel": 1,
+   "description": "Light fish broth with provisions and herbs.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fish",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Dasheen",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green bananas",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer roots and herbs 15 minutes.",
+    "Add fish 15 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Banana Fritters",
+   "aliases": [
+    "Banana fritters"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Mashed ripe banana batter fried.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ripe bananas",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mash and mix.",
+    "Fry spoonfuls 3 minutes per side."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Coconut Tart",
+   "aliases": [
+    "Dominican coconut tart"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Pastry filled with sweet spiced coconut.",
+   "prepMin": 30,
+   "cookMin": 35,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Pastry",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Grated coconut",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix filling.",
+    "Fill pastry.",
+    "Bake 35 minutes at 180C."
+   ],
+   "kcalPerServing": 310
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Sorrel Drink",
+   "aliases": [
+    "Hibiscus sorrel"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "festive",
+    "refreshing"
+   ],
+   "spiceLevel": 1,
+   "description": "Christmas drink of hibiscus sepals with ginger and cloves.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 8,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Dried sorrel",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ginger",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cloves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil spices and sorrel 15 minutes.",
+    "Steep overnight.",
+    "Strain and sweeten."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Passion Fruit Juice",
+   "aliases": [
+    "Passion fruit juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "sweet",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh passion fruit juice.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Passion fruit",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Scoop pulp and blend briefly.",
+    "Strain.",
+    "Sweeten."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Cocoa Tea",
+   "aliases": [
+    "Dominican cocoa tea"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "dairy"
+   ],
+   "spiceLevel": 1,
+   "description": "Hot drink of grated local cocoa with milk, cinnamon and nutmeg.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 4,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Cocoa sticks",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer grated cocoa with spices 15 minutes.",
+    "Add milk and sugar."
+   ],
+   "kcalPerServing": 180
+  }
+ ]
+}

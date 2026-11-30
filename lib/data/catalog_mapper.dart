@@ -1,8 +1,8 @@
 import '../core/text_utils.dart';
 import '../models/recipe.dart';
 
-/// Converts an extended-catalog entry (assets/data/catalog/*.json) into a Community [Recipe].
-/// Must stay in sync with `communityFromCatalog` in tool/seed_firestore.js.
+/// Converts a dish from assets/data/dishes.json (built by tool/build_dishes.py) into a [Recipe].
+/// Only the country's flagship dish is a Signature recipe.
 Recipe communityFromCatalog(String countryId, Map<String, dynamic> e, {required bool drink}) {
   final name = '${e['name']}';
   final slug = slugify(name);
@@ -18,18 +18,18 @@ Recipe communityFromCatalog(String countryId, Map<String, dynamic> e, {required 
     steps.add({'order': i + 1, 'instruction': text, 'chefInstruction': text, 'timerSec': parseTimerSec(text), 'tip': ''});
   }
   return Recipe.fromJson({
-    'id': '$countryId-${drink ? 'cd' : 'c'}-$slug',
+    'id': e['id'] ?? '$countryId-${drink ? 'cd' : 'c'}-$slug',
     'countryId': countryId,
     'title': name,
     'slug': slug,
     'emoji': drink ? (e['isHot'] == true ? '☕' : '🥤') : emojiForCategory(category),
-    'difficulty': 'beginner',
+    'difficulty': e['difficulty'] ?? 'beginner',
     'prepMin': prep,
     'cookMin': cook,
     'servings': e['servings'] ?? 2,
     'story': e['description'] ?? '',
     'description': e['description'] ?? '',
-    'type': 'community',
+    'type': e['signature'] == true ? 'signature' : 'community',
     'kind': drink ? 'drink' : 'food',
     'category': category,
     'tags': tags.toList(),

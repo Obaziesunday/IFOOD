@@ -1,0 +1,1461 @@
+{
+ "foods": [
+  {
+   "name": "Pastizzi",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "street-food",
+    "baked",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Flaky pastry with ricotta or pea filling.",
+   "prepMin": 40,
+   "cookMin": 25,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Puff pastry",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Ricotta",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Pepper",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fill pastry.",
+    "Glaze.",
+    "Bake at 200C for 25 minutes."
+   ],
+   "kcalPerServing": 260,
+   "signature": true
+  },
+  {
+   "name": "Rabbit Stew (Stuffat tal-Fenek)",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Rabbit in tomato.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rabbit",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bay leaf",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Peas",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Brown rabbit 10 minutes.",
+    "Add everything and simmer 1 hour 15 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Ftira",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Ring-shaped Maltese bread.",
+   "prepMin": 100,
+   "cookMin": 25,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Strong flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Water",
+     "amount": 320,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Prove 1 hour.",
+    "Bake at 220C for 25 minutes."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Timpana",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Pasta pie in pastry.",
+   "prepMin": 40,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pasta",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef mince",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Puff pastry",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomato sauce",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix pasta with sauce and meat.",
+    "Bake 60 minutes at 180C."
+   ],
+   "kcalPerServing": 680
+  },
+  {
+   "name": "Kapunata",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Maltese ratatouille.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Aubergine",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peppers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Capers",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry vegetables 15 minutes.",
+    "Simmer 25 minutes."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Aljotta",
+   "aliases": [
+    "Maltese fish soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "fish",
+    "soup"
+   ],
+   "spiceLevel": 1,
+   "description": "Garlicky Maltese fish soup with tomato, rice and mint.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Rice",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry the garlic in oil, add the tomato and cook 5 minutes.",
+    "Add 1.2 litres water and the fish and simmer for 15 minutes.",
+    "Add the rice and cook 12 minutes, then finish with mint and lemon."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Soppa tal-Armla",
+   "aliases": [
+    "Widow's soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegetarian",
+    "soup"
+   ],
+   "spiceLevel": 0,
+   "description": "Maltese vegetable soup poached with eggs and fresh ricotta.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cauliflower",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potato",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peas",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ricotta",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer the vegetables with the tomato paste in 1.2 litres of water for 20 minutes.",
+    "Drop in the ricotta portions and crack in the eggs.",
+    "Poach for 5 minutes and serve."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Minestra",
+   "aliases": [
+    "Maltese minestrone"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegetarian",
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick Maltese vegetable soup with pasta, beans and seasonal vegetables.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Potato",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pasta",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Celery",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the vegetables with the tomato paste in 1.5 litres water for 30 minutes.",
+    "Add the pasta and cook for 10 minutes more."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Bragioli",
+   "aliases": [
+    "Beef olives"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Thin slices of beef rolled around a stuffing of bacon, egg and breadcrumbs and braised in wine-free tomato gravy.",
+   "prepMin": 30,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Bacon",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix bacon, chopped egg, crumbs and parsley for the stuffing.",
+    "Roll up in the beef slices and tie.",
+    "Brown and braise with the onion, carrot, tomato paste and 400 ml water for 80 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Lampuki Pie",
+   "aliases": [
+    "Torta tal-Lampuki"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "baked"
+   ],
+   "spiceLevel": 1,
+   "description": "Pie of dorado fish with spinach, cauliflower and olives baked in a pastry crust.",
+   "prepMin": 30,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dorado fillet",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cauliflower",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spinach",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olives",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make a dough with the flour, oil and water.",
+    "Cook the vegetables and fish with the tomato for 15 minutes.",
+    "Fill the pastry, cover and bake 35 minutes at 190C."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Fenkata",
+   "aliases": [
+    "Rabbit feast",
+    "Fried rabbit"
+   ],
+   "category": "main",
+   "tags": [
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Traditional rabbit feast of fried rabbit with garlic, served with spaghetti in rabbit sauce.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rabbit",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peas",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spaghetti",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown the rabbit pieces with garlic in oil for 12 minutes.",
+    "Add tomato paste, peas and water and simmer 40 minutes.",
+    "Serve the sauce over spaghetti and the rabbit alongside."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Imqarrun il-Forn",
+   "aliases": [
+    "Baked macaroni"
+   ],
+   "category": "main",
+   "tags": [
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked macaroni with mince, tomato, egg and cheese.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Macaroni",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef mince",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cheese",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bacon",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "meat"
+    }
+   ],
+   "steps": [
+    "Cook the mince, onion and bacon with the tomato for 15 minutes.",
+    "Boil the macaroni 9 minutes and mix with the sauce and egg.",
+    "Top with cheese and bake 25 minutes at 190C."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Ravjul",
+   "aliases": [
+    "Maltese ravioli"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Ricotta-filled pasta tossed in a tomato sauce.",
+   "prepMin": 40,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Egg",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ricotta",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cheese",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix a dough from flour and eggs and rest it for 20 minutes.",
+    "Fill with ricotta and parsley and seal into ravioli.",
+    "Boil for 5 minutes and serve with simmered tomato sauce."
+   ],
+   "kcalPerServing": 470
+  },
+  {
+   "name": "Qaqocc mimli",
+   "aliases": [
+    "Stuffed artichokes"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Artichokes stuffed with breadcrumbs, olives and anchovy-free herbs and braised.",
+   "prepMin": 25,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Artichoke",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Olives",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Trim the artichokes and mix the stuffing.",
+    "Fill the artichokes and stand them in a pan with oil and water.",
+    "Cook covered for 35 minutes."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Bigilla",
+   "aliases": [
+    "Broad bean dip"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Maltese dip of mashed tic beans with garlic and parsley.",
+   "prepMin": 10,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried broad beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak the beans overnight and boil 60 minutes until soft.",
+    "Mash with garlic, parsley, oil and chilli."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Ftira Ghawdxija",
+   "aliases": [
+    "Gozitan ftira"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked"
+   ],
+   "spiceLevel": 1,
+   "description": "Gozo's version of ftira baked with potato, cheese and tomato.",
+   "prepMin": 30,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Potato",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Gozo cheese",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Make a dough and rise 1 hour.",
+    "Top with potato, tomato and cheese.",
+    "Bake for 30 minutes at 220C."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Hobz Biz-Zejt",
+   "aliases": [
+    "Bread with oil"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Maltese bread rubbed with tomato and drizzled with olive oil, topped with tuna and capers.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Maltese bread",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tuna",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Capers",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olives",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rub the bread with the tomato.",
+    "Drizzle with oil and top with tuna, capers and olives."
+   ],
+   "kcalPerServing": 370
+  },
+  {
+   "name": "Gbejniet",
+   "aliases": [
+    "Maltese cheeselets"
+   ],
+   "category": "snack",
+   "tags": [
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Small round sheep or goat cheeses served fresh or peppered.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Gbejniet",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Crackers",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Prepare and measure all the ingredients.",
+    "Serve the cheeselets with a pinch of pepper, oil and crackers."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Imqaret",
+   "aliases": [
+    "Date pastries"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Deep-fried pastry filled with spiced date paste.",
+   "prepMin": 30,
+   "cookMin": 10,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Dates",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Orange zest",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Margarine",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rub the margarine into the flour with water and rest the dough.",
+    "Cook the dates with zest and cinnamon, roll into pastry strips.",
+    "Fry in oil for 4 minutes."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Kannoli Tat-Torta",
+   "aliases": [
+    "Maltese cannoli"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp tubes of pastry filled with sweet ricotta.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Ricotta",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chocolate chips",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Roll dough thin, wrap on tubes and fry 3 minutes.",
+    "Whip ricotta with the sugar and chocolate and fill the cooled shells."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Qagħaq tal-Għasel",
+   "aliases": [
+    "Honey rings"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Pastry rings filled with a spiced honey and treacle filling, a Christmas treat.",
+   "prepMin": 40,
+   "cookMin": 30,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Honey",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Orange zest",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cloves",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Make the dough and rest for 20 minutes.",
+    "Heat the honey, sugar, zest and spices to a thick syrup and cool.",
+    "Fill rings and bake 30 minutes at 180C."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Prinjolata",
+   "aliases": [
+    "Pine nut cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Festive heap of sponge pieces, almonds and pine nuts coated in cream and chocolate.",
+   "prepMin": 40,
+   "cookMin": 20,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Sponge cake",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pine nuts",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Almonds",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chocolate",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Crumble the sponge and mix with nuts.",
+    "Bind with cream and sugar, shape into a mound and coat with chocolate.",
+    "Chill for 2 hours."
+   ],
+   "kcalPerServing": 420
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Kinnie",
+   "aliases": [
+    "Maltese bitter orange soda"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Home-style version of Malta's bitter orange and herb soft drink.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Orange juice",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Bitter orange peel",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "fish"
+    },
+    {
+     "name": "Sparkling water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "cup",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix the juice with the peel and chill for 10 minutes.",
+    "Top with sparkling water and ice."
+   ],
+   "kcalPerServing": 60,
+   "isHot": false
+  },
+  {
+   "name": "Mint Tea",
+   "aliases": [
+    "Tè bin-Nagħnagħ"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh mint infusion sweetened with honey.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Steep the mint in boiling water for 5 minutes.",
+    "Sweeten with honey."
+   ],
+   "kcalPerServing": 20,
+   "isHot": true
+  },
+  {
+   "name": "Prickly Pear Juice",
+   "aliases": [
+    "Bajtar tax-xewk juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh juice of Maltese prickly pears.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Prickly pear",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lime",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Peel the pears and blend with the water.",
+    "Strain and add lime."
+   ],
+   "kcalPerServing": 60,
+   "isHot": false
+  }
+ ]
+}

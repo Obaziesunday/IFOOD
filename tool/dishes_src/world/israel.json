@@ -1,0 +1,2007 @@
+{
+ "foods": [
+  {
+   "name": "Shakshuka",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian",
+    "breakfast",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Eggs poached in a spiced tomato and pepper sauce.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tinned tomatoes",
+     "amount": 2,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Red pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soften the onion and pepper in oil for 8 minutes.",
+    "Add garlic, spices and tomatoes and simmer for 12 minutes.",
+    "Make wells, crack in the eggs, cover and cook for 5 minutes."
+   ],
+   "kcalPerServing": 280,
+   "signature": true
+  },
+  {
+   "name": "Falafel",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "vegan",
+    "street-food",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp chickpea fritters stuffed into pita with salad and tahini.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried chickpeas, soaked",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil for frying",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend the chickpeas, onion, garlic, herbs and spices to a coarse paste.",
+    "Shape into balls and rest for 20 minutes.",
+    "Deep-fry for 4 minutes until deep golden."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Israeli Salad",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "vegan",
+    "healthy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Finely diced cucumber and tomato dressed with lemon and olive oil.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cucumbers",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Dice the vegetables very small.",
+    "Toss with parsley, lemon juice, oil and salt and serve within 10 minutes."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Sabich",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "vegetarian",
+    "street-food",
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Pita filled with fried aubergine, egg, tahini and amba.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Aubergines",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Pitas",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Tahini",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Amba mango pickle",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the eggs for 9 minutes.",
+    "Fry aubergine slices for 4 minutes per side.",
+    "Stuff the pitas with aubergine, sliced egg, tomato, tahini and amba."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Chicken Schnitzel",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "fried",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Golden breadcrumbed chicken cutlets, a family favourite.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken breasts",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Flatten the chicken to 1 cm.",
+    "Coat in seasoned flour, egg and breadcrumbs.",
+    "Fry for 4 minutes per side until golden."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Hummus",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Smooth chickpea and tahini dip, served in Israel as a meal with warm pita.",
+   "prepMin": 15,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chickpeas cooked",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tahini",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Blend chickpeas, tahini, lemon juice, garlic and 80 ml ice water for 4 minutes until silky.",
+    "Spoon into a bowl, drizzle with olive oil and cumin."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Masabacha",
+   "aliases": [
+    "Msabbaha"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Warm whole chickpeas in tahini, lemon and garlic, served with raw onion.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chickpeas cooked",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tahini",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Warm the chickpeas with a little of their water for 5 minutes.",
+    "Mix tahini, lemon juice, garlic and water into a loose sauce.",
+    "Fold in the chickpeas and top with oil and parsley."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Baba Ganoush",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Smoky roasted aubergine blended with tahini and lemon.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Aubergines",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tahini",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 1,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Char the aubergines over flame or at 220C for 40 minutes.",
+    "Scoop out the flesh and drain 10 minutes.",
+    "Mash with tahini, lemon, garlic and oil."
+   ],
+   "kcalPerServing": 170
+  },
+  {
+   "name": "Matzo Ball Soup",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Chicken soup with light matzo meal dumplings, a staple of Jewish holidays.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Celery",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Matzo meal",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer the chicken and vegetables in 2 litres of water for 50 minutes.",
+    "Mix matzo meal, eggs, oil and 3 tbsp broth and chill for 30 minutes.",
+    "Roll balls and simmer in the soup for 20 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Kubbeh Soup",
+   "aliases": [
+    "Kubeh"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Semolina dumplings stuffed with spiced beef in a sour beet or lemon broth.",
+   "prepMin": 60,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Semolina",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beetroot",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Celery",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Swiss chard",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix semolina with water and salt into a dough.",
+    "Cook the beef with onion and spices for 10 minutes for the filling.",
+    "Wrap filling in dough rounds.",
+    "Simmer the beets, celery, chard and lemon for 20 minutes, add the dumplings and cook for 20 minutes."
+   ],
+   "kcalPerServing": 460
+  },
+  {
+   "name": "Cholent (Hamin)",
+   "aliases": [
+    "Hamin"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "A slow-cooked Sabbath stew of beef, beans, barley and potatoes.",
+   "prepMin": 20,
+   "cookMin": 480,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Beef brisket",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Haricot beans soaked",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pearl barley",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Layer the onions, beans, barley, beef and potatoes in a heavy pot.",
+    "Add paprika, salt, whole eggs and water to cover.",
+    "Cook at 110C for 8 hours."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Jachnun",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "baked",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Yemenite overnight-baked rolled pastry served with grated tomato, egg and zhug.",
+   "prepMin": 30,
+   "cookMin": 480,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Margarine",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Knead dough from flour, water and salt and rest for 30 minutes.",
+    "Roll very thin, brush generously with margarine and roll up.",
+    "Bake covered at 100C for 8 hours.",
+    "Serve with grated tomato and boiled eggs."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Malawach",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "fried",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Flaky pan-fried layered flatbread from Yemenite Jews.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Margarine",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Knead flour, water and salt and rest 30 minutes.",
+    "Roll thin, spread with margarine and roll into a spiral then flatten.",
+    "Fry for 4 minutes per side and serve with egg and grated tomato."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Bourekas",
+   "aliases": [
+    "Burekas"
+   ],
+   "category": "snack",
+   "tags": [
+    "baked",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Flaky puff pastry parcels with cheese, potato or spinach.",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Puff pastry",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Feta cheese",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ricotta",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sesame seeds",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix feta and ricotta with half the egg.",
+    "Cut pastry into squares and fill, then fold into triangles.",
+    "Glaze with egg, sprinkle sesame and bake at 200C for 25 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Shawarma",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Spiced chicken or lamb slow-grilled on a spit and stuffed into pita with salads and tahini.",
+   "prepMin": 30,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken thighs",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pita bread",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Tahini",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate the chicken in spices, oil and salt for 2 hours.",
+    "Roast at 220C for 30 minutes until charred.",
+    "Slice and fill pita with salad and tahini."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Kebab Hatzilim",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "beef",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Lamb and beef kebabs with aubergine, often served with tahini.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced lamb",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Aubergines",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tahini",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix the meat with onion, parsley and salt.",
+    "Skewer the meat and grill for 10 minutes.",
+    "Grill the aubergine for 12 minutes and serve with tahini."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Ptitim (Israeli Couscous)",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "vegetarian",
+    "comfort",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Toasted pearl-shaped pasta cooked pilaf-style.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ptitim",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 450,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry the onion in oil for 5 minutes and toast the ptitim for 2 minutes.",
+    "Add water, paste and salt and cook covered for 10 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Majadra",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Lentils and rice topped with crispy fried onions.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Brown lentils",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer the lentils in water for 15 minutes.",
+    "Fry the sliced onions in oil for 25 minutes until deep brown.",
+    "Add rice and cumin to the lentils and cook for 18 minutes and top with onions."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Potato Latkes",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "vegetarian",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp fried potato pancakes eaten at Hanukkah.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Applesauce",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grate potato and onion and squeeze out the liquid.",
+    "Mix with eggs, flour and salt.",
+    "Fry spoonfuls in oil for 3 minutes per side."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Sufganiyot",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "fried",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Jelly-filled doughnuts eaten at Hanukkah.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dried yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 70,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Strawberry jam",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead a dough from flour, yeast, sugar, milk, egg and butter and prove for 1 hour.",
+    "Shape balls and rest for 30 minutes.",
+    "Fry at 170C for 2 minutes per side and fill with jam."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Challah",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "vegetarian",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Braided egg bread for Shabbat.",
+   "prepMin": 30,
+   "cookMin": 35,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Bread flour",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dried yeast",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 220,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead all but one egg with the flour, yeast, sugar, oil, water and salt for 10 minutes and prove for 1 hour.",
+    "Divide into three ropes, braid and prove 45 minutes.",
+    "Brush with egg and bake at 190C for 35 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Potato Kugel",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "baked",
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A baked potato and onion pudding crisp on the outside.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 80,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grate the potatoes and onion and drain.",
+    "Mix with eggs, oil, flour and salt.",
+    "Bake in a hot oiled dish at 200C for 60 minutes."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Gefilte Fish",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Poached fish patties served chilled with horseradish.",
+   "prepMin": 40,
+   "cookMin": 90,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "White fish fillets",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Matzo meal",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Horseradish",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grind the fish with onion and mix with eggs and matzo meal.",
+    "Shape ovals and poach in water with carrots for 90 minutes.",
+    "Chill and serve with horseradish."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Hawaij Chicken",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken roasted with the Yemenite spice blend hawaij.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Hawaij spice",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rub the chicken with hawaij, oil, lemon and salt.",
+    "Roast on onions at 200C for 50 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Rugelach",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Crescent pastries filled with chocolate or cinnamon and nuts.",
+   "prepMin": 40,
+   "cookMin": 25,
+   "servings": 16,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cream cheese",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make a dough from flour, cream cheese and butter and chill for 1 hour.",
+    "Roll a circle, spread with cinnamon sugar and nuts and cut wedges.",
+    "Roll up and bake at 180C for 25 minutes."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Halva",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Dense sesame sweet, sold in blocks in Israeli markets.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Tahini",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 80,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pistachios",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil sugar and water to 120C for 8 minutes.",
+    "Stir into warm tahini quickly.",
+    "Fold in pistachios and press into a mould to set for 2 hours."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Babka",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Twisted yeast loaf swirled with chocolate.",
+   "prepMin": 40,
+   "cookMin": 45,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dried yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Knead a dough from flour, yeast, sugar, 80 g butter, milk, eggs and prove for 1 hour.",
+    "Roll out and spread with melted chocolate and butter, roll up, halve and twist.",
+    "Prove 30 minutes and bake at 180C for 45 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Malabi",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled rose-scented milk pudding with syrup and coconut.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 750,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cornflour",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rose water",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut flakes",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pistachios",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk cornflour into cold milk and heat with sugar for 12 minutes, stirring.",
+    "Add rose water, pour into cups and chill for 3 hours.",
+    "Top with coconut and pistachios."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Israeli Breakfast",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "healthy",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "A spread of salad, eggs, labneh, cheeses, olives and fresh bread.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumbers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Labneh",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Olives",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bread",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Fry or boil the eggs for 6 minutes.",
+    "Chop the salad.",
+    "Serve with labneh, olives and bread."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Labneh",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Strained yoghurt cheese with olive oil and za'atar.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Greek yoghurt",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Za'atar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix yoghurt with salt and hang in muslin for 12 hours.",
+    "Spread on a plate with oil and za'atar."
+   ],
+   "kcalPerServing": 150
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Limonana",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Frozen lemon and mint slush, an Israeli summer classic.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lemons",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 5,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 2,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Blend lemon juice, mint, sugar, water and ice for 1 minute.",
+    "Strain and serve at once."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false,
+   "category": "drink"
+  },
+  {
+   "name": "Sahlab",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "sweet",
+    "dairy",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A thick, warm milk drink with cinnamon and nuts.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cornflour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rose water",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk the cornflour into cold milk and heat for 8 minutes, stirring.",
+    "Add sugar and rose water and dust with cinnamon."
+   ],
+   "kcalPerServing": 240,
+   "isHot": true,
+   "category": "drink"
+  },
+  {
+   "name": "Iced Coffee (Café Hafuch)",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Israeli milky coffee similar to a latte, served hot or iced.",
+   "prepMin": 3,
+   "cookMin": 3,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Espresso",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pour espresso over ice.",
+    "Add cold milk and stir."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  },
+  {
+   "name": "Pomegranate Juice",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "healthy",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Freshly squeezed pomegranate juice.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Pomegranates",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Seed the pomegranates and press the juice through a sieve.",
+    "Serve over ice."
+   ],
+   "kcalPerServing": 130,
+   "isHot": false
+  },
+  {
+   "name": "Sweet Mint Tea (Te Nana)",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Black tea with fresh mint and sugar.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea bags",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Fresh mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Steep the tea and mint in boiling water for 4 minutes.",
+    "Sweeten and serve."
+   ],
+   "kcalPerServing": 45,
+   "isHot": true
+  }
+ ]
+}

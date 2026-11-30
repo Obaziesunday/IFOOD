@@ -1,0 +1,733 @@
+{
+ "foods": [
+  {
+   "name": "Jota",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Sauerkraut, bean and potato soup with smoked meat.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Sauerkraut",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked ribs",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer beans and ribs 40 minutes.",
+    "Add sauerkraut and potatoes 20 minutes.",
+    "Finish with garlic."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Potica",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Rolled yeast cake with walnut filling.",
+   "prepMin": 60,
+   "cookMin": 60,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make dough, prove 1 hour.",
+    "Roll thin and spread filling.",
+    "Bake 60 minutes."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Kranjska Klobasa",
+   "aliases": [
+    "Carniolan Sausage"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "grill"
+   ],
+   "spiceLevel": 0,
+   "description": "Smoked pork sausage with mustard and horseradish.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Carniolan sausage",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Mustard",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Horseradish",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bread",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Simmer or grill sausage 12 minutes.",
+    "Slice.",
+    "Serve."
+   ],
+   "kcalPerServing": 520,
+   "signature": true
+  },
+  {
+   "name": "Štruklji",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "baked",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Rolled dumplings with cottage cheese or walnut.",
+   "prepMin": 40,
+   "cookMin": 35,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cottage cheese",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make dough and roll thin.",
+    "Fill and roll.",
+    "Boil or bake 35 minutes."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Prekmurska Gibanica",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Layered pastry with poppy seeds, walnuts, apple and cheese.",
+   "prepMin": 60,
+   "cookMin": 50,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Filo",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Poppy seeds",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Apples",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cottage cheese",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Prepare fillings.",
+    "Layer.",
+    "Bake 50 minutes."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Žlikrofi",
+   "aliases": [
+    "Idrijski Žlikrofi"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Small potato-filled dumplings from Idrija.",
+   "prepMin": 60,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potato",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bacon",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make dough.",
+    "Fill and seal.",
+    "Boil 8 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Ajdovi Žganci",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "comfort",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Buckwheat porridge with crackling.",
+   "prepMin": 5,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Buckwheat flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 700,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lard",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil water.",
+    "Stir in flour 20 minutes.",
+    "Top with lard."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Obara",
+   "aliases": [
+    "Telečja Obara"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Veal soup with vegetables.",
+   "prepMin": 15,
+   "cookMin": 75,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Veal",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer veal 50 minutes.",
+    "Add vegetables.",
+    "Cook 20 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Ričet",
+   "aliases": [
+    "Ričet"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Barley and bean soup.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pearl barley",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beans",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Smoked pork",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak beans.",
+    "Simmer 90 minutes.",
+    "Season."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Kremšnita",
+   "aliases": [
+    "Bled Cream Cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Vanilla custard and cream cake.",
+   "prepMin": 40,
+   "cookMin": 30,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Puff pastry",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cream",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cornstarch",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Bake pastry 20 minutes.",
+    "Cook custard 10 minutes.",
+    "Assemble."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Pražen Krompir",
+   "aliases": [
+    "Roast Potatoes"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Pan-fried potatoes with onion.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potato",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lard",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil 10 minutes.",
+    "Fry with onion 15 minutes.",
+    "Season."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Mlinci",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked flatbread pieces served with roast poultry.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried flatbread",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Stock",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Soak in hot water 5 minutes.",
+    "Bake with fat 15 minutes.",
+    "Serve."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Pohorska Omleta",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick omelette with berries.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Berries",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Whisk batter.",
+    "Cook 10 minutes.",
+    "Top with berries."
+   ],
+   "kcalPerServing": 320
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Lipov Čaj",
+   "aliases": [
+    "Linden Tea"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Linden blossom tea.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Linden flowers",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Steep 7 minutes.",
+    "Strain.",
+    "Sweeten."
+   ],
+   "kcalPerServing": 10,
+   "isHot": true
+  },
+  {
+   "name": "Bezgov Sok",
+   "aliases": [
+    "Elderflower Juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Elderflower cordial.",
+   "prepMin": 15,
+   "cookMin": 5,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Elderflowers",
+     "amount": 20,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil sugar syrup.",
+    "Steep.",
+    "Dilute."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  }
+ ]
+}

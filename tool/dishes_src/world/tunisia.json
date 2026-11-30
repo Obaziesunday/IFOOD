@@ -1,0 +1,1177 @@
+{
+ "foods": [
+  {
+   "name": "Brik",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Crisp pastry with egg, tuna and parsley.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Brik pastry",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tuna",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "fish"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Capers",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Put tuna, parsley and capers on each sheet.",
+    "Crack an egg on top and fold.",
+    "Fry 2 minutes per side."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Couscous with Lamb",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "festive"
+   ],
+   "spiceLevel": 2,
+   "description": "Steamed couscous with spiced lamb and vegetables.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Couscous",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chickpeas",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Harissa",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer lamb with harissa and paste 60 minutes.",
+    "Add carrots and chickpeas 25 minutes.",
+    "Steam couscous 15 minutes."
+   ],
+   "kcalPerServing": 640,
+   "signature": true
+  },
+  {
+   "name": "Shakshuka",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian",
+    "spicy",
+    "breakfast"
+   ],
+   "spiceLevel": 2,
+   "description": "Eggs poached in spiced tomato and pepper sauce.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tomatoes",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peppers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Harissa",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cook peppers and garlic 6 minutes.",
+    "Add tomatoes and spices 12 minutes.",
+    "Poach eggs 6 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Lablabi",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "vegetarian",
+    "soup",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Chickpea soup over bread with egg.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chickpeas",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bread",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Harissa",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak and simmer chickpeas 40 minutes.",
+    "Season with garlic, harissa, lemon.",
+    "Ladle over bread with egg."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Salade Mechouia",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 2,
+   "description": "Grilled pepper and tomato salad.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Peppers",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Caraway",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Char vegetables 25 minutes.",
+    "Peel and chop.",
+    "Dress."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Ojja",
+   "aliases": [
+    "Ojja Merguez"
+   ],
+   "category": "main",
+   "tags": [
+    "spicy",
+    "comfort"
+   ],
+   "spiceLevel": 2,
+   "description": "Spicy tomato and pepper sauce with eggs and merguez.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Merguez sausage",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bell pepper",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Harissa",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry garlic and peppers in oil 5 minutes.",
+    "Add tomatoes, harissa and sausage and simmer 15 minutes.",
+    "Crack in eggs and cook covered 4 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Kafteji",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Fried peppers, zucchini and potato chopped together with an egg.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Zucchini",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bell pepper",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry the diced vegetables in batches 4 minutes each.",
+    "Chop together with a knife.",
+    "Top with fried egg."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Marqa Hammiss",
+   "aliases": [
+    "Marqa Lahm"
+   ],
+   "category": "stew",
+   "tags": [
+    "lamb"
+   ],
+   "spiceLevel": 1,
+   "description": "Lamb stew with chickpeas and peppers.",
+   "prepMin": 15,
+   "cookMin": 70,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chickpeas",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Caraway",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Harissa",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown lamb with onion 10 minutes.",
+    "Add tomato paste, spices, chickpeas and water.",
+    "Simmer 60 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Fricassee",
+   "aliases": [
+    "Fricassé"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Fried bun filled with tuna, egg, olives and harissa.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Canned tuna",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "fish"
+    },
+    {
+     "name": "Egg",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Olives",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Harissa",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead dough and rise 1 hour.",
+    "Shape small buns and fry until golden, 3 minutes per side.",
+    "Slit and fill with tuna, egg, olives and harissa."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Mloukhia",
+   "aliases": [
+    "Molokhia"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Dark, long-simmered stew of dried jute leaves with beef.",
+   "prepMin": 15,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried molokhia",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown beef.",
+    "Add molokhia, oil, garlic and water.",
+    "Simmer 3 hours stirring occasionally."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Couscous with Fish",
+   "aliases": [
+    "Couscous Bil Hout"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood"
+   ],
+   "spiceLevel": 2,
+   "description": "Fish couscous in spicy tomato broth.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Couscous",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "White fish",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Harissa",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chickpeas",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer tomatoes, harissa and vegetables in water 30 minutes.",
+    "Add fish and cook 15 minutes.",
+    "Steam couscous 20 minutes and serve."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Hlalem",
+   "aliases": [
+    "Hlalem Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Thin pasta soup with chickpeas and tomato.",
+   "prepMin": 10,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Hlalem pasta",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chickpeas",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Meat",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    }
+   ],
+   "steps": [
+    "Fry onion and meat 8 minutes.",
+    "Add paste, chickpeas and water, simmer 20 minutes.",
+    "Add pasta and cook 6 minutes."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Makroud",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Semolina pastry filled with dates, fried and soaked in honey.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Semolina",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dates",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead semolina with butter and water.",
+    "Fill with date paste and cut diamonds.",
+    "Fry 5 minutes and soak in honey."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Bambalouni",
+   "aliases": [
+    "Tunisian Donut"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "sweet",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried yeast doughnuts coated with sugar or honey.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead the dough and rise 1 hour.",
+    "Shape rings.",
+    "Fry 3 minutes per side.",
+    "Dust with sugar."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Assidat Zgougou",
+   "aliases": [
+    "Zgougou"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Aleppo pine seed pudding served at Mawlid, topped with nuts.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Zgougou paste",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cornflour",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pistachios",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Dissolve the paste in water.",
+    "Add sugar and cornflour and stir over medium heat 25 minutes until thick.",
+    "Pour into cups, chill 2 hours and top with nuts."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Baklawa Tunisienne",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Filo pastry with nuts and sugar syrup.",
+   "prepMin": 40,
+   "cookMin": 30,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Filo pastry",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Almonds",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rose water",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Layer filo with butter and nuts.",
+    "Bake at 180C for 30 minutes.",
+    "Pour over cold syrup."
+   ],
+   "kcalPerServing": 410
+  },
+  {
+   "name": "Tabouna Bread",
+   "aliases": [
+    "Tabouna"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Round clay-oven bread.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Semolina",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 350,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead dough and rise 1 hour.",
+    "Shape discs and rest 20 minutes.",
+    "Bake at 250C for 12 minutes."
+   ],
+   "kcalPerServing": 250
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Mint Tea with Pine Nuts",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet mint tea with pine nuts floating in the glass.",
+   "prepMin": 3,
+   "cookMin": 7,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Green tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pine nuts",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Brew the tea in boiling water 3 minutes.",
+    "Add mint and sugar and steep 2 minutes.",
+    "Pour into glasses and add pine nuts."
+   ],
+   "kcalPerServing": 70,
+   "isHot": true
+  },
+  {
+   "name": "Citronnade",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh homemade lemonade.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lemons",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Squeeze the lemons.",
+    "Stir in sugar and water.",
+    "Chill 30 minutes and serve with mint."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  },
+  {
+   "name": "Thé à la Menthe",
+   "aliases": [
+    "Tunisian Mint Tea"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Tunisian mint tea.",
+   "prepMin": 3,
+   "cookMin": 7,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Green tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Brew tea 3 minutes.",
+    "Add mint and sugar and steep 3 minutes.",
+    "Pour from a height to froth it."
+   ],
+   "kcalPerServing": 60,
+   "isHot": true
+  },
+  {
+   "name": "Café Turc",
+   "aliases": [
+    "Turkish Coffee Tunisia"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Tunisian coffee scented with rose water.",
+   "prepMin": 3,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rose water",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil water and sugar 1 minute.",
+    "Add the coffee and heat till it foams, 3 minutes.",
+    "Add rose water and serve."
+   ],
+   "kcalPerServing": 40,
+   "isHot": true
+  }
+ ]
+}

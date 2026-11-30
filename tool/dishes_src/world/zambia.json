@@ -1,0 +1,610 @@
+{
+ "foods": [
+  {
+   "name": "Nshima with Ifisashi",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Maize porridge with greens in peanut sauce.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Maize meal",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Greens",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cook greens 10 minutes.",
+    "Add peanut butter 10 minutes.",
+    "Stir meal into boiling water 15 minutes."
+   ],
+   "kcalPerServing": 520,
+   "signature": true
+  },
+  {
+   "name": "Kapenta",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Small dried fish fried and cooked with tomato and onion.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried kapenta",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rinse and drain kapenta.",
+    "Fry 5 minutes.",
+    "Cook onion and tomato 8 minutes.",
+    "Add fish and simmer 5 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Mushroom Stew",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 1,
+   "description": "Wild mushroom stew with tomato and onion.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Mushrooms",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Slice mushrooms.",
+    "Fry onion 5 minutes.",
+    "Add tomatoes and mushrooms 20 minutes."
+   ],
+   "kcalPerServing": 160
+  },
+  {
+   "name": "Samp and Beans",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Dried corn kernels and beans slow cooked.",
+   "prepMin": 15,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Samp",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar beans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak overnight.",
+    "Boil 90 minutes.",
+    "Add onion and salt 20 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Ifisashi",
+   "aliases": [
+    "Groundnut Greens"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 1,
+   "description": "Leafy greens cooked in ground peanut sauce.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pumpkin leaves",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Saute onion and tomatoes 8 minutes.",
+    "Add greens and 200 ml water and cook 10 minutes.",
+    "Stir in peanut butter 8 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Kapenta with Nshima",
+   "aliases": [
+    "Dried Kapenta"
+   ],
+   "category": "main",
+   "tags": [
+    "fish"
+   ],
+   "spiceLevel": 1,
+   "description": "Fried small dried fish with tomato and onion.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Kapenta",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry kapenta 5 minutes.",
+    "Cook onion and tomato 8 minutes.",
+    "Add fish and simmer 5 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Bondwe",
+   "aliases": [
+    "Amaranth Leaves"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled amaranth leaves with tomato.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Amaranth leaves",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onion and tomato 5 minutes.",
+    "Add leaves.",
+    "Cook 5 minutes."
+   ],
+   "kcalPerServing": 70
+  },
+  {
+   "name": "Chibwabwa",
+   "aliases": [
+    "Pumpkin Leaves"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Pumpkin leaves with groundnuts.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pumpkin leaves",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ground peanuts",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil leaves 10 minutes.",
+    "Add onion and peanuts.",
+    "Cook 8 minutes."
+   ],
+   "kcalPerServing": 120
+  },
+  {
+   "name": "Village Chicken",
+   "aliases": [
+    "Nkuku"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Free-range chicken stew.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown chicken 10 minutes.",
+    "Add vegetables and water.",
+    "Simmer 45 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Chikanda",
+   "aliases": [
+    "African Polony"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 1,
+   "description": "Orchid tuber cake with peanuts and chili.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Orchid tubers",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Peanuts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chili",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Pound tubers.",
+    "Cook with peanuts and chili until thick, 45 minutes.",
+    "Cool and slice."
+   ],
+   "kcalPerServing": 250
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Maheu",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Non-alcoholic maize drink.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Maize meal",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook meal in water 20 minutes.",
+    "Add sugar.",
+    "Ferment 24 hours."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  },
+  {
+   "name": "Ginger Tea",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot ginger tea with sugar.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Fresh ginger",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Slice ginger.",
+    "Simmer 10 minutes.",
+    "Add sugar."
+   ],
+   "kcalPerServing": 50,
+   "isHot": true
+  },
+  {
+   "name": "Munkoyo",
+   "aliases": [
+    "Maize Drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Non-alcoholic fermented maize drink.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Maize meal",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Munkoyo root",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook maize 20 minutes.",
+    "Cool, add root powder.",
+    "Ferment overnight."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  }
+ ]
+}

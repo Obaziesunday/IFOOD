@@ -1,0 +1,492 @@
+{
+ "foods": [
+  {
+   "name": "Poi",
+   "aliases": [
+    "Taro Poi"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Pounded taro or cassava paste served with fish and coconut cream.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Taro",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Peel and boil taro 35 minutes.",
+    "Pound or mash until smooth.",
+    "Stir in coconut cream."
+   ],
+   "kcalPerServing": 300,
+   "signature": true
+  },
+  {
+   "name": "Fish in Coconut Milk",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood"
+   ],
+   "spiceLevel": 0,
+   "description": "Fish simmered in coconut milk with greens.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spinach",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer coconut milk with onion and ginger 8 minutes.",
+    "Add fish 12 minutes.",
+    "Add greens 4 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Cassava Pudding",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked cassava and coconut pudding.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Grated cassava",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Banana",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix all.",
+    "Wrap in banana leaf or tray.",
+    "Bake 45 minutes at 180C."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Kumara Soup",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet potato and coconut soup.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sweet potato",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer potato and onion 20 minutes.",
+    "Add coconut milk 5 minutes.",
+    "Blend."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Roasted Taro and Greens",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Roasted taro with greens.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Taro",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Island cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Roast taro 40 minutes at 200C.",
+    "Steam greens 5 minutes.",
+    "Drizzle cream."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Slippery Cabbage Stew",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Island cabbage cooked in coconut milk.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Island cabbage or spinach",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion 4 minutes.",
+    "Add coconut milk and greens.",
+    "Simmer 10 minutes."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Earth Oven Fish and Root Vegetables",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Fish and root vegetables steamed in a leaf-lined oven.",
+   "prepMin": 30,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Fish",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Sweet potato",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Taro",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Wrap everything in leaves.",
+    "Steam in oven or pot 90 minutes.",
+    "Serve."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Banana in Coconut Cream",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert"
+   ],
+   "spiceLevel": 0,
+   "description": "Ripe bananas in coconut cream.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Bananas",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Slice bananas.",
+    "Simmer with cream and sugar 12 minutes.",
+    "Serve warm."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Grilled Tuna",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "grill"
+   ],
+   "spiceLevel": 0,
+   "description": "Grilled fresh tuna steaks.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tuna",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate 15 minutes.",
+    "Grill 4 minutes per side.",
+    "Squeeze lime."
+   ],
+   "kcalPerServing": 300
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Fresh Coconut Water",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled coconut water.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Young coconut",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "cup",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Open coconut.",
+    "Pour over ice.",
+    "Add lime."
+   ],
+   "kcalPerServing": 45,
+   "isHot": false
+  },
+  {
+   "name": "Lemongrass Tea",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Lemongrass infusion.",
+   "prepMin": 3,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Lemongrass",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Bruise lemongrass.",
+    "Simmer 10 minutes.",
+    "Strain."
+   ],
+   "kcalPerServing": 10,
+   "isHot": true
+  }
+ ]
+}

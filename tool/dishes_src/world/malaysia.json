@@ -1,0 +1,2676 @@
+{
+ "foods": [
+  {
+   "name": "Nasi Lemak",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "breakfast",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Coconut rice with sambal, anchovies, peanuts, cucumber and egg, the national dish.",
+   "prepMin": 20,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Jasmine rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pandan leaf",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sambal",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Roasted peanuts",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fried anchovies",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "fish"
+    }
+   ],
+   "steps": [
+    "Cook the rice with coconut milk, pandan and 200 ml water for 20 minutes.",
+    "Boil the eggs for 8 minutes.",
+    "Serve the rice with sambal, egg, cucumber, peanuts and anchovies."
+   ],
+   "kcalPerServing": 650,
+   "signature": true
+  },
+  {
+   "name": "Chicken Satay",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "chicken",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Turmeric-marinated chicken skewers with peanut sauce.",
+   "prepMin": 30,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken thighs",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Peanut sauce",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Shallots",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blend the shallots, lemongrass and turmeric and marinate the chicken for 30 minutes.",
+    "Skewer and grill for 12 minutes, turning often.",
+    "Serve with peanut sauce."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Laksa Lemak",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "seafood",
+    "spicy",
+    "soup"
+   ],
+   "spiceLevel": 2,
+   "description": "Rice noodles in spicy coconut curry broth.",
+   "prepMin": 25,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice noodles",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Laksa paste",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Prawns",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tofu puffs",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry the paste for 5 minutes.",
+    "Add coconut milk and 500 ml water and simmer for 15 minutes.",
+    "Add prawns for 4 minutes and pour over noodles."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Roti Canai",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "street-food",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Flaky layered flatbread served with dhal or curry.",
+   "prepMin": 90,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Ghee",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Condensed milk",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Knead the dough and rest for 1 hour.",
+    "Stretch thinly and fold.",
+    "Fry for 3 minutes per side."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Char Kway Teow",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "seafood",
+    "fried"
+   ],
+   "spiceLevel": 2,
+   "description": "Wok-fried flat rice noodles with prawns, egg and bean sprouts.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Flat rice noodles",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Prawns",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dark soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chives",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry garlic and prawns for 2 minutes.",
+    "Add noodles and soy sauce and stir-fry for 4 minutes.",
+    "Add egg, sprouts and chives and cook for 2 minutes."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Rendang Daging",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "spicy",
+    "festive"
+   ],
+   "spiceLevel": 2,
+   "description": "Beef slowly cooked in coconut milk and spices until dry and dark.",
+   "prepMin": 30,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef chuck",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Galangal",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried chillies",
+     "amount": 10,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Kerisik toasted coconut",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Turmeric leaf or leaf lime",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blend chillies, galangal, shallots and lemongrass.",
+    "Cook the paste for 10 minutes, add beef and coconut milk.",
+    "Simmer for 2 hours, adding kerisik at the end, until dry."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Sambal Udang",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "spicy"
+   ],
+   "spiceLevel": 3,
+   "description": "Prawns cooked in a chilli sambal.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Prawns",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Dried chillies",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Shallots",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tamarind paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend the chillies, shallots and garlic.",
+    "Fry the paste for 8 minutes.",
+    "Add prawns and tamarind and cook for 5 minutes."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Ayam Percik",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "grill",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Kelantan grilled chicken in a coconut milk and spice sauce.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Shallots",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Blend aromatics and marinate the chicken for 1 hour.",
+    "Grill for 25 minutes.",
+    "Simmer the marinade with coconut milk for 10 minutes and spoon over."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Asam Pedas Ikan",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "fish",
+    "spicy"
+   ],
+   "spiceLevel": 3,
+   "description": "Tangy and hot fish stew with tamarind and chillies.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fish steaks",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tamarind paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dried chillies",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Shallots",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Okra",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blend chillies, shallots and lemongrass and fry for 6 minutes.",
+    "Add water, tamarind, okra and tomato and simmer for 10 minutes.",
+    "Add fish and cook for 8 minutes."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Mee Goreng Mamak",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "spicy",
+    "fried"
+   ],
+   "spiceLevel": 2,
+   "description": "Stir-fried yellow noodles with tofu, egg and chilli sauce, Indian-Muslim style.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Yellow noodles",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tofu",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Shrimp",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Chilli paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry tofu and shrimp for 3 minutes.",
+    "Add chilli paste and noodles and stir-fry for 4 minutes.",
+    "Push aside, scramble egg, add sprouts and soy sauce and toss for 2 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Nasi Goreng Kampung",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "spicy",
+    "fried"
+   ],
+   "spiceLevel": 2,
+   "description": "Village-style fried rice with anchovies, chilli and greens.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Cooked rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Anchovies",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Bird eye chillies",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water spinach",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Fry anchovies until crisp, about 3 minutes.",
+    "Add garlic and chillies and cook for 1 minute.",
+    "Add rice and greens and stir-fry for 5 minutes, topping with egg."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Hainanese Chicken Rice",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Poached chicken with fragrant rice cooked in chicken stock, a Malaysian-Chinese favourite.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Whole chicken",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ginger",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Poach the chicken with ginger in water for 45 minutes and rest.",
+    "Fry garlic in chicken fat and cook rice in the stock for 20 minutes.",
+    "Slice the chicken and serve with rice, cucumber and soy sauce."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Bak Kut Teh",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "pork",
+    "soup"
+   ],
+   "spiceLevel": 1,
+   "description": "Pork rib soup simmered with garlic and herbal spices, popular in Klang.",
+   "prepMin": 10,
+   "cookMin": 120,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork ribs",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bak kut teh spice mix",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Shiitake",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blanch the ribs for 5 minutes and drain.",
+    "Simmer with garlic, spice bag and water for 1 hour 30 minutes.",
+    "Add soy sauce and mushrooms and cook for 20 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Curry Mee",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "spicy",
+    "soup"
+   ],
+   "spiceLevel": 2,
+   "description": "Noodles in spicy coconut curry broth with tofu puffs and prawns.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Yellow noodles",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tofu puffs",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Prawns",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry curry powder with shallots for 5 minutes.",
+    "Add coconut milk and water and simmer for 15 minutes.",
+    "Add tofu puffs and prawns for 5 minutes and pour over noodles."
+   ],
+   "kcalPerServing": 550
+  },
+  {
+   "name": "Assam Laksa",
+   "aliases": [
+    "Penang Laksa"
+   ],
+   "category": "soup",
+   "tags": [
+    "fish",
+    "spicy",
+    "soup"
+   ],
+   "spiceLevel": 2,
+   "description": "Sour fish-based noodle soup from Penang with tamarind, mint and pineapple.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Mackerel",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Rice noodles",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tamarind",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pineapple",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Poach the mackerel for 10 minutes and flake the flesh.",
+    "Simmer the stock with tamarind and lemongrass for 20 minutes.",
+    "Pour over noodles and top with fish, pineapple, mint and cucumber."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Mee Rebus",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Yellow noodles in a sweet-potato gravy topped with egg and tofu.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Yellow noodles",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sweet potato",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried shrimp",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "fish"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tofu",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil sweet potato for 15 minutes and blend with stock.",
+    "Simmer the gravy with dried shrimp for 15 minutes.",
+    "Pour over noodles with egg, tofu and lime."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Hokkien Mee",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "pork"
+   ],
+   "spiceLevel": 1,
+   "description": "Kuala Lumpur style thick noodles fried in dark soy sauce with pork and cabbage.",
+   "prepMin": 15,
+   "cookMin": 12,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Thick yellow noodles",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork slices",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Prawns",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dark soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry garlic and pork for 3 minutes.",
+    "Add prawns, cabbage and noodles with soy and water.",
+    "Cook for 6 minutes until the sauce clings."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Wantan Mee",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Egg noodles with char siew and wontons.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Egg noodles",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Char siew",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Wonton",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Choy sum",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oyster sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the wontons for 4 minutes.",
+    "Cook noodles for 2 minutes and toss with oyster sauce.",
+    "Top with char siew, wontons and blanched choy sum."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Roti Jala",
+   "aliases": [],
+   "category": "bread",
+   "tags": [],
+   "spiceLevel": 0,
+   "description": "Lacy net pancakes served with curry.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk batter until smooth and rest for 10 minutes.",
+    "Pour through a jala cup in a net pattern on a hot pan.",
+    "Cook 1 minute and fold."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Murtabak",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Stuffed pan-fried pancake with spiced minced meat and egg.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Roti dough",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Egg",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cook beef and onion with curry powder for 10 minutes.",
+    "Mix with egg and spoon onto stretched dough.",
+    "Fold and pan-fry for 4 minutes per side."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Satay Ayam",
+   "aliases": [
+    "Chicken satay"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "chicken",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Marinated chicken skewers with peanut sauce.",
+   "prepMin": 30,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken thigh",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Peanuts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Skewers",
+     "amount": 20,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate sliced chicken with turmeric, lemongrass and sugar for 2 hours.",
+    "Grill the skewers for 10 minutes turning often.",
+    "Serve with peanut sauce."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Pasembor",
+   "aliases": [
+    "Mamak rojak"
+   ],
+   "category": "salad",
+   "tags": [
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Penang salad of cucumber, turnip, prawn fritters and sweet-spicy peanut sauce.",
+   "prepMin": 15,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Turnip",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fried fritters",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Peanut sauce",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Shred the vegetables.",
+    "Add crushed fritters.",
+    "Pour over the sauce."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Rojak Buah",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "vegan",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Fruit and vegetable salad in a sweet, tangy shrimp-paste dressing with peanuts.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pineapple",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Jicama",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Rojak sauce",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Peanuts",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cut the produce into chunks.",
+    "Toss with sauce.",
+    "Sprinkle with peanuts."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Nasi Kerabu",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice"
+   ],
+   "spiceLevel": 1,
+   "description": "Blue-tinted rice with herbs, coconut, fish crackers and budu-free sambal.",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butterfly pea flowers",
+     "amount": 10,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Grated coconut",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fried fish",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "fish"
+    }
+   ],
+   "steps": [
+    "Cook the rice with the flowers for 20 minutes.",
+    "Slice the herbs and vegetables.",
+    "Plate rice with herbs, coconut and fish."
+   ],
+   "kcalPerServing": 470
+  },
+  {
+   "name": "Nasi Kandar",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Penang rice served with an assortment of curries and fried chicken.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken pieces",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Okra",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion with curry powder for 5 minutes.",
+    "Add chicken and water and simmer for 30 minutes.",
+    "Serve over rice with okra."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Lontong",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Compressed rice cakes in coconut vegetable gravy.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Long beans",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tempeh",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil rice in banana leaf for 40 minutes.",
+    "Cook the vegetable gravy for 15 minutes.",
+    "Slice rice cakes and top with gravy."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Ikan Bakar",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "grill",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Grilled marinated fish in banana leaf.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Whole fish",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Chilli paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Banana leaf",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Rub the fish with the paste and wrap.",
+    "Grill for 7 minutes per side.",
+    "Serve with lime."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Sambal Sotong",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "spicy"
+   ],
+   "spiceLevel": 3,
+   "description": "Squid cooked in a hot chilli sambal.",
+   "prepMin": 15,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Squid",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Dried chillies",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Shallots",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tamarind paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend chillies and shallots.",
+    "Fry the paste for 8 minutes.",
+    "Add squid and tamarind and cook for 4 minutes."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Kangkung Belacan",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "spicy",
+    "healthy"
+   ],
+   "spiceLevel": 2,
+   "description": "Water spinach stir-fried with chilli and shrimp paste.",
+   "prepMin": 10,
+   "cookMin": 5,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Water spinach",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Belacan",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Chilli",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pound garlic, chilli and belacan.",
+    "Fry paste for 2 minutes.",
+    "Add spinach and toss for 3 minutes."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Cucur Udang",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "street-food",
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Crispy prawn fritters.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Prawns",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make a batter with flour and water.",
+    "Fold in prawns and vegetables.",
+    "Fry for 3 minutes per side."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Pisang Goreng",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "sweet",
+    "street-food",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Deep-fried battered bananas.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Bananas",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice flour",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix the batter with flours, sugar and water.",
+    "Dip banana halves.",
+    "Fry for 3 minutes per side."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Kuih Lapis",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Steamed multi-coloured layered coconut cake.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Rice flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tapioca starch",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Food colouring",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix batter and divide in two colours.",
+    "Steam one layer at a time for 5 minutes each.",
+    "Steam the last layer for 10 minutes and cool."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Kuih Seri Muka",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Two-layer dessert of glutinous rice topped with pandan custard.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Glutinous rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pandan leaves",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Steam rice with coconut milk for 30 minutes.",
+    "Cook the custard layer with pandan for 15 minutes.",
+    "Pour over rice and steam for 20 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Ais Kacang",
+   "aliases": [
+    "ABC"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Shaved ice dessert with red beans, sweet corn and syrup.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Shaved ice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Red beans",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sweet corn",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Grass jelly",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Evaporated milk",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Rose syrup",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Place the beans, corn and jelly in a bowl.",
+    "Pile on the ice.",
+    "Drizzle with syrup and milk."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Cendol",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Pandan jelly noodles with coconut milk, palm sugar and shaved ice.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Cendol jelly",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Gula melaka",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Shaved ice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Melt the palm sugar with water for 5 minutes.",
+    "Layer jelly and ice in bowls.",
+    "Pour over coconut milk and syrup."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Bubur Cha Cha",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm coconut milk dessert with sweet potato, yam and tapioca pearls.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Sweet potato",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Yam",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tapioca pearls",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the pearls for 15 minutes.",
+    "Simmer cubed tubers for 10 minutes.",
+    "Add coconut milk and sugar and cook for 5 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Apam Balik",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick folded pancake with peanuts, sugar and corn.",
+   "prepMin": 10,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking soda",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Peanuts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sweet corn",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix the batter and rest for 30 minutes.",
+    "Cook in a hot pan until bubbles form, about 4 minutes.",
+    "Fill with peanuts, sugar and corn and fold."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Onde-Onde",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Pandan glutinous rice balls filled with palm sugar and coated in coconut.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Glutinous rice flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pandan juice",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Gula melaka",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Grated coconut",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead the flour with pandan juice into a dough.",
+    "Fill balls with palm sugar.",
+    "Boil for 5 minutes until floating and roll in coconut."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Pulut Kuning",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Yellow glutinous rice cooked with coconut milk and turmeric.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Glutinous rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Pandan leaves",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak the rice for 3 hours.",
+    "Steam with turmeric and pandan for 20 minutes.",
+    "Add coconut milk and steam for 15 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Roti Bakar Kaya",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Toast with kaya coconut jam and butter, served with soft-boiled eggs.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Bread",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Kaya",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil the eggs for 6 minutes.",
+    "Toast the bread for 3 minutes.",
+    "Spread with butter and kaya."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Bubur Ayam",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "breakfast",
+    "comfort",
+    "chicken"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice congee with shredded chicken, ginger and fried shallots.",
+   "prepMin": 10,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken breast",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Ginger",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fried shallots",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer rice with ginger for 50 minutes.",
+    "Poach chicken separately and shred.",
+    "Top the congee with chicken and shallots."
+   ],
+   "kcalPerServing": 290
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Teh Tarik",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Frothy pulled milk tea.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Condensed milk",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Hot water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Brew tea for 4 minutes.",
+    "Add milk and pull between two jugs."
+   ],
+   "kcalPerServing": 170,
+   "isHot": true,
+   "category": "drink"
+  },
+  {
+   "name": "Air Bandung",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "sweet",
+    "dairy",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Rose syrup and milk.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Rose syrup",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Stir the rose syrup into the milk until pink.",
+    "Pour over ice and serve."
+   ],
+   "kcalPerServing": 150,
+   "isHot": false,
+   "category": "drink"
+  },
+  {
+   "name": "Air Sirap Selasih",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Rose syrup drink with basil seeds.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Rose syrup",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Basil seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Soak the seeds in water for 10 minutes.",
+    "Mix with syrup and water.",
+    "Add ice."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Teh C Peng",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Iced tea with evaporated milk and sugar.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Evaporated milk",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Brew tea for 5 minutes.",
+    "Mix with milk and sugar.",
+    "Pour over ice."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  },
+  {
+   "name": "Kopi O",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong black coffee with sugar, Malaysian kopitiam style.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil the water.",
+    "Steep coffee for 4 minutes.",
+    "Strain and sweeten."
+   ],
+   "kcalPerServing": 60,
+   "isHot": true
+  },
+  {
+   "name": "Sirap Bandung Soda",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Rose syrup with fizzy soda water.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Rose syrup",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soda water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Pour syrup into glasses.",
+    "Add ice.",
+    "Top with soda."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  },
+  {
+   "name": "Air Tebu",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh pressed sugarcane juice.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Sugarcane",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Press the cane.",
+    "Add lime juice.",
+    "Serve over ice."
+   ],
+   "kcalPerServing": 140,
+   "isHot": false
+  },
+  {
+   "name": "Teh O Limau Ais",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Iced lime tea.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Brew tea for 4 minutes.",
+    "Add lime and sugar.",
+    "Pour over ice."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Milo Dinosaur",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Iced Milo with a heap of extra Milo powder on top.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Milo powder",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Mix Milo with milk.",
+    "Pour over ice.",
+    "Top with Milo powder."
+   ],
+   "kcalPerServing": 220,
+   "isHot": false
+  }
+ ]
+}

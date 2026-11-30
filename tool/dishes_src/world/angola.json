@@ -1,0 +1,893 @@
+{
+ "foods": [
+  {
+   "name": "Muamba de Galinha",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "comfort",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Chicken simmered in palm oil with okra and garlic, Angola's national dish.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 5,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Okra",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry the onion, garlic and chicken in palm oil for 10 minutes.",
+    "Add chopped tomatoes, chilli and 300 ml water and simmer for 35 minutes.",
+    "Add okra and cook for 15 minutes.",
+    "Serve with funge or rice."
+   ],
+   "kcalPerServing": 580,
+   "signature": true
+  },
+  {
+   "name": "Funge",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "A smooth, firm cassava porridge used to scoop up stews.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cassava flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Bring the water and salt to the boil.",
+    "Whisk in the cassava flour gradually.",
+    "Stir over low heat for 10 minutes until thick and stretchy."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Calulu",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "fish",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Dried and fresh fish stewed with okra, tomatoes and sweet potato leaves.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Smoked fish",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Fresh fish",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Okra",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry the onion in palm oil for 5 minutes.",
+    "Add the tomatoes, okra and 400 ml water and simmer for 20 minutes.",
+    "Add the fish and cook for 15 minutes.",
+    "Serve with funge."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Moamba de Ginguba",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "A rich chicken stew with groundnut sauce.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown the chicken and onion for 10 minutes.",
+    "Add tomatoes, garlic and 500 ml water and simmer for 25 minutes.",
+    "Whisk in the peanut butter and cook for 15 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Cocada Amarela",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "A golden coconut and egg-yolk sweet from Luanda.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Desiccated coconut",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg yolks",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil sugar and water for 8 minutes into syrup.",
+    "Add the coconut and cook for 5 minutes.",
+    "Stir in the yolks and cook for 5 minutes until set."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Mufete de Peixe",
+   "aliases": [
+    "Mufete"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Grilled fish with beans cooked in palm oil, boiled cassava, plantain and onion-tomato salad, an Ilha de Luanda classic.",
+   "prepMin": 25,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Whole fish (tilapia or horse mackerel)",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Palm oil beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plantain",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cassava",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate the fish in lemon and salt for 20 minutes",
+    "Grill for 8 minutes per side",
+    "Boil beans in palm oil for 25 minutes and boil cassava for 20 minutes",
+    "Fry plantain slices for 5 minutes",
+    "Serve with onion tomato salad"
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Cabidela de Galinha",
+   "aliases": [
+    "Chicken Cabidela"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken stewed in a vinegary blood sauce, served with rice or funge.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bay leaf",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown chicken pieces with onion and garlic for 10 minutes",
+    "Add bay leaf, vinegar and water; simmer 35 minutes",
+    "Serve with rice"
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Calulu de Peixe",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "fish",
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Dried and fresh fish stewed with okra, tomato, sweet potato leaves and palm oil.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried fish",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Fresh fish",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Okra",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spinach",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak dried fish and boil for 10 minutes",
+    "Sauté onion and tomato in palm oil for 10 minutes",
+    "Add fish, okra, spinach and water and simmer 25 minutes"
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Feijão de Óleo de Palma",
+   "aliases": [
+    "Palm Oil Beans"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Beans slowly cooked with palm oil and onion.",
+   "prepMin": 10,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beans",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil soaked beans for 45 minutes",
+    "Add onion, garlic and palm oil and simmer 15 minutes"
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Kizaca",
+   "aliases": [
+    "Cassava Leaves Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Pounded cassava leaves cooked with peanuts and palm oil.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cassava leaves",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peanuts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil the cassava leaves for 30 minutes",
+    "Add ground peanuts, onion, garlic and oil and simmer 25 minutes"
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Pirão",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Smooth cassava porridge scalded with fish broth.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cassava flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fish broth",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "fish"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Bring the broth to the boil",
+    "Stir in the flour for 5 minutes until thick"
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Chikwanga",
+   "aliases": [
+    "Kikwanga"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Fermented cassava bread steamed in leaves.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cassava",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grate cassava and drain the liquid",
+    "Wrap portions in banana leaf",
+    "Steam 1 hour"
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Bolinhos de Bacalhau",
+   "aliases": [
+    "Salt Cod Fritters"
+   ],
+   "category": "snack",
+   "tags": [
+    "fish",
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Fried salt cod fritters.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Salt cod",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak cod for 12 hours, boil and flake",
+    "Mix with mashed potato, onion, egg and parsley",
+    "Fry spoonfuls for 3 minutes per side"
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Frango no Churrasco",
+   "aliases": [
+    "Grilled Piri-Piri Chicken"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "grill",
+    "spicy"
+   ],
+   "spiceLevel": 3,
+   "description": "Chicken grilled with piri-piri (gindungo).",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Piri-piri chillies",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend chilli, garlic, lemon and oil",
+    "Marinate the chicken for 1 hour",
+    "Grill for 40 minutes, turning"
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Doce de Ginguba",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Peanut brittle made with caramelised sugar.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Peanuts",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Melt sugar with water for 10 minutes into amber caramel",
+    "Stir in peanuts",
+    "Pour onto a tray and cool 20 minutes"
+   ],
+   "kcalPerServing": 260
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Hibiscus Juice",
+   "aliases": [],
+   "category": "drink",
+   "isHot": false,
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "A ruby hibiscus cooler lightly sweetened.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried hibiscus",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer hibiscus, ginger and water for 10 minutes.",
+    "Strain and stir in sugar.",
+    "Chill for 2 hours."
+   ],
+   "kcalPerServing": 70
+  },
+  {
+   "name": "Maracujá Juice",
+   "aliases": [],
+   "category": "drink",
+   "isHot": false,
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh passion fruit juice, a sunny Angolan favourite.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Passion fruit",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 750,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Scoop the pulp.",
+    "Blend briefly with water and sugar.",
+    "Strain and serve over ice."
+   ],
+   "kcalPerServing": 90
+  }
+ ]
+}

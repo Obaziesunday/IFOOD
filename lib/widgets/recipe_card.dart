@@ -5,6 +5,7 @@ import '../core/l10n.dart';
 import '../core/theme.dart';
 import '../models/recipe.dart';
 import '../screens/recipe_detail_screen.dart';
+import '../services/dish_facts.dart';
 import '../state/content_provider.dart';
 import 'food_image.dart';
 
@@ -116,6 +117,9 @@ class RecipeTile extends StatelessWidget {
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(recipe.localizedTitle(context.lang),
                     maxLines: 2, overflow: TextOverflow.ellipsis, style: t.textTheme.titleSmall),
+                if (recipe.description.isNotEmpty)
+                  Text(recipe.description,
+                      maxLines: 1, overflow: TextOverflow.ellipsis, style: t.textTheme.bodySmall?.copyWith(color: t.colorScheme.onSurfaceVariant)),
                 const SizedBox(height: 4),
                 Wrap(spacing: 6, runSpacing: 4, crossAxisAlignment: WrapCrossAlignment.center, children: [
                   if (country != null) Text(country.flagEmoji, style: const TextStyle(fontSize: 12)),
@@ -149,7 +153,7 @@ class TypeBadge extends StatelessWidget {
         borderRadius: BorderRadius.circular(8),
       ),
       child: Text(
-        context.tr(sig ? 'badge_signature' : 'badge_community'),
+        sig ? '★ ${context.tr('badge_signature')}' : context.tr(difficultyKey(recipe)),
         style: Theme.of(context).textTheme.labelSmall?.copyWith(
               color: sig ? c.primary : c.onSurfaceVariant,
               fontWeight: FontWeight.w600,

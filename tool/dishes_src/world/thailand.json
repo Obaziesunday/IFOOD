@@ -1,0 +1,2379 @@
+{
+ "foods": [
+  {
+   "name": "Pad Thai",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "seafood",
+    "quick"
+   ],
+   "spiceLevel": 1,
+   "description": "Stir-fried rice noodles with prawns, tamarind and peanuts.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Rice noodles",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Prawns",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tamarind paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peanuts",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak noodles for 20 minutes.",
+    "Fry prawns 3 minutes.",
+    "Add noodles, sauce and egg 4 minutes.",
+    "Add sprouts and peanuts."
+   ],
+   "kcalPerServing": 640,
+   "signature": true
+  },
+  {
+   "name": "Tom Yum Goong",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "seafood",
+    "spicy"
+   ],
+   "spiceLevel": 3,
+   "description": "Hot and sour prawn soup.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Prawns",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Galangal",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mushrooms",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chillies",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer lemongrass and galangal in 1 litre water 10 minutes.",
+    "Add mushrooms and prawns 4 minutes.",
+    "Season with lime, fish sauce and chilli."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Green Curry",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "spicy"
+   ],
+   "spiceLevel": 3,
+   "description": "Chicken in coconut milk and green curry paste.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Green curry paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Thai aubergine",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thai basil",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry paste 2 minutes.",
+    "Add coconut milk and chicken 15 minutes.",
+    "Add aubergine and basil 5 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Som Tam",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "vegan",
+    "spicy",
+    "healthy"
+   ],
+   "spiceLevel": 3,
+   "description": "Green papaya salad pounded in a mortar with chili, lime, palm sugar and peanuts.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Green papaya",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bird's eye chili",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime juice",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Roasted peanuts",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cherry tomatoes",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Shred the papaya into thin strips.",
+    "Pound the garlic and chilies in a mortar with the palm sugar for 1 minute.",
+    "Add the tomatoes and lightly bruise, then add lime juice and fish sauce.",
+    "Add the papaya and pound gently 1 minute to soften.",
+    "Top with peanuts."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Mango Sticky Rice",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet rice with coconut and mango.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Glutinous rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mango",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak rice 4 hours.",
+    "Steam 25 minutes.",
+    "Stir into warm sweetened coconut milk 10 minutes.",
+    "Serve with mango."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Tom Kha Gai",
+   "aliases": [
+    "Coconut Chicken Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Coconut milk soup with chicken, galangal and lemongrass.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken breast",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Galangal",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mushrooms",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime juice",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer galangal, lemongrass and 400 ml water for 5 minutes.",
+    "Add coconut milk, chicken and mushrooms and cook 12 minutes.",
+    "Season with fish sauce and lime juice."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Massaman Curry",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Mild rich curry of beef, potatoes and peanuts.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Massaman curry paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peanuts",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Palm sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry the paste in coconut cream 3 minutes.",
+    "Add beef and remaining coconut milk and simmer 60 minutes.",
+    "Add potatoes and peanuts and cook 20 minutes, season with fish sauce and sugar."
+   ],
+   "kcalPerServing": 720
+  },
+  {
+   "name": "Panang Curry",
+   "aliases": [
+    "Phanaeng"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Thick, rich curry with a dry-ish peanutty sauce.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Panang curry paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Kaffir lime leaves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Palm sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry paste with half the coconut milk for 3 minutes.",
+    "Add sliced beef and rest of coconut milk and simmer 20 minutes.",
+    "Add lime leaves, fish sauce and sugar."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Red Curry",
+   "aliases": [
+    "Gaeng Phet"
+   ],
+   "category": "stew",
+   "tags": [
+    "spicy",
+    "chicken"
+   ],
+   "spiceLevel": 2,
+   "description": "Coconut curry with red chili paste and bamboo shoots.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Red curry paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bamboo shoots",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Thai basil",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry paste in coconut cream for 3 minutes.",
+    "Add chicken, rest of coconut milk and bamboo shoots; simmer 15 minutes.",
+    "Season with fish sauce and add basil."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Yellow Curry",
+   "aliases": [
+    "Gaeng Kari"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Turmeric-rich mild curry with potato.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Yellow curry paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry the paste in coconut milk for 3 minutes.",
+    "Add chicken, potatoes, onion and remaining milk and simmer 20 minutes.",
+    "Season with fish sauce."
+   ],
+   "kcalPerServing": 540
+  },
+  {
+   "name": "Pad Kra Pao",
+   "aliases": [
+    "Holy Basil Stir-fry"
+   ],
+   "category": "main",
+   "tags": [
+    "spicy",
+    "quick",
+    "pork",
+    "street-food"
+   ],
+   "spiceLevel": 3,
+   "description": "Stir-fried minced pork with holy basil and chilies, served over rice with fried egg.",
+   "prepMin": 10,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Minced pork",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Holy basil",
+     "amount": 2,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chili",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oyster sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Pound garlic and chilies.",
+    "Stir-fry in hot oil 30 seconds, add pork and cook 5 minutes.",
+    "Add sauces and basil and cook 1 minute; serve with fried eggs."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Pad See Ew",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "quick",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Wide rice noodles stir-fried with soy and Chinese broccoli.",
+   "prepMin": 10,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Wide rice noodles",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chinese broccoli",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dark soy sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Stir-fry garlic and pork 3 minutes.",
+    "Add noodles and sauces and fry 3 minutes.",
+    "Push aside, scramble eggs, add broccoli and toss 2 minutes."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Khao Pad",
+   "aliases": [
+    "Thai Fried Rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "quick",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Wok-fried rice with egg, tomato and onion.",
+   "prepMin": 10,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Cooked rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Stir-fry garlic and onion 2 minutes.",
+    "Add egg and scramble 1 minute.",
+    "Add rice, tomato and sauces and fry 4 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Khao Man Gai",
+   "aliases": [
+    "Hainanese Chicken Rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Poached chicken with fragrant rice and ginger sauce.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Jasmine rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ginger",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy bean paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chili",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Poach the chicken in water with ginger 35 minutes, rest in the stock.",
+    "Fry rice with garlic and cook in the stock 18 minutes.",
+    "Blend sauce from bean paste, ginger and chili; serve with sliced chicken."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Khao Soi",
+   "aliases": [
+    "Northern Curry Noodles"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "chicken",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Northern Thai curry noodle soup topped with crispy noodles.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Egg noodles",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Red curry paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Shallots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry paste and turmeric in coconut cream 3 minutes.",
+    "Add chicken, coconut milk and 400 ml water and simmer 20 minutes.",
+    "Boil noodles 4 minutes, fry a handful until crisp, and serve topped with shallots and lime."
+   ],
+   "kcalPerServing": 680
+  },
+  {
+   "name": "Boat Noodles",
+   "aliases": [
+    "Kuay Teow Reua"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "beef"
+   ],
+   "spiceLevel": 2,
+   "description": "Rich dark beef noodle soup.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice noodles",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Beef broth",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer beef with broth, cinnamon and garlic for 50 minutes.",
+    "Season with soy sauce.",
+    "Boil noodles 3 minutes, add sprouts and ladle broth and beef over."
+   ],
+   "kcalPerServing": 440
+  },
+  {
+   "name": "Tom Yum Gai",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "spicy",
+    "chicken"
+   ],
+   "spiceLevel": 3,
+   "description": "Hot and sour clear soup with chicken.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Galangal",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Kaffir lime leaves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mushrooms",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime juice",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chili",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil 1 litre of water with lemongrass, galangal and lime leaves for 5 minutes.",
+    "Add chicken and mushrooms and cook 8 minutes.",
+    "Add fish sauce, lime juice and chilies."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Larb",
+   "aliases": [
+    "Laab"
+   ],
+   "category": "salad",
+   "tags": [
+    "spicy",
+    "pork"
+   ],
+   "spiceLevel": 3,
+   "description": "Minced meat salad with lime, herbs and toasted rice powder.",
+   "prepMin": 15,
+   "cookMin": 8,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced pork",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Lime juice",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Toasted rice powder",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Shallots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chili flakes",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cook the pork with a splash of water 6 minutes.",
+    "Cool slightly and toss with lime juice, fish sauce, rice powder and chili.",
+    "Mix in shallots and mint."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Yum Woon Sen",
+   "aliases": [
+    "Glass Noodle Salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "spicy",
+    "seafood"
+   ],
+   "spiceLevel": 2,
+   "description": "Glass noodle salad with shrimp and pork.",
+   "prepMin": 15,
+   "cookMin": 8,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Glass noodles",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Shrimp",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Lime juice",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chili",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Celery",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak noodles 10 minutes then boil 2 minutes.",
+    "Poach shrimp and pork 4 minutes.",
+    "Toss with dressing and celery."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Gai Yang",
+   "aliases": [
+    "Grilled Chicken"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Isaan-style marinated chicken grilled slowly over charcoal.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Whole chicken pieces",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 5,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro roots",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oyster sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Palm sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pound garlic, cilantro roots and pepper to a paste.",
+    "Mix with fish sauce, oyster sauce and sugar and rub into the chicken; marinate for 4 hours.",
+    "Grill over medium charcoal for 35 to 40 minutes, turning every 8 minutes.",
+    "Rest 5 minutes and serve with sticky rice."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Moo Ping",
+   "aliases": [
+    "Pork Skewers"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "pork",
+    "grill"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet marinated grilled pork skewers.",
+   "prepMin": 15,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Palm sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate pork with remaining ingredients 3 hours.",
+    "Skewer.",
+    "Grill for 10 minutes, turning often."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Pla Pao",
+   "aliases": [
+    "Salt-crusted Grilled Fish"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "grill",
+    "seafood"
+   ],
+   "spiceLevel": 0,
+   "description": "Whole fish grilled in a salt crust.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Whole tilapia",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Salt",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Stuff the fish with lemongrass.",
+    "Coat in salt.",
+    "Grill 25-30 minutes, turning once, and serve with lime."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Pla Rad Prik",
+   "aliases": [
+    "Fish with Chili Sauce"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "fried",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Crispy fried fish topped with sweet-hot chili sauce.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Whole fish",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Chili",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tamarind paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Palm sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Deep fry the scored fish 10 minutes.",
+    "Cook pounded chili, garlic, tamarind and sugar 4 minutes into a sauce.",
+    "Pour over the fish."
+   ],
+   "kcalPerServing": 460
+  },
+  {
+   "name": "Gaeng Som",
+   "aliases": [
+    "Sour Curry"
+   ],
+   "category": "stew",
+   "tags": [
+    "fish",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Sour and spicy tamarind curry with fish and vegetables.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Sour curry paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tamarind paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Palm sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil 1 litre water with paste 5 minutes.",
+    "Add cabbage and cook 5 minutes.",
+    "Add fish, tamarind, fish sauce and sugar; simmer 8 minutes."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Hor Mok",
+   "aliases": [
+    "Steamed Fish Curry"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Fish curry custard steamed in banana leaf.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Red curry paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix fish, paste, coconut milk, egg and fish sauce.",
+    "Spoon into banana leaf cups.",
+    "Steam for 20 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Kai Jeow",
+   "aliases": [
+    "Thai Omelette"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Puffy Thai omelette fried in plenty of hot oil and served over rice.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime juice",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Beat the eggs with fish sauce and lime juice for 1 minute until frothy.",
+    "Heat the oil in a wok until it shimmers.",
+    "Pour in the eggs from a height and fry 2 minutes until puffed and golden.",
+    "Flip and cook 1 minute more, then drain on paper."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Jok",
+   "aliases": [
+    "Rice Porridge"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "comfort",
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick rice porridge with pork balls and ginger.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Jasmine rice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Ginger",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Scallions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer rice in 1.5 litres of water 35 minutes.",
+    "Add pork balls and ginger and cook 8 minutes.",
+    "Crack in an egg and top with scallions."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Satay Moo",
+   "aliases": [
+    "Pork Satay"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "grill",
+    "pork"
+   ],
+   "spiceLevel": 1,
+   "description": "Turmeric-marinated skewers with peanut sauce.",
+   "prepMin": 20,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate pork with coconut milk, turmeric and curry powder 2 hours.",
+    "Grill skewers 10 minutes.",
+    "Warm peanut butter with sugar and water for the sauce."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Pad Pak Boong",
+   "aliases": [
+    "Morning Glory Stir-fry"
+   ],
+   "category": "side",
+   "tags": [
+    "quick",
+    "vegetarian"
+   ],
+   "spiceLevel": 1,
+   "description": "Water spinach stir-fried over high heat with garlic, chili and oyster sauce.",
+   "prepMin": 5,
+   "cookMin": 4,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Water spinach",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bird's eye chili",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oyster sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cut the water spinach into 8 cm lengths.",
+    "Heat the oil in a wok until smoking and fry the garlic and chilies 20 seconds.",
+    "Add the spinach, oyster sauce and soy sauce and toss over high heat for 2 minutes."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Khanom Krok",
+   "aliases": [
+    "Coconut Pancakes"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "street-food",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp coconut-rice mini pancakes.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Scallions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Whisk batter and rest 20 minutes.",
+    "Pour into a hot greased mold.",
+    "Cook covered 4 minutes until set and crisp."
+   ],
+   "kcalPerServing": 160
+  },
+  {
+   "name": "Tub Tim Grob",
+   "aliases": [
+    "Water Chestnut Rubies"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Water chestnut jewels in coconut milk and crushed ice.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Water chestnuts",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tapioca starch",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Cube chestnuts and coat in tapioca.",
+    "Boil for 5 minutes until translucent and chill.",
+    "Serve in sweetened coconut milk over ice."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Khao Tom",
+   "aliases": [
+    "Rice Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Light rice soup with pork or fish.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Cooked rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Broth",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ginger",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Scallions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer broth with ginger and pork 10 minutes.",
+    "Add rice and cook 10 minutes.",
+    "Top with garlic and scallions."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Kanom Jeen Nam Ya",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish"
+   ],
+   "spiceLevel": 2,
+   "description": "Fermented rice noodles with fish curry sauce.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice vermicelli",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fish fillet",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Krachai",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Poach fish 8 minutes and flake.",
+    "Blend with krachai, garlic and coconut milk and simmer 15 minutes.",
+    "Serve over noodles."
+   ],
+   "kcalPerServing": 380
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Thai Iced Tea",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "caffeinated",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Strongly brewed spiced tea sweetened and topped with milk over ice.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Thai tea mix",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Boiling water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Evaporated milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Steep the tea mix in the boiling water for 5 minutes.",
+    "Strain through a cloth filter and stir in the sugar.",
+    "Cool for 10 minutes, then fill glasses with ice and pour in the tea.",
+    "Top with evaporated milk."
+   ],
+   "kcalPerServing": 180,
+   "isHot": false
+  },
+  {
+   "name": "Nam Manao",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet and sour Thai limeade with a pinch of salt.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Limes",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Squeeze the limes to get about 120 ml of juice.",
+    "Stir with sugar, salt and water until dissolved.",
+    "Chill 20 minutes and serve over ice."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  },
+  {
+   "name": "Cha Yen",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Thai iced milk tea.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Thai tea mix",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Evaporated milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Brew tea for 5 minutes and strain.",
+    "Stir in sugar and cool.",
+    "Pour over ice and top with milk."
+   ],
+   "kcalPerServing": 180,
+   "isHot": false
+  },
+  {
+   "name": "Nam Takrai",
+   "aliases": [
+    "Lemongrass Drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled lemongrass drink with a hint of pandan.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lemongrass stalks",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pandan leaves",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Bruise the lemongrass and cut into pieces.",
+    "Simmer with the pandan leaves in the water for 10 minutes.",
+    "Add sugar to dissolve, strain and chill for 1 hour."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  },
+  {
+   "name": "Nam Krachiap",
+   "aliases": [
+    "Roselle Drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Tart ruby-red roselle drink served cold.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried roselle calyces",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 70,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Rinse the roselle.",
+    "Boil in the water for 10 minutes.",
+    "Strain, stir in the sugar and chill 1 hour; serve over ice."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Kafae Boran",
+   "aliases": [
+    "Thai Iced Coffee"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong Thai coffee sweetened with condensed milk and served over ice.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Dark ground coffee",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Hot water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sweetened condensed milk",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Brew the coffee with the hot water for 4 minutes.",
+    "Stir in the condensed milk.",
+    "Pour over ice-filled glasses."
+   ],
+   "kcalPerServing": 160,
+   "isHot": false
+  },
+  {
+   "name": "Nam Matoom",
+   "aliases": [
+    "Bael Tea"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Gently sweet dried bael fruit infusion, served hot or cold.",
+   "prepMin": 3,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Dried bael slices",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rinse the bael slices.",
+    "Simmer in the water for 10 minutes.",
+    "Strain and sweeten with honey."
+   ],
+   "kcalPerServing": 40,
+   "isHot": true
+  }
+ ]
+}

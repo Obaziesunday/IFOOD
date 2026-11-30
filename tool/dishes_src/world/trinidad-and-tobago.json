@@ -1,0 +1,1452 @@
+{
+ "foods": [
+  {
+   "name": "Doubles",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "vegan",
+    "street-food",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Fried bara filled with curried chickpeas.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chickpeas",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rise dough 30 minutes.",
+    "Simmer chickpeas with spices 20 minutes.",
+    "Fry bara 1 minute per side.",
+    "Fill and serve."
+   ],
+   "kcalPerServing": 380,
+   "signature": true
+  },
+  {
+   "name": "Pelau",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Caramelised chicken, rice and pigeon peas.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pigeon peas",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Caramelise sugar and brown chicken 12 minutes.",
+    "Add rice, peas, carrots and coconut milk.",
+    "Cover and cook 30 minutes."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Callaloo",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Dasheen leaf and okra soup with coconut milk.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dasheen leaves",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Okra",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer all 30 minutes.",
+    "Blend smooth.",
+    "Heat 10 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Bake and Shark",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "fish",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Fried bread with shark or fish and toppings.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Shark or white fish",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tamarind sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry flat dough 3 minutes per side.",
+    "Season and fry fish 8 minutes.",
+    "Stuff with fish and sauces."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Roti and Curry Chicken",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Dhalpuri roti with chicken curry.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Split peas",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cook chicken with curry 30 minutes.",
+    "Fill and roll dough with ground peas.",
+    "Cook roti 3 minutes per side."
+   ],
+   "kcalPerServing": 680
+  },
+  {
+   "name": "Curry Crab and Dumpling",
+   "aliases": [
+    "Crab and Dumpling"
+   ],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Crab simmered in curry with dumplings, a Tobago favorite.",
+   "prepMin": 25,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Crab",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion and garlic 3 minutes, toast curry powder 1 minute.",
+    "Add crab and coconut milk with 200 ml water and simmer 25 minutes.",
+    "Add dumplings made from flour and water and cook 10 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Callaloo Soup",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Dasheen leaf soup with okra, coconut milk and crab.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dasheen leaves",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Okra",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pigtail",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    }
+   ],
+   "steps": [
+    "Simmer pigtail 30 minutes.",
+    "Add chopped leaves, okra, pumpkin, onion, thyme and coconut milk and cook 25 minutes.",
+    "Blend with a swizzle stick."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Pholourie",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "vegetarian",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Fried split pea dough balls served with tamarind chutney.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Split pea flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Wheat flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix flours, spices, grated garlic and 250 ml water into a thick batter and rest 30 minutes.",
+    "Heat oil to 175C.",
+    "Drop teaspoons of batter and fry 4 minutes until golden.",
+    "Drain and serve with tamarind chutney."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Aloo Pie",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "vegetarian",
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Fried dough turnover filled with spiced potato.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead dough with flour, yeast and water; rise 1 hour.",
+    "Boil and mash potatoes with cumin and garlic.",
+    "Fill dough rounds, fold, and fry 3 minutes per side."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Bake and Saltfish",
+   "aliases": [
+    "Buljol Bake"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "fish",
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Fried dough bake served with salted cod and vegetables.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt cod",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chili",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak and boil the cod, flake it.",
+    "Knead dough with water and baking powder and shallow-fry pieces 4 minutes per side.",
+    "Saute the cod with onion, tomato and chili 8 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Buljol",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "fish"
+   ],
+   "spiceLevel": 1,
+   "description": "Shredded salted cod salad with tomato, onion and olive oil, eaten with bake.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Salt cod",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Hot pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak the cod 2 hours, then boil 10 minutes.",
+    "Flake the fish and squeeze dry.",
+    "Toss with diced tomato, onion, minced pepper and oil."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Pastelle",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "festive",
+    "pork"
+   ],
+   "spiceLevel": 1,
+   "description": "Cornmeal parcels filled with spiced meat and olives, steamed in banana leaf.",
+   "prepMin": 45,
+   "cookMin": 60,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Olives",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cook beef with onion for 10 minutes and add olives and raisins.",
+    "Make cornmeal dough with warm water.",
+    "Fill, wrap in leaves and steam 50 minutes."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Macaroni Pie",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "baked",
+    "comfort",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked macaroni and cheese with pepper and mustard.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Macaroni",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cheddar",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Mustard",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pepper sauce",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil macaroni 8 minutes.",
+    "Mix with cheese, milk, eggs and seasonings.",
+    "Bake at 180C for 30 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Curry Duck",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Duck braised in Trinidadian green seasoning and curry.",
+   "prepMin": 20,
+   "cookMin": 75,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Duck",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 5,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Season duck with curry, garlic and thyme for 1 hour.",
+    "Brown 10 minutes.",
+    "Add water and braise 60 minutes."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Stewed Chicken",
+   "aliases": [
+    "Brown Stew Chicken"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken browned in caramelized sugar then simmered.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ketchup",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate chicken with seasonings 1 hour.",
+    "Caramelize sugar 2 minutes, add chicken and brown 8 minutes.",
+    "Add water and simmer 30 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Roti Dhalpuri",
+   "aliases": [
+    "Dhalpuri"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 1,
+   "description": "Flatbread filled with ground yellow split peas.",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yellow split peas",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil and grind peas with cumin and garlic.",
+    "Fill dough balls and roll flat.",
+    "Cook on a hot griddle 2 minutes per side."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Sada Roti",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft plain baked flatbread for breakfast.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Mix dough and rest 20 minutes.",
+    "Roll rounds.",
+    "Cook on a griddle 3 minutes per side."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Chow",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "quick"
+   ],
+   "spiceLevel": 2,
+   "description": "Green mango tossed with garlic, pepper and culantro.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green mango",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Culantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Peel and slice the mangoes.",
+    "Chop the culantro and mince the garlic and pepper.",
+    "Toss everything with salt and rest 10 minutes."
+   ],
+   "kcalPerServing": 70
+  },
+  {
+   "name": "Corn Soup",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Split pea and corn soup with dumplings.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Corn",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Yellow split peas",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pigtail",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer peas and pigtail 30 minutes.",
+    "Add pumpkin and cut corn and cook 20 minutes.",
+    "Add dumplings and cook 10 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Gulab Jamoon",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Milk dumplings in sweet syrup.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Milk powder",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make a dough of milk powder, flour and milk.",
+    "Fry balls 6 minutes.",
+    "Soak in cardamom syrup."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Black Cake",
+   "aliases": [
+    "Rum-free Fruitcake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "festive",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Christmas fruit cake of dried fruits soaked in grape juice.",
+   "prepMin": 30,
+   "cookMin": 120,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Dried fruits",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Grape juice",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Soak fruit in juice overnight.",
+    "Cream butter, sugar and eggs and fold in flour and fruit.",
+    "Bake at 150C for 2 hours."
+   ],
+   "kcalPerServing": 420
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Sorrel",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "festive",
+    "refreshing"
+   ],
+   "spiceLevel": 1,
+   "description": "Hibiscus Christmas drink with ginger and cloves.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried sorrel",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ginger",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cloves",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil sorrel, ginger and cloves 15 minutes.",
+    "Steep 2 hours.",
+    "Strain and sweeten."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  },
+  {
+   "name": "Mauby (alcohol-free)",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Bittersweet drink made from mauby tree bark with spices.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Mauby bark",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Aniseed",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil bark, cinnamon and aniseed in the water for 25 minutes.",
+    "Strain and stir in sugar.",
+    "Chill 2 hours and serve over ice."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Ginger Beer",
+   "aliases": [
+    "Trini Ginger Beer"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 1,
+   "description": "Non-alcoholic ginger drink with lime.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Fresh ginger",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Limes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blend the ginger with 500 ml water and strain.",
+    "Add the remaining water and sugar.",
+    "Simmer 10 minutes, cool, add lime juice and chill 1 hour."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  },
+  {
+   "name": "Peanut Punch",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick blended drink of peanut butter and milk.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Peanut butter",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sweetened condensed milk",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Blend the peanut butter, milk and condensed milk until smooth.",
+    "Add ice and nutmeg and blend 20 seconds.",
+    "Serve cold."
+   ],
+   "kcalPerServing": 300,
+   "isHot": false
+  },
+  {
+   "name": "Carrot Juice",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Carrot juice sweetened with milk and nutmeg.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Carrots",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Juice the carrots.",
+    "Stir in milk and sugar.",
+    "Add nutmeg and chill 20 minutes."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  }
+ ]
+}

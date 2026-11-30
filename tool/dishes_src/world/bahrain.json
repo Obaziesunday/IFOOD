@@ -1,0 +1,860 @@
+{
+ "foods": [
+  {
+   "name": "Machboos",
+   "aliases": [
+    "Machbous"
+   ],
+   "category": "rice",
+   "tags": [
+    "chicken",
+    "lamb",
+    "festive"
+   ],
+   "spiceLevel": 2,
+   "description": "Spiced rice cooked in the meat broth with dried lime.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Basmati rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Baharat",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Saffron",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown chicken with onion and spices 10 minutes.",
+    "Add tomato, lime and 800 ml water, simmer 30 minutes.",
+    "Add rice and cook covered 20 minutes."
+   ],
+   "kcalPerServing": 640,
+   "signature": true
+  },
+  {
+   "name": "Muhammar",
+   "aliases": [
+    "Sweet rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice sweetened with dates and sugar served with fish.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dates syrup",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Rose water",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ghee",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil rice 20 minutes with cardamom.",
+    "Add syrup.",
+    "Cook 15 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Samak Mashwi",
+   "aliases": [
+    "Grilled fish"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Fish grilled with a spice and tamarind marinade.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Hamour or sea bream",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tamarind",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix tamarind, garlic, cumin, turmeric and lemon juice into a marinade and coat the fish.",
+    "Marinate 30 minutes.",
+    "Grill 10 minutes per side until cooked through."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Balaleet",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "sweet",
+    "breakfast",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet saffron vermicelli topped with omelette.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Vermicelli",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Saffron",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Rose water",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry vermicelli 3 minutes.",
+    "Cook with water and sugar 12 minutes.",
+    "Top with omelette."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Harees",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Wheat and meat slow-cooked into porridge.",
+   "prepMin": 15,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Wheat",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Ghee",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak wheat overnight.",
+    "Simmer with meat 3 hours.",
+    "Beat to porridge."
+   ],
+   "kcalPerServing": 460
+  },
+  {
+   "name": "Ghuzi",
+   "aliases": [
+    "Whole lamb on rice"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Roast lamb on spiced rice with nuts.",
+   "prepMin": 30,
+   "cookMin": 150,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Lamb shoulder",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Almonds",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baharat",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Rub lamb.",
+    "Roast 2 hours at 170C.",
+    "Serve over rice with nuts."
+   ],
+   "kcalPerServing": 780
+  },
+  {
+   "name": "Murabyan",
+   "aliases": [
+    "Shrimp and rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "seafood"
+   ],
+   "spiceLevel": 2,
+   "description": "Spiced rice with shrimp.",
+   "prepMin": 20,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Shrimp",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baharat",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cook onion.",
+    "Add shrimp and spices.",
+    "Add rice and water and cook 20 minutes."
+   ],
+   "kcalPerServing": 460
+  },
+  {
+   "name": "Tharid",
+   "aliases": [
+    "Thareed"
+   ],
+   "category": "stew",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Bread soaked in meat and vegetable stew.",
+   "prepMin": 20,
+   "cookMin": 70,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Flatbread",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Zucchini",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Baharat",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer meat 40 minutes.",
+    "Add veg 20 minutes.",
+    "Pour over bread."
+   ],
+   "kcalPerServing": 500
+  },
+  {
+   "name": "Halwa Bahraini",
+   "aliases": [
+    "Bahraini halwa"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Sticky starch halwa with saffron and nuts.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Cornstarch",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ghee",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Saffron",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Nuts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook sugar syrup.",
+    "Stir in starch.",
+    "Cook 40 minutes stirring."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Khubz",
+   "aliases": [
+    "Khubz bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Round flatbread.",
+   "prepMin": 90,
+   "cookMin": 5,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 320,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix flour, yeast, salt and water and knead 8 minutes.",
+    "Rest 60 minutes until doubled.",
+    "Roll rounds and bake at 250C for 5 minutes."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Chicken Tikka Mashwi",
+   "aliases": [
+    "Chicken tikka"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "grill"
+   ],
+   "spiceLevel": 2,
+   "description": "Spiced grilled chicken skewers.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Yogurt",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tikka masala",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate chicken in yogurt, tikka masala and lemon for 2 hours.",
+    "Thread onto skewers and grill 18 minutes, turning."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Luqaimat",
+   "aliases": [
+    "Lugaimat"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried dough balls soaked in date syrup.",
+   "prepMin": 90,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Date syrup",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix flour, yeast, cardamom and 300 ml water into a loose batter.",
+    "Rest 60 minutes.",
+    "Drop spoonfuls into hot oil and fry 4 minutes until golden.",
+    "Drizzle with date syrup."
+   ],
+   "kcalPerServing": 300
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Karak Chai",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong spiced milk tea.",
+   "prepMin": 3,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil tea leaves with cardamom in 100 ml water for 2 minutes.",
+    "Add milk and sugar and simmer 6 minutes, then strain."
+   ],
+   "kcalPerServing": 140,
+   "isHot": true
+  },
+  {
+   "name": "Ramadan Cordial Cooler",
+   "aliases": [
+    "Vimto cooler"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fruit cordial cooler.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fruit cordial",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Dilute fruit cordial with cold water.",
+    "Stir and serve over ice."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Gahwa",
+   "aliases": [
+    "Arabic coffee"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Cardamom coffee.",
+   "prepMin": 3,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Coffee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Bring water to the boil and add coffee and crushed cardamom.",
+    "Simmer 10 minutes, let settle 2 minutes and pour."
+   ],
+   "kcalPerServing": 10,
+   "isHot": true
+  },
+  {
+   "name": "Laban",
+   "aliases": [
+    "Laban"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Salted yogurt drink.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Yogurt",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk yogurt with cold water and salt until smooth.",
+    "Chill 30 minutes before serving."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  }
+ ]
+}

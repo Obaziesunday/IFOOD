@@ -1,0 +1,1085 @@
+{
+ "foods": [
+  {
+   "name": "Ndolé",
+   "aliases": [
+    "Ndole"
+   ],
+   "category": "stew",
+   "tags": [
+    "comfort",
+    "impressive"
+   ],
+   "spiceLevel": 1,
+   "description": "Cameroon's national dish of bitterleaf stewed with ground peanuts, shrimp and beef.",
+   "prepMin": 40,
+   "cookMin": 75,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Bitterleaf",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peanuts",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Shrimp",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil bitterleaf for 20 minutes and rinse well.",
+    "Boil peanuts and blend to a paste.",
+    "Cook beef for 30 minutes, add peanut paste and leaves and simmer 20 minutes.",
+    "Fry onion, garlic and shrimp for 5 minutes and stir in."
+   ],
+   "kcalPerServing": 620,
+   "signature": true
+  },
+  {
+   "name": "Poulet DG",
+   "aliases": [
+    "Directeur Général chicken"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken fried then sautéed with ripe plantains, carrots, green beans and peppers.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Ripe plantains",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green beans",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bell pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil chicken with onion for 25 minutes.",
+    "Fry the chicken until golden for 10 minutes.",
+    "Fry plantains separately for 5 minutes.",
+    "Sauté vegetables with tomato for 8 minutes and mix with chicken and plantain."
+   ],
+   "kcalPerServing": 600
+  },
+  {
+   "name": "Koki",
+   "aliases": [
+    "Koki beans",
+    "Koki corn"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "gluten-free"
+   ],
+   "spiceLevel": 1,
+   "description": "Steamed black-eyed pea pudding enriched with palm oil, wrapped in banana leaves.",
+   "prepMin": 40,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Black-eyed peas",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Peel the beans and blend with chilli and onion.",
+    "Whisk in palm oil and salt.",
+    "Wrap in leaf parcels.",
+    "Steam for 60 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Achu",
+   "aliases": [
+    "Achu soup",
+    "Achu yellow soup"
+   ],
+   "category": "stew",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Pounded cocoyam served with yellow soup of palm oil and limestone, Bamenda highlands specialty.",
+   "prepMin": 40,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cocoyams",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Kanwa limestone",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ground crayfish",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil and pound the cocoyam into a smooth dough.",
+    "Boil the beef for 30 minutes.",
+    "Whisk palm oil with kanwa and warm water to a yellow emulsion.",
+    "Add beef, crayfish, chilli and simmer 15 minutes."
+   ],
+   "kcalPerServing": 550
+  },
+  {
+   "name": "Beignets Haricots",
+   "aliases": [
+    "Bean fritters",
+    "Accra beans"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "vegan",
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Deep-fried bean paste fritters eaten with bouillie for breakfast.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Black-eyed peas",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak, peel and blend the beans with onion and chilli.",
+    "Whisk well.",
+    "Fry spoonfuls for 4 minutes until golden."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Eru",
+   "aliases": [
+    "Eru and waterleaf"
+   ],
+   "category": "stew",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Finely shredded eru leaves cooked with waterleaf, palm oil, meat and stockfish, from the Southwest.",
+   "prepMin": 30,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Eru leaves",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Waterleaf",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Stockfish",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Ground crayfish",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the beef and stockfish for 25 minutes.",
+    "Add palm oil, crayfish and waterleaf.",
+    "Add eru and simmer 15 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Kondre",
+   "aliases": [
+    "Kontomire plantain stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "goat",
+    "comfort"
+   ],
+   "spiceLevel": 2,
+   "description": "Goat stewed with green plantain and spices, a Bamileke dish.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Goat meat",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Green plantains",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Njansa seeds",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer goat for 45 minutes.",
+    "Add plantains and spices.",
+    "Cook 40 minutes until tender."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Sanga",
+   "aliases": [
+    "Sanga maize and cassava leaf"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh corn and cassava leaves stewed with palm oil.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Fresh corn kernels",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cassava leaves",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil corn and leaves for 40 minutes.",
+    "Add onion and palm oil.",
+    "Cook 15 minutes."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Soya",
+   "aliases": [
+    "Cameroon suya",
+    "Beef soya"
+   ],
+   "category": "street",
+   "tags": [
+    "beef",
+    "grill",
+    "street-food"
+   ],
+   "spiceLevel": 2,
+   "description": "Cameroonian grilled beef skewers coated in a peanut and chilli spice mix.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Ground peanuts",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ginger powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Slice beef thinly and coat in the spice mix and oil.",
+    "Thread on skewers.",
+    "Grill for 10 minutes, turning, and serve with onion."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Mbongo Tchobi",
+   "aliases": [
+    "Mbongo tchobi",
+    "Black stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "fish",
+    "comfort"
+   ],
+   "spiceLevel": 2,
+   "description": "Fish stewed in a dark sauce of burnt spices from the Bassa people.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fish",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Mbongo spice",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Toast the spices on a dry pan for 4 minutes and grind.",
+    "Fry onion, garlic, ginger and tomato in oil for 8 minutes.",
+    "Add spices and 400 ml water, then fish and simmer 20 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Bobolo",
+   "aliases": [
+    "Bobolo cassava sticks"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Fermented cassava paste steamed in leaf wraps, eaten with fish and stews.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cassava",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Peel and ferment the cassava for 3 days in water.",
+    "Grate and drain.",
+    "Wrap in leaves and steam 60 minutes."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Fufu and Njama Njama",
+   "aliases": [
+    "Fufu corn and huckleberry leaves"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Sautéed huckleberry leaves with onion and chilli served with cornmeal fufu.",
+   "prepMin": 20,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Huckleberry leaves",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Corn flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cook leaves in oil with onion and chilli for 15 minutes.",
+    "Boil water and stir in corn flour for 15 minutes into fufu.",
+    "Serve together."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Pepper Soup",
+   "aliases": [
+    "Cameroonian pepper soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "spicy",
+    "fish",
+    "soup"
+   ],
+   "spiceLevel": 3,
+   "description": "Hot goat or fish pepper soup with spices.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fish",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Pepper soup spice",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer onion, ginger, chilli and spices in 1 litre water for 10 minutes.",
+    "Add fish and cook 15 minutes.",
+    "Season."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Puff Puff",
+   "aliases": [
+    "Puff-puff"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "sweet",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet deep-fried yeast dough balls sold everywhere in Cameroon.",
+   "prepMin": 60,
+   "cookMin": 10,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix batter and rest for 45 minutes.",
+    "Drop spoonfuls into hot oil.",
+    "Fry for 4 minutes, turning."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Plantain and Beans",
+   "aliases": [
+    "Fried plantain with beans"
+   ],
+   "category": "street",
+   "tags": [
+    "vegan",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Plantain with a red bean stew, popular street breakfast.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ripe plantains",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cooked beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry plantain slices for 4 minutes per batch.",
+    "Warm beans with onion and palm oil for 10 minutes.",
+    "Serve."
+   ],
+   "kcalPerServing": 450
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Folere",
+   "aliases": [
+    "Bissap",
+    "Hibiscus drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet hibiscus drink with ginger and mint, served chilled.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 6,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Dried hibiscus",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ginger",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil water with ginger and hibiscus for 15 minutes.",
+    "Strain and add sugar and mint.",
+    "Chill 1 hour."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Jus de Gingembre",
+   "aliases": [
+    "Ginger juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "spicy",
+    "refreshing"
+   ],
+   "spiceLevel": 1,
+   "description": "Spicy chilled ginger drink with lemon and sugar.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Ginger",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend ginger with water and strain.",
+    "Add lemon and sugar.",
+    "Chill."
+   ],
+   "kcalPerServing": 80
+  },
+  {
+   "name": "Bouillie de Maïs",
+   "aliases": [
+    "Corn porridge drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin sweet maize porridge drunk hot with fritters.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Corn flour",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix flour with some water.",
+    "Boil the rest and whisk in for 10 minutes.",
+    "Add sugar and milk."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Cameroon Coffee",
+   "aliases": [
+    "Café noir"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong robusta coffee from the Western highlands.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil water.",
+    "Add coffee and simmer 3 minutes.",
+    "Settle and sweeten."
+   ],
+   "kcalPerServing": 60
+  }
+ ]
+}

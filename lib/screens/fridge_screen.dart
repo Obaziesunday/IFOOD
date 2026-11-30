@@ -31,6 +31,7 @@ class _FridgeScreenState extends State<FridgeScreen> {
   bool _usePantry = true;
   final _add = TextEditingController();
   Future<List<FridgeMatch>>? _results;
+  Set<String> _searched = const {};
   bool _detecting = false;
   bool _manualFallback = false;
   Uint8List? _photo;
@@ -111,6 +112,7 @@ class _FridgeScreenState extends State<FridgeScreen> {
       }
     }
     setState(() {
+      _searched = {..._have};
       _results = content.allRecipes().then((all) => FridgeMatcher.match(
             recipes: all.where((r) => !r.isDrink),
             have: have,
@@ -293,9 +295,20 @@ class _FridgeScreenState extends State<FridgeScreen> {
                       Text(context.tr('fridge_none'), textAlign: TextAlign.center, style: t.textTheme.bodyLarge),
                     ]),
                   ),
-                for (final m in res.take(60)) _MatchCard(match: m, hits: hits[m.recipe.id]),
-                if (res.length > 60)
-                  Text(context.tr('fridge_more', {'n': res.length - 60}), textAlign: TextAlign.center),
+                if (res.isNotEmpty) ...[
+                  Text(context.tr('fridge_top_3'), style: t.textTheme.titleMedium),
+                  const SizedBox(height: 8),
+                ],
+                for (final m in res.take(3)) _MatchCard(match: m, hits: hits[m.recipe.id], have: _searched),
+                if (res.length > 3)
+                  ExpansionTile(
+                    tilePadding: EdgeInsets.zero,
+                    title: Text(context.tr('fridge_more_matches', {'n': res.length - 3}), style: t.textTheme.titleSmall),
+                    children: [
+                      for (final m in res.skip(3).take(57)) _MatchCard(match: m, hits: hits[m.recipe.id], have: _searched),
+                      if (res.length > 60) Text(context.tr('fridge_more', {'n': res.length - 60}), textAlign: TextAlign.center),
+                    ],
+                  ),
               ]);
             },
           ),
@@ -305,8 +318,11 @@ class _FridgeScreenState extends State<FridgeScreen> {
 }
 
 class _MatchCard extends StatelessWidget {
-  const _MatchCard({required this.match, this.hits});
+  const _MatchCard({required this.match, this.hits, this.have = const {}});
   final FridgeMatch match;
+
+  /// What the user put in (to show "Uses 8/10 of your ingredients").
+  final Set<String> have;
 
   /// The user's allergens in this recipe (null = no allergies saved).
   final ({Set<String> definite, Set<String> possible})? hits;
@@ -335,6 +351,14 @@ class _MatchCard extends StatelessWidget {
                   Text(r.localizedTitle(context.lang), style: t.textTheme.titleSmall),
                   Text('${country?.flagEmoji ?? ''} ${country?.localizedName(context.lang) ?? ''} · ${timeLabel(context, r.totalMin)}',
                       style: t.textTheme.bodySmall),
+                  if (have.isNotEmpty)
+                    Text(
+                      context.tr('fridge_uses_x_of_y', {
+                        'x': have.where((h) => r.ingredients.any((i) => covers(h, i.name))).length,
+                        'y': have.length,
+                      }),
+                      style: t.textTheme.bodySmall?.copyWith(color: Ds.blue, fontWeight: FontWeight.w700),
+                    ),
                   Text(context.tr('fridge_have_x_of_y', {'x': match.matched, 'y': match.total}), style: t.textTheme.bodySmall),
                 ]),
               ),

@@ -1,0 +1,1186 @@
+{
+ "foods": [
+  {
+   "name": "Fish Amok",
+   "aliases": [
+    "Amok trey"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "comfort",
+    "gluten-free"
+   ],
+   "spiceLevel": 1,
+   "description": "Steamed fish curry in coconut milk and kroeung paste, served in banana leaf cups.",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish fillet",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Galangal",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Kaffir lime leaves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Pound lemongrass, galangal, turmeric, garlic and lime leaves into kroeung paste.",
+    "Mix paste with coconut milk, egg and fish sauce.",
+    "Fold in fish and spoon into cups.",
+    "Steam for 20 minutes until set."
+   ],
+   "kcalPerServing": 420,
+   "signature": true
+  },
+  {
+   "name": "Lok Lak",
+   "aliases": [
+    "Loc lac"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Cambodian stir-fried beef cubes in oyster-soy sauce on lettuce, with a lime-pepper dip.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef sirloin",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Oyster sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lettuce",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Marinate beef for 20 minutes in oyster sauce, soy and garlic.",
+    "Stir-fry on high heat for 5 minutes.",
+    "Serve over lettuce and tomato with lime and pepper dip."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Nom Banh Chok",
+   "aliases": [
+    "Khmer noodles"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "fish",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Fresh rice noodles with a green fish-lemongrass curry gravy and raw vegetables.",
+   "prepMin": 40,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fresh rice noodles",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "White fish",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Banana blossom",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Poach fish for 10 minutes then flake it.",
+    "Pound with lemongrass and turmeric.",
+    "Simmer with coconut milk and 500 ml water for 20 minutes.",
+    "Pour over noodles and vegetables."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Samlor Machu Yuon",
+   "aliases": [
+    "Sour soup",
+    "Machu Yuon"
+   ],
+   "category": "soup",
+   "tags": [
+    "fish",
+    "soup"
+   ],
+   "spiceLevel": 1,
+   "description": "Vietnamese-style Cambodian sour soup with fish, pineapple, tomato and tamarind.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fish",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tamarind paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pineapple",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Herbs",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer 1 litre water with tamarind and garlic for 10 minutes.",
+    "Add pineapple, tomato and fish and cook 10 minutes.",
+    "Season with fish sauce and add sprouts and herbs."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Kuy Teav",
+   "aliases": [
+    "Kuyteav",
+    "Phnom Penh noodle soup"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "pork",
+    "soup"
+   ],
+   "spiceLevel": 1,
+   "description": "Phnom Penh's breakfast noodle soup in a clear pork bone broth.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice noodles",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork bones",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Shrimp",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Dried squid",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer bones for 50 minutes with dried squid.",
+    "Blanch noodles.",
+    "Top with pork, shrimp and garlic.",
+    "Ladle broth over and add lime."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Bai Sach Chrouk",
+   "aliases": [
+    "Pork and rice"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "pork",
+    "grill"
+   ],
+   "spiceLevel": 0,
+   "description": "Cambodia's grilled coconut-marinated pork over broken rice with pickles.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Pork shoulder",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pickled vegetables",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Slice pork thin and marinate 30 minutes in coconut milk, garlic and fish sauce.",
+    "Grill for 4 minutes per side.",
+    "Serve over rice with pickles."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Cha Kreung Satrey",
+   "aliases": [
+    "Lemongrass chicken"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 2,
+   "description": "Stir-fried chicken with lemongrass paste and chilli.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken thigh",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pound lemongrass, garlic and chilli.",
+    "Stir-fry paste in oil for 2 minutes.",
+    "Add chicken and fish sauce and fry for 10 minutes."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Bai Cha",
+   "aliases": [
+    "Cambodian fried rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried rice with Chinese sausage, egg and vegetables.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Cooked rice",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chinese sausage",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry sausage for 3 minutes.",
+    "Add garlic and rice and fry for 5 minutes.",
+    "Push aside, scramble the eggs, mix and add soy sauce."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Samlor Kako",
+   "aliases": [
+    "Kakou stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Traditional Khmer stew with fish or pork, prahok, roasted rice and vegetables.",
+   "prepMin": 30,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pork belly",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Aubergine",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green papaya",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Roasted rice powder",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Prahok",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water spinach",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil pork with pounded lemongrass and prahok for 20 minutes.",
+    "Add aubergine and papaya and cook for 15 minutes.",
+    "Thicken with rice powder and add greens for 3 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Ngam Nguon",
+   "aliases": [
+    "Lemon chicken soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "chicken",
+    "soup"
+   ],
+   "spiceLevel": 0,
+   "description": "Clear chicken and lime soup with garlic and herbs.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Limes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Celery",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Herbs",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer chicken in 1.2 litres water with garlic for 30 minutes.",
+    "Add celery and fish sauce for 5 minutes.",
+    "Finish with lime juice and herbs."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Prahok Ktis",
+   "aliases": [
+    "Pork and fermented fish dip"
+   ],
+   "category": "side",
+   "tags": [
+    "pork",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Minced pork simmered in coconut milk with fermented fish paste, served with raw vegetables.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Minced pork",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Prahok",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetables",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry lemongrass and chilli for 2 minutes.",
+    "Add pork and prahok and cook for 6 minutes.",
+    "Add coconut milk and simmer for 10 minutes.",
+    "Serve with raw vegetables."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Num Pang",
+   "aliases": [
+    "Cambodian baguette sandwich"
+   ],
+   "category": "street",
+   "tags": [
+    "pork",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Baguette with pâté, pork, pickled carrot and cucumber, coriander and chilli.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Baguette",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Grilled pork",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pickled carrot",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Warm the baguettes for 3 minutes.",
+    "Fill with pork, pickles, cucumber and coriander.",
+    "Add chilli sauce."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Num Ansom",
+   "aliases": [
+    "Sticky rice cake"
+   ],
+   "category": "snack",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Glutinous rice and mung bean cakes steamed in banana leaf.",
+   "prepMin": 40,
+   "cookMin": 60,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Glutinous rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mung beans",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork fat",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak rice and beans for 4 hours.",
+    "Fill leaf parcels with rice, bean and pork.",
+    "Steam for 60 minutes."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Tuk Meric",
+   "aliases": [
+    "Lime pepper dip"
+   ],
+   "category": "side",
+   "tags": [
+    "quick"
+   ],
+   "spiceLevel": 1,
+   "description": "Classic Khmer dip of lime juice, salt and black pepper served with grilled meat and seafood.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lime",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Squeeze the limes into a small bowl.",
+    "Stir in salt, pepper and sugar until dissolved.",
+    "Serve at once with grilled meat or seafood."
+   ],
+   "kcalPerServing": 20
+  },
+  {
+   "name": "Sangkhya Lapov",
+   "aliases": [
+    "Pumpkin custard"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Coconut custard steamed inside a whole kabocha pumpkin.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Small pumpkin",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Palm sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cut lid and scoop seeds.",
+    "Whisk eggs, coconut milk and palm sugar.",
+    "Pour in and steam 40 minutes.",
+    "Cool and slice."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Kralan",
+   "aliases": [
+    "Bamboo sticky rice"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet glutinous rice with black beans and coconut milk, traditionally cooked in bamboo.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Glutinous rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black-eyed beans",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak rice and beans for 4 hours.",
+    "Mix with coconut milk, sugar and salt.",
+    "Pack into greased foil tubes or bamboo and steam for 60 minutes.",
+    "Slice to serve."
+   ],
+   "kcalPerServing": 320
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Sugarcane Juice",
+   "aliases": [
+    "Tuk ampov"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh pressed sugarcane juice over ice with a little lime.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Sugarcane stalks",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Press stalks.",
+    "Add lime juice.",
+    "Serve over ice."
+   ],
+   "kcalPerServing": 140
+  },
+  {
+   "name": "Iced Coffee Khmer",
+   "aliases": [
+    "Kafe tuk dak koh"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong coffee sweetened with condensed milk over ice.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 1,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Hot water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Condensed milk",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Brew strong coffee for 4 minutes.",
+    "Stir in condensed milk.",
+    "Pour over ice."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Coconut Shake",
+   "aliases": [
+    "Tuk dung"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Coconut milk and ice blended with sugar into a thick shake.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "cup",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend all until smooth.",
+    "Serve cold."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Banana Shake",
+   "aliases": [
+    "Kteh chek"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Banana, ice and sweetened milk blended thick.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Ripe bananas",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Condensed milk",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "cup",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Blend until smooth.",
+    "Serve cold."
+   ],
+   "kcalPerServing": 240
+  }
+ ]
+}

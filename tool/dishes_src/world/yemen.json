@@ -1,0 +1,858 @@
+{
+ "foods": [
+  {
+   "name": "Saltah",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 2,
+   "description": "National stew topped with fenugreek froth.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Fenugreek seeds",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer lamb 40 minutes.",
+    "Add vegetables 15 minutes.",
+    "Whip fenugreek and add."
+   ],
+   "kcalPerServing": 520,
+   "signature": true
+  },
+  {
+   "name": "Mandi",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "lamb",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Slow-cooked lamb with rice.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Basmati rice",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Mandi spice",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Raisins",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Season lamb.",
+    "Cook 90 minutes.",
+    "Cook rice 20 minutes."
+   ],
+   "kcalPerServing": 680
+  },
+  {
+   "name": "Fahsa",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 2,
+   "description": "Shredded beef stew.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Hilbeh",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer beef 45 minutes.",
+    "Shred.",
+    "Add."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Malawah",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "sweet",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Layered fried pastry served with honey.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ghee",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Honey",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix dough and rest 30 minutes.",
+    "Roll thin and brush with ghee, fold into layers.",
+    "Fry 3 minutes per side.",
+    "Serve with honey."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Shafut",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold yogurt over soft bread with herbs.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flatbread",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Plain yogurt",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green chili",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Tear the bread.",
+    "Mix yogurt with herbs, garlic and chili.",
+    "Pour over bread and rest 10 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Aseed",
+   "aliases": [
+    "Aseeda"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft wheat dough with butter and honey.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Wheat flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Honey",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the water.",
+    "Stir in flour 15 minutes until smooth and stiff.",
+    "Shape into a mound and make a well for butter and honey."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Fattah",
+   "aliases": [
+    "Fatta"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Torn bread layered with meat broth, bananas, honey and ghee.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flatbread",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Lamb",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Ghee",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bananas",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer lamb 30 minutes.",
+    "Layer torn bread with broth and meat.",
+    "Top with ghee and honey."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Bint al-Sahn",
+   "aliases": [
+    "Honey Cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Layered yeast pastry brushed with ghee and honey.",
+   "prepMin": 30,
+   "cookMin": 30,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ghee",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Honey",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black seeds",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough and rise 1 hour.",
+    "Roll thin, layer with ghee and bake at 190C for 25 minutes.",
+    "Brush with honey."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Haneeth",
+   "aliases": [
+    "Hanith"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Slow-roasted lamb wrapped and roasted underground with spices.",
+   "prepMin": 20,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 5,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Rub lamb with spices.",
+    "Wrap in foil.",
+    "Roast at 160C for 3 hours."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Jachnun",
+   "aliases": [
+    "Jahnun"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "comfort",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-baked rolled pastry served with grated tomato.",
+   "prepMin": 30,
+   "cookMin": 480,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Make dough, roll thin, brush with butter and roll up.",
+    "Bake at 100C for 8 hours.",
+    "Serve with grated tomato."
+   ],
+   "kcalPerServing": 410
+  },
+  {
+   "name": "Kubaneh",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "comfort",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Overnight-baked rich pull-apart bread.",
+   "prepMin": 30,
+   "cookMin": 480,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Knead dough and rise 1 hour.",
+    "Roll with butter and pack in a pot.",
+    "Bake at 110C overnight, 8 hours."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Masoub",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "sweet",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Bread and banana with honey and cream.",
+   "prepMin": 10,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Flatbread",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Bananas",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cream",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Tear and warm the bread 2 minutes.",
+    "Mash with bananas.",
+    "Top with honey and cream."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Bukhari Rice",
+   "aliases": [
+    "Rice Bukhari"
+   ],
+   "category": "rice",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Spiced rice with chicken and raisins.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Basmati rice",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Hawaij",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown chicken, add paste and spices.",
+    "Add rice, water and raisins.",
+    "Simmer 25 minutes."
+   ],
+   "kcalPerServing": 640
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Shahi Haleeb",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Milk tea with cardamom.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil tea with cardamom in 100 ml water 3 minutes.",
+    "Add milk and sugar.",
+    "Simmer 5 minutes."
+   ],
+   "kcalPerServing": 130,
+   "isHot": true
+  },
+  {
+   "name": "Qishr",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Coffee husk drink with ginger.",
+   "prepMin": 3,
+   "cookMin": 10,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Coffee husks",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil husks and ginger 8 minutes.",
+    "Strain.",
+    "Sweeten."
+   ],
+   "kcalPerServing": 40,
+   "isHot": true
+  },
+  {
+   "name": "Chai Adeni",
+   "aliases": [
+    "Adeni Tea"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Spiced milk tea from Aden.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil tea with cardamom 5 minutes.",
+    "Add milk and sugar.",
+    "Simmer 3 minutes."
+   ],
+   "kcalPerServing": 130,
+   "isHot": true
+  },
+  {
+   "name": "Qahwa Yemeni",
+   "aliases": [
+    "Yemeni Coffee"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Spiced coffee with ginger.",
+   "prepMin": 3,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil all 8 minutes.",
+    "Strain.",
+    "Serve."
+   ],
+   "kcalPerServing": 10,
+   "isHot": true
+  }
+ ]
+}

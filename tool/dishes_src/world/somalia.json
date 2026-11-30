@@ -1,0 +1,970 @@
+{
+ "foods": [
+  {
+   "name": "Bariis Iskukaris",
+   "aliases": [
+    "Bariis"
+   ],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "festive",
+    "lamb",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Spiced Somali rice cooked with lamb, raisins and cumin, the centrepiece of every celebration.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Basmati rice",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Raisins",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cardamom pods",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown the lamb in oil with onions for 10 minutes.",
+    "Add garlic, cumin, cardamom and 500 ml water and simmer for 40 minutes.",
+    "Add the rinsed rice, raisins and 600 ml water.",
+    "Cover and cook for 15 minutes until fluffy."
+   ],
+   "kcalPerServing": 640,
+   "signature": true
+  },
+  {
+   "name": "Canjeero",
+   "aliases": [
+    "Anjero",
+    "Laxoox"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Spongy fermented pancake served for breakfast with sesame oil and sugar or with stew.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Maize flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk flours, yeast, salt and water into a batter and rest for 1 hour.",
+    "Heat a nonstick pan and pour in a ladle of batter without flipping.",
+    "Cook for 2 minutes until holes appear and the top is set.",
+    "Serve warm with sugar and ghee."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Suqaar",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "grill",
+    "gluten-free"
+   ],
+   "spiceLevel": 1,
+   "description": "Small cubes of beef or camel sauteed quickly with onion, garlic, peppers and cumin.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cut the beef into small cubes.",
+    "Fry the onion in oil for 5 minutes.",
+    "Add the beef and garlic and sear for 8 minutes.",
+    "Add peppers, tomato and cumin and cook for 7 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Sambusa",
+   "aliases": [
+    "Sambuusa"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Crisp triangular pastries filled with spiced minced meat, onion and leek.",
+   "prepMin": 40,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Spring roll pastry",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Leek",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook mince with onion, leek, cumin and chilli for 10 minutes and cool.",
+    "Fold pastry strips around the filling into triangles.",
+    "Deep fry at 180C for 4 minutes per batch until golden."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Muqmad",
+   "aliases": [
+    "Oodkac"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Preserved dried beef or camel strips cooked in ghee, eaten with bread or rice.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Ghee",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Slice the dried meat thinly and soak for 15 minutes.",
+    "Melt ghee and fry the meat for 15 minutes.",
+    "Add garlic, cumin and pepper and cook 5 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Maraq Digaag",
+   "aliases": [
+    "Maraq"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Somali chicken soup with potatoes, carrots and warming spices.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 5,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Brown the chicken with onion and garlic for 8 minutes.",
+    "Add water and cumin and simmer for 25 minutes.",
+    "Add potatoes and carrots and cook 15 minutes more."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Hilib Ari",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "goat",
+    "grill",
+    "gluten-free"
+   ],
+   "spiceLevel": 1,
+   "description": "Roast goat meat, a Somali feast dish served with rice or bread.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Goat meat",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rub the goat with garlic, cumin, turmeric and oil.",
+    "Add onion and 200 ml water in a roasting tray and cover.",
+    "Roast at 170C for 2 hours until tender."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Baasto Soomaali",
+   "aliases": [
+    "Somali pasta"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Spaghetti served with a spiced minced beef sauce, a legacy of Italian influence, often with banana.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Spaghetti",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Banana",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil spaghetti for 10 minutes and drain.",
+    "Cook mince with onion and cumin for 12 minutes.",
+    "Stir in tomato paste and 100 ml water and simmer 8 minutes.",
+    "Serve over pasta with sliced banana."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Fuul",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "vegetarian",
+    "vegan"
+   ],
+   "spiceLevel": 1,
+   "description": "Stewed fava beans with onion, tomato and spices, served with bread.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fava beans",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onion and garlic for 5 minutes.",
+    "Add tomato and cumin and cook 8 minutes.",
+    "Add beans with 150 ml water and simmer 15 minutes."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Xalwo",
+   "aliases": [
+    "Halwa"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Sticky Somali sweet made with sugar, cornstarch, ghee, cardamom and nutmeg.",
+   "prepMin": 10,
+   "cookMin": 45,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Sugar",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cornflour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ghee",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 700,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil water and sugar for 10 minutes.",
+    "Whisk in cornflour dissolved in water and stir 20 minutes.",
+    "Add ghee, cardamom and nutmeg and stir 10 minutes until glossy.",
+    "Pour into a tray and cool for 1 hour."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Mandazi Soomaali",
+   "aliases": [
+    "Maandazi"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Lightly sweet, cardamom-scented fried dough eaten with tea.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yeast",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix flour, sugar, yeast, cardamom and milk into a dough and rest for 45 minutes.",
+    "Roll out and cut into triangles.",
+    "Fry at 170C for 3 minutes per side."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Bur Katiko",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "baked",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Small sweet Somali tea-time biscuits.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rub butter into flour and sugar.",
+    "Add egg and form a dough.",
+    "Cut into shapes and bake at 180C for 18 minutes."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Kimis",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Somali sorghum or flour flatbread, torn up and mixed with stew or sugar and ghee.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 180,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ghee",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Knead flour, water and salt for 5 minutes and rest 20 minutes.",
+    "Roll thin rounds.",
+    "Cook on a hot griddle for 2 minutes per side and brush with ghee."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Shuuro",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Cooked cornmeal mixed with ghee and sesame oil, a traditional rural staple.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Maize flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ghee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil water and whisk in maize flour.",
+    "Cook 20 minutes stirring.",
+    "Fold in ghee and sugar."
+   ],
+   "kcalPerServing": 330
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Shaah Somali",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet spiced tea with cardamom, cinnamon and cloves.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cardamom pods",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil water with spices for 5 minutes.",
+    "Add tea and simmer for 3 minutes.",
+    "Add milk and sugar, simmer for 2 minutes and strain."
+   ],
+   "kcalPerServing": 90,
+   "isHot": true
+  },
+  {
+   "name": "Qaxwo",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Somali spiced coffee brewed with ginger and cardamom.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cardamom pods",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil water with ginger and cardamom for 3 minutes.",
+    "Add coffee and simmer 5 minutes.",
+    "Strain and serve."
+   ],
+   "kcalPerServing": 20,
+   "isHot": true
+  },
+  {
+   "name": "Caano Geel",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Camel milk served fresh and chilled.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Camel milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dates",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Chill the milk for 1 hour.",
+    "Serve with dates and cardamom."
+   ],
+   "kcalPerServing": 150,
+   "isHot": false
+  }
+ ]
+}

@@ -1,0 +1,948 @@
+{
+ "foods": [
+  {
+   "name": "Nsima",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "gluten-free",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick maize porridge, the national staple.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Maize flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil water.",
+    "Add flour and stir for 15 minutes."
+   ],
+   "kcalPerServing": 230,
+   "signature": true
+  },
+  {
+   "name": "Chambo with Tomato",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish"
+   ],
+   "spiceLevel": 1,
+   "description": "Lake Malawi chambo fish simmered in tomato.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chambo or tilapia",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onion 5 minutes.",
+    "Add tomatoes 8 minutes.",
+    "Add fish and cook for 12 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Kondowole with Ndiwo",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Cassava stiff porridge with vegetables.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cassava flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pumpkin leaves",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Groundnut flour",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cook leaves 15 minutes with groundnut flour.",
+    "Stir cassava into boiling water 12 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Mandasi",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Malawian doughnuts.",
+   "prepMin": 40,
+   "cookMin": 10,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Prove 30 minutes.",
+    "Fry 3 minutes per side."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Ndiwo ya Masamba",
+   "aliases": [
+    "Chibwabwa"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Pumpkin leaves or greens cooked with tomato and onion, the everyday relish for nsima.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pumpkin leaves or greens",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry the onion in oil for 4 minutes.",
+    "Add tomato and cook for 5 minutes.",
+    "Add greens and cook for 10 minutes until tender."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Usipa",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Tiny dried Lake Malawi sardines fried with tomato and onion.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried usipa fish",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak the fish in warm water for 10 minutes and drain.",
+    "Fry onion and chilli for 4 minutes, add tomato and cook for 5 minutes.",
+    "Add the fish and cook for 6 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Nyama ya Mbuzi",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "goat"
+   ],
+   "spiceLevel": 1,
+   "description": "Goat stew simmered with onion and tomato.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Goat meat",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown the goat in oil for 10 minutes.",
+    "Add onion, garlic and tomato and cook for 5 minutes.",
+    "Add water to cover and simmer for 1 hour 15 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Nyama ya Ng'ombe",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Beef stewed with tomato and onion and served with nsima.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown the beef for 10 minutes.",
+    "Add onion, tomato and garlic and cook for 5 minutes.",
+    "Cover with water and simmer for 1 hour 15 minutes."
+   ],
+   "kcalPerServing": 440
+  },
+  {
+   "name": "Kachasu Chicken Stew",
+   "aliases": [
+    "Nkhuku"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Village-style chicken stewed with tomato and chilli.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown the chicken for 8 minutes.",
+    "Add onion, chilli and tomato and cook for 5 minutes.",
+    "Add a cup of water and simmer for 35 minutes."
+   ],
+   "kcalPerServing": 410
+  },
+  {
+   "name": "Nsima ndi Nkhuku",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Free-range chicken in tomato gravy served with a mound of nsima.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Maize flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer chicken with onion and tomato for 45 minutes.",
+    "Boil 800 ml water, stir in flour and cook for 10 minutes to a stiff paste.",
+    "Serve nsima with chicken."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Chikanda",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 1,
+   "description": "Northern Malawian \"African polony\" made from wild orchid tubers and groundnuts.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Orchid tuber flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Groundnut flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix the flours with water and spices.",
+    "Cook over low heat for 30 minutes, stirring, until thick.",
+    "Cool until set and slice."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Nkhwani",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Pumpkin leaves cooked with groundnut flour.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pumpkin leaves",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Groundnut flour",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onion and tomato for 5 minutes.",
+    "Add leaves and cook for 10 minutes.",
+    "Stir in groundnut flour and cook for 5 minutes."
+   ],
+   "kcalPerServing": 140
+  },
+  {
+   "name": "Mbatata",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled or roasted sweet potato, a common snack and breakfast.",
+   "prepMin": 5,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sweet potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Wash the sweet potatoes.",
+    "Boil for 25 minutes until soft.",
+    "Peel and serve warm."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Maize Cobs Roasted",
+   "aliases": [
+    "Chimanga"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "street-food",
+    "grill"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh maize roasted over charcoal and sold at roadsides.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fresh maize cobs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Roast the cobs over hot coals for 15 minutes, turning.",
+    "Rub with lime and salt.",
+    "Serve hot."
+   ],
+   "kcalPerServing": 160
+  },
+  {
+   "name": "Chips Mayai",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried potato chips cooked into an omelette, sold at street stalls.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry the potato chips for 10 minutes until golden.",
+    "Beat eggs and pour over the chips in a pan.",
+    "Cook for 3 minutes per side."
+   ],
+   "kcalPerServing": 550
+  },
+  {
+   "name": "Zitumbuwa",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried banana fritters.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ripe bananas",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mash the bananas with flour and sugar into a thick batter.",
+    "Fry spoonfuls for 3 minutes per side.",
+    "Serve warm."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Phala",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin maize porridge eaten for breakfast with sugar or peanut butter.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Maize flour",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix the flour with cold water into a paste.",
+    "Boil the remaining water and stir in the paste.",
+    "Cook for 15 minutes, then sweeten."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Mgaiwa Porridge",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Whole-grain maize porridge.",
+   "prepMin": 5,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Whole maize flour",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk flour into cold water.",
+    "Bring to a boil and simmer for 20 minutes.",
+    "Stir in milk and sugar."
+   ],
+   "kcalPerServing": 190
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Thobwa",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Non-alcoholic fermented maize drink.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Maize flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook flour for 15 minutes.",
+    "Cool and sweeten."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false,
+   "category": "drink"
+  },
+  {
+   "name": "Malawi Tea",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Milky tea.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Tea",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Brew the tea in hot water for 4 minutes.",
+    "Add warm milk and sugar and stir."
+   ],
+   "kcalPerServing": 60,
+   "isHot": true,
+   "category": "drink"
+  }
+ ]
+}

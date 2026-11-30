@@ -1,0 +1,822 @@
+{
+ "foods": [
+  {
+   "name": "Pepe Soup",
+   "aliases": [
+    "Peppersoup"
+   ],
+   "category": "soup",
+   "tags": [
+    "spicy",
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 3,
+   "description": "Fiery West and Central African broth of chicken in pepper soup spice, ginger and scent leaf.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pepper soup spice mix",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Basil leaves",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Season chicken with salt and half the spice mix and rest for 10 minutes.",
+    "Put chicken, onion, ginger and 1.2 litres water in a pot and boil for 15 minutes.",
+    "Add the remaining spice and chopped scotch bonnet and simmer for 25 minutes.",
+    "Stir in basil and cook 3 minutes before serving."
+   ],
+   "kcalPerServing": 310,
+   "signature": true
+  },
+  {
+   "name": "Succotash",
+   "aliases": [
+    "Succotash"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Equatorial Guinean stew of corn, beans and vegetables cooked in palm oil.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried beans, soaked",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sweet corn kernels",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the soaked beans for 30 minutes until nearly tender.",
+    "Fry onion and tomato in palm oil for 6 minutes.",
+    "Add beans with their liquid and the corn.",
+    "Simmer for 15 minutes and season with salt."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Bananas in Peanut Sauce",
+   "aliases": [
+    "Plátanos en Salsa de Cacahuete"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Green bananas simmered in a thick peanut and tomato sauce.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green bananas",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Peel the bananas and boil for 15 minutes.",
+    "Fry onion, tomato and chilli in palm oil for 8 minutes.",
+    "Stir peanut butter into 300 ml hot water and add to the pan.",
+    "Add bananas and simmer for 12 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Grilled Fish with Plantain",
+   "aliases": [
+    "Pescado a la Parrilla con Plátano"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Whole fish grilled over charcoal and served with fried ripe plantain.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Whole tilapia or snapper",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ripe plantain",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Score the fish and rub with garlic, lime juice and salt, resting 15 minutes.",
+    "Grill over hot coals 8 minutes per side.",
+    "Slice plantain and fry in oil 3 minutes per side.",
+    "Serve together."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Cassava Leaf Stew",
+   "aliases": [
+    "Saka-saka"
+   ],
+   "category": "stew",
+   "tags": [
+    "healthy",
+    "spicy"
+   ],
+   "spiceLevel": 1,
+   "description": "Pounded cassava leaves simmered in palm oil with smoked fish and onion.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cassava leaves, chopped",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked fish",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the cassava leaves in water for 30 minutes and drain.",
+    "Fry onion in palm oil 5 minutes.",
+    "Add leaves, flaked smoked fish, chilli and 200 ml water.",
+    "Simmer for 25 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Fufu de Yuca",
+   "aliases": [
+    "Cassava Fufu"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "gluten-free",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Smooth stretchy dough of boiled and pounded cassava eaten with soups and stews.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cassava, peeled",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cut cassava into chunks and boil for 25 minutes until very soft.",
+    "Drain, reserving some water.",
+    "Pound or process with a splash of cooking water until elastic.",
+    "Shape into balls and serve warm."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Plátanos Fritos",
+   "aliases": [
+    "Fried Plantains"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "fried",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Slices of ripe plantain fried until caramelised at the edges.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ripe plantains",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Peel plantains and slice diagonally 1 cm thick.",
+    "Heat oil to medium-high.",
+    "Fry slices 3 minutes per side until deep golden.",
+    "Drain on paper and salt lightly."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Sopa de Cacahuete",
+   "aliases": [
+    "Peanut Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "comfort",
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken and peanut soup with tomato and chilli, served with rice or fufu.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer chicken with onion and salt in 1 litre water for 20 minutes.",
+    "Blend tomatoes with chilli and add to the pot.",
+    "Whisk peanut butter with a ladle of broth and stir in.",
+    "Simmer 20 minutes until thick."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Bobolo",
+   "aliases": [
+    "Fermented Cassava Sticks"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegan",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Fermented cassava paste wrapped in leaves and steamed into firm sticks.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Fermented cassava paste",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix the paste with salt.",
+    "Shape into logs about 20 cm long.",
+    "Wrap tightly in softened banana leaves and tie.",
+    "Steam for 60 minutes and slice to serve."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Pescado a la Plancha",
+   "aliases": [
+    "Grilled Fish"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood",
+    "grill",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Whole fish seasoned with garlic, lemon and pepper and grilled on a hot plate.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Whole tilapia or snapper",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Score the fish and rub with crushed garlic, chilli, lemon juice and salt.",
+    "Rest for 10 minutes.",
+    "Grill or griddle in oil for 7 minutes per side until the flesh flakes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Chicken in Palm Nut Sauce",
+   "aliases": [
+    "Pollo en Salsa de Palma"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken stewed in thick palm nut pulp with tomato and chilli.",
+   "prepMin": 15,
+   "cookMin": 55,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Palm nut cream",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown chicken with onion for 8 minutes.",
+    "Add chopped tomato, chilli, salt and cook 5 minutes.",
+    "Pour in palm nut cream and 200 ml water.",
+    "Simmer 35 minutes until thick."
+   ],
+   "kcalPerServing": 480
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Sugar Cane Juice",
+   "aliases": [
+    "Jugo de Caña"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Freshly pressed sugar cane juice served over ice with a squeeze of lime.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Sugar cane stalks",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Peel cane and cut into short pieces.",
+    "Press or blend with 100 ml water and strain.",
+    "Serve over ice with lime juice."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  },
+  {
+   "name": "Hibiscus Tea",
+   "aliases": [
+    "Té de Hibisco"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Tart ruby infusion of dried hibiscus flowers, sweetened with sugar.",
+   "prepMin": 3,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried hibiscus flowers",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ginger",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil water with ginger for 3 minutes.",
+    "Add hibiscus and steep 7 minutes.",
+    "Strain and sweeten."
+   ],
+   "kcalPerServing": 50,
+   "isHot": true
+  },
+  {
+   "name": "Coconut Water",
+   "aliases": [
+    "Agua de Coco"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh water from a young green coconut served chilled.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Young green coconut",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "slice",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cut the top off the coconut.",
+    "Pour into a glass over ice.",
+    "Add a slice of lime."
+   ],
+   "kcalPerServing": 45,
+   "isHot": false
+  },
+  {
+   "name": "Ginger Drink",
+   "aliases": [
+    "Jengibre"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan",
+    "spicy"
+   ],
+   "spiceLevel": 1,
+   "description": "Spicy-sweet chilled ginger infusion with lemon.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fresh ginger",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Grate the ginger and simmer in water for 10 minutes.",
+    "Strain and stir in sugar and lemon juice.",
+    "Chill for at least 1 hour."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  }
+ ]
+}

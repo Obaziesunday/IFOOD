@@ -1,0 +1,676 @@
+{
+ "foods": [
+  {
+   "name": "'Ota 'Ika",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "fish",
+    "healthy",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Raw fish marinated in lime and coconut milk.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Limes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cube the fish.",
+    "Marinate in lime juice for 30 minutes.",
+    "Mix with coconut milk and vegetables."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Lu Sipi",
+   "aliases": [
+    "Lamb in Taro Leaves"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Lamb and onion baked in taro leaves with coconut cream.",
+   "prepMin": 30,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Taro leaves",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Season lamb with onion and salt.",
+    "Wrap in taro leaves in foil packets with coconut cream.",
+    "Bake at 180C for 90 minutes."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Oka",
+   "aliases": [
+    "Oka Ika"
+   ],
+   "category": "salad",
+   "tags": [
+    "fish",
+    "seafood",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Raw fish cured in lime juice and mixed with coconut cream and vegetables.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fresh tuna",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Lime juice",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cube the fish.",
+    "Cure in the lime juice for 15 minutes.",
+    "Fold in the diced vegetables, coconut cream and salt.",
+    "Chill 10 minutes."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Faikakai Topai",
+   "aliases": [
+    "Tongan Dumplings"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet dumplings in coconut caramel sauce.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix flour, baking powder and water into a dough.",
+    "Boil sugar, coconut cream and water 8 minutes.",
+    "Drop in dough pieces and simmer 15 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Pua'a Tunu",
+   "aliases": [
+    "Roast Pork"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "party",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Whole pig roasted over coals for feasts.",
+   "prepMin": 60,
+   "cookMin": 180,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Pork shoulder",
+     "amount": 2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Salt",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rub the pork with salt, garlic and soy.",
+    "Roast at 160C for 3 hours, basting.",
+    "Rest 15 minutes and carve."
+   ],
+   "kcalPerServing": 700
+  },
+  {
+   "name": "Kapisi Pulu",
+   "aliases": [
+    "Corned Beef Cabbage"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Cabbage cooked with corned beef and coconut cream.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cabbage",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Corned beef",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Saute onion 5 minutes.",
+    "Add corned beef and cabbage and cook 10 minutes.",
+    "Add coconut cream and simmer 8 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Lu Pulu",
+   "aliases": [
+    "Corned Beef in Taro"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Corned beef baked in taro leaves with coconut cream.",
+   "prepMin": 25,
+   "cookMin": 75,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Corned beef",
+     "amount": 2,
+     "unit": "can",
+     "aisle": "meat"
+    },
+    {
+     "name": "Taro leaves",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Pack corned beef and onion into taro leaves.",
+    "Add coconut cream and wrap in foil.",
+    "Bake at 180C for 75 minutes."
+   ],
+   "kcalPerServing": 480,
+   "signature": true
+  },
+  {
+   "name": "Sapasui",
+   "aliases": [
+    "Tongan Chop Suey"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Glass noodles stir-fried with beef and vegetables.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Glass noodles",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak noodles 15 minutes.",
+    "Fry beef with garlic 8 minutes.",
+    "Add vegetables, noodles, soy and water and cook 10 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Keke Isite",
+   "aliases": [
+    "Tongan Donuts"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried yeast donut balls.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead dough and rise 1 hour.",
+    "Shape balls and rest 20 minutes.",
+    "Fry 3 minutes per side."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Ufi",
+   "aliases": [
+    "Boiled Yam"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled yam served with roast pork or lu.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Yam",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Butter",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Peel and cut the yam into chunks.",
+    "Boil in salted water 25 to 30 minutes until tender.",
+    "Drain and toss with butter."
+   ],
+   "kcalPerServing": 260
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Coconut Water",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh coconut water drunk chilled.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Green coconuts",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Chill the coconuts.",
+    "Open the tops and pour into glasses with ice.",
+    "Add lime."
+   ],
+   "kcalPerServing": 50,
+   "isHot": false
+  },
+  {
+   "name": "Lemon Leaf Tea",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Fragrant tea made by steeping fresh lemon leaves.",
+   "prepMin": 3,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Fresh lemon leaves",
+     "amount": 10,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rinse the leaves.",
+    "Boil the water and steep the leaves 8 minutes.",
+    "Strain and sweeten with honey."
+   ],
+   "kcalPerServing": 30,
+   "isHot": true
+  },
+  {
+   "name": "Otai",
+   "aliases": [
+    "Watermelon Coconut Drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Refreshing blend of watermelon, coconut and lime.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Watermelon",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime juice",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Scoop watermelon flesh and blend until smooth.",
+    "Stir in coconut milk, lime and sugar.",
+    "Chill for 30 minutes and serve over ice."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  }
+ ]
+}

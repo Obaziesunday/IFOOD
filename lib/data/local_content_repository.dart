@@ -8,6 +8,7 @@ import '../models/filters.dart';
 import '../models/page.dart';
 import '../models/pantry.dart';
 import '../models/recipe.dart';
+import 'catalog_mapper.dart';
 import 'content_repository.dart';
 import 'request_store.dart';
 
@@ -63,8 +64,8 @@ class LocalContentRepository extends ContentRepository {
       return Recipe.fromJson(m);
     }
 
-    // Only Signature countries have recipe files; every other country shows "Coming Soon"
-    // (skipping the fetch avoids hundreds of missing-file requests on the web).
+    // The 10 launch countries have curated recipe files; every country's other dishes
+    // come from dishes.json (one file, every dish, no cap).
     final curated = (await countries()).any((c) => c.id == cid && c.signature);
     final foods = (!curated ? const [] : (await _json('assets/data/recipes/$cid.json', const [])) as List)
         .whereType<Map>()
@@ -74,10 +75,40 @@ class LocalContentRepository extends ContentRepository {
         .whereType<Map>()
         .map((e) => sig(e, RecipeKind.drink))
         .toList();
-    // Signature-only rule: only verified Signature recipes ship. Unverified community
-    // drafts live in tool/unverified_catalog and are never loaded.
-    _foods[cid] = foods.where((r) => r.isSignature).toList();
-    _drinks[cid] = drinks.where((r) => r.isSignature).toList();
+    final dishes = (await _dishes())[cid] ?? const [];
+    _foods[cid] = [...foods, ...dishes.where((r) => !r.isDrink)];
+    _drinks[cid] = [...drinks, ...dishes.where((r) => r.isDrink)];
+    _sortSignatureFirst(_foods[cid]!);
+  }
+
+  static void _sortSignatureFirst(List<Recipe> l) {
+    final sig = l.where((r) => r.isSignature).toList();
+    final rest = l.where((r) => !r.isSignature).toList();
+    l
+      ..clear()
+      ..addAll(sig)
+      ..addAll(rest);
+  }
+
+  Map<String, List<Recipe>>? _dishMap;
+  Future<Map<String, List<Recipe>>>? _dishLoading;
+
+  /// assets/data/dishes.json grouped by country (loaded once, lazily).
+  Future<Map<String, List<Recipe>>> _dishes() {
+    if (_dishMap != null) return Future.value(_dishMap!);
+    return _dishLoading ??= () async {
+      final raw = await _json('assets/data/dishes.json', const []);
+      final videos = await _videoMap();
+      final out = <String, List<Recipe>>{};
+      for (final e in (raw as List).whereType<Map>()) {
+        final m = Map<String, dynamic>.from(e);
+        final v = videos[m['id']];
+        if (v != null) m['video'] = v;
+        final cid = '${m['countryId']}';
+        (out[cid] ??= []).add(communityFromCatalog(cid, m, drink: m['drink'] == true));
+      }
+      return _dishMap = out;
+    }();
   }
 
   @override
@@ -125,8 +156,8 @@ class LocalContentRepository extends ContentRepository {
       out.addAll(drinks ? _drinks[id]! : _foods[id]!);
     }
     if (q.countryId == null) {
-      // Interleave: all signatures first, then community.
-      out.sort((a, b) => (a.isSignature ? 0 : 1).compareTo(b.isSignature ? 0 : 1));
+      // Every country's Signature dishes first.
+      _sortSignatureFirst(out);
     }
     return out;
   }

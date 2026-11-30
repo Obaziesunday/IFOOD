@@ -1,0 +1,933 @@
+{
+ "foods": [
+  {
+   "name": "Attiéké with Grilled Fish",
+   "aliases": [
+    "Attieke poisson"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "grill",
+    "healthy"
+   ],
+   "spiceLevel": 2,
+   "description": "Fermented cassava couscous served with grilled fish, tomato and onion relish.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Attiéké",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Whole fish",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Season the fish with salt and chilli and grill for 12 minutes per side.",
+    "Steam the attiéké for 10 minutes.",
+    "Mix chopped onion, tomato and lime for the relish.",
+    "Serve all together."
+   ],
+   "kcalPerServing": 520,
+   "signature": true
+  },
+  {
+   "name": "Kedjenou",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 2,
+   "description": "Chicken slow-cooked in its own juices with vegetables in a sealed pot.",
+   "prepMin": 20,
+   "cookMin": 75,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggplant",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Put all ingredients in a heavy pot with a tight lid.",
+    "Cook on low heat for 60 minutes, shaking the pot every 10 minutes.",
+    "Cook for 15 minutes longer with the lid off to thicken.",
+    "Serve with rice or attiéké."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Sauce Graine",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 2,
+   "description": "Chicken stewed in rich palm nut sauce served with rice.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Palm nut cream",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken pieces",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown the chicken with onion for 10 minutes.",
+    "Add tomato and chilli and cook for 5 minutes.",
+    "Add the palm nut cream and 300 ml water and simmer for 45 minutes.",
+    "Serve with rice."
+   ],
+   "kcalPerServing": 610
+  },
+  {
+   "name": "Foutou Banane",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "comfort",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Pounded plantain and cassava dumplings served with soup.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green plantains",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cassava",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil plantains and cassava for 25 minutes until soft.",
+    "Pound or process with a little water until smooth and elastic.",
+    "Shape into balls and serve with groundnut or palm soup."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Poulet Braisé",
+   "aliases": [
+    "Chicken braisé"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "grill"
+   ],
+   "spiceLevel": 2,
+   "description": "Whole chicken marinated with onion and chilli and grilled over charcoal, served at maquis restaurants.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Whole chicken",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Split the chicken open and marinate with onion, garlic, chilli, oil and salt for 1 hour.",
+    "Grill over medium coals for 35 to 40 minutes, turning often.",
+    "Serve with onion and tomato salad and attiéké."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Garba",
+   "aliases": [
+    "Attiéké and fried tuna"
+   ],
+   "category": "street",
+   "tags": [
+    "fish",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "A street food of attiéké served with fried tuna, onion and chilli, popular in Abidjan.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Attiéké",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tuna steak",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry seasoned tuna in oil for 6 minutes per side.",
+    "Warm the attiéké.",
+    "Serve with chopped onion, tomato and chilli."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Sauce Arachide",
+   "aliases": [
+    "Peanut sauce"
+   ],
+   "category": "stew",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Peanut-based stew cooked with chicken or beef and tomato.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Peanut paste",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown the chicken for 8 minutes.",
+    "Add onion and tomato and cook 6 minutes.",
+    "Stir in peanut paste and 500 ml water.",
+    "Simmer for 30 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Riz Gras",
+   "aliases": [
+    "Ivorian jollof rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "chicken",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Rice cooked in a tomato and onion broth with meat, a festive staple.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken pieces",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry chicken in oil for 8 minutes.",
+    "Add onion, tomato and paste and cook 10 minutes.",
+    "Add 500 ml water and rice.",
+    "Cover and cook for 25 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Placali",
+   "aliases": [
+    "Cassava paste"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegan",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "A smooth fermented cassava paste eaten with sauce graine or gombo.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cassava dough",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Mix cassava dough with cold water until smooth.",
+    "Cook over medium heat for 15 minutes while stirring constantly until thick and translucent."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Sauce Gombo",
+   "aliases": [
+    "Okra sauce"
+   ],
+   "category": "stew",
+   "tags": [
+    "fish",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Slimy okra sauce cooked with smoked fish and palm oil.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Okra",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked fish",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Slice the okra.",
+    "Fry onion in palm oil for 5 minutes.",
+    "Add okra, fish and 300 ml water.",
+    "Simmer for 25 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Aloko",
+   "aliases": [
+    "Fried plantain",
+    "Alloco"
+   ],
+   "category": "street",
+   "tags": [
+    "vegan",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Ripe plantain fried in palm oil, often served with grilled fish or spicy tomato sauce.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ripe plantains",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Peel plantains and cut into slices.",
+    "Fry in hot oil for 3 to 4 minutes per side.",
+    "Drain and serve with a chilli tomato sauce."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Foufou de Banane",
+   "aliases": [
+    "Banana fufu"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegan",
+    "gluten-free",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled and pounded plantain and cassava dough served with sauces.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green plantains",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cassava",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil plantains and cassava for 25 minutes.",
+    "Pound together until smooth and stretchy.",
+    "Shape into balls."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Poisson Braisé",
+   "aliases": [
+    "Grilled fish"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "grill"
+   ],
+   "spiceLevel": 2,
+   "description": "Whole fish marinated in onion, garlic and chilli and grilled, served with attiéké.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Whole tilapia",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Marinate fish in onion, garlic, chilli, lime and salt for 20 minutes.",
+    "Grill for 10 to 12 minutes per side."
+   ],
+   "kcalPerServing": 320
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Bissap",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Hibiscus flower drink with mint.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried hibiscus",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 6,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer hibiscus in water for 10 minutes.",
+    "Strain, stir in sugar and mint.",
+    "Chill for 2 hours before serving."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  },
+  {
+   "name": "Gnamakoudji",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet ginger drink popular in West Africa.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Ginger",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 5,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pineapple",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blend ginger and pineapple with water.",
+    "Strain and sweeten.",
+    "Chill for 1 hour and serve cold."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Jus de Gingembre",
+   "aliases": [
+    "Ginger juice"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 1,
+   "description": "Strong ginger juice sweetened with sugar, a daily Ivorian refreshment.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Fresh ginger",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blend ginger with half the water.",
+    "Strain, add remaining water, sugar and lemon juice.",
+    "Chill for 1 hour."
+   ],
+   "kcalPerServing": 60,
+   "isHot": false
+  },
+  {
+   "name": "Jus de Baobab",
+   "aliases": [
+    "Bouye"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy drink made from baobab fruit pulp, sugar and milk or water.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Baobab pulp",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Dissolve baobab pulp in water.",
+    "Strain and sweeten.",
+    "Chill for 1 hour."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  },
+  {
+   "name": "Jus de Foléré",
+   "aliases": [
+    "Hibiscus drink"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled infusion of dried hibiscus flavoured with mint and ginger.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried hibiscus petals",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil water and steep hibiscus and ginger for 10 minutes.",
+    "Strain and sweeten.",
+    "Chill 2 hours."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  }
+ ]
+}

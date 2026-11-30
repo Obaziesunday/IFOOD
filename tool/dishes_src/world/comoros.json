@@ -1,0 +1,680 @@
+{
+ "foods": [
+  {
+   "name": "Langouste à la Vanille",
+   "aliases": [
+    "Vanilla lobster"
+   ],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "impressive"
+   ],
+   "spiceLevel": 1,
+   "description": "Spiny lobster simmered in vanilla-scented coconut cream, a signature of the Comoros.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Spiny lobster",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vanilla pod",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion and garlic 4 minutes.",
+    "Add coconut milk and split vanilla pod and simmer 5 minutes.",
+    "Add lobster pieces and cook 12 minutes.",
+    "Finish with lime."
+   ],
+   "kcalPerServing": 520,
+   "signature": true
+  },
+  {
+   "name": "Poulet au Coco",
+   "aliases": [
+    "Coconut chicken"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken simmered in coconut milk with ginger, garlic and cloves.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cloves",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown chicken 8 minutes.",
+    "Add onion, garlic, ginger, cloves and coconut milk.",
+    "Simmer 35 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Mataba",
+   "aliases": [
+    "Cassava leaves in coconut"
+   ],
+   "category": "stew",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Pounded cassava leaves cooked with coconut milk and meat or fish.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cassava leaves",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil leaves 30 minutes.",
+    "Fry beef, onion, garlic.",
+    "Add leaves and coconut milk, simmer 30 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Pilao",
+   "aliases": [
+    "Comorian pilau"
+   ],
+   "category": "rice",
+   "tags": [
+    "festive",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Spiced rice with beef, cardamom, cinnamon and cloves, served at weddings.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cloves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown beef with onions 12 minutes.",
+    "Add spices and 1 litre water, simmer 25 minutes.",
+    "Add rice and cook 20 minutes."
+   ],
+   "kcalPerServing": 600
+  },
+  {
+   "name": "Ntsambu",
+   "aliases": [
+    "Breadfruit and meat",
+    "Ntsambou"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Cassava or breadfruit simmered with coconut milk and fish.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Breadfruit",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fish",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cube breadfruit.",
+    "Simmer with coconut milk 25 minutes.",
+    "Add fish 10 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Mkatra Foutra",
+   "aliases": [
+    "Comorian coconut bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Slightly sweet yeast bread with coconut milk.",
+   "prepMin": 90,
+   "cookMin": 25,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead dough, prove 60 minutes.",
+    "Bake 25 minutes at 190C."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Bananas in Coconut Milk",
+   "aliases": [
+    "Ndizi na nazi"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Plantains simmered in sweet coconut milk.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plantains",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Slice plantains.",
+    "Simmer with coconut milk 15 minutes.",
+    "Sweeten."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Sambusa",
+   "aliases": [
+    "Comorian samosa"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Triangular pastries with spiced meat.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Samosa pastry",
+     "amount": 20,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook beef with onion and cumin 10 minutes.",
+    "Fill and fold pastry.",
+    "Fry 3 minutes."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Brochette de Poulpe",
+   "aliases": [
+    "Octopus skewers"
+   ],
+   "category": "street",
+   "tags": [
+    "seafood",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Marinated octopus grilled on skewers.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Octopus",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil octopus 35 minutes.",
+    "Marinate.",
+    "Grill 8 minutes."
+   ],
+   "kcalPerServing": 290
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Maji ya Nazi",
+   "aliases": [
+    "Fresh coconut water"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled water from young coconuts.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Young coconuts",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Open coconuts.",
+    "Pour over ice.",
+    "Add lime."
+   ],
+   "kcalPerServing": 60
+  },
+  {
+   "name": "Ginger Spice Tea",
+   "aliases": [
+    "Spiced tea"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "spicy"
+   ],
+   "spiceLevel": 1,
+   "description": "Hot tea with ginger, cloves and cardamom.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ginger",
+     "amount": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil spices 5 minutes.",
+    "Add tea 3 minutes.",
+    "Strain."
+   ],
+   "kcalPerServing": 60
+  },
+  {
+   "name": "Vanilla Milk",
+   "aliases": [
+    "Lait à la vanille"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm milk scented with Comorian vanilla.",
+   "prepMin": 3,
+   "cookMin": 8,
+   "servings": 2,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vanilla pod",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat milk with pod 8 minutes.",
+    "Sweeten."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Lemongrass Tea",
+   "aliases": [
+    "Thé de citronnelle"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Herbal tea of fresh lemongrass.",
+   "prepMin": 3,
+   "cookMin": 8,
+   "servings": 2,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Lemongrass",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil lemongrass 8 minutes.",
+    "Strain and sweeten."
+   ],
+   "kcalPerServing": 20
+  }
+ ]
+}

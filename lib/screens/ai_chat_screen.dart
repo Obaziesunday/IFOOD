@@ -1,5 +1,8 @@
+import 'dart:convert';
+
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import '../core/design.dart';
 import '../core/l10n.dart';
@@ -18,7 +21,10 @@ import 'shell.dart';
 
 /// IFOOD AI: "Hi, What Shall We Cook Today?" — chat with Ifee.
 class AiChatScreen extends StatefulWidget {
-  const AiChatScreen({super.key});
+  const AiChatScreen({super.key, this.asTab = false});
+
+  /// Shown as the centre "Ifee AI" tab of the bottom bar.
+  final bool asTab;
   @override
   State<AiChatScreen> createState() => _AiChatScreenState();
 }
@@ -38,6 +44,40 @@ class _AiChatScreenState extends State<AiChatScreen> {
     final content = context.read<ContentProvider>();
     final s = context.read<SettingsProvider>();
     _ai = IfoodAssistant(content.repo, allRecipes: content.allRecipes, location: s.location, lang: s.lang);
+    _restore();
+  }
+
+  static const _historyKey = 'ai_chat_history';
+
+  Future<void> _restore() async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      final raw = prefs.getString(_historyKey);
+      if (raw == null || !mounted) return;
+      final content = context.read<ContentProvider>();
+      final turns = <ChatTurn>[];
+      for (final j in (jsonDecode(raw) as List).whereType<Map>()) {
+        turns.add(await ChatTurn.fromJson(Map<String, dynamic>.from(j), content.recipes));
+      }
+      if (!mounted || _turns.isNotEmpty) return;
+      setState(() => _turns.addAll(turns));
+      _toEnd();
+    } catch (_) {}
+  }
+
+  Future<void> _save() async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      final keep = _turns.length > 80 ? _turns.sublist(_turns.length - 80) : _turns;
+      await prefs.setString(_historyKey, jsonEncode([for (final t in keep) t.toJson()]));
+    } catch (_) {}
+  }
+
+  Future<void> _clear() async {
+    setState(_turns.clear);
+    try {
+      (await SharedPreferences.getInstance()).remove(_historyKey);
+    } catch (_) {}
   }
 
   @override
@@ -63,6 +103,7 @@ class _AiChatScreenState extends State<AiChatScreen> {
       _turns.add(ChatTurn.ifee(reply));
       _busy = false;
     });
+    _save();
     _toEnd();
   }
 
@@ -85,7 +126,7 @@ class _AiChatScreenState extends State<AiChatScreen> {
         nav.push(MaterialPageRoute(builder: (_) => const PantrySearchScreen()));
       case AssistantAction.planner:
         nav.popUntil((r) => r.isFirst);
-        if (mounted) Shell.goToTab(context, 1);
+        if (mounted) Shell.goToTab(context, 3);
       case AssistantAction.search:
         nav.push(MaterialPageRoute(builder: (_) => const SearchScreen()));
     }
@@ -96,6 +137,11 @@ class _AiChatScreenState extends State<AiChatScreen> {
     final t = Theme.of(context);
     return Scaffold(
       appBar: AppBar(
+        automaticallyImplyLeading: !widget.asTab,
+        actions: [
+          if (_turns.isNotEmpty)
+            IconButton(tooltip: context.tr('ai_new_chat'), icon: const Icon(Icons.add_comment_outlined), onPressed: _clear),
+        ],
         title: Row(mainAxisSize: MainAxisSize.min, children: [
           const Icon(Icons.auto_awesome_rounded, color: Ds.blue, size: 20),
           const SizedBox(width: 8),

@@ -1,0 +1,613 @@
+{
+ "foods": [
+  {
+   "name": "Mumu",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "chicken",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "A feast cooked in an earth oven with hot stones, here baked with foil in the oven.",
+   "prepMin": 30,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pork",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chicken thighs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sweet potatoes (kaukau)",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Greens (aibika or spinach)",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Banana leaves or foil",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Wrap pork and chicken in leaves or foil with salt.",
+    "Bake at 180C for 90 minutes.",
+    "Add sweet potatoes in foil for the last 50 minutes and greens in coconut cream for the last 15."
+   ],
+   "kcalPerServing": 520,
+   "signature": true
+  },
+  {
+   "name": "Kaukau",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Roasted sweet potato, the staple of the Highlands.",
+   "prepMin": 5,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sweet potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Wash the sweet potatoes.",
+    "Bake at 200C for 40 minutes or boil 20 minutes until soft.",
+    "Peel and serve with a spoon of warm coconut milk.",
+    "Top with chopped spring onion."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Sago Pancakes",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegan",
+    "breakfast",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Chewy pancakes from sago starch, a staple of the lowlands.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sago starch",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Warm water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Coconut oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix sago with water and salt into a thick batter.",
+    "Heat a pan with coconut oil.",
+    "Cook spoonfuls for 3 minutes per side."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Aibika in Coconut Milk",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Tender island greens simmered in coconut milk with onion.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Aibika or spinach",
+     "amount": 3,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger, grated",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry onion and ginger for 3 minutes.",
+    "Add greens and coconut milk.",
+    "Simmer for 10 minutes and season."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Fish and Coconut Stew",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "fish",
+    "seafood",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Reef fish simmered with tomatoes, coconut milk and ginger.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fish fillets",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger, grated",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion and ginger for 3 minutes.",
+    "Add tomatoes and coconut milk and simmer for 10 minutes.",
+    "Add fish and cook for 10 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Taro in Coconut Milk",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled taro simmered in coconut milk.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Taro",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Peel and cube the taro.",
+    "Boil in water 20 minutes until almost tender.",
+    "Drain, add the coconut milk and salt and simmer 10 minutes.",
+    "Garnish with spring onion."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Banana Fritters",
+   "aliases": [
+    "Fried Banana"
+   ],
+   "category": "dessert",
+   "tags": [
+    "fried",
+    "sweet",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Mashed bananas fried in spoonfuls.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ripe bananas",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ground cinnamon",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mash the bananas.",
+    "Mix with flour, sugar, cinnamon and a pinch of salt.",
+    "Heat oil to 170C.",
+    "Drop spoonfuls and fry 3 minutes per side until golden."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Sago Soup",
+   "aliases": [
+    "Sago Porridge"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Sago starch cooked into a thick coconut porridge.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pearl sago",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Banana",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil the water and add the sago.",
+    "Cook 10 minutes until translucent, stirring.",
+    "Pour in the coconut milk and sugar and warm 5 minutes.",
+    "Serve topped with sliced banana."
+   ],
+   "kcalPerServing": 260
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Highland Coffee",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "quick"
+   ],
+   "description": "Papua New Guinea's world-renowned Highlands coffee, smooth and fruity.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ground Highlands coffee",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 350,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Heat the water to 95C.",
+    "Brew the coffee 4 minutes in a plunger.",
+    "Press and pour, adding sugar and milk to taste."
+   ],
+   "kcalPerServing": 10,
+   "isHot": true
+  },
+  {
+   "name": "Coconut Water",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Fresh young coconut water, a daily tropical drink.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Green coconuts",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice cubes",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Mint",
+     "amount": 2,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Chill the coconuts 1 hour.",
+    "Chop the top and pour out the water.",
+    "Add lime juice and serve over ice."
+   ],
+   "kcalPerServing": 45,
+   "isHot": false
+  },
+  {
+   "name": "Fresh Sugarcane Juice",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Chewed or pressed sugar cane juice.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Sugarcane",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice cubes",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Peel and cut the cane.",
+    "Press with the ginger.",
+    "Add lime juice and serve over ice."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  },
+  {
+   "name": "Tea with Condensed Milk",
+   "aliases": [
+    "Sweet Milk Tea"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "dairy",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Black tea sweetened with condensed milk.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea bags",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sweetened condensed milk",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Evaporated milk",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil the water.",
+    "Steep the tea bags 4 minutes and remove.",
+    "Stir in the condensed and evaporated milks."
+   ],
+   "kcalPerServing": 100,
+   "isHot": true
+  }
+ ]
+}

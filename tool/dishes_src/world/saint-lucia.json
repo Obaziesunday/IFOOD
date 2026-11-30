@@ -1,0 +1,951 @@
+{
+ "foods": [
+  {
+   "name": "Green Fig and Saltfish",
+   "aliases": [
+    "Green fig"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "comfort",
+    "breakfast"
+   ],
+   "spiceLevel": 1,
+   "description": "The national dish: boiled green bananas tossed with flaked saltfish, peppers and onion.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green bananas",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salted cod, soaked",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Thyme",
+     "amount": 1,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil bananas in salted water for 20 minutes and peel.",
+    "Boil the cod for 10 minutes and flake.",
+    "Fry onion, pepper and thyme for 5 minutes, add cod and bananas and toss for 4 minutes."
+   ],
+   "kcalPerServing": 430,
+   "signature": true
+  },
+  {
+   "name": "Bouyon",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Hearty Saint Lucian soup with root vegetables, dumplings and red beans.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Red kidney beans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dasheen",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salted pork",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sweet potato",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer the beans and pork 60 minutes.",
+    "Add onion and thyme.",
+    "Add pumpkin, dasheen and sweet potato and cook 25 minutes.",
+    "Mash a few pieces to thicken."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Accra",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fish",
+    "fried",
+    "street-food",
+    "quick"
+   ],
+   "spiceLevel": 2,
+   "description": "Crisp saltfish fritters spiked with Scotch bonnet.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Saltfish soaked",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh thyme",
+     "amount": 2,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the fish 10 minutes and flake.",
+    "Mix with flour, onions, minced pepper, thyme, baking powder and 150 ml water.",
+    "Heat oil to 175C.",
+    "Fry spoonfuls 3 minutes per side."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Bakes",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "fried",
+    "vegetarian",
+    "breakfast",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Puffy fried bread eaten at breakfast with saltfish or cheese.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead flour, baking powder, sugar, salt and water; rest 10 minutes.",
+    "Shape into discs.",
+    "Fry for 3 minutes per side."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Callaloo Soup",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Silky dasheen leaf soup with coconut milk and okra.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dasheen leaves or spinach",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Okra",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer onion, okra and water for 15 minutes.",
+    "Add greens and coconut milk and cook 15 minutes.",
+    "Blend lightly and season."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Saint Lucian Pelau",
+   "aliases": [
+    "Cook-up Rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Caramelised chicken and rice with pigeon peas.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pigeon peas",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Caramelise sugar and brown chicken.",
+    "Add peas, milk, water, rice.",
+    "Simmer 25 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Fried Fish and Bakes",
+   "aliases": [
+    "Bakes and Fish"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "fish",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried dough breads with fried flying fish or saltfish.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Fish fillets",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Rub the butter into flour with baking powder and salt, bind with 150 ml water and rest 15 minutes.",
+    "Shape 8 flat rounds.",
+    "Fry 4 minutes per side.",
+    "Season the fish with lime and salt and fry 4 minutes per side."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Stewed Chicken",
+   "aliases": [
+    "Caribbean Stew Chicken"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Browned chicken stewed with herbs and peppers.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Season the chicken with garlic and salt.",
+    "Caramelise the sugar in oil, add the chicken and brown 8 minutes.",
+    "Add onion, tomato paste, thyme and 300 ml water.",
+    "Simmer 30 minutes and add carrot for the last 15."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Banana Bread",
+   "aliases": [
+    "Saint Lucian Banana Bread"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Moist banana bread.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Ripe bananas",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ground cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mash the bananas.",
+    "Beat butter and sugar 3 minutes and add eggs.",
+    "Fold in banana, flour, baking powder and cinnamon.",
+    "Bake at 175C for 50 minutes."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Coconut Fudge",
+   "aliases": [
+    "Tablet"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Chewy coconut sweet.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Fresh coconut grated",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ground ginger",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vanilla",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Dissolve the sugar in the water 3 minutes.",
+    "Add coconut and ginger and cook 15 minutes, stirring.",
+    "Stir in vanilla.",
+    "Drop spoonfuls on parchment and cool 30 minutes."
+   ],
+   "kcalPerServing": 120
+  },
+  {
+   "name": "Lambi Stew",
+   "aliases": [
+    "Conch Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Conch stewed with tomato and peppers.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Conch",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green bell pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh thyme",
+     "amount": 2,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Tenderise the conch and rinse in lime and water.",
+    "Fry onion, garlic and pepper 5 minutes.",
+    "Add conch, tomatoes, thyme and 300 ml water.",
+    "Simmer covered 45 minutes."
+   ],
+   "kcalPerServing": 280
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Cocoa Tea",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "dairy",
+    "quick"
+   ],
+   "description": "Hot drink of grated local cocoa stick with nutmeg and cinnamon.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Cocoa sticks (or 3 tbsp cocoa powder)",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer cocoa, cinnamon and water for 10 minutes.",
+    "Add milk and nutmeg and heat 3 minutes.",
+    "Sweeten."
+   ],
+   "kcalPerServing": 170,
+   "isHot": true
+  },
+  {
+   "name": "Lime Squash",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Fresh Caribbean lime with sugar and cold water.",
+   "prepMin": 8,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Limes",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Squeeze the limes.",
+    "Stir with sugar and water.",
+    "Serve over ice."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Passion Fruit Juice",
+   "aliases": [
+    "Saint Lucian Passion Fruit Juice"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh passion fruit juice.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Passion fruit",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice cubes",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Scoop the pulp.",
+    "Blend with water 15 seconds.",
+    "Strain, sweeten and serve over ice."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Sorrel Drink",
+   "aliases": [
+    "Hibiscus Drink"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Spiced hibiscus drink.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried sorrel",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Whole cloves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil the water with ginger and cloves 5 minutes.",
+    "Add sorrel and steep 15 minutes.",
+    "Strain and sweeten; chill 2 hours."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  },
+  {
+   "name": "Mauby",
+   "aliases": [
+    "Mauby Drink"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Bittersweet bark drink.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Mauby bark",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil bark and cinnamon in water 15 minutes.",
+    "Cool, strain and sweeten.",
+    "Chill 2 hours."
+   ],
+   "kcalPerServing": 100,
+   "isHot": false
+  }
+ ]
+}

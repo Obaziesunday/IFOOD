@@ -1,0 +1,1104 @@
+{
+ "foods": [
+  {
+   "name": "Plov",
+   "aliases": [
+    "Azerbaijani pilaf"
+   ],
+   "category": "rice",
+   "tags": [
+    "lamb",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Saffron rice cooked with a butter crust and served with lamb and dried fruit.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Basmati rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Saffron",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lamb",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Dried apricots",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chestnuts",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Par-boil rice 7 minutes.",
+    "Layer with saffron butter and cover.",
+    "Steam on low 40 minutes.",
+    "Cook lamb with onion separately 45 minutes and serve on top."
+   ],
+   "kcalPerServing": 620,
+   "signature": true
+  },
+  {
+   "name": "Dolma",
+   "aliases": [
+    "Yarpaq dolması"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb"
+   ],
+   "spiceLevel": 1,
+   "description": "Vine leaves stuffed with minced lamb, rice and herbs.",
+   "prepMin": 45,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Vine leaves",
+     "amount": 40,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced lamb",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix mince with rice, chopped onion, dill and mint.",
+    "Place a spoon of filling on each leaf and roll.",
+    "Pack tightly in a pot, add 400 ml water.",
+    "Simmer covered for 50 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Dushbara",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "lamb",
+    "soup"
+   ],
+   "spiceLevel": 0,
+   "description": "Tiny lamb dumplings in a clear broth.",
+   "prepMin": 60,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced lamb",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried mint",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lamb broth",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough and cut small squares.",
+    "Fill with meat.",
+    "Simmer in broth 15 minutes."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Qutab",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin griddled flatbread stuffed with herbs, meat or pumpkin.",
+   "prepMin": 30,
+   "cookMin": 10,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spinach",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Greens",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sumac",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make dough.",
+    "Roll thin and fill.",
+    "Griddle 2 minutes per side."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Pakhlava",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Diamond-shaped baklava with walnuts and saffron.",
+   "prepMin": 60,
+   "cookMin": 40,
+   "servings": 16,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Saffron",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Egg yolks",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make dough.",
+    "Layer with nuts.",
+    "Bake at 180C for 40 minutes.",
+    "Soak with syrup."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Piti",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Lamb and chickpea stew cooked in a clay pot.",
+   "prepMin": 30,
+   "cookMin": 120,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chickpeas",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried plums",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Saffron",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Layer ingredients in pots.",
+    "Add water.",
+    "Bake 2 hours at 160C."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Kebab Lula",
+   "aliases": [
+    "Lula kebab"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Skewered minced lamb with tail fat grilled.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced lamb",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sumac",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead the mince with grated onion, salt, pepper and sumac for 5 minutes.",
+    "Rest 30 minutes, then mould onto flat skewers.",
+    "Grill over hot coals for 12 minutes, turning."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Kuku",
+   "aliases": [
+    "Herb frittata"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Herb-packed omelette.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spinach",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Chop herbs.",
+    "Mix with eggs.",
+    "Fry 20 minutes covered."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Dovga",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "vegetarian",
+    "soup"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot yogurt and herb soup with rice.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Yogurt",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Rice",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Herbs",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Chickpeas",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook rice and chickpeas 20 minutes.",
+    "Temper with yogurt, simmer 10 minutes."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Lavangi",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "baked"
+   ],
+   "spiceLevel": 1,
+   "description": "Fish or chicken stuffed with walnuts and onions.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Fish",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pomegranate molasses",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plums",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix filling.",
+    "Stuff fish.",
+    "Bake 60 minutes at 180C."
+   ],
+   "kcalPerServing": 460
+  },
+  {
+   "name": "Chighirtma",
+   "aliases": [
+    "Chigirtma"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 0,
+   "description": "Chicken stew thickened with eggs and lemon.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Saffron",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Brown chicken pieces with onion in butter for 10 minutes.",
+    "Add saffron and 300 ml water and simmer 30 minutes.",
+    "Whisk eggs with lemon juice and stir in off the heat for 2 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Shah Plov",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "impressive",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice wrapped in lavash crust.",
+   "prepMin": 40,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lavash",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Butter",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dried fruit",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    }
+   ],
+   "steps": [
+    "Line pot with lavash.",
+    "Fill with par-boiled rice.",
+    "Cook 60 minutes."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Eggplant Badimjan Dolma",
+   "aliases": [
+    "Badimjan dolmasi"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb"
+   ],
+   "spiceLevel": 1,
+   "description": "Stuffed aubergines, tomatoes and peppers.",
+   "prepMin": 40,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Eggplants",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced lamb",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pepper",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry vegetables.",
+    "Stuff.",
+    "Simmer 45 minutes."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Shekerbura",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet pastry with almond and cardamom.",
+   "prepMin": 40,
+   "cookMin": 20,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Almonds",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make dough.",
+    "Fill with almond mixture.",
+    "Bake 20 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Kyufta",
+   "aliases": [
+    "Kufta"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Big meatball stuffed with plum and egg.",
+   "prepMin": 40,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plums",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Herbs",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Knead the mince with rice, herbs and salt and divide into balls, pressing a plum and half egg into each.",
+    "Simmer in 1.2 litres water for 60 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Bozbash",
+   "aliases": [
+    "Lamb meatball soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "lamb",
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Lamb and chickpea soup with large meatballs and potato.",
+   "prepMin": 25,
+   "cookMin": 75,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chickpeas",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Dried mint",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak chickpeas overnight.",
+    "Simmer lamb, chickpeas and onion in 1.5 litres water for 60 minutes.",
+    "Add potato and meatballs and cook 15 minutes."
+   ],
+   "kcalPerServing": 400
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Ayran",
+   "aliases": [
+    "Doogh"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Salted yogurt drink.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Yogurt",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk yogurt with cold water and salt until smooth.",
+    "Stir in dried mint and chill for 30 minutes."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Black Tea with Jam",
+   "aliases": [
+    "Armudu tea"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Tea in pear-shaped glasses with jam.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Jam",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "slice",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brew tea leaves in boiling water for 5 minutes and strain into glasses.",
+    "Serve with a spoon of jam and lemon on the side."
+   ],
+   "kcalPerServing": 70,
+   "isHot": true
+  },
+  {
+   "name": "Sharbat",
+   "aliases": [
+    "Azerbaijani sherbet"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Rose and saffron fruit drink.",
+   "prepMin": 10,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Rose water",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Saffron",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer sugar with 200 ml water for 5 minutes with saffron.",
+    "Add rose water and lemon juice and the remaining water and chill for 1 hour."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  },
+  {
+   "name": "Alycha Compote",
+   "aliases": [
+    "Cherry plum compote"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Cherry plum compote.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cherry plum",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer cherry plums with sugar in 1 litre water for 15 minutes.",
+    "Cool completely and chill for 1 hour."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  }
+ ]
+}

@@ -1,0 +1,2799 @@
+{
+ "foods": [
+  {
+   "name": "Pierogi Ruskie",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Half-moon dumplings filled with potato and farmer's cheese, fried with onion.",
+   "prepMin": 45,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Farmer's cheese",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Knead flour, egg and 150 ml warm water into a dough and rest for 20 minutes.",
+    "Boil and mash the potatoes, mix with cheese and half the fried onion.",
+    "Fill rounds of dough and seal.",
+    "Boil for 5 minutes, then fry in butter with onion for 4 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Bigos",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Hunter's stew of sauerkraut, cabbage and mixed meats that improves for days.",
+   "prepMin": 30,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Sauerkraut",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "White cabbage",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pork shoulder, cubed",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Smoked kielbasa",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried mushrooms",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown the pork and onion for 10 minutes.",
+    "Add shredded cabbage, drained sauerkraut, mushrooms and 400 ml water.",
+    "Simmer for 90 minutes, adding sliced kielbasa for the last 20."
+   ],
+   "kcalPerServing": 460,
+   "signature": true
+  },
+  {
+   "name": "Żurek",
+   "aliases": [
+    "Zurek"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Sour rye soup with sausage and a boiled egg, a classic at Easter.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sour rye starter (zakwas)",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "White sausage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Stock",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer potatoes and sausage in stock for 20 minutes.",
+    "Add zakwas and garlic and cook for 15 minutes.",
+    "Boil eggs for 8 minutes and add halves."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Gołąbki",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Cabbage rolls stuffed with rice and minced meat in tomato sauce.",
+   "prepMin": 40,
+   "cookMin": 75,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "White cabbage",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Passata",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Blanch the cabbage leaves for 5 minutes.",
+    "Mix mince, par-cooked rice and onion.",
+    "Roll into leaves, place in a dish with passata, cover.",
+    "Bake at 180C for 60 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Kotlet Schabowy",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "fried",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Breaded pork cutlets, a Polish Sunday lunch with potatoes and cabbage.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork loin chops",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Flour",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Pound the chops thin and season.",
+    "Coat in flour, egg and crumbs.",
+    "Fry for 4 minutes per side."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Barszcz Czerwony",
+   "aliases": [
+    "Polish Beetroot Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegetarian",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Clear ruby beetroot soup served with uszka dumplings at Christmas Eve.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beetroot",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable stock",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Marjoram",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer beets, carrot and onion in stock for 45 minutes.",
+    "Strain, season with marjoram, garlic and lemon.",
+    "Heat 5 minutes and serve."
+   ],
+   "kcalPerServing": 120
+  },
+  {
+   "name": "Rosół",
+   "aliases": [
+    "Polish Chicken Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Golden Sunday chicken broth with noodles.",
+   "prepMin": 15,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsnip",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Celeriac",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thin noodles",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer chicken with vegetables 2 hours in 3 litres water.",
+    "Strain.",
+    "Cook noodles 4 minutes in broth."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Zupa Ogórkowa",
+   "aliases": [
+    "Pickle Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Sour soup of dill pickles, potatoes and cream.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dill pickles",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Stock",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer potato and carrot in stock 15 minutes.",
+    "Add grated pickles 10 minutes.",
+    "Stir in cream and dill."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Grzybowa",
+   "aliases": [
+    "Mushroom Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegetarian",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Wild mushroom soup with noodles for Christmas Eve.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried mushrooms",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh mushrooms",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Stock",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Noodles",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak mushrooms 30 minutes.",
+    "Simmer 30 minutes with onion in stock.",
+    "Add cream and noodles 5 minutes."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Kapuśniak",
+   "aliases": [
+    "Sauerkraut Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Sauerkraut and potato soup with smoked meat.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sauerkraut",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked pork ribs",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bay leaves",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Allspice",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer the ribs with bay and allspice in the water 40 minutes.",
+    "Add the chopped sauerkraut and onion and cook 20 minutes.",
+    "Add the diced potatoes and carrot and cook 20 minutes more.",
+    "Season and serve with dill."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Krupnik",
+   "aliases": [
+    "Barley Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick barley soup with root vegetables.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pearl barley",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsnip",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chicken stock",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked sausage",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    }
+   ],
+   "steps": [
+    "Rinse the barley and simmer in the stock 30 minutes.",
+    "Add diced carrot and parsnip and cook 10 minutes.",
+    "Add potatoes and sausage and cook 15 minutes.",
+    "Stir in dill and serve."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Pomidorowa",
+   "aliases": [
+    "Tomato Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy tomato soup with rice or noodles.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tomato passata",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken stock",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer passata in stock 15 minutes.",
+    "Add rice 12 minutes.",
+    "Stir in cream."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Gulasz",
+   "aliases": [
+    "Polish Goulash"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Paprika beef stew.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 5,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef stock",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bell pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown beef and onions.",
+    "Add paprika, paste and stock.",
+    "Simmer 110 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Placki Ziemniaczane",
+   "aliases": [
+    "Potato Pancakes"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp grated potato pancakes.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Grate potato and onion, drain.",
+    "Mix with egg, flour and salt.",
+    "Fry 4 minutes per side."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Kopytka",
+   "aliases": [
+    "Potato Dumplings"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft potato gnocchi.",
+   "prepMin": 30,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mash potato with flour and egg into a dough.",
+    "Cut diamonds and boil 4 minutes.",
+    "Toss in butter."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Kluski Śląskie",
+   "aliases": [
+    "Silesian Dumplings"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Round potato dumplings with an indent.",
+   "prepMin": 30,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato starch",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mash potato, mix with starch and egg.",
+    "Shape balls, dimple.",
+    "Boil 5 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Pierogi z Kapustą i Grzybami",
+   "aliases": [
+    "Cabbage Pierogi"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Dumplings with sauerkraut and mushroom.",
+   "prepMin": 60,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sauerkraut",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mushrooms",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Warm water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough and rest 30 minutes.",
+    "Cook filling 12 minutes.",
+    "Fill and boil 5 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Pierogi z Mięsem",
+   "aliases": [
+    "Meat Pierogi"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Dumplings with minced meat.",
+   "prepMin": 60,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cooked beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Warm water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Make dough.",
+    "Mix chopped meat and fried onion.",
+    "Fill and boil 5 minutes."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Pierogi z Jagodami",
+   "aliases": [
+    "Blueberry Pierogi"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Dumplings with blueberries and sour cream.",
+   "prepMin": 60,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Blueberries",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make dough.",
+    "Fill with sugared berries.",
+    "Boil 4 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Naleśniki",
+   "aliases": [
+    "Polish Crepes"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin crepes filled with sweet cheese.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Twaróg",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Whisk batter and rest 15 minutes.",
+    "Fry thin crepes 1 minute per side.",
+    "Fill with sweetened twaróg."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Racuchy",
+   "aliases": [
+    "Apple Pancakes"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Fluffy yeast pancakes with apple.",
+   "prepMin": 60,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Apples",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make batter and prove 45 minutes.",
+    "Fold in apple.",
+    "Fry spoonfuls 3 minutes per side."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Kotlet Mielony",
+   "aliases": [
+    "Pork Patties"
+   ],
+   "category": "main",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Pan-fried minced pork cutlets.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ground pork",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 1,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Marjoram",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix the pork with grated onion, garlic, egg, 20 g crumbs, marjoram and salt.",
+    "Shape 8 patties and coat in remaining crumbs.",
+    "Fry in oil 6 minutes per side until cooked through."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Schab Pieczony",
+   "aliases": [
+    "Roast Pork Loin"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Roast pork loin with prunes.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pork loin",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Marjoram",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Prunes",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cut slits in the pork and stuff with garlic and prunes.",
+    "Rub with marjoram, salt and oil and rest 1 hour.",
+    "Roast at 180C for 80 minutes.",
+    "Rest 15 minutes and slice."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Kiełbasa z Grilla",
+   "aliases": [
+    "Grilled Kielbasa"
+   ],
+   "category": "street",
+   "tags": [
+    "pork",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Polish sausage grilled with mustard.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Kielbasa sausages",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Brown mustard",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bread rolls",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Slice the onion and fry 8 minutes until soft.",
+    "Score the sausages lightly.",
+    "Grill 10 minutes turning every 2 to 3 minutes.",
+    "Serve in rolls with mustard and onions."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Zrazy",
+   "aliases": [
+    "Beef Rolls"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Beef rolls with pickle and bacon.",
+   "prepMin": 25,
+   "cookMin": 120,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef topside slices",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Dill pickles",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bacon",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef stock",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mustard",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pound the beef thin and spread with mustard.",
+    "Lay pickle, bacon and onion on each slice and roll up, tie.",
+    "Brown in oil 8 minutes.",
+    "Add stock and simmer 100 minutes.",
+    "Thicken the sauce with flour 5 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Golonka",
+   "aliases": [
+    "Pork Knuckle"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-cooked pork knuckle.",
+   "prepMin": 20,
+   "cookMin": 180,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Pork knuckle",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Bay leaves",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Allspice",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer the knuckle with the aromatics in water for 2 hours.",
+    "Drain and dry.",
+    "Roast at 220C for 30 minutes until crisp.",
+    "Serve with sauerkraut and mustard."
+   ],
+   "kcalPerServing": 760
+  },
+  {
+   "name": "Karp Smażony",
+   "aliases": [
+    "Fried Carp"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "festive",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Breaded fried carp, a Christmas Eve centrepiece.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Carp fillets",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Season the fillets with salt and pepper.",
+    "Dredge in flour, egg and crumbs.",
+    "Fry in hot oil 5 minutes per side until golden.",
+    "Serve with lemon."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Śledź w Śmietanie",
+   "aliases": [
+    "Herring in Cream"
+   ],
+   "category": "salad",
+   "tags": [
+    "fish",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Marinated herring in cream with onion.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Herring fillets",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Red onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Apple",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak the herring in cold water 4 hours and drain.",
+    "Slice the herring, apple and onion.",
+    "Mix the cream with sugar and dill.",
+    "Combine and chill 2 hours."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Śledź w Oleju",
+   "aliases": [
+    "Herring in Oil"
+   ],
+   "category": "side",
+   "tags": [
+    "fish",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Marinated herring with onion in oil.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Herring fillets",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Rapeseed oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Allspice",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Bay leaves",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak the herring 4 hours, drain and cut in pieces.",
+    "Slice the onions thin.",
+    "Layer herring, onion, allspice and bay in a jar.",
+    "Cover with oil and chill 12 hours."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Sałatka Jarzynowa",
+   "aliases": [
+    "Vegetable Salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "vegetarian",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Diced vegetable and mayonnaise salad.",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Frozen peas",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Dill pickles",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Mayonnaise",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mustard",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil potatoes and carrots 20 minutes and the eggs 9 minutes.",
+    "Cook peas 3 minutes.",
+    "Dice everything small.",
+    "Mix with mayonnaise, mustard, salt and chill 1 hour."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Mizeria",
+   "aliases": [
+    "Cucumber Salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "vegetarian",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Cucumber in sour cream and dill.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cucumbers",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Fresh dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Slice the cucumbers thinly and salt for 10 minutes; squeeze dry.",
+    "Mix the cream, dill, sugar and lemon.",
+    "Toss and chill 15 minutes."
+   ],
+   "kcalPerServing": 100
+  },
+  {
+   "name": "Zapiekanka",
+   "aliases": [
+    "Polish Pizza Baguette"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Open baguette with mushrooms and cheese.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Baguette",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Mushrooms",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cheese",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ketchup",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 15,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Chives",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Halve the baguette lengthwise.",
+    "Fry the sliced mushrooms in butter 6 minutes.",
+    "Top with mushrooms and cheese.",
+    "Bake at 200C for 10 minutes, then add ketchup and chives."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Obwarzanek Krakowski",
+   "aliases": [
+    "Krakow Pretzel"
+   ],
+   "category": "snack",
+   "tags": [
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Ring-shaped boiled bread with seeds.",
+   "prepMin": 90,
+   "cookMin": 20,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sesame",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Knead and prove 1 hour.",
+    "Boil rings 1 minute.",
+    "Bake 20 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Sernik",
+   "aliases": [
+    "Polish Cheesecake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked twaróg cheesecake.",
+   "prepMin": 25,
+   "cookMin": 60,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Twaróg or curd cheese",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vanilla extract",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Beat butter and sugar 4 minutes.",
+    "Add yolks, vanilla and the cheese.",
+    "Fold in whipped whites and flour.",
+    "Bake at 170C for 60 minutes and cool in the oven."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Makowiec",
+   "aliases": [
+    "Poppy Seed Roll"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet roll with poppy seed filling.",
+   "prepMin": 120,
+   "cookMin": 45,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Poppy seeds",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Prepare dough, prove 1 hour.",
+    "Spread filling and roll.",
+    "Bake 45 minutes."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Szarlotka",
+   "aliases": [
+    "Polish Apple Pie"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Shortcrust apple cake.",
+   "prepMin": 30,
+   "cookMin": 50,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Apples",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make dough.",
+    "Layer with grated apples.",
+    "Bake 50 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Pączki",
+   "aliases": [
+    "Polish Doughnuts"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Filled doughnuts for Fat Thursday.",
+   "prepMin": 120,
+   "cookMin": 15,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yeast",
+     "amount": 14,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Rose jam",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Prove dough 1.5 hours.",
+    "Fry 3 minutes per side.",
+    "Fill with jam."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Faworki",
+   "aliases": [
+    "Angel Wings"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp fried ribbon pastry.",
+   "prepMin": 40,
+   "cookMin": 10,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg yolks",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Icing sugar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead flour, yolks, cream, vinegar and a pinch of salt 8 minutes; rest 30 minutes.",
+    "Roll very thin, cut strips and tie in loose knots.",
+    "Fry at 180C for 1 minute per side.",
+    "Drain and dust with icing sugar."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Kutia",
+   "aliases": [
+    "Wheat Berry Pudding"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Wheat, poppy seeds, honey and nuts for Christmas Eve.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Wheat berries",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Poppy seeds",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Almonds",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak the wheat overnight, 8 hours, and boil 90 minutes.",
+    "Scald the poppy seeds and grind.",
+    "Mix with warm honey, nuts and raisins and the wheat.",
+    "Chill 1 hour."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Kisiel",
+   "aliases": [
+    "Fruit Jelly"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick fruit-starch pudding.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cranberries",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potato starch",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer the berries in 800 ml water 10 minutes and strain.",
+    "Mix starch with the cold water and stir into the juice.",
+    "Add sugar and boil 2 minutes until thick.",
+    "Serve warm or chilled."
+   ],
+   "kcalPerServing": 160
+  },
+  {
+   "name": "Mazurek",
+   "aliases": [
+    "Easter Cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Flat Easter shortcrust cake with toffee.",
+   "prepMin": 40,
+   "cookMin": 30,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg yolks",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dulce de leche",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Almonds",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix flour, butter, sugar and yolks into a dough and chill 30 minutes.",
+    "Press into a tray and bake at 180C for 20 minutes.",
+    "Cool, spread with dulce de leche.",
+    "Decorate with almonds."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Chłodnik",
+   "aliases": [
+    "Cold Beet Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegetarian",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled pink beet and buttermilk soup.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cooked beetroot",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Buttermilk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Radishes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Hard-boiled eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Grate the beetroot, cucumber and radishes.",
+    "Mix with buttermilk, dill and salt.",
+    "Chill 1 hour.",
+    "Serve topped with halved eggs."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Pyzy",
+   "aliases": [
+    "Potato Dumplings with Meat"
+   ],
+   "category": "main",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Large potato dumplings with meat filling.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Raw potatoes",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cooked potatoes",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato starch",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Grate raw potatoes and squeeze dry.",
+    "Mix with mashed cooked potato, starch and salt into a dough.",
+    "Cook the pork and onion 10 minutes.",
+    "Wrap dough around the filling and boil 12 minutes.",
+    "Serve with butter."
+   ],
+   "kcalPerServing": 400
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Kompot",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "quick"
+   ],
+   "description": "A lightly sweet drink of simmered summer fruit, served chilled.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Mixed seasonal fruit",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer the fruit, sugar and cinnamon in the water 10 minutes.",
+    "Cool and strain.",
+    "Chill 2 hours."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  },
+  {
+   "name": "Raspberry Tea",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "quick"
+   ],
+   "description": "Hot black tea sweetened with raspberry preserve, perfect for winter.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Raspberry syrup",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Steep the tea in boiling water 4 minutes.",
+    "Strain into cups.",
+    "Stir in raspberry syrup and add lemon."
+   ],
+   "kcalPerServing": 90,
+   "isHot": true
+  },
+  {
+   "name": "Kompot z Rabarbaru",
+   "aliases": [
+    "Rhubarb Compote"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet fruit drink.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rhubarb",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Vanilla pod",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Chop the rhubarb.",
+    "Boil with the sugar, vanilla and water 10 minutes.",
+    "Cool, strain and chill 2 hours."
+   ],
+   "kcalPerServing": 60,
+   "isHot": false
+  },
+  {
+   "name": "Herbata z Cytryną",
+   "aliases": [
+    "Tea with Lemon"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot tea with lemon and sugar, in a glass.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Steep the tea 4 minutes.",
+    "Strain into glasses.",
+    "Add lemon and sugar."
+   ],
+   "kcalPerServing": 20,
+   "isHot": true
+  },
+  {
+   "name": "Żurawinowy Napój",
+   "aliases": [
+    "Cranberry Drink"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Cranberry juice.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cranberries",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Orange peel",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer the berries and peel in water 10 minutes.",
+    "Crush and strain.",
+    "Stir in sugar and chill 2 hours."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  }
+ ]
+}

@@ -1,0 +1,802 @@
+{
+ "foods": [
+  {
+   "name": "Judd mat Gaardebounen",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Smoked pork collar with broad beans in cream sauce.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Smoked pork collar",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Broad beans",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer pork for 1 hour 30 minutes.",
+    "Cook beans in the stock for 20 minutes.",
+    "Thicken with butter, flour and cream."
+   ],
+   "kcalPerServing": 700,
+   "signature": true
+  },
+  {
+   "name": "Bouneschlupp",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "pork",
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Green bean and potato soup with bacon.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green beans",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bacon",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry bacon and onion for 6 minutes.",
+    "Add vegetables and 1.2 litres water and simmer for 35 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Kniddelen",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft flour dumplings.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix batter.",
+    "Drop into boiling water for 8 minutes.",
+    "Fry in butter 5 minutes."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Gromperekichelcher",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Crispy potato fritters.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grate and mix.",
+    "Fry for 4 minutes per side."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Quetschentaart",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Plum tart.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Butter",
+     "amount": 125,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plums",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Make the pastry.",
+    "Arrange plums.",
+    "Bake at 190C for 40 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Träipen",
+   "aliases": [
+    "Tripen"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Luxembourgish blood sausage served with apple sauce and mashed potatoes.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Blood sausage",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Apples",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Peel and boil the potatoes for 20 minutes, then mash with butter and milk.",
+    "Stew sliced apples and onion with a splash of water for 15 minutes until soft.",
+    "Pan-fry the sausages for 10 minutes, turning, and serve with mash and apples."
+   ],
+   "kcalPerServing": 720
+  },
+  {
+   "name": "Liewerkniddelen",
+   "aliases": [
+    "Liver dumplings"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Large liver dumplings simmered and served with sauerkraut and boiled potatoes.",
+   "prepMin": 25,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork liver, minced",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Stale bread",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sauerkraut",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bacon",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    }
+   ],
+   "steps": [
+    "Soak the bread in warm water, squeeze dry and mix with liver, egg, chopped onion, parsley and salt.",
+    "Shape into large dumplings and simmer gently in salted water for 25 minutes.",
+    "Warm the sauerkraut with diced bacon for 20 minutes and serve alongside the dumplings."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Éisleker Ham",
+   "aliases": [
+    "Ardennes ham"
+   ],
+   "category": "main",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Mildly smoked Ardennes ham, served sliced with bread, potatoes and mustard.",
+   "prepMin": 10,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Smoked ham joint",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Bay leaf",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 900,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mustard",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cover the ham with water, add onion and bay leaves and simmer for 1 hour 30 minutes.",
+    "Boil the potatoes for 20 minutes.",
+    "Slice the ham and serve warm with potatoes and mustard."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Gebakene Fësch",
+   "aliases": [
+    "Friture de la Moselle"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Small river fish dredged in flour and fried, a Moselle riverside classic served with lemon and fries.",
+   "prepMin": 10,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Small river fish or smelt",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Dry the fish, season and coat in flour.",
+    "Fry in hot oil for 3 to 4 minutes per side until crisp.",
+    "Serve with lemon wedges."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Kachkéis",
+   "aliases": [
+    "Cooked cheese"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft cooked cheese spread, traditionally eaten on bread.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Fresh curd cheese",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Baking soda",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Caraway seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Bread",
+     "amount": 6,
+     "unit": "slice",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Let the curd cheese rest at room temperature for 1 hour.",
+    "Melt it gently with butter, baking soda and caraway for 15 minutes, stirring until smooth.",
+    "Pour into a dish, chill for 2 hours and spread on bread."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Äppelkichelcher",
+   "aliases": [
+    "Apple fritters"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Apple fritters made from sliced apples dipped in batter and fried.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Apples",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk flour, milk, egg and sugar into a smooth batter and rest for 15 minutes.",
+    "Core and slice the apples into rings and dip in batter.",
+    "Fry in hot oil for 2 to 3 minutes per side, then dust with cinnamon sugar."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Verwurelter Gebeierter",
+   "aliases": [
+    "Verwurelter"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Twisted fried dough pastries dusted with sugar, a Carnival speciality.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Icing sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead flour, eggs, butter and sugar into a dough and rest for 30 minutes.",
+    "Roll thin, cut strips and twist.",
+    "Fry for 2 to 3 minutes per side until golden and dust with icing sugar."
+   ],
+   "kcalPerServing": 330
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Apple Juice (Äppelsaf)",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Pressed apple juice.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Apple juice",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Chill the apple juice for 1 hour.",
+    "Serve over ice with a cinnamon stick."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false,
+   "category": "drink"
+  },
+  {
+   "name": "Coffee with Milk",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Milky coffee.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Coffee",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brew the coffee for 4 minutes.",
+    "Warm the milk for 2 minutes and stir in."
+   ],
+   "kcalPerServing": 70,
+   "isHot": true,
+   "category": "drink"
+  },
+  {
+   "name": "Traubensaft",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh Moselle grape juice.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Grape juice",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Mint",
+     "amount": 2,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Chill the juice for 1 hour.",
+    "Serve over ice with mint."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  }
+ ]
+}

@@ -1,0 +1,963 @@
+{
+ "foods": [
+  {
+   "name": "Pupusas",
+   "aliases": [
+    "Pupusas revueltas"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "comfort",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick griddled masa cakes stuffed with cheese, beans or pork, served with curtido.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Masa harina",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Quesillo cheese",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Refried beans",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicharrón",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    }
+   ],
+   "steps": [
+    "Mix masa and water into soft dough.",
+    "Flatten balls, fill and seal.",
+    "Griddle 4 minutes per side.",
+    "Serve with curtido and salsa."
+   ],
+   "kcalPerServing": 420,
+   "signature": true
+  },
+  {
+   "name": "Curtido",
+   "aliases": [
+    "Salvadoran slaw"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Lightly fermented cabbage slaw with carrot, onion, oregano and vinegar.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Cabbage",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oregano",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Shred vegetables.",
+    "Pour hot water, drain after 5 minutes.",
+    "Toss with vinegar and oregano and rest 1 hour."
+   ],
+   "kcalPerServing": 35
+  },
+  {
+   "name": "Sopa de Pata",
+   "aliases": [
+    "Cow-foot soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Hearty tripe and cow-foot soup with corn, yuca and plantain.",
+   "prepMin": 30,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cow feet",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tripe",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Corn cobs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Yuca",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green plantain",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer feet and tripe 2 hours.",
+    "Add vegetables 40 minutes.",
+    "Serve with lime."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Yuca Frita",
+   "aliases": [
+    "Fried cassava"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried yuca with curtido and chicharrón.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Yuca",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil yuca 15 minutes.",
+    "Fry 5 minutes.",
+    "Salt."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Pastelitos",
+   "aliases": [
+    "Salvadoran pastelitos"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried masa turnovers filled with meat or potato.",
+   "prepMin": 40,
+   "cookMin": 20,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Masa harina",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook filling.",
+    "Fill dough.",
+    "Fry 4 minutes."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Sopa de Gallina India",
+   "aliases": [
+    "Hen soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Hen soup with vegetables and herbs.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Hen",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Corn cobs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chayote",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer hen 60 minutes.",
+    "Add vegetables 30 minutes."
+   ],
+   "kcalPerServing": 440
+  },
+  {
+   "name": "Tamales de Elote",
+   "aliases": [
+    "Sweet corn tamales"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet fresh corn tamales.",
+   "prepMin": 40,
+   "cookMin": 60,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Corn kernels",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Corn husks",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blend corn.",
+    "Wrap.",
+    "Steam 60 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Tamales de Pollo",
+   "aliases": [
+    "Chicken tamales"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Masa tamales with chicken and recado.",
+   "prepMin": 60,
+   "cookMin": 120,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Masa harina",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 10,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cook chicken in sauce.",
+    "Spread masa on leaves.",
+    "Fill, wrap, steam 90 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Panes con Pavo",
+   "aliases": [
+    "Turkey sandwich"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Salvadoran roast turkey sandwich with watercress and tomato.",
+   "prepMin": 30,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Turkey leg",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "French bread",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Watercress",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Roast turkey 2 hours.",
+    "Shred.",
+    "Fill bread."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Casamiento",
+   "aliases": [
+    "Rice and beans"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice and red beans fried together.",
+   "prepMin": 5,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cooked red beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onion.",
+    "Add rice and beans, 300 ml water.",
+    "Cook 20 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Mariscada",
+   "aliases": [
+    "Seafood soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Coconut seafood soup from the coast.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Shrimp",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Fish",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Crab",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer broth.",
+    "Add seafood 15 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Salpicón",
+   "aliases": [
+    "Salpicón"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Shredded beef salad with lime and mint.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Radish",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer beef 80 minutes.",
+    "Shred and mix."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Nuegados",
+   "aliases": [
+    "Nuegados"
+   ],
+   "category": "dessert",
+   "tags": [
+    "fried",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Yuca fritters in sugar-cane syrup.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Yuca",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Panela",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil and mash yuca.",
+    "Shape.",
+    "Fry 4 minutes.",
+    "Cover with syrup."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Quesadilla Salvadoreña",
+   "aliases": [
+    "Salvadoran cheese cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "baked",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet cheese pound cake with sesame.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Rice flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cheese",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sesame seeds",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix.",
+    "Bake 40 minutes at 180C."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Empanadas de Plátano",
+   "aliases": [
+    "Plantain empanadas"
+   ],
+   "category": "dessert",
+   "tags": [
+    "fried",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Ripe plantain empanadas with milk custard.",
+   "prepMin": 40,
+   "cookMin": 10,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Ripe plantains",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cornstarch",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook custard.",
+    "Mash plantain.",
+    "Fill.",
+    "Fry 4 minutes."
+   ],
+   "kcalPerServing": 300
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Horchata de Morro",
+   "aliases": [
+    "Morro seed horchata"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold drink of ground morro seeds with cinnamon.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 6,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Morro seeds",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Blend and strain.",
+    "Sweeten."
+   ],
+   "kcalPerServing": 160
+  },
+  {
+   "name": "Atol de Elote",
+   "aliases": [
+    "Sweet corn atol"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm sweet corn drink with milk and cinnamon.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Corn kernels",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Blend corn.",
+    "Simmer with milk 20 minutes."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Chilate",
+   "aliases": [
+    "Chilate"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Traditional hot corn and cacao drink.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Corn flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cacao",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Toast the corn flour and cacao 3 minutes.",
+    "Simmer with water and sugar 25 minutes."
+   ],
+   "kcalPerServing": 140
+  },
+  {
+   "name": "Café Salvadoreño",
+   "aliases": [
+    "Salvadoran coffee"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong highland coffee.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the water.",
+    "Add coffee, steep 3 minutes and sweeten."
+   ],
+   "kcalPerServing": 60
+  }
+ ]
+}

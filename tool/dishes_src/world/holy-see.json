@@ -1,0 +1,1420 @@
+{
+ "foods": [
+  {
+   "name": "Cacio e Pepe",
+   "aliases": [
+    "Cacio e Pepe"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Roman pasta with pecorino romano and black pepper in a creamy emulsion.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tonnarelli or spaghetti",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pecorino Romano",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Toast pepper in a dry pan 1 minute.",
+    "Boil pasta in little water 9 minutes.",
+    "Mix grated pecorino with a ladle of starchy water into a cream.",
+    "Toss pasta in pepper and cream off the heat."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Saltimbocca alla Romana",
+   "aliases": [
+    "Veal Saltimbocca"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Veal escalopes topped with prosciutto and sage.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Veal escalopes",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Prosciutto",
+     "amount": 8,
+     "unit": "slice",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sage leaves",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Top each veal with prosciutto and sage and pin with a toothpick.",
+    "Dust with flour.",
+    "Fry in butter 3 minutes per side.",
+    "Deglaze with water and spoon over."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Carciofi alla Romana",
+   "aliases": [
+    "Roman Artichokes"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Artichokes stuffed with mint and garlic and braised in olive oil.",
+   "prepMin": 25,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Artichokes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Trim artichokes and rub with lemon.",
+    "Stuff with mint and garlic.",
+    "Stand upside-down in a pot with oil and 200 ml water.",
+    "Cover and cook 35 minutes."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Supplì",
+   "aliases": [
+    "Roman Rice Croquettes"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried rice balls with a mozzarella heart and tomato sauce.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Arborio rice",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato passata",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mozzarella",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook rice in tomato and water 18 minutes and cool.",
+    "Wrap around cubes of mozzarella.",
+    "Dip in egg and crumbs.",
+    "Fry 4 minutes until golden."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Pasta all'Amatriciana",
+   "aliases": [
+    "Amatriciana"
+   ],
+   "category": "main",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 1,
+   "description": "Pasta with guanciale, tomato and pecorino.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Bucatini",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Guanciale",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pecorino",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Crisp guanciale 8 minutes with chilli.",
+    "Add tomatoes and simmer 15 minutes.",
+    "Toss with pasta cooked 10 minutes and pecorino."
+   ],
+   "kcalPerServing": 610
+  },
+  {
+   "name": "Spaghetti alla Carbonara",
+   "aliases": [
+    "Carbonara"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Roman pasta with egg, guanciale, pecorino and pepper.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Spaghetti",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Guanciale",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Egg yolks",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Pecorino Romano",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cook pasta 10 minutes.",
+    "Crisp guanciale 8 minutes.",
+    "Mix yolks and pecorino.",
+    "Toss off the heat."
+   ],
+   "kcalPerServing": 620,
+   "signature": true
+  },
+  {
+   "name": "Pasta alla Gricia",
+   "aliases": [
+    "Gricia"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Pasta with guanciale, pecorino and pepper.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rigatoni",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Guanciale",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pecorino",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Pepper",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cook pasta 12 minutes.",
+    "Fry guanciale 8 minutes.",
+    "Toss."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Coda alla Vaccinara",
+   "aliases": [
+    "Oxtail Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Oxtail stewed with tomato and celery.",
+   "prepMin": 30,
+   "cookMin": 240,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Oxtail",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Celery",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown oxtail 15 minutes.",
+    "Add onion, tomato and 300 ml water.",
+    "Simmer 3.5 hours.",
+    "Add celery last 20 minutes."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Trippa alla Romana",
+   "aliases": [
+    "Roman Tripe"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Tripe with tomato, mint and pecorino.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tripe",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pecorino",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Blanch tripe 10 minutes.",
+    "Simmer with tomato 100 minutes.",
+    "Add mint and pecorino."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Abbacchio alla Scottadito",
+   "aliases": [
+    "Grilled Lamb Chops"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "grill"
+   ],
+   "spiceLevel": 0,
+   "description": "Young lamb chops grilled hot and eaten by hand.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb chops",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rosemary",
+     "amount": 2,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate chops with oil, garlic and rosemary 30 minutes.",
+    "Heat a grill or pan until very hot.",
+    "Cook 4 to 5 minutes per side.",
+    "Rest 3 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Carciofi alla Giudia",
+   "aliases": [
+    "Jewish-style Artichokes"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Whole artichokes flattened and fried until crisp like flowers.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Artichokes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Trim artichokes and rub with lemon.",
+    "Press open and salt.",
+    "Fry in 130C oil 10 minutes.",
+    "Raise heat to 180C and fry 5 minutes until crisp."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Puntarelle alla Romana",
+   "aliases": [
+    "Puntarelle Salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Chicory shoots in a garlic and anchovy dressing.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Puntarelle",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Anchovy fillets",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Garlic",
+     "amount": 1,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cut puntarelle into strips and soak in ice water 30 minutes until curled.",
+    "Mash anchovies and garlic with oil and vinegar.",
+    "Toss and serve."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Fritto Misto",
+   "aliases": [
+    "Roman Fritto Misto"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Mixed batter-fried vegetables and cheese.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Artichokes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Courgettes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk a batter with flour and cold water.",
+    "Dip vegetables.",
+    "Fry in batches at 180C 3 minutes."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Gnocchi alla Romana",
+   "aliases": [
+    "Semolina Gnocchi"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked semolina discs with cheese.",
+   "prepMin": 20,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Semolina",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Parmesan",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Cook semolina in milk 10 minutes.",
+    "Chill 1 hour.",
+    "Cut and bake with butter and cheese at 220C 20 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Stracciatella alla Romana",
+   "aliases": [
+    "Roman Egg Drop Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Clear broth with beaten egg and parmesan.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken broth",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Parmesan",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Beat eggs with parmesan.",
+    "Bring broth to a simmer.",
+    "Pour in egg and stir 2 minutes into ribbons.",
+    "Season."
+   ],
+   "kcalPerServing": 130
+  },
+  {
+   "name": "Pasta e Ceci",
+   "aliases": [
+    "Pasta and Chickpeas"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Chickpea and pasta soup scented with rosemary.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cooked chickpeas",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ditalini",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rosemary",
+     "amount": 1,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry rosemary and garlic in oil 2 minutes.",
+    "Add chickpeas and 800 ml water, simmer 25 minutes.",
+    "Add pasta and cook 10 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Fiori di Zucca Fritti",
+   "aliases": [
+    "Fried Courgette Flowers"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Courgette flowers stuffed with mozzarella and anchovy.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Courgette flowers",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mozzarella",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Stuff each flower with mozzarella.",
+    "Dip in batter of flour and cold water.",
+    "Fry 2 minutes per side."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Pizza Bianca",
+   "aliases": [
+    "Roman White Pizza"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegan",
+    "baked",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Roman flatbread with olive oil and salt.",
+   "prepMin": 120,
+   "cookMin": 25,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 350,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dry yeast",
+     "amount": 3,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix dough and rise 2 hours.",
+    "Stretch in a tray and dimple.",
+    "Drizzle with oil and salt.",
+    "Bake at 240C 25 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Maritozzi",
+   "aliases": [
+    "Roman Cream Buns"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet buns with whipped cream.",
+   "prepMin": 120,
+   "cookMin": 20,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cream",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Rise 2 hours.",
+    "Bake at 180C 20 minutes.",
+    "Fill with cream."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Crostata di Ricotta",
+   "aliases": [
+    "Ricotta Tart"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Shortcrust tart filled with sweet ricotta.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ricotta",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make a pastry from flour, butter and sugar and rest 30 minutes.",
+    "Mix ricotta and sugar.",
+    "Line a tin, fill and top with lattice.",
+    "Bake at 180C 40 minutes."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Porchetta",
+   "aliases": [
+    "Roman Porchetta"
+   ],
+   "category": "main",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Herb-stuffed rolled pork roast with crackling.",
+   "prepMin": 30,
+   "cookMin": 240,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Pork belly",
+     "amount": 2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Fennel seeds",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Rosemary",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Rub flesh with salt, fennel, garlic and rosemary.",
+    "Roll and tie.",
+    "Roast at 150C 4 hours.",
+    "Finish at 230C for 20 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Spaghetti alle Vongole",
+   "aliases": [
+    "Clam Spaghetti"
+   ],
+   "category": "main",
+   "tags": [
+    "seafood"
+   ],
+   "spiceLevel": 0,
+   "description": "Spaghetti tossed with clams, garlic and parsley.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Spaghetti",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Clams",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry garlic in oil 1 minute.",
+    "Add clams, cover and cook 5 minutes until open.",
+    "Toss with pasta cooked 10 minutes and parsley."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Cicoria Ripassata",
+   "aliases": [
+    "Sautéed Chicory"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Chicory boiled then sautéed in garlic and chilli.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicory",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil chicory 5 minutes and drain.",
+    "Fry garlic and chilli in oil 1 minute.",
+    "Add chicory and sauté 5 minutes."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Baccalà Fritto",
+   "aliases": [
+    "Fried Salt Cod"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Salt cod fillets fried in a light batter.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Salt cod",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak the cod 24 hours changing the water.",
+    "Dry and dip in a thin flour batter.",
+    "Fry 4 minutes until golden."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Pollo con i Peperoni",
+   "aliases": [
+    "Chicken with Peppers"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 0,
+   "description": "Roman chicken stewed with peppers and tomato.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Peppers",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown chicken 10 minutes.",
+    "Add onion, peppers and tomatoes.",
+    "Simmer 35 minutes."
+   ],
+   "kcalPerServing": 420
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Spremuta d'Arancia",
+   "aliases": [
+    "Fresh Orange Juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Freshly squeezed orange juice.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Oranges",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Halve and squeeze the oranges.",
+    "Strain.",
+    "Serve over ice."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  },
+  {
+   "name": "Cioccolata Calda",
+   "aliases": [
+    "Italian Hot Chocolate"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick hot chocolate.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Whole milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cornflour",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat milk with chopped chocolate.",
+    "Whisk in cornflour and sugar.",
+    "Simmer 5 minutes until thick."
+   ],
+   "kcalPerServing": 320,
+   "isHot": true
+  },
+  {
+   "name": "Caffè Espresso",
+   "aliases": [
+    "Espresso"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Short strong coffee.",
+   "prepMin": 2,
+   "cookMin": 1,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 8,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 30,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pack the coffee in the filter.",
+    "Extract 25 seconds.",
+    "Serve with sugar."
+   ],
+   "kcalPerServing": 5,
+   "isHot": true
+  },
+  {
+   "name": "Granita al Limone",
+   "aliases": [
+    "Lemon Granita"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Frozen lemon ice.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lemons",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Dissolve sugar in water and add juice.",
+    "Freeze in a tray.",
+    "Scrape with a fork every 30 minutes for 4 hours."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  }
+ ]
+}

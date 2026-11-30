@@ -9,6 +9,7 @@ import '../core/units.dart';
 import '../models/country.dart';
 import '../models/pantry.dart';
 import '../models/recipe.dart';
+import '../services/dish_facts.dart';
 import '../services/analytics_service.dart';
 import '../services/auth_service.dart';
 import '../services/nutrition_service.dart';
@@ -144,12 +145,17 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Wrap(spacing: 8, runSpacing: 6, children: [
                 if (country != null) _Pill('${country.flagEmoji} ${country.localizedName(context.lang)}'),
-                _Pill(context.tr(r.isSignature ? 'badge_signature' : 'badge_community')),
+                if (r.isSignature) _Pill('★ ${context.tr('badge_signature')}'),
+                _Pill(context.tr(DishTab.of(r).l10nKey)),
                 if (r.isDrink) _Pill(r.isHot ? context.tr('hot') : context.tr('cold')),
                 if (r.isDrink && r.isAlcoholFree) _Pill(context.tr('alcohol_free')),
               ]),
               const SizedBox(height: 8),
               Text(r.localizedTitle(lang), style: t.textTheme.headlineMedium?.copyWith(height: 1.1)),
+              if (r.description.isNotEmpty) ...[
+                const SizedBox(height: 6),
+                Text(r.description, style: t.textTheme.bodyLarge?.copyWith(color: Ds.grey)),
+              ],
             ]),
           ),
         ),
@@ -160,45 +166,69 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
             padding: const EdgeInsets.fromLTRB(20, 18, 20, 0),
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Wrap(spacing: 10, runSpacing: 10, children: [
-                _Fact(Icons.signal_cellular_alt_rounded, context.tr('difficulty_${r.difficulty.name}')),
+                _Fact(Icons.signal_cellular_alt_rounded, context.tr(difficultyKey(r))),
+                _Fact(Icons.savings_outlined, context.tr(isBudget(r, settings.location) ? 'cost_budget' : 'cost_medium')),
+                _Fact(Icons.verified_outlined, context.tr('taste_trust_n', {'n': tasteTrustScore(r)}),
+                    onTap: () => showDialog(
+                          context: context,
+                          builder: (ctx) => AlertDialog(
+                            title: Text(ctx.tr('taste_trust_title')),
+                            content: Text(ctx.tr('taste_trust_explain')),
+                            actions: [TextButton(onPressed: () => Navigator.pop(ctx), child: Text(ctx.tr('ok')))],
+                          ),
+                        )),
                 _Fact(Icons.timer_outlined, context.tr('prep_n', {'n': timeLabel(context, r.prepMin)})),
                 _Fact(Icons.local_fire_department_outlined, context.tr('cook_n', {'n': timeLabel(context, r.cookMin)})),
                 if (r.spiceLevel > 0) _Fact(Icons.whatshot_rounded, '🌶️' * r.spiceLevel.clamp(1, 5)),
               ]),
+              if (allergyTags(r).isNotEmpty) ...[
+                const SizedBox(height: 12),
+                Text(context.tr('contains_allergens'), style: t.textTheme.titleSmall),
+                const SizedBox(height: 6),
+                Wrap(spacing: 6, runSpacing: 6, children: [
+                  for (final a in allergyTags(r))
+                    Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                      decoration: BoxDecoration(color: const Color(0xFFFFF4E5), borderRadius: BorderRadius.circular(20)),
+                      child: Text('${a.emoji} ${context.tr(a.l10nKey)}', style: const TextStyle(fontSize: 12.5)),
+                    ),
+                ]),
+              ],
               const SizedBox(height: 16),
+              // Cook This · Allergy Check · Save
+              FilledButton.icon(
+                onPressed: () => startCooking(context, r),
+                icon: const Icon(Icons.play_arrow_rounded),
+                label: Text(context.tr(r.isSignature ? 'cook_this_signature' : 'cook_this')),
+              ),
+              const SizedBox(height: 10),
               Row(children: [
                 Expanded(
-                  child: FilledButton.icon(
-                    onPressed: () => startCooking(context, r),
-                    icon: const Icon(Icons.play_arrow_rounded),
-                    label: Text(context.tr('start_cooking')),
+                  child: OutlinedButton.icon(
+                    onPressed: () => openAllergyCheck(context, recipe: r),
+                    icon: const Icon(Icons.health_and_safety_outlined),
+                    label: Text(context.tr('allergy_check')),
                   ),
                 ),
                 const SizedBox(width: 10),
                 Expanded(
                   child: OutlinedButton.icon(
-                    onPressed: () async {
-                      if (await requireLogin(context, 'login_reason_plan') && context.mounted) showAddToPlanSheet(context, r);
-                    },
-                    icon: const Icon(Icons.event_available_rounded),
-                    label: Text(context.tr('add_to_plan')),
+                    onPressed: () => _save(context, r.id),
+                    icon: Icon(lib.isSaved(r.id) ? Icons.favorite_rounded : Icons.favorite_border_rounded),
+                    label: Text(context.tr(lib.isSaved(r.id) ? 'saved' : 'save')),
                   ),
                 ),
               ]),
-              const SizedBox(height: 8),
-              Row(children: [
-                TextButton.icon(
-                  onPressed: () => _save(context, r.id),
-                  icon: Icon(lib.isSaved(r.id) ? Icons.favorite_rounded : Icons.favorite_border_rounded),
-                  label: Text(context.tr(lib.isSaved(r.id) ? 'saved' : 'save')),
+              const SizedBox(height: 4),
+              Center(
+                child: TextButton.icon(
+                  onPressed: () async {
+                    if (await requireLogin(context, 'login_reason_plan') && context.mounted) showAddToPlanSheet(context, r);
+                  },
+                  icon: const Icon(Icons.event_available_rounded),
+                  label: Text(context.tr('add_to_plan')),
                 ),
-                const Spacer(),
-                TextButton.icon(
-                  onPressed: () => openAllergyCheck(context, recipe: r),
-                  icon: const Icon(Icons.health_and_safety_outlined),
-                  label: Text(context.tr('allergy_check')),
-                ),
-              ]),
+              ),
             ]),
           ),
         ),
@@ -225,10 +255,6 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
               ],
               const SizedBox(height: 12),
               _VerifiedBadge(recipe: r, country: country),
-              if (!r.isSignature) ...[
-                const SizedBox(height: 8),
-                Text(context.tr('community_note'), style: t.textTheme.bodySmall),
-              ],
             ]),
           ),
         ),
@@ -432,13 +458,14 @@ class _Pill extends StatelessWidget {
 }
 
 class _Fact extends StatelessWidget {
-  const _Fact(this.icon, this.text);
+  const _Fact(this.icon, this.text, {this.onTap});
   final IconData icon;
   final String text;
+  final VoidCallback? onTap;
   @override
   Widget build(BuildContext context) {
     final t = Theme.of(context);
-    return Container(
+    final box = Container(
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
       decoration: BoxDecoration(
         color: t.colorScheme.surfaceContainerLowest,
@@ -449,8 +476,10 @@ class _Fact extends StatelessWidget {
         Icon(icon, size: 16, color: t.colorScheme.primary),
         const SizedBox(width: 6),
         Text(text, style: t.textTheme.labelLarge),
+        if (onTap != null) ...[const SizedBox(width: 4), Icon(Icons.info_outline_rounded, size: 14, color: t.colorScheme.primary)],
       ]),
     );
+    return onTap == null ? box : InkWell(borderRadius: BorderRadius.circular(14), onTap: onTap, child: box);
   }
 }
 

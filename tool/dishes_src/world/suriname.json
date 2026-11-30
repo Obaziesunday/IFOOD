@@ -1,0 +1,902 @@
+{
+ "foods": [
+  {
+   "name": "Pom",
+   "aliases": [
+    "Pom"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Baked casserole of grated pomtajer root with marinated chicken and citrus.",
+   "prepMin": 40,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pomtajer or taro",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chicken",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Orange juice",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Celery",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Madame Jeanette pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Grate root and mix with juice.",
+    "Marinate chicken; sauté with onion 15 minutes.",
+    "Layer in dish and bake at 180C for 75 minutes."
+   ],
+   "kcalPerServing": 520,
+   "signature": true
+  },
+  {
+   "name": "Roti with Chicken Curry",
+   "aliases": [
+    "Roti Kip"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "comfort",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Soft roti served with potato and chicken curry.",
+   "prepMin": 30,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Madame Jeanette pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Make dough and rest 20 minutes.",
+    "Cook curry 35 minutes.",
+    "Roll and cook roti 4 minutes."
+   ],
+   "kcalPerServing": 680
+  },
+  {
+   "name": "Moksi Alesi",
+   "aliases": [
+    "Moksi Alesi"
+   ],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Rice cooked with salted meat, fish and vegetables.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salted meat",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Smoked fish",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion and meats 10 minutes.",
+    "Add rice and water.",
+    "Cook 25 minutes."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Bakabana",
+   "aliases": [
+    "Fried Plantain"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried plantain slices.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plantain",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Slice.",
+    "Fry 4 minutes per side.",
+    "Salt."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Pindasoep",
+   "aliases": [
+    "Peanut Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Peanut soup with chicken, noodles and plantain.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plantain",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Noodles",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer chicken 30 minutes.",
+    "Whisk in peanut butter.",
+    "Add noodles 8 minutes."
+   ],
+   "kcalPerServing": 500
+  },
+  {
+   "name": "Bami",
+   "aliases": [
+    "Bami Goreng"
+   ],
+   "category": "rice",
+   "tags": [
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Javanese-style fried noodles with chicken and vegetables.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Noodles",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry garlic and chicken 6 minutes.",
+    "Add vegetables 4 minutes.",
+    "Toss noodles and soy sauce 5 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Nasi Goreng",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Surinamese fried rice with egg and chicken.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cooked rice",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Chicken",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry garlic and chicken 6 minutes.",
+    "Add rice 5 minutes.",
+    "Add egg and soy 4 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Saoto Soup",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Javanese chicken soup with noodles and egg.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Noodles",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer chicken with lemongrass 30 minutes.",
+    "Shred.",
+    "Serve with noodles, eggs and sprouts."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Pastei",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Chicken and vegetable pie.",
+   "prepMin": 40,
+   "cookMin": 35,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Puff pastry",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Chicken",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peas",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Cook filling 10 minutes.",
+    "Fill pastry.",
+    "Bake 30 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Kouseband met Rijst",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Yardlong beans stewed with meat and rice.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Yardlong beans",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chicken",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry garlic and chicken.",
+    "Add beans 15 minutes.",
+    "Serve with rice."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Bruine Bonen met Rijst",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Brown beans stew with rice.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Brown beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salted meat",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak beans.",
+    "Simmer 50 minutes.",
+    "Serve with rice."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Telo met Bakkeljauw",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish"
+   ],
+   "spiceLevel": 1,
+   "description": "Cassava and salt cod stew.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cassava",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt cod",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak cod.",
+    "Fry onion and tomato.",
+    "Add cassava 25 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Loempia",
+   "aliases": [
+    "Lumpia"
+   ],
+   "category": "street",
+   "tags": [
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried spring rolls.",
+   "prepMin": 40,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Spring roll wrappers",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chicken",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook filling 8 minutes.",
+    "Roll.",
+    "Fry 3 minutes."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Pisang Goreng",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried banana fritters.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Bananas",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make batter.",
+    "Coat banana.",
+    "Fry 4 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Bojo",
+   "aliases": [
+    "Cassava Cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Cassava and coconut cake.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Grated cassava",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix.",
+    "Bake at 180C for 45 minutes.",
+    "Cool."
+   ],
+   "kcalPerServing": 330
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Dawet",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Coconut milk drink with jelly.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Palm sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Green jelly noodles",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Melt sugar 5 minutes.",
+    "Mix.",
+    "Serve cold."
+   ],
+   "kcalPerServing": 220,
+   "isHot": false
+  },
+  {
+   "name": "Lemonade",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh lemonade.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lemons",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Squeeze.",
+    "Mix.",
+    "Chill."
+   ],
+   "kcalPerServing": 100,
+   "isHot": false
+  },
+  {
+   "name": "Gemberbier",
+   "aliases": [
+    "Ginger Drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "spicy"
+   ],
+   "spiceLevel": 1,
+   "description": "Spicy ginger drink.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Ginger",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil 10 minutes.",
+    "Strain.",
+    "Chill."
+   ],
+   "kcalPerServing": 100,
+   "isHot": false
+  }
+ ]
+}

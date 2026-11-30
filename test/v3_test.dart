@@ -47,16 +47,45 @@ void main() {
       expect(africa.items.length, greaterThan(40));
     });
 
-    test('a country without verified recipes is Coming Soon: no recipes shown, still openable', () async {
-      final foods = await repo.recipes(const RecipeQuery(countryId: 'france'), limit: 100);
-      final drinks = await repo.recipes(const RecipeQuery(countryId: 'france', kind: RecipeKind.drink), limit: 100);
-      expect(foods.items, isEmpty);
-      expect(drinks.items, isEmpty);
-      final everything = await repo.recipes(const RecipeQuery(), limit: 10000);
-      expect(everything.items.every((r) => r.isSignature), isTrue);
-      final c = (await repo.countries()).firstWhere((c) => c.id == 'france');
-      expect(c.flagEmoji, '🇫🇷');
-      expect(c.greeting, isNotEmpty);
+    test('every one of the 195 countries is live with dishes and one Signature dish', () async {
+      final countries = await repo.countries();
+      expect(countries.length, 195);
+      for (final c in countries) {
+        final foods = await repo.recipes(RecipeQuery(countryId: c.id), limit: 1000);
+        expect(foods.items, isNotEmpty, reason: c.id);
+        expect(c.signatureDishId, isNotNull, reason: c.id);
+        expect(c.dishCount, greaterThanOrEqualTo(foods.items.length), reason: c.id);
+        expect(foods.items.any((r) => r.id == c.signatureDishId && r.isSignature), isTrue, reason: c.id);
+        for (final r in foods.items) {
+          expect(r.ingredients, isNotEmpty, reason: r.id);
+          expect(r.steps, isNotEmpty, reason: r.id);
+        }
+      }
+      final fr = countries.firstWhere((c) => c.id == 'france');
+      expect(fr.flagEmoji, '🇫🇷');
+    });
+
+    test('Nigeria has the dishes cooks expect', () async {
+      final all = [
+        ...(await repo.recipes(const RecipeQuery(countryId: 'nigeria'), limit: 1000)).items,
+      ];
+      final names = all.map((r) => r.title.toLowerCase()).join('|');
+      for (final d in ['jollof', 'egusi', 'pepper soup', 'suya', 'akara', 'moi moi', 'ofada', 'fried rice', 'nkwobi', 'banga',
+          'pounded yam', 'efo riro', 'puff puff', 'chicken pepper soup', 'amala']) {
+        expect(names.contains(d), isTrue, reason: d);
+      }
+      expect(all.firstWhere((r) => r.title == 'Jollof Rice').isSignature, isTrue);
+    });
+  });
+
+  group('Eat On A Budget (3 meals)', () {
+    test('3 different meals, total within budget', () async {
+      final all = (await repo.recipes(const RecipeQuery(), limit: 10000)).items;
+      final meals = threeMealsUnder(recipes: all, budget: 20, servings: 2, location: 'uk');
+      expect(meals.length, 3);
+      expect(meals.map((m) => m.recipe.id).toSet().length, 3);
+      expect(meals.fold<double>(0, (a, m) => a + m.cost), lessThanOrEqualTo(20));
+      expect(threeMealsUnder(recipes: all, budget: 0.5, servings: 4, location: 'uk'), isEmpty);
     });
   });
 

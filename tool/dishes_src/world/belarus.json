@@ -1,0 +1,1022 @@
+{
+ "foods": [
+  {
+   "name": "Draniki",
+   "aliases": [
+    "Potato pancakes"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "fried",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp grated potato pancakes served with sour cream.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grate potatoes and onion and drain.",
+    "Mix with egg, flour and salt.",
+    "Fry spoonfuls 4 minutes per side.",
+    "Serve with sour cream."
+   ],
+   "kcalPerServing": 420,
+   "signature": true
+  },
+  {
+   "name": "Machanka",
+   "aliases": [
+    "Mochanka"
+   ],
+   "category": "stew",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Pork and sausage in a thick sour cream gravy, eaten with pancakes.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pork",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Smoked sausage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Pork stock",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown pork and sausage 10 minutes.",
+    "Add onion and stock, simmer 40 minutes.",
+    "Whisk in flour and sour cream and cook 8 minutes."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Kolduny",
+   "aliases": [
+    "Stuffed potato dumplings"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Grated potato dumplings stuffed with minced meat.",
+   "prepMin": 40,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pork mince",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Grate potatoes and drain.",
+    "Fill with seasoned meat and shape.",
+    "Simmer 20 minutes or bake at 190C 30 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Belarusian Borscht",
+   "aliases": [
+    "Borshch"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Beetroot soup with cabbage, potato and sour cream.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beetroot",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef stock",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Simmer stock with potato 10 minutes.",
+    "Add vegetables and cook 30 minutes.",
+    "Serve with sour cream."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Syrniki",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "sweet",
+    "vegetarian",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried curd cheese patties.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Farmer cheese",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vanilla",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix cheese, egg, sugar, flour.",
+    "Shape patties.",
+    "Fry 3 minutes per side."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Kulaga",
+   "aliases": [
+    "Kulaha"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Rye malt porridge sweet dessert.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rye malt",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rye flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 700,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Mix malt, rye flour and warm water.",
+    "Bake or simmer 60 minutes until thick and sweet.",
+    "Stir in honey."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Salo",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Cured pork fat served on rye bread.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Pork fat",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Salt",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Rye bread",
+     "amount": 8,
+     "unit": "slice",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Rub with salt and garlic.",
+    "Cure 3 days refrigerated.",
+    "Slice on bread."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Zhurek",
+   "aliases": [
+    "Zhur"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Sour rye soup with sausage and egg.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rye flour sourdough",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Smoked sausage",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil sausage and potato 15 minutes.",
+    "Add sourdough starter.",
+    "Simmer 15 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Kholodnik",
+   "aliases": [
+    "Cold beet soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "refreshing",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled beetroot and kefir soup.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beetroot",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Kefir",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Radish",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil beets 20 minutes.",
+    "Grate and mix with kefir and vegetables.",
+    "Chill."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Mlintsy",
+   "aliases": [
+    "Blini"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin crepes with fillings.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 350,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Whisk flour, eggs, milk and butter into a thin batter and rest 15 minutes.",
+    "Fry thin crepes 1 minute per side."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Babka",
+   "aliases": [
+    "Potato babka"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked grated potato casserole with bacon.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bacon",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Grate potatoes and onion and drain.",
+    "Mix with fried bacon and egg.",
+    "Bake at 190C for 60 minutes."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Sauerkraut Soup",
+   "aliases": [
+    "Kapusniak"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Sauerkraut soup with pork.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Sauerkraut",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pork ribs",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer pork ribs in 1.5 litres water for 40 minutes.",
+    "Add sauerkraut, potato and carrot and cook 30 minutes.",
+    "Season and serve with sour cream."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Kletski",
+   "aliases": [
+    "Dumplings"
+   ],
+   "category": "side",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Flour dumplings.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix flour, egg, milk and salt into a thick batter.",
+    "Drop spoonfuls into simmering salted water.",
+    "Cook 8 minutes until they float and serve with butter."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Vereshchaka",
+   "aliases": [
+    "Vyarashchaka"
+   ],
+   "category": "main",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Pork in sour sauce.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pork ribs",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sausage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beet kvass",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Brown pork ribs and sausage 10 minutes.",
+    "Add onion and beet kvass and simmer 60 minutes.",
+    "Serve with pancakes."
+   ],
+   "kcalPerServing": 500
+  },
+  {
+   "name": "Pyachysta",
+   "aliases": [
+    "Roast"
+   ],
+   "category": "main",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Pork roast.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pork",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Season pork and rub with onion.",
+    "Roast with potatoes at 180C for 90 minutes.",
+    "Rest 10 minutes and carve."
+   ],
+   "kcalPerServing": 500
+  },
+  {
+   "name": "Tvorog Casserole",
+   "aliases": [
+    "Zapekanka"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Curd cheese bake.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Farmer cheese",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Semolina",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix cheese, eggs, semolina and sugar into a smooth mass and rest 15 minutes.",
+    "Pour into a greased dish.",
+    "Bake at 180C for 40 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Vinegret",
+   "aliases": [
+    "Beet salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Beet potato pickle salad.",
+   "prepMin": 25,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beetroot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pickles",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sauerkraut",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil beetroot and potatoes 30 minutes, cool and dice.",
+    "Mix with pickles and sauerkraut.",
+    "Dress with oil and chill 30 minutes."
+   ],
+   "kcalPerServing": 180
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Kompot",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Stewed fruit drink.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Apples",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Berries",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer 15 minutes.",
+    "Cool."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  },
+  {
+   "name": "Birch Sap",
+   "aliases": [
+    "Biarozavik"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh spring birch sap.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Birch sap",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "slice",
+     "aisle": "produce"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Strain the sap.",
+    "Chill 1 hour and serve with lemon and honey."
+   ],
+   "kcalPerServing": 40,
+   "isHot": false
+  },
+  {
+   "name": "Kisel",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick berry drink.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Berries",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato starch",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer berries in 800 ml water with sugar for 10 minutes.",
+    "Whisk starch into 200 ml cold water and stir in.",
+    "Cook 3 minutes until thick."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  }
+ ]
+}

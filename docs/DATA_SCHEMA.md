@@ -182,7 +182,7 @@ Full id = `<countryId>-<slug>`, e.g. `jamaica-ackee-saltfish`, `uk-pimms-zero`.
 ## 6. World countries (PRD v3.0)
 
 All ~195 countries are in `assets/data/countries.json`. The original 10 have `"signature": true`
-(fully curated); the rest have `"signature": false` and start with Community recipes only.
+(fully curated Signature recipes); every country, curated or not, has its full dish list and one Signature dish.
 Extra fields: `iso2`, `region`, `signature`, `searchKeywords` (added by the seeder).
 
 Source for the non-signature countries lives in `tool/world_meta/<id>.json`:
@@ -196,5 +196,9 @@ Source for the non-signature countries lives in `tool/world_meta/<id>.json`:
   "nameTranslations": { "fr": "France", "es": "Francia", "pt": "França", "pcm": "France", "hi": "फ़्रांस" }
 }
 ```
-Their dishes use the normal catalog format (`assets/data/catalog/<id>.json`, §3) with at least
-4 foods and 2 drinks to start. Validate with `python3 tool/validate_world.py <batch.json>`.
+Their dishes use the catalog format (§3) in `tool/dishes_src/world/<id>.json`: every real dish
+of that country (no minimum, no cap), with exactly one food marked `"signature": true`. Validate
+with `python3 tool/validate_world.py <batch.json>`, then run `python3 tool/build_dishes.py`, which
+merges every country (the 10 launch countries come from `tool/dishes_src/<id>.json`) into
+`assets/data/dishes.json` (fields as §3 plus `id`, `countryId`, `drink`, `difficulty`, `signature`)
+and adds `language`, `dishCount`, `signatureDishId` and `signatureDishName` to `countries.json`.

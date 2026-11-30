@@ -1,0 +1,1933 @@
+{
+ "foods": [
+  {
+   "name": "Phở Bò",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Beef noodle soup.",
+   "prepMin": 20,
+   "cookMin": 180,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef bones",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice noodles",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef sirloin",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Star anise",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer bones with spices 150 minutes.",
+    "Soak noodles.",
+    "Pour broth over noodles and raw beef."
+   ],
+   "kcalPerServing": 480,
+   "signature": true
+  },
+  {
+   "name": "Bánh Mì",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "pork",
+    "quick"
+   ],
+   "spiceLevel": 1,
+   "description": "Crisp baguette with pâté, cold cuts, pickles and herbs.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Baguettes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Pork pâté",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Vietnamese ham",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pickled carrot",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mayonnaise",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Warm baguettes 3 minutes at 200C.",
+    "Split and spread pâté and mayonnaise.",
+    "Fill with ham, cucumber, pickles and cilantro."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Gỏi Cuốn",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "healthy",
+    "seafood"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh summer rolls.",
+   "prepMin": 25,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice paper",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Prawns",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Rice vermicelli",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lettuce",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil prawns 3 minutes.",
+    "Cook vermicelli 4 minutes.",
+    "Roll."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Bún Chả",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Grilled pork with noodles.",
+   "prepMin": 25,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice vermicelli",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate 30 minutes.",
+    "Grill 15 minutes.",
+    "Serve in sauce."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Cơm Tấm",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Broken rice with grilled pork chop, egg and pickles.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Broken rice",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork chops",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate pork with lemongrass and fish sauce 1 hour.",
+    "Steam rice 20 minutes.",
+    "Grill pork 5 minutes per side.",
+    "Fry eggs and serve with cucumber."
+   ],
+   "kcalPerServing": 680
+  },
+  {
+   "name": "Phở Gà",
+   "aliases": [
+    "Chicken Pho"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice noodle soup with chicken in a clear spiced broth.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice noodles",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ginger",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Star anise",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Scallions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Char onion and ginger and simmer with chicken, star anise and 2.5 litres water 45 minutes.",
+    "Season with fish sauce.",
+    "Boil noodles 3 minutes, add sliced chicken and broth, top with scallions."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Bún Bò Huế",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "spicy",
+    "beef"
+   ],
+   "spiceLevel": 2,
+   "description": "Spicy lemongrass beef noodle soup from Hue.",
+   "prepMin": 25,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef shank",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice noodles",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemongrass",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chili oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Shrimp paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer beef with lemongrass and 3 litres water for 100 minutes.",
+    "Add shrimp paste and chili oil.",
+    "Serve over boiled noodles."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Bún Riêu",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Tomato noodle soup with crab-paste patties.",
+   "prepMin": 25,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice vermicelli",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Crab paste",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tofu",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Shrimp paste",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook tomatoes 5 minutes and add 1.5 litres of water.",
+    "Mix crab paste with egg and drop in; simmer 15 minutes.",
+    "Add tofu; serve over noodles."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Mì Quảng",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Turmeric noodles with a small amount of broth, pork and shrimp.",
+   "prepMin": 25,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice noodles",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Shrimp",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Peanuts",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice crackers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer pork with turmeric 20 minutes.",
+    "Add shrimp 4 minutes.",
+    "Serve over noodles with peanuts and crackers."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Cao Lầu",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Chewy noodles from Hoi An with pork and greens.",
+   "prepMin": 25,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cao lau noodles",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Herbs",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate and roast pork 40 minutes.",
+    "Slice.",
+    "Serve over noodles with greens and a little broth."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Bánh Xèo",
+   "aliases": [
+    "Vietnamese Pancake"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Crispy turmeric rice-flour crepe with pork, shrimp and sprouts.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Pork",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Shrimp",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Whisk batter with water and rest 30 minutes.",
+    "Fry pork and shrimp then pour in batter and cook covered 5 minutes.",
+    "Fold with sprouts and serve with herbs."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Bánh Cuốn",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Steamed rice sheets filled with pork and mushrooms.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Wood ear mushrooms",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Shallots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook pork with mushrooms and shallots 8 minutes.",
+    "Steam thin batter sheets 2 minutes each.",
+    "Fill and roll; serve with dipping sauce."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Chả Giò",
+   "aliases": [
+    "Nem Rán"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "pork",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried spring rolls with pork and vegetables.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice paper",
+     "amount": 20,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Glass noodles",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrots",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mushrooms",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix filling.",
+    "Roll in rice paper.",
+    "Fry 7 minutes until golden."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Bánh Bao",
+   "aliases": [
+    "Steamed Pork Bun"
+   ],
+   "category": "snack",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Fluffy steamed buns with pork and egg.",
+   "prepMin": 40,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Egg",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough and rise 1 hour.",
+    "Fill with seasoned pork and quail egg.",
+    "Steam 18 minutes."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Cơm Gà",
+   "aliases": [
+    "Chicken Rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice cooked in chicken broth with poached chicken.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ginger",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Shallots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Poach chicken 35 minutes with ginger.",
+    "Cook rice in the broth 18 minutes.",
+    "Serve with sliced chicken."
+   ],
+   "kcalPerServing": 600
+  },
+  {
+   "name": "Cá Kho Tộ",
+   "aliases": [
+    "Caramelized Fish"
+   ],
+   "category": "stew",
+   "tags": [
+    "fish",
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Fish braised in caramel sauce in a clay pot.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Catfish",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Shallots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chili",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Caramelize sugar 4 minutes.",
+    "Add fish, fish sauce and 150 ml water.",
+    "Simmer 25 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Thịt Kho",
+   "aliases": [
+    "Thịt Kho Trứng"
+   ],
+   "category": "stew",
+   "tags": [
+    "pork",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Pork belly and eggs braised in coconut juice.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pork belly",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Egg",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Coconut water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Caramelize sugar and brown pork 10 minutes.",
+    "Add coconut water and fish sauce and simmer 60 minutes.",
+    "Add boiled eggs for 20 minutes."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Canh Chua",
+   "aliases": [
+    "Sour Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "fish"
+   ],
+   "spiceLevel": 1,
+   "description": "Sweet and sour soup with fish, pineapple and tomato.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fish",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Pineapple",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tamarind paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Okra",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil tamarind with 1 litre water 5 minutes.",
+    "Add fish 8 minutes.",
+    "Add pineapple, tomatoes, okra and sprouts 5 minutes."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Gỏi Gà",
+   "aliases": [
+    "Chicken Salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "chicken",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Shredded chicken and cabbage salad.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken breast",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime juice",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Poach chicken 20 minutes and shred.",
+    "Toss with vegetables and mint.",
+    "Dress and rest 10 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Nem Nướng",
+   "aliases": [
+    "Grilled Pork Sausage"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "pork",
+    "grill"
+   ],
+   "spiceLevel": 0,
+   "description": "Grilled pork patties served with rice paper and herbs.",
+   "prepMin": 25,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice paper",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix pork with garlic, sugar and fish sauce.",
+    "Shape on skewers.",
+    "Grill 12 minutes."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Bò Lúc Lắc",
+   "aliases": [
+    "Shaking Beef"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Seared cubes of beef with onion and soy.",
+   "prepMin": 15,
+   "cookMin": 8,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef sirloin",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Watercress",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate beef 20 minutes.",
+    "Sear in a very hot pan 4 minutes.",
+    "Serve on watercress."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Xôi",
+   "aliases": [
+    "Sticky Rice"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Sticky rice with mung beans or peanuts.",
+   "prepMin": 10,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Glutinous rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mung beans",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fried shallots",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak rice 4 hours.",
+    "Steam with beans 30 minutes.",
+    "Top with fried shallots."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Bánh Chưng",
+   "aliases": [
+    "Chung Cake"
+   ],
+   "category": "main",
+   "tags": [
+    "festive",
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Square sticky rice cake with pork and mung beans for Tet.",
+   "prepMin": 60,
+   "cookMin": 600,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Glutinous rice",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork belly",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Mung beans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Layer rice, beans and pork in leaves.",
+    "Wrap tightly.",
+    "Boil 10 hours."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Chè",
+   "aliases": [
+    "Sweet Soup"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet dessert soup of beans and coconut.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Mung beans",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tapioca pearls",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer beans 25 minutes.",
+    "Add sugar and tapioca 10 minutes.",
+    "Serve with coconut milk."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Bánh Flan",
+   "aliases": [
+    "Vietnamese Flan"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Vietnamese caramel custard.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Caramelize half the sugar and pour into ramekins.",
+    "Whisk eggs, milk and remaining sugar.",
+    "Steam 35 minutes and chill 2 hours."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Bánh Mì Thịt Nướng",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "pork"
+   ],
+   "spiceLevel": 1,
+   "description": "Baguette with grilled pork and pickles.",
+   "prepMin": 20,
+   "cookMin": 12,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Baguettes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Pork shoulder",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pickled carrots",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mayonnaise",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate pork with sugar and fish sauce 30 minutes.",
+    "Grill 10 minutes.",
+    "Fill baguettes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Bún Thịt Nướng",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 1,
+   "description": "Cold noodles with grilled pork and herbs.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Rice vermicelli",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Lettuce",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Peanuts",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grill pork 10 minutes.",
+    "Boil noodles 4 minutes.",
+    "Assemble with herbs and sauce."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Gỏi Ngó Sen",
+   "aliases": [
+    "Lotus Stem Salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Lotus stem salad with shrimp.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lotus stems",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Shrimp",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Carrots",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fish sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime juice",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peanuts",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Poach shrimp 3 minutes.",
+    "Slice lotus and carrots.",
+    "Toss with dressing and peanuts."
+   ],
+   "kcalPerServing": 160
+  },
+  {
+   "name": "Cháo",
+   "aliases": [
+    "Rice Porridge"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice porridge with chicken and ginger.",
+   "prepMin": 10,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Ginger",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Scallions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer rice in 1.5 litres water 40 minutes.",
+    "Add chicken and ginger 10 minutes.",
+    "Shred chicken and top with scallions."
+   ],
+   "kcalPerServing": 290
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Cà Phê Sữa Đá",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong coffee with condensed milk over ice.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Dark roast coffee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Hot water",
+     "amount": 120,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Condensed milk",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Put the condensed milk in a glass.",
+    "Drip coffee through a phin filter 5 minutes.",
+    "Stir and pour over ice."
+   ],
+   "kcalPerServing": 150,
+   "isHot": false
+  },
+  {
+   "name": "Nước Mía",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh sugarcane juice with kumquat.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Sugarcane",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Kumquat",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Peel the cane.",
+    "Press with kumquat.",
+    "Serve over ice."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  },
+  {
+   "name": "Trà Đá",
+   "aliases": [
+    "Iced Tea"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold iced green tea.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green tea",
+     "amount": 3,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Brew tea 5 minutes.",
+    "Chill 20 minutes.",
+    "Pour over ice."
+   ],
+   "kcalPerServing": 0,
+   "isHot": false
+  },
+  {
+   "name": "Sinh Tố Bơ",
+   "aliases": [
+    "Avocado Smoothie"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Avocado smoothie.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Avocado",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Condensed milk",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ice",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Scoop avocados.",
+    "Blend all 40 seconds.",
+    "Serve cold."
+   ],
+   "kcalPerServing": 300,
+   "isHot": false
+  },
+  {
+   "name": "Nước Chanh",
+   "aliases": [
+    "Lime Juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet and sour Vietnamese limeade with a pinch of salt.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Limes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Squeeze the limes to get about 100 ml of juice.",
+    "Stir with sugar, salt and water for 1 minute until dissolved.",
+    "Chill 10 minutes and serve over ice."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Sữa Chua",
+   "aliases": [
+    "Yogurt Drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet yogurt drink.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Plain yogurt",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Condensed milk",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Whisk yogurt with milk.",
+    "Add ice and serve in 1 minute.",
+    "Serve cold."
+   ],
+   "kcalPerServing": 180,
+   "isHot": false
+  },
+  {
+   "name": "Trà Gừng",
+   "aliases": [
+    "Ginger Tea"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 1,
+   "description": "Hot ginger tea with honey.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Ginger",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Slice ginger.",
+    "Simmer 10 minutes.",
+    "Stir in honey."
+   ],
+   "kcalPerServing": 50,
+   "isHot": true
+  }
+ ]
+}

@@ -1,0 +1,1527 @@
+{
+ "foods": [
+  {
+   "name": "Ćevapi",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "grill",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Small grilled minced beef sausages in somun bread with onions.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Minced lamb",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Somun bread",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Baking soda",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix the meats with garlic and salt and rest for 1 hour.",
+    "Shape into small sausages.",
+    "Grill for 10 minutes.",
+    "Serve in bread with onions."
+   ],
+   "kcalPerServing": 640,
+   "signature": true
+  },
+  {
+   "name": "Burek",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Coiled filo pie with spiced minced beef.",
+   "prepMin": 40,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Filo pastry",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cook beef and onion for 12 minutes.",
+    "Roll in oiled filo and coil.",
+    "Bake at 200C for 40 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Bosanski Lonac",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A slow-cooked layered pot of meat and vegetables.",
+   "prepMin": 30,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Lamb",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Layer all in a pot.",
+    "Add 500 ml water.",
+    "Cook at 170C for 3 hours."
+   ],
+   "kcalPerServing": 440
+  },
+  {
+   "name": "Klepe",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Dumplings served with garlic yoghurt.",
+   "prepMin": 45,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Yoghurt",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Make dough and rest for 20 minutes.",
+    "Fill squares with meat.",
+    "Boil for 15 minutes.",
+    "Serve with garlic yoghurt."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Tufahije",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Poached apples stuffed with walnuts.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Apples",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Whipped cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Core the apples.",
+    "Poach in sugar syrup for 20 minutes.",
+    "Fill with walnuts and cream."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Pljeskavica",
+   "aliases": [
+    "Bosnian burger"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "pork",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "A large grilled patty of minced meat, served in somun with onions and kajmak.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef mince",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Lamb mince",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Somun bread",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Mix the meats with grated onion, garlic and seasoning and rest for 30 minutes.",
+    "Shape into four patties.",
+    "Grill for 6 minutes per side and serve in bread."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Begova Čorba",
+   "aliases": [
+    "Bey's soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A creamy Ottoman-era chicken and okra soup thickened with egg and lemon.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Okra",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg yolk",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Simmer chicken and carrot in 1.5 l water for 40 minutes, shred the meat.",
+    "Cook flour in butter for 3 minutes, whisk into broth with okra and simmer 8 minutes.",
+    "Temper yolks, cream and lemon and stir in."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Sarma",
+   "aliases": [
+    "Cabbage rolls"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Pickled cabbage leaves rolled around spiced meat and rice, simmered slowly.",
+   "prepMin": 40,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pickled cabbage leaves",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef mince",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Smoked meat",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix mince, rice, onion and paprika.",
+    "Roll into cabbage leaves.",
+    "Layer with smoked meat, cover with water and tomato paste and simmer for 80 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Dolma",
+   "aliases": [
+    "Stuffed vegetables"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Peppers and onions stuffed with spiced meat and rice and simmered in broth.",
+   "prepMin": 35,
+   "cookMin": 60,
+   "servings": 5,
+   "ingredients": [
+    {
+     "name": "Bell peppers",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef mince",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix mince with rice, onion, paprika and parsley.",
+    "Fill the peppers.",
+    "Simmer in 500 ml water with tomato paste for 55 minutes."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Grah",
+   "aliases": [
+    "Bosnian bean stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "A smoky white bean stew with onion and paprika.",
+   "prepMin": 10,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "White beans",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bay leaf",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak beans overnight and boil for 45 minutes.",
+    "Fry onion, carrot, garlic and paprika in oil for 8 minutes.",
+    "Add to the beans with bay leaves and simmer for 35 minutes."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Zeljanica",
+   "aliases": [
+    "Spinach pie"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin pastry coiled around spinach and cheese filling and baked.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Phyllo pastry",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Spinach",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cottage cheese",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sparkling water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix chopped spinach with cheese and eggs.",
+    "Fill phyllo sheets and roll into coils.",
+    "Brush with oil and water, bake at 200 C for 35 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Sirnica",
+   "aliases": [
+    "Cheese pie"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "dairy",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "A spiral pie of thin pastry layered with salty white cheese.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Phyllo pastry",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "White cheese",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yogurt",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix cheese, eggs and yogurt.",
+    "Fill phyllo sheets and roll into a coil.",
+    "Bake at 200 C for 35 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Krompiruša",
+   "aliases": [
+    "Potato pie"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 1,
+   "description": "A spiral pastry pie filled with seasoned potato and onion.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Phyllo pastry",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Sauté onion for 8 minutes and mix with boiled grated potatoes.",
+    "Fill phyllo and roll into a coil.",
+    "Bake at 200 C for 35 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Somun",
+   "aliases": [
+    "Bosnian flatbread"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft round Bosnian flatbread served with ćevapi.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sesame seeds",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead flour, yeast, salt, oil and 320 ml warm water for 10 minutes and rise for 1 hour.",
+    "Shape into discs and sprinkle seeds.",
+    "Bake at 230 C for 12 minutes."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Hurmašice",
+   "aliases": [
+    "Semolina syrup cakes"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft semolina and butter fingers soaked in sugar syrup.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Semolina",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix butter, sugar, eggs, flour and semolina into a dough.",
+    "Shape into fingers and bake at 180 C for 25 minutes.",
+    "Pour syrup of sugar and water, boiled 10 minutes, over them."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Baklava",
+   "aliases": [
+    "Bosnian baklava"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Layers of phyllo and walnuts soaked in lemon syrup.",
+   "prepMin": 40,
+   "cookMin": 45,
+   "servings": 16,
+   "ingredients": [
+    {
+     "name": "Phyllo pastry",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Layer buttered phyllo with ground walnuts in a tray.",
+    "Cut into diamonds and bake at 180 C for 40 minutes.",
+    "Pour cooled syrup of sugar, water and lemon over the hot baklava."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Sutlijaš",
+   "aliases": [
+    "Rice pudding"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold Bosnian rice pudding scented with cinnamon.",
+   "prepMin": 5,
+   "cookMin": 35,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 5,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer rice in milk for 30 minutes stirring often.",
+    "Add sugar and cinnamon and chill for 2 hours."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Uštipci",
+   "aliases": [
+    "Fried dough balls"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried yeast dough balls eaten with cheese, jam or ajvar.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead flour, yeast, milk and salt and rest for 1 hour.",
+    "Spoon balls into hot oil.",
+    "Fry for 3 minutes per side."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Đuveč",
+   "aliases": [
+    "Bosnian vegetable and rice stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 1,
+   "description": "A baked mix of rice, meat and vegetables in a tomato sauce.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bell peppers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown pork and onion in oil for 10 minutes.",
+    "Add vegetables, paprika, rice and 500 ml water.",
+    "Bake covered at 180 C for 50 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Ajvar",
+   "aliases": [
+    "Roasted pepper spread"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "vegan"
+   ],
+   "spiceLevel": 1,
+   "description": "A spread of roasted red peppers and aubergine, cooked down with oil.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Red peppers",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggplant",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Roast peppers and eggplant at 220 C for 40 minutes.",
+    "Peel and purée.",
+    "Cook with oil for 20 minutes until thick, add vinegar and salt."
+   ],
+   "kcalPerServing": 120
+  },
+  {
+   "name": "Japrak",
+   "aliases": [
+    "Vine leaf rolls"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Vine leaves rolled around spiced meat and rice and simmered.",
+   "prepMin": 40,
+   "cookMin": 50,
+   "servings": 5,
+   "ingredients": [
+    {
+     "name": "Vine leaves",
+     "amount": 30,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef mince",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix mince, rice, onion and parsley.",
+    "Roll in vine leaves.",
+    "Simmer in 500 ml water for 50 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Pita Tikvenjača",
+   "aliases": [
+    "Pumpkin pie"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Phyllo spirals filled with sweet grated pumpkin and walnuts.",
+   "prepMin": 30,
+   "cookMin": 35,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Phyllo pastry",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix grated pumpkin, sugar, walnuts and cinnamon.",
+    "Fill phyllo sheets and roll.",
+    "Brush with butter and bake at 190 C for 35 minutes."
+   ],
+   "kcalPerServing": 300
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Bosnian Coffee",
+   "aliases": [],
+   "category": "drink",
+   "isHot": true,
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong coffee served in a džezva with a sugar cube.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar cube",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat water in the džezva.",
+    "Add coffee and bring up to foam for 3 minutes."
+   ],
+   "kcalPerServing": 10
+  },
+  {
+   "name": "Boza",
+   "aliases": [],
+   "category": "drink",
+   "isHot": false,
+   "tags": [
+    "cold-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick fermented millet drink, mildly sweet.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Millet flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer for 30 minutes.",
+    "Sweeten and chill."
+   ],
+   "kcalPerServing": 170
+  },
+  {
+   "name": "Sok od Zove",
+   "aliases": [
+    "Elderflower cordial"
+   ],
+   "isHot": false,
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "A cordial of elderflower, lemon and sugar syrup diluted with cold water.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Elderflower heads",
+     "amount": 20,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Citric acid",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Steep flowers, lemon slices, sugar and water for 48 hours.",
+    "Strain and dilute with cold water to serve."
+   ],
+   "kcalPerServing": 80
+  },
+  {
+   "name": "Salep",
+   "aliases": [
+    "Salep drink"
+   ],
+   "isHot": true,
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "A warm milky drink thickened with orchid root powder.",
+   "prepMin": 3,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salep powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk salep and sugar into cold milk.",
+    "Heat while whisking for 8 minutes until thick.",
+    "Sprinkle cinnamon."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Ayran",
+   "aliases": [
+    "Yogurt drink"
+   ],
+   "isHot": false,
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "A cold salted yogurt drink.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Yogurt",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk everything until frothy and serve cold."
+   ],
+   "kcalPerServing": 90
+  }
+ ]
+}

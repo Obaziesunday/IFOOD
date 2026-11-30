@@ -1,0 +1,1398 @@
+{
+ "foods": [
+  {
+   "name": "Bandeja Paisa",
+   "aliases": [
+    "Bandeja antioqueña"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "beef",
+    "party",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Antioquia's mighty platter of beans, rice, chicharrón, ground beef, chorizo, fried egg, plantain and arepa.",
+   "prepMin": 40,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Red beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork belly",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Ground beef",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chorizo",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ripe plantains",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Avocado",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer beans with pork 80 minutes.",
+    "Cook rice.",
+    "Fry chicharrón crisp 20 minutes, brown beef and chorizo, fry plantain and eggs.",
+    "Plate all with avocado and arepa."
+   ],
+   "kcalPerServing": 1100,
+   "signature": true
+  },
+  {
+   "name": "Arepas",
+   "aliases": [
+    "Arepas colombianas"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "breakfast",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Griddled cornmeal cakes, plain or filled with cheese.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pre-cooked cornmeal",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 450,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Mozzarella",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix cornmeal, water, salt and rest 5 minutes.",
+    "Shape discs.",
+    "Griddle 6 minutes per side and stuff with cheese."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Ajiaco",
+   "aliases": [
+    "Ajiaco santafereño"
+   ],
+   "category": "soup",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Bogotá's chicken and three-potato soup with guascas, corn, cream and capers.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Chicken breasts",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Waxy potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Floury potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Corn cobs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Guascas herb",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Capers",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Avocado",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer chicken with onion, guascas and waxy potato 40 minutes.",
+    "Add remaining potato and corn and simmer 25 minutes.",
+    "Shred chicken and serve with cream, capers and avocado."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Empanadas Colombianas",
+   "aliases": [
+    "Colombian empanadas"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Crisp corn-dough turnovers with potato and beef, served with ají.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Pre-cooked cornmeal",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potato",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ground beef",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook potato and beef with onion and cumin 15 minutes.",
+    "Knead cornmeal dough.",
+    "Fill and seal.",
+    "Fry 4 minutes per side."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Sancocho",
+   "aliases": [
+    "Sancocho de gallina"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Colombian stew of chicken, green plantain, yuca, potato and corn cobs.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Green plantain",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Yuca",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Corn cobs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer chicken with onion and cilantro 40 minutes.",
+    "Add plantain, yuca, corn and potato.",
+    "Cook 50 minutes."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Changua",
+   "aliases": [
+    "Changua bogotana"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "dairy",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Bogotá's breakfast soup of milk, egg, scallion and stale bread.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Scallions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Stale bread",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil milk and water 5 minutes with scallion.",
+    "Crack in eggs and poach 4 minutes.",
+    "Serve over bread with cilantro."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Tamales Colombianos",
+   "aliases": [
+    "Colombian tamales"
+   ],
+   "category": "main",
+   "tags": [
+    "festive",
+    "pork",
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Banana-leaf wrapped masa with pork, chicken, potato, egg and peas.",
+   "prepMin": 60,
+   "cookMin": 180,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Masa harina",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chicken",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potato",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peas",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix masa with stock into a dough.",
+    "Layer with meat, potato, peas and egg on leaves.",
+    "Wrap and boil 3 hours."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Patacones",
+   "aliases": [
+    "Tostones"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Twice-fried green plantain discs served with hogao or guacamole.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green plantains",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry slices 3 minutes.",
+    "Flatten.",
+    "Fry 3 minutes until crisp and salt."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Lechona",
+   "aliases": [
+    "Lechona tolimense"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "festive",
+    "impressive"
+   ],
+   "spiceLevel": 1,
+   "description": "Whole roast suckling pig stuffed with rice, peas and spices, from Tolima.",
+   "prepMin": 60,
+   "cookMin": 360,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Pork shoulder",
+     "amount": 3,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Peas",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Scallions",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cook rice with peas and onions.",
+    "Stuff pork.",
+    "Roast at 160C for 6 hours."
+   ],
+   "kcalPerServing": 750
+  },
+  {
+   "name": "Sobrebarriga",
+   "aliases": [
+    "Sobrebarriga en salsa"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Flank steak simmered tender then grilled and served with creole sauce.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flank steak",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer steak 90 minutes.",
+    "Grill 10 minutes.",
+    "Serve with sauce."
+   ],
+   "kcalPerServing": 540
+  },
+  {
+   "name": "Posta Cartagenera",
+   "aliases": [
+    "Posta negra"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Cartagena's beef roast braised in a dark panela-based sauce.",
+   "prepMin": 20,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef roast",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Panela",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown roast.",
+    "Add panela, onion, garlic, soy, water.",
+    "Braise 2 hours."
+   ],
+   "kcalPerServing": 500
+  },
+  {
+   "name": "Arroz con Coco",
+   "aliases": [
+    "Coconut rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegan",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Caribbean coastal rice cooked with coconut milk and raisins.",
+   "prepMin": 5,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer coconut milk until reduced 15 minutes.",
+    "Add rice and water.",
+    "Cook 20 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Cazuela de Mariscos",
+   "aliases": [
+    "Seafood casserole"
+   ],
+   "category": "stew",
+   "tags": [
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Seafood in coconut-tomato cream sauce from the Caribbean coast.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Shrimp",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Fish fillets",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Mussels",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion and tomato.",
+    "Add coconut milk and seafood.",
+    "Simmer 12 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Pescado Frito",
+   "aliases": [
+    "Fried fish with patacones"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Whole fried mojarra with patacones and coconut rice on the coast.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Whole tilapia",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Score fish and rub garlic and lime.",
+    "Fry 7 minutes per side."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Mondongo",
+   "aliases": [
+    "Tripe soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-cooked tripe soup with pork, potato, peas and carrot.",
+   "prepMin": 30,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Tripe",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pork",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peas",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer tripe 120 minutes.",
+    "Add pork and veg.",
+    "Simmer 50 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Calentado",
+   "aliases": [
+    "Calentado paisa"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Leftover rice and beans fried together, topped with egg and arepa.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Cooked rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cooked beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Arepa",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Fry onion.",
+    "Fry rice and beans 8 minutes.",
+    "Top with fried eggs."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Pandebono",
+   "aliases": [
+    "Pan de bono"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Chewy cheese bread from cassava starch and cornmeal.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Cassava starch",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cornmeal",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Queso fresco",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix into dough.",
+    "Shape rolls.",
+    "Bake at 200C for 20 minutes."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Buñuelos",
+   "aliases": [
+    "Colombian buñuelos"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp cheese fritters for Christmas.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Queso costeño",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cassava starch",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix dough.",
+    "Roll balls.",
+    "Fry 5 minutes."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Natilla",
+   "aliases": [
+    "Natilla"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dairy",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Christmas custard from panela and cornstarch.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Panela",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cornstarch",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Dissolve cornstarch in milk.",
+    "Heat with panela and cinnamon 25 minutes.",
+    "Set."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Arequipe",
+   "aliases": [
+    "Dulce de leche"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-cooked caramelised milk spread.",
+   "prepMin": 5,
+   "cookMin": 120,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking soda",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer 2 hours stirring.",
+    "Cool."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Obleas",
+   "aliases": [
+    "Obleas con arequipe"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin wafers sandwiched with arequipe.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Wafers",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Arequipe",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Grated cheese",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Spread arequipe.",
+    "Sandwich.",
+    "Serve."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Brevas con Arequipe",
+   "aliases": [
+    "Figs with dulce de leche"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Candied figs served with dulce de leche.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Figs",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Arequipe",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer figs 90 minutes in syrup.",
+    "Serve with arequipe."
+   ],
+   "kcalPerServing": 280
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Tinto",
+   "aliases": [
+    "Colombian black coffee"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Small cup of black coffee, sweetened to taste.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Panela",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil water.",
+    "Add coffee 3 minutes.",
+    "Strain."
+   ],
+   "kcalPerServing": 10
+  },
+  {
+   "name": "Aguapanela con Limón",
+   "aliases": [
+    "Aguapanela with lime"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Unrefined cane sugar dissolved in water with lime, served hot or cold.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Panela",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Dissolve panela in hot water.",
+    "Add lime.",
+    "Chill or serve hot."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Jugo de Lulo",
+   "aliases": [
+    "Lulo juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Tart lulo (naranjilla) juice.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Lulo fruit",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Scoop and blend.",
+    "Strain.",
+    "Sweeten."
+   ],
+   "kcalPerServing": 100
+  },
+  {
+   "name": "Avena Colombiana",
+   "aliases": [
+    "Oat drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold cinnamon oat milk drink.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 4,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Oats",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer oats and milk 15 minutes.",
+    "Blend and strain.",
+    "Chill."
+   ],
+   "kcalPerServing": 180
+  }
+ ]
+}

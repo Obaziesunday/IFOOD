@@ -1,0 +1,2432 @@
+{
+ "foods": [
+  {
+   "name": "Cheeseburger",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "grill",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Grilled beef patty with melted cheese.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Burger buns",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Cheddar",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lettuce",
+     "amount": 4,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Shape four patties.",
+    "Grill 4 minutes per side.",
+    "Melt cheese 1 minute.",
+    "Serve in buns."
+   ],
+   "kcalPerServing": 650,
+   "signature": true
+  },
+  {
+   "name": "Mac and Cheese",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked macaroni in cheese sauce.",
+   "prepMin": 10,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Macaroni",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cheddar",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil pasta 8 minutes.",
+    "Make roux and milk sauce 8 minutes.",
+    "Add cheese and pasta, bake 20 minutes at 190C."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Buttermilk Fried Chicken",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "fried",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Crisp southern fried chicken.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Buttermilk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Paprika",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate 4 hours.",
+    "Coat in spiced flour.",
+    "Fry 20 minutes."
+   ],
+   "kcalPerServing": 720
+  },
+  {
+   "name": "Clam Chowder",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "seafood",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "New England creamy chowder.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Clams",
+     "amount": 2,
+     "unit": "can",
+     "aisle": "fish"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bacon",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cream",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Fry bacon and onion 8 minutes.",
+    "Add potatoes and milk 15 minutes.",
+    "Add clams and cream 5 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Apple Pie",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Double-crust pie with cinnamon apples.",
+   "prepMin": 40,
+   "cookMin": 50,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Shortcrust pastry",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Apples",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Toss apples with sugar and cinnamon.",
+    "Fill pie.",
+    "Bake at 200C for 50 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Hot Dog",
+   "aliases": [
+    "Coney Dog"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "quick",
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Grilled frankfurter in a bun with mustard and relish.",
+   "prepMin": 5,
+   "cookMin": 8,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Hot dogs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Hot dog buns",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Mustard",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pickle relish",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Grill or simmer sausages 6-8 minutes.",
+    "Toast the buns.",
+    "Assemble with mustard, relish and onion."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "BBQ Ribs",
+   "aliases": [
+    "Barbecue Pork Ribs"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "grill",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Slow-cooked pork ribs glazed with smoky barbecue sauce.",
+   "prepMin": 20,
+   "cookMin": 180,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork ribs",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "BBQ sauce",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Paprika",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic powder",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Rub the ribs with sugar, paprika, garlic powder and salt.",
+    "Bake wrapped in foil at 150C for 2.5 hours.",
+    "Brush with sauce and grill 10 minutes."
+   ],
+   "kcalPerServing": 780
+  },
+  {
+   "name": "Pulled Pork Sandwich",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Slow-cooked shredded pork shoulder in a bun with slaw.",
+   "prepMin": 20,
+   "cookMin": 300,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Pork shoulder",
+     "amount": 2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "BBQ sauce",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Paprika",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Burger buns",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Rub pork with sugar, paprika and salt.",
+    "Roast covered at 140C for 5 hours.",
+    "Shred, mix with sauce and serve in buns with slaw."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Brisket",
+   "aliases": [
+    "Texas Brisket"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "grill",
+    "impressive"
+   ],
+   "spiceLevel": 1,
+   "description": "Salt and pepper smoked beef brisket.",
+   "prepMin": 15,
+   "cookMin": 480,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Beef brisket",
+     "amount": 3,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Salt",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic powder",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Rub the brisket with the seasonings.",
+    "Smoke or roast at 120C for 8 hours until tender.",
+    "Rest for 30 minutes and slice across the grain."
+   ],
+   "kcalPerServing": 610
+  },
+  {
+   "name": "Meatloaf",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked ground beef loaf with ketchup glaze.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Ground beef",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ketchup",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix beef, crumbs, egg, onion, milk and half the ketchup.",
+    "Shape into a loaf.",
+    "Brush with ketchup and bake at 175C for 60 minutes."
+   ],
+   "kcalPerServing": 440
+  },
+  {
+   "name": "Chili con Carne",
+   "aliases": [
+    "Texas Chili"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "spicy",
+    "comfort"
+   ],
+   "spiceLevel": 2,
+   "description": "Beef and bean chili with tomato and chili powder.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Ground beef",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Kidney beans",
+     "amount": 2,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chili powder",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cumin",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown beef and onion 10 minutes.",
+    "Add spices, tomatoes and beans with 250 ml water.",
+    "Simmer 75 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Philly Cheesesteak",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Thinly sliced steak and melted cheese on a roll.",
+   "prepMin": 10,
+   "cookMin": 12,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ribeye steak",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Provolone",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Hoagie rolls",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Freeze and thinly slice the steak.",
+    "Saute onions 6 minutes and add steak 4 minutes.",
+    "Top with cheese and pile into rolls."
+   ],
+   "kcalPerServing": 740
+  },
+  {
+   "name": "Reuben Sandwich",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Corned beef, sauerkraut and Swiss on grilled rye.",
+   "prepMin": 10,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Corned beef",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rye bread",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Swiss cheese",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sauerkraut",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Russian dressing",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Layer beef, cheese and sauerkraut with dressing between bread.",
+    "Butter the outside.",
+    "Grill 4 minutes per side."
+   ],
+   "kcalPerServing": 680
+  },
+  {
+   "name": "Lobster Roll",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Lobster meat dressed with mayo or butter in a toasted bun.",
+   "prepMin": 15,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Cooked lobster",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Mayonnaise",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Hot dog buns",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Butter",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Celery",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Chop lobster and mix with mayo, celery and lemon.",
+    "Toast buttered buns 2 minutes.",
+    "Fill."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Jambalaya",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "spicy",
+    "comfort"
+   ],
+   "spiceLevel": 2,
+   "description": "Cajun rice with sausage, chicken and vegetables.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Andouille sausage",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chicken",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bell pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Celery",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cajun seasoning",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown sausage and chicken 10 minutes.",
+    "Saute vegetables 6 minutes.",
+    "Add rice, seasoning and 800 ml stock; simmer covered 25 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Gumbo",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "comfort",
+    "seafood"
+   ],
+   "spiceLevel": 2,
+   "description": "Louisiana roux-based stew with okra, sausage and shrimp.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Okra",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Andouille sausage",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Shrimp",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cajun seasoning",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk flour and oil over medium heat 20 minutes into a dark roux.",
+    "Add onion, okra, sausage and 1.5 litres stock; simmer 45 minutes.",
+    "Add shrimp for 5 minutes."
+   ],
+   "kcalPerServing": 460
+  },
+  {
+   "name": "Biscuits and Gravy",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "comfort",
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Tall buttermilk biscuits smothered in peppery pork sausage gravy.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cold butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Buttermilk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Pork breakfast sausage",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix flour, baking powder and a pinch of salt; cut in butter until crumbly.",
+    "Stir in buttermilk, pat out 3 cm thick and cut rounds; bake at 220C for 14 minutes.",
+    "Brown the sausage in a skillet for 8 minutes.",
+    "Stir in 2 tbsp flour, then milk, and simmer 8 minutes until thick; add pepper.",
+    "Split the biscuits and ladle over the gravy."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Pancakes",
+   "aliases": [
+    "Flapjacks"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "sweet",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Fluffy griddle cakes with maple syrup.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Maple syrup",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk dry ingredients, then milk, eggs and melted butter.",
+    "Cook 1/4 cup scoops 2 minutes per side.",
+    "Serve with syrup."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Eggs Benedict",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Poached eggs and ham on English muffin with hollandaise.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Egg",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "English muffins",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Ham",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "meat"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Whisk 2 egg yolks with lemon over a water bath 4 minutes, then whisk in melted butter.",
+    "Poach eggs 3 minutes.",
+    "Stack toasted muffins, ham, eggs, sauce."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Cobb Salad",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "chicken",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Chopped salad with chicken, bacon, egg, avocado and blue cheese.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Chicken breast",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Bacon",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "meat"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Avocado",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lettuce",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Blue cheese",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Grill chicken 10 minutes and cook bacon 6 minutes.",
+    "Boil eggs 10 minutes.",
+    "Arrange all chopped on lettuce."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Caesar Salad",
+   "aliases": [],
+   "category": "salad",
+   "tags": [],
+   "spiceLevel": 0,
+   "description": "Romaine with garlic dressing, parmesan and croutons.",
+   "prepMin": 15,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Romaine lettuce",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parmesan",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Bread",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Mayonnaise",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 1,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Toast bread cubes 5 minutes.",
+    "Whisk mayonnaise, lemon, garlic.",
+    "Toss lettuce, parmesan and croutons."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Buffalo Wings",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "chicken",
+    "fried",
+    "spicy",
+    "party"
+   ],
+   "spiceLevel": 2,
+   "description": "Fried chicken wings tossed in hot sauce and butter.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken wings",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Hot sauce",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Celery",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry wings 12 minutes at 175C or bake 40 minutes at 220C.",
+    "Melt butter with hot sauce and toss with wings.",
+    "Serve with celery."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Corn Dog",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot dog coated in sweet cornmeal batter and deep fried on a stick.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Hot dogs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cornmeal",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk cornmeal, flour, sugar, egg and milk into a thick batter.",
+    "Skewer the hot dogs and pat dry.",
+    "Heat oil to 180C.",
+    "Dip each in batter and fry 3 to 4 minutes until golden."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Cornbread",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Moist Southern cornbread baked in a hot skillet.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Buttermilk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat a 25 cm skillet with half the butter in the oven at 200C for 5 minutes.",
+    "Whisk dry ingredients, then buttermilk, egg and remaining melted butter.",
+    "Pour into the hot skillet.",
+    "Bake 22 minutes until golden."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Mashed Potatoes",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "comfort",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy mashed potatoes with butter and milk.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Peel and cut the potatoes.",
+    "Boil in salted water 20 minutes until tender.",
+    "Drain and mash with butter and warm milk until smooth."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Coleslaw",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy shredded cabbage and carrot salad.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Green cabbage",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mayonnaise",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Apple cider vinegar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Finely shred the cabbage and grate the carrots.",
+    "Whisk mayonnaise, vinegar, sugar and salt.",
+    "Toss together and chill 30 minutes."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Chicken Pot Pie",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "comfort",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy chicken and vegetable filling under a pastry crust.",
+   "prepMin": 25,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Puff pastry",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Peas",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Cook vegetables and chicken in butter 8 minutes.",
+    "Add flour and milk and thicken 5 minutes.",
+    "Top with pastry and bake at 200C for 30 minutes."
+   ],
+   "kcalPerServing": 540
+  },
+  {
+   "name": "Chicken and Waffles",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "chicken",
+    "fried",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried chicken served on waffles with syrup.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Buttermilk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Waffles",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Maple syrup",
+     "amount": 80,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak chicken in buttermilk 1 hour.",
+    "Coat in flour and fry 14 minutes.",
+    "Serve on waffles with syrup."
+   ],
+   "kcalPerServing": 780
+  },
+  {
+   "name": "Sloppy Joe",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet-tangy ground beef sandwich.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ground beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ketchup",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Burger buns",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mustard",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown beef and onion 8 minutes.",
+    "Add ketchup, sugar and mustard and simmer 10 minutes.",
+    "Spoon on buns."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Shrimp and Grits",
+   "aliases": [
+    "Grits"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "comfort",
+    "seafood"
+   ],
+   "spiceLevel": 0,
+   "description": "Southern stone-ground grits with cheese and shrimp.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Grits",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cheddar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Shrimp",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Simmer grits in water 25 minutes.",
+    "Stir in cheese and butter.",
+    "Saute shrimp 4 minutes and serve on top."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Brownies",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Fudgy chocolate squares.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Dark chocolate",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Melt chocolate and butter.",
+    "Mix in sugar, eggs and flour.",
+    "Bake at 175C for 25 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Chocolate Chip Cookies",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Classic cookies with chocolate chunks.",
+   "prepMin": 15,
+   "cookMin": 12,
+   "servings": 24,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 170,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Chocolate chips",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking soda",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cream butter and sugar, add egg.",
+    "Fold in flour, soda and chips.",
+    "Bake spoonfuls at 190C for 11 minutes."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Cheesecake",
+   "aliases": [
+    "New York Cheesecake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Dense creamy cheesecake with graham cracker crust.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Cream cheese",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Graham crackers",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Press crumbs and butter into a pan.",
+    "Beat cheese, sugar, eggs and sour cream.",
+    "Bake at 160C for 55 minutes and chill 6 hours."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Pumpkin Pie",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Spiced pumpkin custard pie for Thanksgiving.",
+   "prepMin": 30,
+   "cookMin": 55,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Pumpkin puree",
+     "amount": 425,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pie crust",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Evaporated milk",
+     "amount": 350,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk pumpkin, eggs, milk, sugar and spices.",
+    "Pour into the crust.",
+    "Bake at 200C for 15 minutes, then 175C for 40 minutes until set.",
+    "Cool 2 hours."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Thanksgiving Turkey",
+   "aliases": [
+    "Roast Turkey"
+   ],
+   "category": "main",
+   "tags": [
+    "festive",
+    "party",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Whole roast turkey with herbs and butter.",
+   "prepMin": 30,
+   "cookMin": 210,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Turkey",
+     "amount": 5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sage",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 3,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Rub butter, sage and salt over turkey.",
+    "Roast at 170C for 3.5 hours until 74C inside.",
+    "Rest 30 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "S'mores",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Toasted marshmallow and chocolate sandwiched between graham crackers.",
+   "prepMin": 5,
+   "cookMin": 3,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Graham crackers",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Marshmallows",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chocolate bar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Break chocolate into 4 portions.",
+    "Toast marshmallows over a flame for 2 minutes until golden.",
+    "Sandwich marshmallow and chocolate between crackers and press 30 seconds."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Peanut Butter and Jelly Sandwich",
+   "aliases": [
+    "PB&J"
+   ],
+   "category": "snack",
+   "tags": [
+    "quick",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Peanut butter and grape jelly on white bread.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "White bread",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Peanut butter",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Grape jelly",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Spread peanut butter on one slice.",
+    "Spread jelly on the other.",
+    "Press together and cut in half."
+   ],
+   "kcalPerServing": 380
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Lemonade",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh lemonade.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lemons",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Juice lemons.",
+    "Stir with sugar and water.",
+    "Chill 20 minutes."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  },
+  {
+   "name": "Hot Chocolate",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy hot cocoa.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cocoa powder",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Marshmallows",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat milk 4 minutes.",
+    "Whisk in cocoa and sugar 3 minutes.",
+    "Top with marshmallows."
+   ],
+   "kcalPerServing": 300,
+   "isHot": true
+  },
+  {
+   "name": "Iced Tea",
+   "aliases": [
+    "Sweet Tea"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet Southern iced tea with lemon.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Black tea bags",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Steep tea bags in 500 ml boiling water for 5 minutes.",
+    "Remove bags and stir in sugar.",
+    "Add the cold water and chill 1 hour.",
+    "Serve over ice with lemon."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  },
+  {
+   "name": "Milkshake",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick vanilla milkshake.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Vanilla ice cream",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Whole milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vanilla extract",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Add the ice cream to a blender with milk and vanilla.",
+    "Blend 30 seconds until thick.",
+    "Serve right away in chilled glasses."
+   ],
+   "kcalPerServing": 350,
+   "isHot": false
+  },
+  {
+   "name": "Root Beer Float",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Vanilla ice cream floating in root beer.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Root beer",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Vanilla ice cream",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Chilled glass",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Put two scoops of ice cream into the chilled glass.",
+    "Slowly pour the root beer over the ice cream.",
+    "Wait 1 minute for the foam to settle."
+   ],
+   "kcalPerServing": 260,
+   "isHot": false
+  },
+  {
+   "name": "Apple Cider",
+   "aliases": [
+    "Hot Apple Cider"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm spiced apple cider.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Apple juice",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cinnamon sticks",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Whole cloves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Orange",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Pour juice into a pot and add cinnamon, cloves and orange slices.",
+    "Simmer gently for 20 minutes.",
+    "Strain and serve warm."
+   ],
+   "kcalPerServing": 110,
+   "isHot": true
+  },
+  {
+   "name": "Drip Coffee",
+   "aliases": [
+    "American Coffee"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Classic filter coffee.",
+   "prepMin": 3,
+   "cookMin": 6,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Paper filter",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Place the filter in the brewer and add the coffee.",
+    "Pour hot water slowly over it.",
+    "Brew for 5 minutes."
+   ],
+   "kcalPerServing": 5,
+   "isHot": true
+  }
+ ]
+}

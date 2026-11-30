@@ -1,0 +1,747 @@
+{
+ "foods": [
+  {
+   "name": "Coconut Fish Soup",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "fish",
+    "seafood",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh reef fish simmered in a light coconut broth with ginger.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Reef fish fillets",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ginger, sliced",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer the onion and ginger in water and coconut milk for 8 minutes.",
+    "Add the fish and cook for 12 minutes until flaky.",
+    "Season with salt and serve."
+   ],
+   "kcalPerServing": 300,
+   "signature": true
+  },
+  {
+   "name": "Taro in Coconut Cream",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft boiled taro, a Pacific staple, finished in coconut cream.",
+   "prepMin": 10,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Taro, peeled",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil taro in salted water for 25 minutes until tender.",
+    "Drain and warm gently in the coconut cream for 8 minutes.",
+    "Garnish with spring onion."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Boiled Cassava with Coconut",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Tapioca root, boiled and served with fresh coconut.",
+   "prepMin": 5,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cassava",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh coconut",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Peel the cassava, remove the fibrous core and cut into chunks.",
+    "Boil in salted water 25 minutes until tender.",
+    "Grate the coconut finely.",
+    "Serve the cassava with the grated coconut on top."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Grilled Reef Fish with Lime",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood",
+    "grill",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Whole reef fish grilled with a little salt and lime, as eaten around the islands.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Whole reef fish, cleaned",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Coconut oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Score the fish and rub with salt and oil.",
+    "Grill for 7 minutes per side.",
+    "Squeeze lime over before serving."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Chicken and Pumpkin Soup",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A mild, comforting soup of chicken and sweet pumpkin.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken thighs",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pumpkin, cubed",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger, sliced",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer chicken, onion and ginger in water for 20 minutes.",
+    "Add pumpkin and cook for 15 minutes.",
+    "Season with salt."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Fruit Bat Soup",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "A Palauan delicacy of fruit bat simmered in coconut milk broth with ginger.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fruit bat or substitute chicken",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ginger",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer the meat in water with ginger and garlic for 40 minutes.",
+    "Add coconut milk and salt and simmer for 15 minutes.",
+    "Top with spring onion."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Coconut Crab",
+   "aliases": [
+    "Ngmark"
+   ],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Steamed or boiled coconut crab served with melted butter or coconut milk.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Coconut crab",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Bring a large pot of salted water to a boil.",
+    "Boil the crab 30 minutes until the shell is bright orange.",
+    "Crack the claws and legs and remove the meat.",
+    "Warm the butter and coconut milk together 3 minutes.",
+    "Serve the crab with the sauce and lime."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Mangrove Crab in Coconut Milk",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Mud crab simmered in coconut milk, ginger and chilli.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Mangrove crab",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soften onion, garlic and ginger for 4 minutes.",
+    "Add coconut milk, chilli and cleaved crab.",
+    "Simmer covered for 20 minutes."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Tuna Sashimi",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood",
+    "healthy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh Palauan tuna sliced raw and served with soy sauce, onion and lime.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Fresh tuna loin",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red onion",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Chill the tuna well and slice thinly across the grain, about 1 cm.",
+    "Slice the onion very thinly and soak 5 minutes in cold water.",
+    "Mix soy sauce, lime juice, grated ginger and chopped chilli.",
+    "Plate the tuna with onion and serve with the dipping sauce."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Fried Breadfruit",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "fried",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Slices of breadfruit fried until golden.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Breadfruit",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Peel the breadfruit, quarter and remove the core.",
+    "Slice 1 cm thick and boil 5 minutes; drain and dry.",
+    "Heat the oil in a pan over medium heat.",
+    "Fry the slices 4 minutes per side until golden.",
+    "Salt and serve with lime."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Sweet Potato in Coconut Cream",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "vegan",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Mashed sweet potato simmered in coconut cream.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sweet potato",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ground nutmeg",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Peel and cube the sweet potatoes.",
+    "Boil in water 15 minutes until tender and drain.",
+    "Warm the coconut cream with sugar, salt and nutmeg 5 minutes.",
+    "Add the potato and simmer 8 minutes, mashing lightly."
+   ],
+   "kcalPerServing": 290
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Fresh Coconut Water",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Natural, lightly sweet and served in the nut.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Young green coconuts",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice cubes",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Fresh mint",
+     "amount": 2,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Chill the coconuts 1 hour.",
+    "Cut off the tops with a heavy knife and pour the water into a jug.",
+    "Add a squeeze of lime.",
+    "Serve over ice with mint."
+   ],
+   "kcalPerServing": 45,
+   "isHot": false
+  },
+  {
+   "name": "Ginger Tea",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "quick"
+   ],
+   "description": "A simple warming tea of fresh ginger and honey.",
+   "prepMin": 3,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Fresh ginger",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Slice the ginger thinly.",
+    "Simmer in the water 10 minutes.",
+    "Strain into cups and stir in honey.",
+    "Add a squeeze of lime and serve hot."
+   ],
+   "kcalPerServing": 40,
+   "isHot": true
+  },
+  {
+   "name": "Pandanus Coconut Drink",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled coconut water infused with pandan leaf.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Coconut water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Pandan leaves",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Bruise the pandan leaves and tie them in a knot.",
+    "Steep in the coconut water 30 minutes in the fridge.",
+    "Remove the leaves and stir in sugar and lime juice.",
+    "Serve cold."
+   ],
+   "kcalPerServing": 50,
+   "isHot": false
+  }
+ ]
+}

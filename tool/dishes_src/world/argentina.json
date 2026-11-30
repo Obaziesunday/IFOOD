@@ -1,0 +1,1505 @@
+{
+ "foods": [
+  {
+   "name": "Asado",
+   "aliases": [
+    "Parrillada"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "grill",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Beef short ribs and cuts slow-grilled over embers, the national barbecue.",
+   "prepMin": 20,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef short ribs tira de asado",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coarse salt",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Chorizo",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Morcilla blood sausage",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Charcoal or wood",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chimichurri",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Salt the ribs generously 30 minutes before cooking.",
+    "Burn wood or charcoal to a bed of embers for 40 minutes.",
+    "Grill ribs bone side down for 1.5 to 2 hours, turning once.",
+    "Grill sausages for 25 minutes and serve all with chimichurri."
+   ],
+   "kcalPerServing": 780,
+   "signature": true
+  },
+  {
+   "name": "Chimichurri",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "quick",
+    "gluten-free"
+   ],
+   "spiceLevel": 1,
+   "description": "Parsley, garlic, oregano and vinegar sauce for grilled meat.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried oregano",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Red wine vinegar",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 120,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli flakes",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Chop parsley and garlic finely.",
+    "Mix with oregano, chilli, vinegar and oil.",
+    "Rest for 30 minutes before serving."
+   ],
+   "kcalPerServing": 120
+  },
+  {
+   "name": "Empanadas Criollas",
+   "aliases": [
+    "Empanadas"
+   ],
+   "category": "snack",
+   "tags": [
+    "beef",
+    "baked",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Baked pastry turnovers filled with spiced beef, onion, egg and olives.",
+   "prepMin": 40,
+   "cookMin": 25,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Empanada dough discs",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Boiled eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Green olives",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Sauté onion for 8 minutes, add beef, cumin and paprika and cook 10 minutes.",
+    "Cool and mix in chopped egg.",
+    "Fill discs with filling and an olive and fold and crimp.",
+    "Bake at 200C for 25 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Milanesa a la Napolitana",
+   "aliases": [
+    "Milanesa napolitana"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Breaded beef cutlet topped with ham, tomato sauce and melted mozzarella.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef cutlets",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato sauce",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ham",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "meat"
+    },
+    {
+     "name": "Mozzarella",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 1,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Dip cutlets in egg and breadcrumbs.",
+    "Pan-fry or bake at 200C for 12 minutes until golden.",
+    "Top with sauce, ham and cheese.",
+    "Bake for 10 minutes until cheese bubbles."
+   ],
+   "kcalPerServing": 680
+  },
+  {
+   "name": "Locro",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "pork",
+    "comfort",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Hearty Andean stew of corn, beans, squash, beef and pork eaten on 25 May.",
+   "prepMin": 30,
+   "cookMin": 150,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "White corn",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "White beans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pork belly",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chorizo",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak corn and beans overnight.",
+    "Simmer corn, beans, beef and pork in 2.5 litres water for 90 minutes.",
+    "Add pumpkin, chorizo and onion and cook for 45 minutes until thick."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Alfajores",
+   "aliases": [
+    "Alfajores de maicena"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked",
+    "dessert"
+   ],
+   "spiceLevel": 0,
+   "description": "Cornstarch shortbread sandwich cookies with dulce de leche.",
+   "prepMin": 30,
+   "cookMin": 12,
+   "servings": 16,
+   "ingredients": [
+    {
+     "name": "Cornstarch",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Icing sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg yolks",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dulce de leche",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Desiccated coconut",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cream butter and sugar, add yolks.",
+    "Mix in flours and chill for 30 minutes.",
+    "Roll and cut rounds and bake at 170C for 12 minutes.",
+    "Sandwich with dulce de leche and roll edges in coconut."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Provoleta",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "grill",
+    "quick",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Provolone cheese grilled until crisp outside and molten inside.",
+   "prepMin": 5,
+   "cookMin": 8,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Provolone disc",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dried oregano",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Chilli flakes",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bread",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Place cheese on a hot grill or skillet.",
+    "Cook 4 minutes per side until crusted.",
+    "Sprinkle with oregano and chilli and serve with bread."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Choripán",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "pork",
+    "grill",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Grilled chorizo in a crusty roll with chimichurri.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chorizo",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Baguette rolls",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Chimichurri",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grill chorizo over medium heat for 20 minutes, turning often.",
+    "Split sausages and tuck into rolls.",
+    "Top with chimichurri."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Bife de Chorizo",
+   "aliases": [
+    "Sirloin steak"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "grill"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick-cut sirloin steak grilled simply with salt.",
+   "prepMin": 5,
+   "cookMin": 12,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Sirloin steak",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coarse salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Chimichurri",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Salt the steak and rest for 20 minutes.",
+    "Grill 5 to 6 minutes per side for medium-rare.",
+    "Rest 5 minutes and slice."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Matambre Relleno",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Flank steak rolled around egg, carrot, spinach and boiled until sliced cold.",
+   "prepMin": 40,
+   "cookMin": 90,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flank steak",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spinach",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Pound steak flat and season.",
+    "Layer spinach, egg, carrot and pepper and roll tightly and tie.",
+    "Simmer in water for 90 minutes.",
+    "Press and slice when cool."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Puchero",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled dinner of beef, sausage, corn and vegetables.",
+   "prepMin": 25,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chorizo",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potato",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Corn on cob",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer beef in 2 litres water for 60 minutes.",
+    "Add chorizo, carrot and potato and cook for 30 minutes.",
+    "Add corn, sweet potato and cabbage and cook 20 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Humita en Chala",
+   "aliases": [
+    "Humitas"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet corn paste wrapped in husks and steamed.",
+   "prepMin": 30,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Corn kernels",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cheese",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Corn husks",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Sauté onion in butter for 5 minutes.",
+    "Blend corn, stir into onion with paprika and cook for 8 minutes.",
+    "Fold in cheese, wrap in husks and steam for 40 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Pastel de Papa",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Argentine shepherd pie of minced beef topped with mashed potato.",
+   "prepMin": 30,
+   "cookMin": 35,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potato",
+     "amount": 900,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Raisins",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Boiled eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Cook onion and beef for 12 minutes with raisins.",
+    "Boil and mash potatoes with butter and milk.",
+    "Layer beef and egg in a dish and top with mash.",
+    "Bake at 200C for 25 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Carbonada",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Beef stew with pumpkin, corn and dried peaches.",
+   "prepMin": 25,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Corn on cob",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried peaches",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef stock",
+     "amount": 700,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown beef for 10 minutes.",
+    "Add onion, stock and simmer 45 minutes.",
+    "Add potato, pumpkin, corn and peaches and cook 30 minutes."
+   ],
+   "kcalPerServing": 440
+  },
+  {
+   "name": "Ñoquis del 29",
+   "aliases": [
+    "Gnocchi"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Potato gnocchi eaten on the 29th of each month.",
+   "prepMin": 40,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potato",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomato sauce",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Parmesan",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil potatoes, peel and mash.",
+    "Knead with flour and egg and roll into ropes and cut.",
+    "Boil gnocchi for 3 minutes until floating.",
+    "Toss with sauce and cheese."
+   ],
+   "kcalPerServing": 460
+  },
+  {
+   "name": "Fugazzeta",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Stuffed Buenos Aires pizza with mozzarella and sweet onion.",
+   "prepMin": 120,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pizza dough",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Mozzarella",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oregano",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cook sliced onion in oil for 15 minutes until soft.",
+    "Layer half dough with cheese, cover with second layer.",
+    "Top with onion and bake at 230C for 25 minutes."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Medialunas",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "sweet",
+    "baked",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet buttery croissant-like crescents eaten with coffee.",
+   "prepMin": 120,
+   "cookMin": 20,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make a dough with flour, yeast, sugar, egg and milk and rest 60 minutes.",
+    "Laminate with butter and fold.",
+    "Shape crescents and rise 40 minutes.",
+    "Bake at 190C for 20 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Dulce de Leche Panqueque",
+   "aliases": [
+    "Panqueques con dulce de leche"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin crepes filled with dulce de leche.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dulce de leche",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Whisk flour, eggs and milk and rest 10 minutes.",
+    "Fry thin crepes for 1 minute per side.",
+    "Spread with dulce de leche and roll."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Flan Mixto",
+   "aliases": [
+    "Flan con dulce de leche"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Caramel flan served with dulce de leche and whipped cream.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dulce de leche",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make caramel with 80 g sugar and pour into a mould.",
+    "Whisk eggs, milk and remaining sugar and pour in.",
+    "Bake in a water bath at 160C for 50 minutes.",
+    "Chill and serve with dulce de leche and cream."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Tarta Pascualina",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Spinach and ricotta pie with whole eggs baked inside.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Puff pastry",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Spinach",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ricotta",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cook onion and spinach for 6 minutes and mix with ricotta.",
+    "Fill pastry base, make wells and crack in 4 eggs.",
+    "Cover with second pastry and brush with beaten egg.",
+    "Bake at 200C for 40 minutes."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Chipá",
+   "aliases": [
+    "Pan de queso"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "baked",
+    "dairy",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Cassava starch and cheese rolls from the north east.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Cassava starch",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cheese",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 80,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix all ingredients into a dough.",
+    "Shape small balls.",
+    "Bake at 200C for 20 minutes."
+   ],
+   "kcalPerServing": 170
+  },
+  {
+   "name": "Sandwiches de Miga",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "party",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Crustless white-bread triple sandwiches with ham and cheese.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "White sandwich bread",
+     "amount": 9,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Ham",
+     "amount": 6,
+     "unit": "slice",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cheese",
+     "amount": 6,
+     "unit": "slice",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Butter bread and layer with ham, cheese and tomato.",
+    "Trim crusts and cut into triangles."
+   ],
+   "kcalPerServing": 260
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Mate",
+   "aliases": [
+    "Yerba mate"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Bitter hot infusion of yerba mate sipped through a bombilla.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Yerba mate",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Hot water 75C",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fill a gourd two thirds with yerba and shake.",
+    "Pour a little cold water and wait 1 minute.",
+    "Pour hot water at 75C and sip, refilling several times."
+   ],
+   "kcalPerServing": 5,
+   "isHot": true
+  },
+  {
+   "name": "Mate Cocido",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Yerba mate brewed in teabag style with milk or sugar.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Yerba mate",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil water and steep mate for 4 minutes.",
+    "Strain and sweeten."
+   ],
+   "kcalPerServing": 25,
+   "isHot": true
+  },
+  {
+   "name": "Licuado de Banana",
+   "aliases": [
+    "Banana smoothie"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Banana and milk blended into a smoothie.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Banana",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend banana, milk and sugar until smooth, about 1 minute.",
+    "Serve immediately over ice if desired."
+   ],
+   "kcalPerServing": 190,
+   "isHot": false
+  },
+  {
+   "name": "Submarino",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot milk with a bar of chocolate dropped in.",
+   "prepMin": 3,
+   "cookMin": 4,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dark chocolate bar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat milk for 3 minutes.",
+    "Drop in chocolate and stir until melted."
+   ],
+   "kcalPerServing": 300,
+   "isHot": true
+  },
+  {
+   "name": "Café con Leche",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Coffee with hot milk, an Argentine breakfast staple.",
+   "prepMin": 2,
+   "cookMin": 3,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Coffee",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brew strong coffee.",
+    "Add steamed milk and sugar."
+   ],
+   "kcalPerServing": 90,
+   "isHot": true
+  }
+ ]
+}

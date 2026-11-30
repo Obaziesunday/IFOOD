@@ -1,0 +1,1231 @@
+{
+ "foods": [
+  {
+   "name": "Barbajuan",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried pastry with chard and ricotta.",
+   "prepMin": 30,
+   "cookMin": 10,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Swiss chard",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ricotta",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fill dough.",
+    "Fry 4 minutes."
+   ],
+   "kcalPerServing": 220,
+   "signature": true
+  },
+  {
+   "name": "Fougasse Monégasque",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "baked",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Orange blossom bread.",
+   "prepMin": 90,
+   "cookMin": 20,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Orange blossom water",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Prove 1 hour.",
+    "Bake 20 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Stocafi",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "fish"
+   ],
+   "spiceLevel": 0,
+   "description": "Stockfish in tomato.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Stockfish",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olives",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak the stockfish for 24 hours, changing the water, and cut into pieces.",
+    "Soften the onion, add tomatoes and olives and simmer for 20 minutes.",
+    "Add the fish and cook for 40 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Socca",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "vegan",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Chickpea pancake.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chickpea flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rest 30 minutes.",
+    "Bake at 230C for 15 minutes."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Pissaladière",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Onion tart.",
+   "prepMin": 30,
+   "cookMin": 35,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pizza dough",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Onions",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Anchovies",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Olives",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook onions 30 minutes.",
+    "Bake 20 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Soupe au Pistou",
+   "aliases": [
+    "Provençal vegetable soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegetarian",
+    "soup"
+   ],
+   "spiceLevel": 0,
+   "description": "Summer vegetable soup with white beans finished with basil pistou.",
+   "prepMin": 25,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Courgette",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Green beans",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "White beans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pasta",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Basil",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer the vegetables and beans in 2 litres water 30 minutes.",
+    "Add pasta and cook 8 minutes.",
+    "Pound basil, garlic and oil into pistou and stir in."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Ravioli Monégasques",
+   "aliases": [
+    "Raviolis niçois"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Small pasta parcels filled with chard, ricotta and herbs, a Monaco favourite.",
+   "prepMin": 60,
+   "cookMin": 8,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Egg",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Swiss chard",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ricotta",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Parmesan",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make a pasta dough and rest 30 minutes.",
+    "Fill with chard and ricotta and seal.",
+    "Boil 6 minutes and serve with oil and Parmesan."
+   ],
+   "kcalPerServing": 470
+  },
+  {
+   "name": "Tourte de Blettes",
+   "aliases": [
+    "Swiss chard pie"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Savoury pie of Swiss chard, rice and Parmesan in short pastry.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Swiss chard",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Parmesan",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Shortcrust pastry",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook chard and rice 10 minutes.",
+    "Mix with egg and cheese and fill the pastry.",
+    "Bake 40 minutes at 190C."
+   ],
+   "kcalPerServing": 390
+  },
+  {
+   "name": "Gnocchi alla Monegasca",
+   "aliases": [
+    "Merda de can"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Chard and potato gnocchi tossed in butter and tomato sauce.",
+   "prepMin": 40,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potato",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Swiss chard",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parmesan",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix potato, flour and chard into dough and roll into gnocchi.",
+    "Boil 3 minutes until they float.",
+    "Toss with tomato sauce and Parmesan."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Bouillabaisse",
+   "aliases": [
+    "Provençal fish stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "seafood",
+    "fish"
+   ],
+   "spiceLevel": 1,
+   "description": "Provençal fish stew with saffron, fennel and tomato, served with rouille.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Mixed white fish",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fennel",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Saffron",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Baguette",
+     "amount": 6,
+     "unit": "slice",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Sauté onion, fennel and garlic 8 minutes.",
+    "Add tomato, saffron and 1.5 litres water and simmer 15 minutes.",
+    "Add the fish and cook 12 minutes, serve with toasted bread."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Salade Niçoise",
+   "aliases": [
+    "Niçoise salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Tuna, egg, tomato, olives and anchovies in oil.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tuna",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Egg",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green beans",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Black olives",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Basil",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil eggs 9 minutes and green beans 5 minutes.",
+    "Arrange everything on a plate.",
+    "Dress with olive oil."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Pan Bagnat",
+   "aliases": [
+    "Niçois sandwich"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Round bread soaked with olive oil and filled with tuna, tomato and egg.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Round roll",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Tuna",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Olives",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Halve the rolls and rub with oil.",
+    "Fill with tuna, tomato, egg and olives.",
+    "Press and rest 15 minutes."
+   ],
+   "kcalPerServing": 470
+  },
+  {
+   "name": "Farcis Niçois",
+   "aliases": [
+    "Stuffed vegetables"
+   ],
+   "category": "main",
+   "tags": [
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Courgettes and tomatoes stuffed with meat and herbs and baked.",
+   "prepMin": 30,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Courgette",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef mince",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bread",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Parmesan",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Hollow out the vegetables.",
+    "Mix the mince, onion and bread and fill.",
+    "Bake 40 minutes at 190C."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Ratatouille",
+   "aliases": [
+    "Provençal vegetables"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Aubergine, courgette, pepper and tomato stew.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Aubergine",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Courgette",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Red pepper",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry the onion, garlic and peppers 8 minutes.",
+    "Add aubergine, courgette and tomato.",
+    "Cook 40 minutes."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Daube Niçoise",
+   "aliases": [
+    "Beef stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow cooked beef stew with tomato and herbs.",
+   "prepMin": 20,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown the beef and onion 10 minutes.",
+    "Add the rest and water to cover.",
+    "Simmer 2 hours."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Tarte aux Blettes Sucrée",
+   "aliases": [
+    "Sweet chard tart"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet tart of Swiss chard, raisins and pine nuts, a Niçois dessert.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Swiss chard",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pine nuts",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Pastry",
+     "amount": 350,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Parmesan",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blanch chard 3 minutes and mix with egg, sugar, raisins and pine nuts.",
+    "Fill pastry and bake 40 minutes at 180C."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Brousse Tart",
+   "aliases": [
+    "Tarte à la brousse"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dairy",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Tart of fresh sheep cheese with a hint of lemon.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Brousse cheese",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon zest",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pastry",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix cheese, egg, sugar and zest.",
+    "Pour into pastry and bake 40 minutes at 180C."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Fougasse Salée",
+   "aliases": [
+    "Savoury fougasse"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Olive oil bread flavoured with olives or anchovy.",
+   "prepMin": 120,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olives",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix and rise dough 1 hour.",
+    "Shape, cut slits and bake 20 minutes at 220C."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Pâté de Blettes",
+   "aliases": [
+    "Chard turnover"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Hand-held pastry filled with chard.",
+   "prepMin": 40,
+   "cookMin": 25,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Swiss chard",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pastry",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Parmesan",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Fill the pastry with seasoned chard.",
+    "Bake 25 minutes at 190C."
+   ],
+   "kcalPerServing": 290
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Citron Pressé",
+   "aliases": [
+    "Fresh lemonade"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Freshly squeezed lemons served with sugar and water.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Lemon",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "cup",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Squeeze the lemons.",
+    "Stir with water, sugar and ice."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  },
+  {
+   "name": "Café au Lait",
+   "aliases": [
+    "Milk coffee"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong coffee with hot milk.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Coffee",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Prepare and measure all the ingredients.",
+    "Brew coffee and add heated milk."
+   ],
+   "kcalPerServing": 60,
+   "isHot": true
+  },
+  {
+   "name": "Sirop de Menthe",
+   "aliases": [
+    "Mint syrup drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled water with mint syrup.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Mint syrup",
+     "amount": 40,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "cup",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Prepare and measure all the ingredients.",
+    "Pour the syrup over ice and top with water."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  }
+ ]
+}

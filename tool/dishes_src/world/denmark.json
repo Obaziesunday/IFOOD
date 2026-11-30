@@ -1,0 +1,1299 @@
+{
+ "foods": [
+  {
+   "name": "Stegt Flæsk med Persillesovs",
+   "aliases": [
+    "Stegt flæsk",
+    "Fried pork with parsley sauce"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Denmark's national dish: crisp fried pork belly slices with potatoes and creamy parsley sauce.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork belly slices",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil potatoes 20 minutes.",
+    "Fry pork 8 minutes per side until crisp.",
+    "Make a roux with butter and flour, whisk in milk, simmer 8 minutes and add parsley."
+   ],
+   "kcalPerServing": 820,
+   "signature": true
+  },
+  {
+   "name": "Frikadeller",
+   "aliases": [
+    "Danish meatballs"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Pan-fried pork and veal meatballs with onion and milk.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix all except butter.",
+    "Shape ovals.",
+    "Fry 12 minutes in butter."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Smørrebrød",
+   "aliases": [
+    "Danish open sandwich"
+   ],
+   "category": "snack",
+   "tags": [
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Rye bread topped with e.g. pickled herring, roast beef or egg and shrimp.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rye bread",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Roast beef",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pickles",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Remoulade",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Crispy onions",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Butter bread.",
+    "Layer roast beef, remoulade, pickles.",
+    "Top with onions."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Æbleskiver",
+   "aliases": [
+    "Danish pancake balls"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Puffy spherical pancakes cooked in a special pan, eaten at Christmas with jam.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Buttermilk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Jam",
+     "amount": 6,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk batter.",
+    "Pour into greased pan wells.",
+    "Turn with skewers 8 minutes until round."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Tarteletter",
+   "aliases": [
+    "Chicken tartlets"
+   ],
+   "category": "snack",
+   "tags": [
+    "chicken",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Puff pastry shells filled with chicken and asparagus in a creamy sauce.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Puff pastry shells",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Chicken",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "White asparagus",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make a roux and cream sauce.",
+    "Add chicken and asparagus.",
+    "Fill warm shells."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Flæskesteg",
+   "aliases": [
+    "Roast pork with crackling"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Christmas roast pork with crisp crackling and red cabbage.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pork roast with rind",
+     "amount": 2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Bay leaves",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Red cabbage",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Score rind and salt.",
+    "Roast 2 hours at 180C.",
+    "Braise cabbage 40 minutes."
+   ],
+   "kcalPerServing": 780
+  },
+  {
+   "name": "Rødkål",
+   "aliases": [
+    "Danish red cabbage"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet-sour braised red cabbage.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Red cabbage",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Apple",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cloves",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Shred the cabbage and apple.",
+    "Simmer everything with 100 ml water for 45 minutes."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Hakkebøf",
+   "aliases": [
+    "Danish beef patty"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Minced beef steak served with fried onions and gravy.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Stock",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Shape patties.",
+    "Fry onions 15 minutes.",
+    "Fry patties 5 minutes per side and make gravy."
+   ],
+   "kcalPerServing": 600
+  },
+  {
+   "name": "Medisterpølse",
+   "aliases": [
+    "Medister sausage"
+   ],
+   "category": "main",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Spiced pork sausage fried and served with potatoes and cabbage.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Medister sausage",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Fry sausage 20 minutes.",
+    "Serve with potatoes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Øllebrød",
+   "aliases": [
+    "Rye-bread porridge"
+   ],
+   "category": "soup",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet and sour soup of dark rye bread, traditionally eaten with cream.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rye bread",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Soak bread overnight.",
+    "Simmer 15 minutes and sieve.",
+    "Add sugar, lemon."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Gule Ærter",
+   "aliases": [
+    "Danish yellow pea soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick yellow split pea soup with pork and sausage.",
+   "prepMin": 15,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Yellow split peas",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork hock",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Leek",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Medister",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Celeriac",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak peas.",
+    "Simmer with pork 90 minutes.",
+    "Add vegetables and sausage 30 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Dyrlægens Natmad",
+   "aliases": [
+    "Veterinarian's midnight snack"
+   ],
+   "category": "snack",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Rye bread with liver pâté, corned beef, aspic and onion.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Rye bread",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Liver pâté",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Corned beef",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Aspic",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raw onion rings",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Spread pâté on bread.",
+    "Top with beef, aspic and onion."
+   ],
+   "kcalPerServing": 550
+  },
+  {
+   "name": "Stjerneskud",
+   "aliases": [
+    "Shooting star"
+   ],
+   "category": "snack",
+   "tags": [
+    "fish",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Open sandwich with fried and steamed plaice, shrimp and caviar.",
+   "prepMin": 15,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Plaice fillets",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Shrimp",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Bread",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Remoulade",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Bread plaice and fry 4 minutes per side.",
+    "Layer on bread.",
+    "Top with shrimp."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Rugbrød",
+   "aliases": [
+    "Danish rye bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Dense sourdough rye bread with seeds.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Rye flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sunflower seeds",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sourdough starter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix and rest overnight.",
+    "Bake at 180C for 60 minutes."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Brændende Kærlighed",
+   "aliases": [
+    "Burning love"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Mashed potato topped with bacon and onion.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bacon",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil and mash potato with butter.",
+    "Fry bacon and onion.",
+    "Top."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Risalamande",
+   "aliases": [
+    "Rice pudding with cherry sauce"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dairy",
+    "festive",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Christmas rice pudding with whipped cream and almonds, served with cherry sauce.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 750,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cream",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Almonds",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cherry sauce",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer rice in milk 50 minutes.",
+    "Chill and fold in cream and almonds.",
+    "Serve with sauce."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Rødgrød med Fløde",
+   "aliases": [
+    "Red berry pudding"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Red fruit pudding thickened with starch, served with cream.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Mixed berries",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cornstarch",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Simmer berries and sugar 10 minutes.",
+    "Thicken with starch.",
+    "Chill with cream."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Wienerbrød",
+   "aliases": [
+    "Danish pastry"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Laminated butter pastry with custard or jam.",
+   "prepMin": 180,
+   "cookMin": 20,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Custard",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make laminated dough.",
+    "Shape and fill.",
+    "Bake 20 minutes at 200C."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Kanelsnegle",
+   "aliases": [
+    "Cinnamon snails"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Danish cinnamon rolls.",
+   "prepMin": 120,
+   "cookMin": 20,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough and prove.",
+    "Fill and roll.",
+    "Bake 20 minutes at 200C."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Rød Pølse",
+   "aliases": [
+    "Danish hot dog",
+    "Pølsevogn hot dog"
+   ],
+   "category": "street",
+   "tags": [
+    "pork",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Danish red sausage with remoulade, crispy onions and pickles.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Red sausages",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Hot dog buns",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Remoulade",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Crispy onions",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pickles",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Heat sausages 8 minutes.",
+    "Assemble."
+   ],
+   "kcalPerServing": 500
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Koldskål",
+   "aliases": [
+    "Buttermilk soup"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet cold buttermilk and vanilla soup served in summer with kammerjunker biscuits.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Buttermilk",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vanilla",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Whisk eggs and sugar.",
+    "Mix with buttermilk, vanilla, lemon.",
+    "Chill."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Gløgg Zero",
+   "aliases": [
+    "Alcohol-free gløgg"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "sweet",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Spiced hot grape-and-juice mulled drink with raisins and almonds.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 6,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Grape juice",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cloves",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Orange",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Raisins",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Almonds",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer all 20 minutes.",
+    "Serve with raisins and almonds."
+   ],
+   "kcalPerServing": 140
+  },
+  {
+   "name": "Hyldeblomstsaft",
+   "aliases": [
+    "Elderflower drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Danish elderflower cordial diluted with sparkling water.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 8,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Elderflower cordial",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sparkling water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Dilute.",
+    "Add lemon."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Kaffe",
+   "aliases": [
+    "Danish coffee"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Filter coffee.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Brew the coffee for 4 minutes.",
+    "Pour and add milk if you like."
+   ],
+   "kcalPerServing": 10
+  }
+ ]
+}

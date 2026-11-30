@@ -1,0 +1,1209 @@
+{
+ "foods": [
+  {
+   "name": "Baleadas",
+   "aliases": [
+    "Baleadas"
+   ],
+   "category": "street",
+   "tags": [
+    "vegetarian",
+    "street-food",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Folded flour tortillas filled with refried beans, crumbled cheese and cream.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Refried red beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Queso fresco",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Mantequilla cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lard or oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix flour, lard, salt and 200 ml warm water and rest 20 minutes.",
+    "Roll into rounds and cook 1 minute per side.",
+    "Spread with beans, cheese and cream and fold."
+   ],
+   "kcalPerServing": 420,
+   "signature": true
+  },
+  {
+   "name": "Sopa de Caracol",
+   "aliases": [
+    "Conch Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Coastal conch soup in coconut milk with plantain and yuca.",
+   "prepMin": 25,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Conch",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plantain",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Yuca",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil conch 30 minutes until tender.",
+    "Add yuca, plantain, onion and 800 ml water, cook 20 minutes.",
+    "Pour in coconut milk and cilantro 10 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Plato Típico",
+   "aliases": [
+    "Typical Platter"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Platter of grilled beef, beans, rice, fried plantain, cheese and tortillas.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef steak",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Red beans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plantain",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Queso fresco",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tortillas",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Cook beans 30 minutes and rice 20 minutes.",
+    "Grill beef 4 minutes per side.",
+    "Fry plantain 8 minutes.",
+    "Serve together."
+   ],
+   "kcalPerServing": 880
+  },
+  {
+   "name": "Pollo Chuco",
+   "aliases": [
+    "Pollo Chuco"
+   ],
+   "category": "street",
+   "tags": [
+    "chicken",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Crispy fried chicken on fried green tortillas with cabbage and sauce.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tortilla chips",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mayonnaise",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Season and fry chicken 18 minutes.",
+    "Top chips with cabbage, tomato and chicken.",
+    "Drizzle with sauce."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Tamales Hondureños",
+   "aliases": [
+    "Honduran Tamales"
+   ],
+   "category": "snack",
+   "tags": [
+    "festive",
+    "pork"
+   ],
+   "spiceLevel": 1,
+   "description": "Corn masa tamales with pork, potato and rice wrapped in banana leaves.",
+   "prepMin": 60,
+   "cookMin": 120,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Masa",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 10,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olives",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook pork in tomato sauce 30 minutes.",
+    "Spread masa on leaves and add pork, potato, olives.",
+    "Fold and steam 90 minutes."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Sopa de Mondongo",
+   "aliases": [
+    "Tripe Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Tripe soup with plantain and yuca.",
+   "prepMin": 30,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Tripe",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Plantain",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Yuca",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil tripe 120 minutes until tender.",
+    "Add chopped vegetables 40 minutes.",
+    "Add cilantro."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Sopa de Frijoles",
+   "aliases": [
+    "Bean Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Red bean soup with cilantro.",
+   "prepMin": 10,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried red beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak beans overnight.",
+    "Simmer with onion and garlic 50 minutes.",
+    "Blend partly and add cilantro."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Machuca",
+   "aliases": [
+    "Machuca"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 1,
+   "description": "Mashed green plantain served with coconut fish soup.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green plantains",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "White fish",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    }
+   ],
+   "steps": [
+    "Boil plantains 15 minutes.",
+    "Mash with salt.",
+    "Simmer fish in coconut milk 15 minutes and ladle over."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Carne Asada",
+   "aliases": [
+    "Honduran Carne Asada"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "grill"
+   ],
+   "spiceLevel": 0,
+   "description": "Marinated grilled beef.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef steaks",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Limes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Marinate beef with lime, garlic and salt 1 hour.",
+    "Grill 4 minutes per side.",
+    "Rest 5 minutes."
+   ],
+   "kcalPerServing": 500
+  },
+  {
+   "name": "Anafres",
+   "aliases": [
+    "Bean and Cheese Fondue"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm black bean and cheese dip.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Black beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cheese",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Chorizo",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    }
+   ],
+   "steps": [
+    "Mash beans with fried chorizo.",
+    "Top with cheese.",
+    "Warm over coals 10 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Yuca con Chicharrón",
+   "aliases": [
+    "Yuca with Pork"
+   ],
+   "category": "street",
+   "tags": [
+    "pork",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled yuca with fried pork and cabbage salad.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Yuca",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pork belly",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil yuca 25 minutes.",
+    "Fry pork 15 minutes.",
+    "Toss cabbage with tomato and lime.",
+    "Serve together."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Pastelitos de Carne",
+   "aliases": [
+    "Meat Pastries"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried pastry with meat and potato filling.",
+   "prepMin": 30,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook meat and potato 10 minutes.",
+    "Fill dough rounds.",
+    "Fry 4 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Enchiladas Hondureñas",
+   "aliases": [
+    "Honduran Enchiladas"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Crisp tostadas with meat, cabbage and sauce.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tostadas",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato sauce",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry the minced beef for 10 minutes with salt and a spoonful of tomato sauce.",
+    "Warm the tostadas for 2 minutes in a pan.",
+    "Top each tostada with beef, shredded cabbage and tomato sauce."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Tajadas",
+   "aliases": [
+    "Fried Plantain Slices"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Ripe plantain slices fried.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plantains",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Slice lengthwise.",
+    "Fry 3 minutes per side.",
+    "Salt."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Rondón",
+   "aliases": [
+    "Coconut Seafood Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Coconut stew with seafood and tubers.",
+   "prepMin": 25,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Fish",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plantain",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Yuca",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer yuca and plantain in coconut milk 30 minutes.",
+    "Add fish 15 minutes.",
+    "Season."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Ceviche de Camarón",
+   "aliases": [
+    "Shrimp Ceviche"
+   ],
+   "category": "salad",
+   "tags": [
+    "seafood",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Shrimp cured in lime with tomato and cilantro.",
+   "prepMin": 20,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Shrimp",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Limes",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Poach shrimp 3 minutes.",
+    "Marinate in lime 30 minutes.",
+    "Add tomato and cilantro."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Quesadilla Hondureña",
+   "aliases": [
+    "Honduran Cheese Cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet cheese bread.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Hard cheese",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix batter.",
+    "Pour into a tin.",
+    "Bake at 180C 40 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Rosquillas",
+   "aliases": [
+    "Corn Rings"
+   ],
+   "category": "snack",
+   "tags": [
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp corn and cheese rings.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cheese",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix dough.",
+    "Shape rings.",
+    "Bake at 180C 25 minutes."
+   ],
+   "kcalPerServing": 120
+  },
+  {
+   "name": "Arroz con Frijoles",
+   "aliases": [
+    "Rice and Beans"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice with fried red beans.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Red beans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry rice 3 minutes.",
+    "Add water, cover and cook 20 minutes.",
+    "Serve with beans."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Pan de Coco",
+   "aliases": [
+    "Coconut Bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Garifuna coconut bread.",
+   "prepMin": 40,
+   "cookMin": 35,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead dough and rise 1 hour.",
+    "Shape.",
+    "Bake at 180C 35 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Torrejas",
+   "aliases": [
+    "Honduran French Toast"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried bread in spiced syrup.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Bread",
+     "amount": 8,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Panela",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Dip bread in egg and fry 3 minutes per side.",
+    "Simmer panela and cinnamon in water 8 minutes.",
+    "Pour syrup over."
+   ],
+   "kcalPerServing": 350
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Horchata Hondureña",
+   "aliases": [
+    "Honduran Horchata"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled rice and spice drink.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak rice 4 hours.",
+    "Blend and strain.",
+    "Sweeten and chill."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  },
+  {
+   "name": "Atol de Elote",
+   "aliases": [
+    "Corn Atol"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm sweet corn drink.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sweet corn",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Blend corn and milk.",
+    "Simmer 15 minutes.",
+    "Serve hot."
+   ],
+   "kcalPerServing": 230,
+   "isHot": true
+  },
+  {
+   "name": "Fresco de Tamarindo",
+   "aliases": [
+    "Tamarind Drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet tamarind drink.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Tamarind pulp",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil pulp 10 minutes.",
+    "Strain and sweeten.",
+    "Chill."
+   ],
+   "kcalPerServing": 100,
+   "isHot": false
+  },
+  {
+   "name": "Fresco de Maracuyá",
+   "aliases": [
+    "Passion Fruit Drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Passion fruit drink.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Passion fruit",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Scoop pulp.",
+    "Blend with water and sugar.",
+    "Strain and chill."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  }
+ ]
+}

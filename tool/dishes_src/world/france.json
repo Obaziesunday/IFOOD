@@ -1,0 +1,2410 @@
+{
+ "foods": [
+  {
+   "name": "Coq au Vin",
+   "aliases": [
+    "Chicken in Red Wine"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Chicken braised with red wine, bacon, mushrooms and pearl onions.",
+   "prepMin": 25,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Red wine",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Smoked bacon lardons",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Button mushrooms",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pearl onions",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown chicken in batches 10 minutes and set aside.",
+    "Fry lardons, onions and garlic 8 minutes.",
+    "Add wine, thyme and chicken and simmer covered 60 minutes.",
+    "Add mushrooms and cook 15 minutes."
+   ],
+   "kcalPerServing": 610
+  },
+  {
+   "name": "Ratatouille",
+   "aliases": [
+    "Provençal Vegetable Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-cooked aubergine, courgette, pepper and tomato stew from Provence.",
+   "prepMin": 25,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Aubergine",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Courgettes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red peppers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion and peppers in oil 8 minutes.",
+    "Add aubergine and courgette cubes, cook 10 minutes.",
+    "Add tomatoes and thyme.",
+    "Simmer covered 30 minutes."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Quiche Lorraine",
+   "aliases": [
+    "Quiche Lorraine"
+   ],
+   "category": "main",
+   "tags": [
+    "baked",
+    "comfort",
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Open tart of smoked bacon in a savoury egg and cream custard.",
+   "prepMin": 25,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Shortcrust pastry",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Smoked bacon lardons",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cream",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Gruyère",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Line a 24 cm tin with pastry and blind bake 10 minutes at 190C.",
+    "Fry lardons 5 minutes.",
+    "Whisk eggs, cream and nutmeg.",
+    "Fill with lardons, cheese and custard and bake 30 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Boeuf Bourguignon",
+   "aliases": [
+    "Burgundy Beef Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "impressive",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Beef braised in red wine with bacon, mushrooms and baby onions.",
+   "prepMin": 30,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef chuck",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Red wine",
+     "amount": 750,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Bacon lardons",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mushrooms",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pearl onions",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown beef in batches 12 minutes.",
+    "Fry bacon, carrots, onions 8 minutes.",
+    "Add tomato paste, wine, thyme and beef.",
+    "Cover and cook at 160C for 2.5 hours.",
+    "Add sautéed mushrooms last 20 minutes."
+   ],
+   "kcalPerServing": 640,
+   "signature": true
+  },
+  {
+   "name": "Crêpes",
+   "aliases": [
+    "French Crêpes"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "breakfast",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin French pancakes served with sugar and lemon.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Whisk flour, eggs, milk and melted butter smooth and rest 30 minutes.",
+    "Cook ladlefuls in a buttered pan 1 minute per side.",
+    "Serve with sugar and lemon."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Soupe à l'Oignon",
+   "aliases": [
+    "French Onion Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "comfort",
+    "baked",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Deeply caramelised onion soup with a gratinéed cheese crouton.",
+   "prepMin": 15,
+   "cookMin": 70,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Onions",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Beef stock",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baguette",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Gruyère",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Thyme",
+     "amount": 2,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cook sliced onions in butter 40 minutes until deep brown.",
+    "Add stock and thyme and simmer 20 minutes.",
+    "Ladle into bowls, top with bread and cheese.",
+    "Grill 4 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Bouillabaisse",
+   "aliases": [
+    "Marseille Fish Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "fish",
+    "seafood",
+    "impressive"
+   ],
+   "spiceLevel": 1,
+   "description": "Provençal fish stew of rockfish, saffron, fennel and tomato.",
+   "prepMin": 30,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Mixed firm fish",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fennel",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Saffron",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion and fennel in oil 8 minutes.",
+    "Add garlic, tomatoes, saffron and 1.5 litres water, simmer 20 minutes.",
+    "Add fish and cook 10 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Cassoulet",
+   "aliases": [
+    "Toulouse Bean Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "comfort",
+    "pork",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-baked white bean casserole with sausage, pork and duck confit.",
+   "prepMin": 30,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried white beans",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Toulouse sausages",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Duck confit legs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pork belly",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak beans overnight and simmer 60 minutes.",
+    "Brown sausages and pork.",
+    "Layer with beans, onion, tomato paste and duck in a dish.",
+    "Bake at 160C for 90 minutes."
+   ],
+   "kcalPerServing": 700
+  },
+  {
+   "name": "Pot-au-Feu",
+   "aliases": [
+    "French Boiled Beef"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Beef simmered with root vegetables in a clear broth, served with mustard.",
+   "prepMin": 20,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef shin",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Leeks",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Turnips",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cloves",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer beef in 3 litres water with onions and cloves 2 hours.",
+    "Add vegetables and cook 45 minutes.",
+    "Serve with mustard and coarse salt."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Blanquette de Veau",
+   "aliases": [
+    "Veal in White Sauce"
+   ],
+   "category": "stew",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Veal simmered in a creamy white sauce with mushrooms and onions.",
+   "prepMin": 20,
+   "cookMin": 100,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Veal shoulder",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mushrooms",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg yolks",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Simmer veal with carrots and onion in water 75 minutes.",
+    "Make a roux sauce from 40 g butter, flour and 500 ml of the broth.",
+    "Add mushrooms and veal, cook 10 minutes.",
+    "Off the heat stir in yolks and cream."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Confit de Canard",
+   "aliases": [
+    "Duck Confit"
+   ],
+   "category": "main",
+   "tags": [
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Duck legs slow-cooked in their own fat until tender, then crisped.",
+   "prepMin": 15,
+   "cookMin": 190,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Duck legs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Duck fat",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coarse salt",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cure legs with salt and thyme overnight.",
+    "Rinse and cook in melted fat at 130C 3 hours.",
+    "Crisp skin in a hot pan 5 minutes."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Steak Frites",
+   "aliases": [
+    "Steak and Fries"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Pan-seared steak served with crisp double-fried fries.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Sirloin steaks",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cut potatoes and fry 6 minutes at 150C, then 4 minutes at 180C.",
+    "Sear steaks 3 minutes per side.",
+    "Rest 5 minutes with butter."
+   ],
+   "kcalPerServing": 780
+  },
+  {
+   "name": "Croque Monsieur",
+   "aliases": [
+    "Ham and Cheese Toastie"
+   ],
+   "category": "snack",
+   "tags": [
+    "quick",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Grilled ham and Gruyère sandwich topped with béchamel.",
+   "prepMin": 10,
+   "cookMin": 12,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Bread",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Ham",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "meat"
+    },
+    {
+     "name": "Gruyère",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Béchamel",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Fill bread with ham and half the cheese.",
+    "Top with béchamel and remaining cheese.",
+    "Bake at 220C for 10 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Salade Niçoise",
+   "aliases": [
+    "Niçoise Salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "healthy",
+    "fish"
+   ],
+   "spiceLevel": 0,
+   "description": "Tuna, egg, tomato, olive and green bean salad from Nice.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Tuna",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "fish"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green beans",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Black olives",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil beans 4 minutes and eggs 8 minutes.",
+    "Arrange with tomatoes, olives and tuna.",
+    "Dress with olive oil."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Tarte Tatin",
+   "aliases": [
+    "Upside-down Apple Tart"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Caramelised upside-down apple tart.",
+   "prepMin": 25,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Apples",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Puff pastry",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Caramelise sugar and butter in an ovenproof pan.",
+    "Add apple halves, cook 10 minutes.",
+    "Cover with pastry and bake at 200C 30 minutes.",
+    "Invert onto a plate."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Crème Brûlée",
+   "aliases": [
+    "Burnt Cream"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Vanilla custard topped with brittle caramelised sugar.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cream",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg yolks",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vanilla pod",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Warm cream with vanilla.",
+    "Whisk yolks and sugar then add cream.",
+    "Bake in a water bath at 150C 40 minutes.",
+    "Chill 4 hours and torch sugar on top."
+   ],
+   "kcalPerServing": 390
+  },
+  {
+   "name": "Gratin Dauphinois",
+   "aliases": [
+    "Potato Gratin"
+   ],
+   "category": "side",
+   "tags": [
+    "baked",
+    "comfort",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Thinly sliced potatoes baked in cream and garlic.",
+   "prepMin": 20,
+   "cookMin": 75,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cream",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Rub a dish with garlic.",
+    "Layer sliced potatoes.",
+    "Pour over cream, milk and nutmeg.",
+    "Bake at 160C 75 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Moules Marinières",
+   "aliases": [
+    "Mussels in White Wine"
+   ],
+   "category": "main",
+   "tags": [
+    "seafood"
+   ],
+   "spiceLevel": 0,
+   "description": "Mussels steamed with shallots, white wine and parsley.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Mussels",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Shallots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "White wine",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soften shallots in butter 3 minutes.",
+    "Add mussels and wine, cover and steam 6 minutes.",
+    "Toss with parsley."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Croissant",
+   "aliases": [
+    "Butter Croissant"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Flaky laminated butter pastry crescent.",
+   "prepMin": 180,
+   "cookMin": 20,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Bread flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 280,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dry yeast",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough and laminate with butter in three folds with rests.",
+    "Cut and roll triangles.",
+    "Prove 2 hours.",
+    "Bake at 200C 20 minutes."
+   ],
+   "kcalPerServing": 270
+  },
+  {
+   "name": "Baguette",
+   "aliases": [
+    "French Baguette"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegan",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Long crisp-crusted white loaf.",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Bread flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 350,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "spices"
+    },
+    {
+     "name": "Dry yeast",
+     "amount": 3,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix dough and rise 2 hours.",
+    "Shape into batons and rise 45 minutes.",
+    "Bake at 240C 25 minutes with steam."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Pain au Chocolat",
+   "aliases": [
+    "Chocolate Croissant"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "baked",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Laminated pastry wrapped around chocolate batons.",
+   "prepMin": 180,
+   "cookMin": 20,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Croissant dough",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Chocolate batons",
+     "amount": 16,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Roll dough into rectangles.",
+    "Wrap two chocolate batons in each.",
+    "Prove 2 hours.",
+    "Brush with egg and bake at 200C 20 minutes."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Tartiflette",
+   "aliases": [
+    "Reblochon Potato Bake"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Potatoes baked with bacon, onion and reblochon cheese.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Reblochon",
+     "amount": 450,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Bacon lardons",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil potatoes 15 minutes.",
+    "Fry onion and lardons 8 minutes.",
+    "Layer with cream and halved cheese in a dish.",
+    "Bake at 200C 25 minutes."
+   ],
+   "kcalPerServing": 690
+  },
+  {
+   "name": "Aligot",
+   "aliases": [
+    "Cheesy Mashed Potato"
+   ],
+   "category": "side",
+   "tags": [
+    "comfort",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Stretchy mashed potatoes with Tomme cheese from Aubrac.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomme fraîche",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 1,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil and mash potatoes 20 minutes.",
+    "Beat in cream, butter and garlic over low heat.",
+    "Add cheese in handfuls and stir 10 minutes until stringy."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Soupe au Pistou",
+   "aliases": [
+    "Provençal Vegetable Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegetarian",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Vegetable and bean soup finished with basil pistou.",
+   "prepMin": 25,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "White beans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Courgettes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Basil",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer vegetables and beans in 2 litres water 40 minutes.",
+    "Pound basil, garlic and oil to a paste.",
+    "Stir into soup."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Poulet Rôti",
+   "aliases": [
+    "Roast Chicken"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Classic roast chicken with butter and thyme.",
+   "prepMin": 15,
+   "cookMin": 75,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Whole chicken",
+     "amount": 1.6,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Thyme",
+     "amount": 4,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Rub chicken with butter and salt and stuff with thyme and garlic.",
+    "Roast at 200C 75 minutes.",
+    "Rest 10 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Magret de Canard",
+   "aliases": [
+    "Seared Duck Breast"
+   ],
+   "category": "main",
+   "tags": [
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Pan-seared duck breast with crispy skin and honey.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Duck breasts",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Thyme",
+     "amount": 2,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Score skin and sear skin down 10 minutes.",
+    "Turn and cook 4 minutes.",
+    "Glaze with honey 1 minute.",
+    "Rest 8 minutes."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Choucroute Garnie",
+   "aliases": [
+    "Alsatian Sauerkraut Platter"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Sauerkraut simmered with sausages, pork belly and potatoes.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Sauerkraut",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked sausages",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pork belly",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Juniper berries",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Rinse the sauerkraut and put in a pot with onion, juniper and pork belly.",
+    "Add 300 ml water and simmer covered for 90 minutes.",
+    "Add sausages and potatoes and cook 25 minutes.",
+    "Serve with mustard."
+   ],
+   "kcalPerServing": 680
+  },
+  {
+   "name": "Galette Bretonne",
+   "aliases": [
+    "Buckwheat Crêpe"
+   ],
+   "category": "main",
+   "tags": [
+    "gluten-free",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Savoury buckwheat crêpe with ham, egg and cheese.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Buckwheat flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ham",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "meat"
+    },
+    {
+     "name": "Gruyère",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Whisk flour, 1 egg and water and rest 30 minutes.",
+    "Cook in butter 2 minutes.",
+    "Add ham, cheese and an egg, fold edges and cook 4 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Clafoutis",
+   "aliases": [
+    "Cherry Clafoutis"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked batter dessert with cherries.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cherries",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Arrange cherries in a dish.",
+    "Whisk batter and pour over.",
+    "Bake at 180C 35 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Mousse au Chocolat",
+   "aliases": [
+    "Chocolate Mousse"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Light chocolate mousse with whipped egg whites.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dark chocolate",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Melt chocolate and butter.",
+    "Stir in yolks.",
+    "Whip whites with sugar and fold in.",
+    "Chill 4 hours."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Profiteroles",
+   "aliases": [
+    "Cream Puffs"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Choux buns with ice cream and warm chocolate sauce.",
+   "prepMin": 40,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 75,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vanilla ice cream",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make choux and pipe onto a tray.",
+    "Bake at 200C 25 minutes.",
+    "Fill with ice cream.",
+    "Pour over melted chocolate."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Macarons",
+   "aliases": [
+    "French Macarons"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Almond meringue sandwich cookies with ganache.",
+   "prepMin": 60,
+   "cookMin": 15,
+   "servings": 20,
+   "ingredients": [
+    {
+     "name": "Almond flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Icing sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg whites",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Caster sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Sift almond flour and icing sugar.",
+    "Whip whites with caster sugar and fold in.",
+    "Pipe and rest 30 minutes.",
+    "Bake at 150C 15 minutes and sandwich with ganache."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Madeleines",
+   "aliases": [
+    "Madeleine Cakes"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Shell-shaped lemon sponge cakes.",
+   "prepMin": 15,
+   "cookMin": 12,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Whisk batter and rest 1 hour.",
+    "Fill buttered moulds.",
+    "Bake at 190C 12 minutes."
+   ],
+   "kcalPerServing": 120
+  },
+  {
+   "name": "Pissaladière",
+   "aliases": [
+    "Onion and Anchovy Tart"
+   ],
+   "category": "snack",
+   "tags": [
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Niçoise onion flatbread with anchovies and olives.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pizza dough",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Onions",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Anchovy fillets",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Black olives",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook onions in oil 30 minutes.",
+    "Spread on rolled dough.",
+    "Top with anchovies and olives.",
+    "Bake at 220C 20 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Gougères",
+   "aliases": [
+    "Cheese Puffs"
+   ],
+   "category": "snack",
+   "tags": [
+    "baked",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Cheesy choux pastry puffs.",
+   "prepMin": 25,
+   "cookMin": 25,
+   "servings": 20,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Gruyère",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make choux paste and beat in cheese.",
+    "Pipe small mounds.",
+    "Bake at 200C 25 minutes."
+   ],
+   "kcalPerServing": 70
+  },
+  {
+   "name": "Oeufs Mayonnaise",
+   "aliases": [
+    "Eggs Mayonnaise"
+   ],
+   "category": "snack",
+   "tags": [
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Halved hard-boiled eggs with a mustardy mayonnaise, a bistro classic.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Mayonnaise",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dijon mustard",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chives",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil the eggs for 10 minutes and cool in cold water.",
+    "Peel and halve lengthwise.",
+    "Mix mayonnaise with mustard and spoon over.",
+    "Sprinkle with chives."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Pain Perdu",
+   "aliases": [
+    "French Toast"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "sweet",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Bread soaked in custard and pan-fried.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Brioche",
+     "amount": 8,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk eggs, milk and sugar.",
+    "Soak bread 1 minute per side.",
+    "Fry in butter 3 minutes per side."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Escargots de Bourgogne",
+   "aliases": [
+    "Burgundy Snails"
+   ],
+   "category": "snack",
+   "tags": [
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Snails baked in garlic parsley butter.",
+   "prepMin": 15,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Prepared snails",
+     "amount": 24,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix butter with garlic and parsley.",
+    "Stuff shells with snail and butter.",
+    "Bake at 200C 12 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Gratin de Courgettes",
+   "aliases": [
+    "Courgette Gratin"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Courgettes baked with cream and cheese.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Courgettes",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Gruyère",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 1,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Slice and layer courgettes with garlic.",
+    "Pour cream and top with cheese.",
+    "Bake at 190C 30 minutes."
+   ],
+   "kcalPerServing": 220
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Citron Pressé",
+   "aliases": [
+    "French Lemonade"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh lemon juice served with water and sugar to sweeten at the table.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Lemons",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cold water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Squeeze the lemons into a tall glass.",
+    "Add ice and top up with cold water.",
+    "Stir in sugar to taste."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Chocolat Chaud",
+   "aliases": [
+    "French Hot Chocolate"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick hot chocolate made with dark chocolate and milk.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Dark chocolate",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat milk gently.",
+    "Whisk in chopped chocolate and sugar.",
+    "Simmer 5 minutes."
+   ],
+   "kcalPerServing": 280,
+   "isHot": true
+  },
+  {
+   "name": "Café au Lait",
+   "aliases": [
+    "Milk Coffee"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong coffee with hot milk, served in a bowl at breakfast.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Strong coffee",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Whole milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brew the coffee strong, about 4 minutes.",
+    "Heat the milk until steaming.",
+    "Pour both together into a wide cup."
+   ],
+   "kcalPerServing": 90,
+   "isHot": true
+  },
+  {
+   "name": "Sirop de Menthe à l'Eau",
+   "aliases": [
+    "Diabolo Menthe"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Mint syrup diluted with cold water, a French childhood favourite.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Mint syrup",
+     "amount": 40,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cold water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pour the syrup into a glass.",
+    "Add ice then cold water.",
+    "Stir and serve immediately."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  },
+  {
+   "name": "Tisane de Verveine",
+   "aliases": [
+    "Verbena Tisane"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Herbal infusion of lemon verbena leaves.",
+   "prepMin": 3,
+   "cookMin": 7,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Lemon verbena leaves",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the water and pour over the leaves.",
+    "Steep for 7 minutes.",
+    "Strain and sweeten with honey."
+   ],
+   "kcalPerServing": 5,
+   "isHot": true
+  }
+ ]
+}

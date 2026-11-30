@@ -37,6 +37,10 @@ class Country {
     this.iso2 = '',
     this.region = '',
     this.signature = false,
+    this.language = '',
+    this.dishCount = 0,
+    this.signatureDishId,
+    this.signatureDishName,
   });
 
   final String id;
@@ -60,6 +64,16 @@ class Country {
 
   /// One of the fully-curated launch countries (Signature recipes, drinks, pantry).
   final bool signature;
+
+  /// Main language of the greeting ("Yoruba", "French").
+  final String language;
+
+  /// Every dish + drink IFOOD has for this country.
+  final int dishCount;
+
+  /// The country's Signature (flagship) dish.
+  final String? signatureDishId;
+  final String? signatureDishName;
 
   String localizedName(String lang) => nameTranslations[lang] ?? name;
 
@@ -88,5 +102,9 @@ class Country {
         iso2: j['iso2'] as String? ?? '',
         region: j['region'] as String? ?? '',
         signature: j['signature'] == true,
+        language: j['language'] as String? ?? '',
+        dishCount: (j['dishCount'] as num?)?.toInt() ?? 0,
+        signatureDishId: j['signatureDishId'] as String?,
+        signatureDishName: j['signatureDishName'] as String?,
       );
 }

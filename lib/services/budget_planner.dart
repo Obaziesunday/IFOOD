@@ -294,3 +294,59 @@ class BudgetPlanner {
     );
   }
 }
+
+/// One meal of a "3 meals under budget" answer: the recipe and its cost per ingredient line.
+class BudgetMeal {
+  const BudgetMeal(this.recipe, this.lines);
+  final Recipe recipe;
+  final List<(String name, double cost)> lines;
+  double get cost => lines.fold(0, (a, l) => a + l.$2);
+}
+
+/// Eat On A Budget (quick): 3 different meals for [servings] people whose total stays under
+/// [budget] (local currency of [location]). Returns [] when no 3 meals fit.
+List<BudgetMeal> threeMealsUnder({
+  required Iterable<Recipe> recipes,
+  required double budget,
+  required int servings,
+  required String location,
+  double Function(Recipe)? preference,
+}) {
+  const skip = {'dessert', 'side', 'bread', 'snack', 'drink', 'salad'};
+  BudgetMeal meal(Recipe r) {
+    final scale = servings / (r.servings <= 0 ? 1 : r.servings);
+    return BudgetMeal(r, [for (final i in r.ingredients) (i.name, estimateCost(i, location, scale: scale))]);
+  }
+
+  final all = [
+    for (final r in recipes)
+      if (!r.isDrink && !skip.contains(r.category) && r.ingredients.isNotEmpty) meal(r),
+  ];
+  if (all.length < 3) return const [];
+  final byCost = [...all]..sort((a, b) => a.cost.compareTo(b.cost));
+  if (byCost.take(3).fold<double>(0, (a, m) => a + m.cost) > budget) return const [];
+
+  // Prefer dishes the cook likes and that use the budget well (≈ a third each).
+  final target = budget / 3;
+  double score(BudgetMeal m) =>
+      (preference?.call(m.recipe) ?? 0) + (m.recipe.isSignature ? 0.4 : 0) + 0.6 * (m.cost / target).clamp(0, 1);
+  final ranked = [...all]..sort((a, b) => score(b).compareTo(score(a)));
+
+  final picked = <BudgetMeal>[];
+  var spent = 0.0;
+  for (var slot = 0; slot < 3; slot++) {
+    final left = 2 - slot;
+    final chosen = ranked.where((m) => !picked.contains(m)).firstWhere(
+      (m) {
+        // Keep enough money for the cheapest remaining meals.
+        final reserve = byCost.where((x) => x != m && !picked.contains(x)).take(left).fold<double>(0, (a, x) => a + x.cost);
+        final newCountry = !picked.any((p) => p.recipe.countryId == m.recipe.countryId) || picked.length >= 2;
+        return spent + m.cost + reserve <= budget && newCountry && !picked.any((p) => p.recipe.category == m.recipe.category && slot < 2);
+      },
+      orElse: () => byCost.firstWhere((m) => !picked.contains(m)),
+    );
+    picked.add(chosen);
+    spent += chosen.cost;
+  }
+  return spent <= budget ? picked : const [];
+}

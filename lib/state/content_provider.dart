@@ -58,6 +58,43 @@ class ContentProvider extends ChangeNotifier {
     return _all = out;
   }
 
+  final Map<String, List<Recipe>> _byCountry = {};
+  List<Recipe>? _everything;
+
+  /// Every dish AND drink of all countries (for global search).
+  Future<List<Recipe>> everything() async {
+    if (_everything != null) return _everything!;
+    final out = [...await allRecipes()];
+    Object? cursor;
+    var more = true;
+    while (more) {
+      final p = await repo.recipes(const RecipeQuery(kind: RecipeKind.drink), cursor: cursor, limit: 500);
+      out.addAll(p.items);
+      cursor = p.cursor;
+      more = p.hasMore && p.items.isNotEmpty;
+    }
+    remember(out);
+    return _everything = out;
+  }
+
+  /// Every dish and drink of one country (all pages).
+  Future<List<Recipe>> countryDishes(String countryId) async {
+    if (_byCountry[countryId] != null) return _byCountry[countryId]!;
+    final out = <Recipe>[];
+    for (final kind in RecipeKind.values) {
+      Object? cursor;
+      var more = true;
+      while (more) {
+        final p = await repo.recipes(RecipeQuery(countryId: countryId, kind: kind), cursor: cursor, limit: 500);
+        out.addAll(p.items);
+        cursor = p.cursor;
+        more = p.hasMore && p.items.isNotEmpty;
+      }
+    }
+    remember(out);
+    return _byCountry[countryId] = out;
+  }
+
   Future<void> init() async {
     countries = await repo.countries();
     loadedAt = DateTime.now();

@@ -1,0 +1,909 @@
+{
+ "foods": [
+  {
+   "name": "Domoda",
+   "aliases": [
+    "Gambian Peanut Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "comfort",
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Gambia's national dish: beef simmered in a thick peanut and tomato sauce, served over rice.",
+   "prepMin": 15,
+   "cookMin": 75,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef stewing meat",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Smooth peanut butter",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown beef and onion 10 minutes.",
+    "Add tomato paste, 600 ml water, scotch bonnet and pumpkin and simmer 40 minutes.",
+    "Whisk peanut butter with a ladle of broth and stir in.",
+    "Cook 20 minutes until oil separates."
+   ],
+   "kcalPerServing": 610,
+   "signature": true
+  },
+  {
+   "name": "Benachin",
+   "aliases": [
+    "Benachin",
+    "Jollof Rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "comfort",
+    "chicken",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "One-pot rice cooked in a tomato and onion base with fish or chicken and vegetables.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Long-grain rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken pieces",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown chicken in oil 8 minutes.",
+    "Add onions and tomato paste and cook 8 minutes.",
+    "Add vegetables and 700 ml water, boil 10 minutes.",
+    "Stir in rice and cook covered 25 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Superkanja",
+   "aliases": [
+    "Okra Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Okra and palm oil stew with fish and meat, a Gambian staple.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Okra",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked fish",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil beef 20 minutes.",
+    "Add onion, palm oil, fish, scotch bonnet and sliced okra.",
+    "Simmer 25 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Chicken Yassa",
+   "aliases": [
+    "Yassa Ganaar"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken marinated in lemon and mustard and simmered with caramelised onions.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 900,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemons",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mustard",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate chicken in lemon, mustard and garlic 2 hours.",
+    "Grill 15 minutes.",
+    "Cook sliced onions in oil 15 minutes.",
+    "Add chicken and marinade and simmer 20 minutes."
+   ],
+   "kcalPerServing": 470
+  },
+  {
+   "name": "Akara",
+   "aliases": [
+    "Bean Fritters"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Fried black-eyed pea fritters served for breakfast.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Black-eyed peas, soaked",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend soaked, peeled peas with onion and chilli into a thick paste.",
+    "Whip 3 minutes.",
+    "Fry spoonfuls in hot oil 4 minutes until golden."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Chere",
+   "aliases": [
+    "Millet Couscous"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Steamed millet couscous served with meat sauce or sweetened with milk.",
+   "prepMin": 20,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Millet couscous",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Moisten the couscous with water and salt and rub between your hands.",
+    "Steam in a steamer for 20 minutes.",
+    "Fluff, sprinkle with a little water and steam 15 minutes more."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Plasas",
+   "aliases": [
+    "Leaf Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "spicy",
+    "healthy"
+   ],
+   "spiceLevel": 2,
+   "description": "Stew of cassava or potato leaves with fish and palm oil.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Spinach or cassava leaves",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked fish",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Palm oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion in palm oil 5 minutes.",
+    "Add leaves, fish, chilli and 300 ml water.",
+    "Simmer 30 minutes."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Ebbeh",
+   "aliases": [
+    "Fish and Vegetable Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "fish",
+    "seafood"
+   ],
+   "spiceLevel": 2,
+   "description": "Fish stewed with cassava and vegetables in a spicy sauce.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fish",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Cassava",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Aubergine",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer tomato and chilli in water 10 minutes.",
+    "Add cassava, aubergine, cabbage 15 minutes.",
+    "Add fish and cook 15 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Churra Gerte",
+   "aliases": [
+    "Millet Peanut Porridge"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Millet porridge cooked with ground peanuts.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Millet",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Roasted peanuts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grind the peanuts to a coarse paste.",
+    "Simmer millet in water for 25 minutes.",
+    "Stir in peanuts and sugar and cook 5 minutes more."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Chakery",
+   "aliases": [
+    "Millet Yoghurt Dessert"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Millet couscous mixed with yoghurt, sugar and nutmeg.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Millet couscous",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain yoghurt",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Steam the couscous for 20 minutes and cool completely.",
+    "Mix yoghurt with sugar and nutmeg.",
+    "Fold into the couscous and chill 1 hour."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Tapalapa",
+   "aliases": [
+    "Gambian Bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft long loaf sold in the morning with beans or omelette.",
+   "prepMin": 30,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dry yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix dough and rise 1 hour.",
+    "Shape and rise 30 minutes.",
+    "Bake at 200C 30 minutes."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Nyankatang",
+   "aliases": [
+    "Peanut Brittle"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Crunchy peanut and caramelised sugar sweet.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Roasted peanuts",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Melt sugar with water until golden.",
+    "Stir in peanuts.",
+    "Spread on a tray and cool 20 minutes."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Fish Yassa",
+   "aliases": [
+    "Yassa Poisson"
+   ],
+   "category": "main",
+   "tags": [
+    "fish"
+   ],
+   "spiceLevel": 1,
+   "description": "Grilled fish smothered in lemon and caramelised onion sauce.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fish",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onions",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemons",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mustard",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate fish in lemon 30 minutes.",
+    "Grill 10 minutes.",
+    "Cook onions in oil 15 minutes and spoon over."
+   ],
+   "kcalPerServing": 350
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Wonjo",
+   "aliases": [
+    "Hibiscus Drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Deep red chilled drink from dried hibiscus flowers, sweetened and flavoured with mint.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried hibiscus flowers",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil flowers 10 minutes.",
+    "Strain, add sugar and mint.",
+    "Chill."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Baobab Juice",
+   "aliases": [
+    "Moukoye"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy tangy drink made from baobab fruit pulp.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Baobab pulp",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak the pulp in the water for 1 hour.",
+    "Rub through a sieve to remove seeds.",
+    "Sweeten and chill."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Jinja",
+   "aliases": [
+    "Ginger Juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan",
+    "spicy"
+   ],
+   "spiceLevel": 1,
+   "description": "Spicy sweet ginger juice.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fresh ginger",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blend ginger with water.",
+    "Strain, add sugar and lemon juice.",
+    "Chill 1 hour."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  },
+  {
+   "name": "Attaya",
+   "aliases": [
+    "Gambian Green Tea"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong sweet green tea poured between glasses until foamy.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Gunpowder green tea",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil tea 10 minutes.",
+    "Add sugar and mint.",
+    "Pour between glasses until foamy."
+   ],
+   "kcalPerServing": 90,
+   "isHot": true
+  }
+ ]
+}

@@ -1,0 +1,660 @@
+{
+ "foods": [
+  {
+   "name": "Thieboudienne",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "fish",
+    "rice"
+   ],
+   "spiceLevel": 1,
+   "description": "Fish and rice in tomato.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Fish",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry fish.",
+    "Simmer vegetables 25 minutes.",
+    "Cook rice in the broth 25 minutes."
+   ],
+   "kcalPerServing": 620,
+   "signature": true
+  },
+  {
+   "name": "Mechoui",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "grill",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Roast lamb.",
+   "prepMin": 20,
+   "cookMin": 180,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Lamb shoulder",
+     "amount": 2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 5,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Rub.",
+    "Roast at 160C for 3 hours."
+   ],
+   "kcalPerServing": 600
+  },
+  {
+   "name": "Couscous",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Couscous with lamb.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Couscous",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer 1 hour.",
+    "Steam couscous 15 minutes."
+   ],
+   "kcalPerServing": 540
+  },
+  {
+   "name": "Lakh",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Millet porridge with milk.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Millet flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook millet 15 minutes.",
+    "Mix with milk."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Mauritanian Couscous",
+   "aliases": [
+    "Couscous with Camel"
+   ],
+   "category": "rice",
+   "tags": [
+    "lamb"
+   ],
+   "spiceLevel": 1,
+   "description": "Steamed couscous topped with vegetables and meat in a spiced broth.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Couscous",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Turnip",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown lamb and onion for 10 minutes, add tomato paste and 1.5 litres water.",
+    "Simmer 40 minutes and add the vegetables for the last 20 minutes.",
+    "Steam the couscous 15 minutes and serve with the stew."
+   ],
+   "kcalPerServing": 600
+  },
+  {
+   "name": "Bassi Salté",
+   "aliases": [
+    "Millet couscous with lamb"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb"
+   ],
+   "spiceLevel": 0,
+   "description": "Steamed millet topped with caramelised onions and lamb, a Mauritanian classic.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Millet couscous",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Raisins",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cook the lamb with the onions in oil and water for 45 minutes.",
+    "Steam the millet for 15 minutes.",
+    "Top with the lamb, onions and raisins."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Taguella",
+   "aliases": [
+    "Nomad bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Flat bread of the desert nomads, traditionally baked beneath hot sand.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Wheat flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Water",
+     "amount": 220,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead a stiff dough and rest 15 minutes.",
+    "Bake covered in hot embers or an oven for 30 minutes at 200C."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Mahfoud",
+   "aliases": [
+    "Mauritanian lamb with rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "lamb"
+   ],
+   "spiceLevel": 1,
+   "description": "Rice cooked with lamb, onions and a blend of local spices.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown the lamb in oil for 10 minutes.",
+    "Add the onions and spices and 1 litre water and cook for 30 minutes.",
+    "Add the rice and cook 20 minutes."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Camel Meat Stew",
+   "aliases": [
+    "Camel stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "goat"
+   ],
+   "spiceLevel": 1,
+   "description": "Slow-cooked camel meat in a savoury onion broth.",
+   "prepMin": 15,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Camel meat",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown the meat in oil for 10 minutes.",
+    "Add onion, garlic, tomato paste, cumin and water to cover.",
+    "Simmer for 100 minutes until tender."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Dates with Butter",
+   "aliases": [
+    "Tamr and butter"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft dates mashed with butter and eaten as a traditional treat.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dates",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Prepare and measure all the ingredients.",
+    "Mash dates and butter into a paste."
+   ],
+   "kcalPerServing": 280
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Zrig",
+   "aliases": [
+    "Zrig"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Refreshing drink of fermented camel or cow milk, water and sugar.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Prepare and measure all the ingredients.",
+    "Dilute milk with water and sugar and chill."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  },
+  {
+   "name": "Mauritanian Green Tea",
+   "aliases": [
+    "Attaya",
+    "Atai"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Three rounds of strong, sweet and foamy green tea with mint.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green tea",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 6,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil the tea 5 minutes.",
+    "Pour between glasses to foam it."
+   ],
+   "kcalPerServing": 60,
+   "isHot": true
+  },
+  {
+   "name": "Jus de Bouye",
+   "aliases": [
+    "Baobab juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold baobab fruit pulp drink.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Baobab pulp",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Dissolve the pulp in water.",
+    "Strain and chill."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  }
+ ]
+}

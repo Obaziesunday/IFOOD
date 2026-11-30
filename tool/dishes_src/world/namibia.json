@@ -1,0 +1,1409 @@
+{
+ "foods": [
+  {
+   "name": "Kapana",
+   "aliases": [
+    "Katutura kapana"
+   ],
+   "category": "street",
+   "tags": [
+    "beef",
+    "grill",
+    "street-food",
+    "quick"
+   ],
+   "spiceLevel": 1,
+   "description": "Sizzling strips of beef grilled over coals at Katutura's open markets and served with chilli salt.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef rump, sliced",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chilli powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Toss the beef with oil and half the salt.",
+    "Grill over hot coals for 12 minutes, turning often, until browned at the edges.",
+    "Mix the chilli powder with remaining salt for dipping and serve with chopped tomato and onion."
+   ],
+   "kcalPerServing": 340,
+   "signature": true
+  },
+  {
+   "name": "Potjiekos",
+   "aliases": [
+    "Potjie"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "A layered stew simmered slowly in a three-legged cast-iron pot over the fire.",
+   "prepMin": 25,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef shin, cubed",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potato",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef stock",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown the beef and onions in the pot for 10 minutes.",
+    "Add the stock and tomato paste, cover, and simmer on low for 90 minutes.",
+    "Layer in the carrots and potatoes without stirring and cook for 45 minutes more."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Oshifima with Spinach and Meat",
+   "aliases": [
+    "Oshifima",
+    "Omahangu porridge"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Pearl millet porridge, the staple of northern Namibia, eaten by hand with a savoury relish.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pearl millet (mahangu) flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Beef stew meat",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Spinach",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer the beef with onion for 30 minutes until tender, add tomato and cook 5 minutes.",
+    "Stir in the spinach and cook for 5 minutes.",
+    "Bring the water to the boil, sprinkle in the flour and stir hard for 8 minutes into a thick porridge.",
+    "Serve rolled into balls with the relish."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Biltong",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "beef",
+    "gluten-free",
+    "quick"
+   ],
+   "spiceLevel": 1,
+   "description": "Spiced, air-dried beef strips, Namibia's favourite snack and road-trip companion.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef topside, in strips",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coarse salt",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ground coriander seed",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Brown vinegar",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rub the beef with vinegar and leave for 30 minutes.",
+    "Mix the salt, coriander, pepper and sugar and rub into the meat.",
+    "Rest it in the fridge for 6 hours, then hang to dry in a ventilated spot for 3 to 5 days."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Boerewors",
+   "aliases": [
+    "Namibian sausage"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "pork",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Coiled spiced beef and pork sausage grilled on the braai.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Boerewors",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bread roll",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Mustard",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grill the coiled sausage 20 minutes turning.",
+    "Serve in rolls with fried onion and mustard."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Braaivleis",
+   "aliases": [
+    "Namibian barbecue"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "lamb",
+    "grill",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Mixed grilled meats cooked over wood coals, the Namibian social meal.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb chops",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Beef steak",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Season meat and rest 30 minutes.",
+    "Grill over hot coals 4 to 6 minutes per side for steak and 10 minutes for chops."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Kudu Steak",
+   "aliases": [
+    "Game steak"
+   ],
+   "category": "main",
+   "tags": [
+    "grill"
+   ],
+   "spiceLevel": 0,
+   "description": "Lean kudu steak grilled or pan seared.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Kudu steak",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rosemary",
+     "amount": 2,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Season and rest meat.",
+    "Sear 3 minutes per side."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Oryx Potjie",
+   "aliases": [
+    "Gemsbok stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Gemsbok slow-cooked in a cast iron pot with vegetables.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Oryx meat",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef stock",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown meat and onion.",
+    "Add stock and simmer 90 minutes.",
+    "Add vegetables for the last 30 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Omboga",
+   "aliases": [
+    "Oshiwambo spinach"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Wild or cultivated spinach stewed with onion.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Spinach",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry onion and tomato 5 minutes.",
+    "Add spinach and cook 12 minutes."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Omaere",
+   "aliases": [
+    "Soured milk"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Fermented milk traditionally eaten with porridge.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Fermented milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Pearl millet porridge",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Prepare and measure all the ingredients.",
+    "Serve cold with porridge."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Mopane Worms",
+   "aliases": [
+    "Omangungu"
+   ],
+   "category": "snack",
+   "tags": [
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Dried caterpillars stewed with tomato and onion.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried mopane worms",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak the worms 2 hours.",
+    "Cook onion and tomato 10 minutes.",
+    "Add worms and simmer 20 minutes."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Chicken Potjie",
+   "aliases": [
+    "Hoenderpotjie"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken and vegetables cooked in a cast iron pot.",
+   "prepMin": 20,
+   "cookMin": 75,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potato",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chicken stock",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown the chicken and onion in the pot.",
+    "Add stock, simmer 30 minutes.",
+    "Add vegetables and cook 30 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Vetkoek",
+   "aliases": [
+    "Fried bread"
+   ],
+   "category": "snack",
+   "tags": [
+    "street-food",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Deep-fried dough balls, often filled with mince.",
+   "prepMin": 90,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Make and rest the dough.",
+    "Shape and fry 4 minutes per side."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Roosterkoek",
+   "aliases": [
+    "Grill bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Bread dough cooked over coals.",
+   "prepMin": 90,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Make dough and rise.",
+    "Cook over coals 15 minutes turning."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Sosaties",
+   "aliases": [
+    "Namibian kebabs"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Marinated skewers of lamb with dried apricots.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Dried apricot",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Apricot jam",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate the lamb overnight.",
+    "Thread on skewers.",
+    "Grill 12 to 15 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Kingklip with Lemon Butter",
+   "aliases": [
+    "Fish"
+   ],
+   "category": "main",
+   "tags": [
+    "fish"
+   ],
+   "spiceLevel": 0,
+   "description": "Fillet of kingklip grilled with lemon butter.",
+   "prepMin": 10,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Kingklip",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Season and pan-fry 5 minutes per side.",
+    "Serve with melted butter and lemon."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Walvis Bay Oysters",
+   "aliases": [
+    "Fresh oysters"
+   ],
+   "category": "snack",
+   "tags": [
+    "seafood"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh oysters from the coast with lemon.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Oysters",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Prepare and measure all the ingredients.",
+    "Open and serve with lemon."
+   ],
+   "kcalPerServing": 120
+  },
+  {
+   "name": "Mielie Pap",
+   "aliases": [
+    "Maize porridge"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Stiff maize meal porridge.",
+   "prepMin": 5,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Maize meal",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil water and salt.",
+    "Stir in meal and cook 20 minutes."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Melktert",
+   "aliases": [
+    "Milk tart"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dairy",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Pastry shell with a creamy cinnamon milk custard.",
+   "prepMin": 30,
+   "cookMin": 35,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Pastry",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cornflour",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Make custard.",
+    "Fill pastry.",
+    "Bake 30 minutes at 180C."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Koeksisters",
+   "aliases": [
+    "Syrup braids"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Braided fried dough soaked in cold syrup.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make and plait dough.",
+    "Fry 3 minutes per side.",
+    "Soak in cold syrup."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Malva Pudding",
+   "aliases": [
+    "Sponge pudding"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Apricot sponge in hot cream sauce.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Apricot jam",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 125,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix the batter.",
+    "Bake 40 minutes at 180C.",
+    "Pour hot cream sauce over."
+   ],
+   "kcalPerServing": 420
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Oshikundu",
+   "aliases": [
+    "Oshikundu"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Traditional Oshiwambo non-alcoholic millet drink.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pearl millet flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sorghum malt",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix and ferment 12 hours.",
+    "Strain and chill."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  },
+  {
+   "name": "Ginger Beer",
+   "aliases": [
+    "Non-alcoholic ginger beer"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 1,
+   "description": "Fizzy ginger drink.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ginger",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil ginger and sugar with water 10 minutes.",
+    "Strain and chill with lemon."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Rooibos Iced Tea",
+   "aliases": [
+    "Rooibos"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled rooibos tea with lemon.",
+   "prepMin": 10,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rooibos",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "cup",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brew tea 5 minutes.",
+    "Sweeten and serve over ice."
+   ],
+   "kcalPerServing": 40,
+   "isHot": false
+  },
+  {
+   "name": "Rooibos Latte",
+   "aliases": [
+    "Red latte"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Rooibos with hot steamed milk.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Rooibos",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brew strong tea.",
+    "Add steamed milk."
+   ],
+   "kcalPerServing": 90,
+   "isHot": true
+  },
+  {
+   "name": "Mageu",
+   "aliases": [
+    "Maheu"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Sour fermented maize drink.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Maize meal",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook maize and water 15 minutes.",
+    "Cool and ferment 12 hours."
+   ],
+   "kcalPerServing": 130,
+   "isHot": false
+  }
+ ]
+}

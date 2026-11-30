@@ -1,0 +1,709 @@
+{
+ "foods": [
+  {
+   "name": "Seswaa",
+   "aliases": [
+    "Chopped beef"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Salted beef boiled until tender and pounded into shreds, the national dish.",
+   "prepMin": 10,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef chuck",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bay leaf",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Place beef with salt, onion and bay in a pot with water.",
+    "Simmer 3 hours until falling apart.",
+    "Pound or shred the meat and moisten with a little broth."
+   ],
+   "kcalPerServing": 480,
+   "signature": true
+  },
+  {
+   "name": "Bogobe",
+   "aliases": [
+    "Sorghum porridge"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft sorghum or maize meal porridge, often fermented.",
+   "prepMin": 5,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sorghum meal",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil water with salt.",
+    "Stir in sorghum meal and cook 20 minutes, stirring.",
+    "Serve with milk or sour milk."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Pap",
+   "aliases": [
+    "Phaleche",
+    "Maize meal porridge"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Stiff maize meal staple served with stews and relish.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Maize meal",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 700,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil water with salt.",
+    "Whisk in maize meal slowly.",
+    "Cover and cook 15 minutes, stirring now and then."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Morogo",
+   "aliases": [
+    "Wild spinach"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Wild leafy greens cooked with onion and tomato.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Morogo or spinach",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry onion 5 minutes.",
+    "Add tomato and cook 5 minutes.",
+    "Add greens and cook 10 minutes."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Serobe",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Tripe and intestine stew cooked slowly with salt.",
+   "prepMin": 40,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Tripe and intestines",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Wash tripe thoroughly.",
+    "Simmer for 3 hours until tender.",
+    "Season and serve with pap."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Phaphatha",
+   "aliases": [
+    "Fat cakes"
+   ],
+   "category": "bread",
+   "tags": [
+    "fried",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Griddled flat bread, similar to a thick pancake.",
+   "prepMin": 90,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix dough and rise 60 minutes.",
+    "Shape rounds.",
+    "Cook in a dry pan 6 minutes per side."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Dikgobe",
+   "aliases": [
+    "Samp and beans"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Samp and sugar beans stewed until creamy.",
+   "prepMin": 15,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Samp",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar beans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak overnight.",
+    "Simmer samp and beans in 1.5 litres water 2.5 hours.",
+    "Fry onion and stir in."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Vetkoek",
+   "aliases": [
+    "Magwinya"
+   ],
+   "category": "street",
+   "tags": [
+    "fried",
+    "vegetarian",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Deep-fried bread dough, plain or with mince.",
+   "prepMin": 90,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Warm water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead dough and rise 60 minutes.",
+    "Shape balls.",
+    "Fry 4 minutes per side."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Chicken Stew with Pap",
+   "aliases": [
+    "Setswana chicken"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken pieces stewed in tomato and onion.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown chicken 10 minutes.",
+    "Add onion, tomato and 200 ml water.",
+    "Simmer 35 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Madila",
+   "aliases": [
+    "Sour milk"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Fermented soured milk eaten with bogobe.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yogurt starter",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Warm milk to blood temperature.",
+    "Mix in starter and leave covered 24 hours at room temperature."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Biltong",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Cured dried beef strips.",
+   "prepMin": 30,
+   "cookMin": 0,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Beef silverside",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coarse salt",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "spices"
+    },
+    {
+     "name": "Coriander seed",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cut beef into strips.",
+    "Cure with salt, vinegar and spices 6 hours.",
+    "Hang to dry for 4 days."
+   ],
+   "kcalPerServing": 160
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Ginger Beer",
+   "aliases": [
+    "Ginger beer"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 1,
+   "description": "Non-alcoholic fizzy ginger drink.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Ginger",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil ginger in 500 ml water 10 minutes.",
+    "Add sugar, lemon, remaining water.",
+    "Chill 2 hours."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Mageu",
+   "aliases": [
+    "Maheu"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Fermented maize meal drink.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Maize meal",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Wheat flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook maize meal in water 20 minutes.",
+    "Cool, add flour and ferment 24 hours."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  },
+  {
+   "name": "Rooibos Tea",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Caffeine-free red bush tea.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Rooibos",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pour boiling water over rooibos in a pot.",
+    "Steep 5 minutes, strain and add honey."
+   ],
+   "kcalPerServing": 25,
+   "isHot": true
+  }
+ ]
+}

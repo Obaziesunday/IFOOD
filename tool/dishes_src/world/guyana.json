@@ -1,0 +1,1387 @@
+{
+ "foods": [
+  {
+   "name": "Pepperpot",
+   "aliases": [
+    "Guyanese Pepperpot"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "festive"
+   ],
+   "spiceLevel": 2,
+   "description": "Guyana's national dish: beef and pork slow-cooked in cassareep with cinnamon and hot peppers, traditional at Christmas.",
+   "prepMin": 20,
+   "cookMin": 180,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Beef and pork",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cassareep",
+     "amount": 120,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon sticks",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cloves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Wiri wiri or scotch bonnet peppers",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Place meat in a pot with 1 litre water and simmer 45 minutes.",
+    "Add cassareep, cinnamon, cloves, peppers, thyme and sugar.",
+    "Simmer gently 2 hours until very tender.",
+    "Rest overnight if possible and reheat to serve with bread."
+   ],
+   "kcalPerServing": 520,
+   "signature": true
+  },
+  {
+   "name": "Cook-up Rice",
+   "aliases": [
+    "Cookup Rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "comfort",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "One-pot rice with black-eyed peas, coconut milk and meat.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Long-grain rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black-eyed peas, cooked",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken or salt beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown meat with onion 10 minutes.",
+    "Add peas, coconut milk, 400 ml water, thyme and pepper.",
+    "Bring to boil, stir in rice.",
+    "Cover and cook 25 minutes."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Chicken Curry",
+   "aliases": [
+    "Guyanese Chicken Curry"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Chicken simmered with Guyanese curry powder, potatoes and garlic.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate chicken in curry and garlic 30 minutes.",
+    "Fry onion 5 minutes and brown chicken 10 minutes.",
+    "Add potatoes and 400 ml water.",
+    "Simmer 30 minutes."
+   ],
+   "kcalPerServing": 490
+  },
+  {
+   "name": "Roti",
+   "aliases": [
+    "Guyanese Roti"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft layered flatbread served with curries.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ghee",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix dough and rest 20 minutes.",
+    "Roll, brush with ghee, fold and roll again.",
+    "Cook 2 minutes per side on a hot tawa."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Metemgee",
+   "aliases": [
+    "Metemgee"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Thick coconut stew of root vegetables and dumplings.",
+   "prepMin": 25,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cassava",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Yam",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plantain",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer coconut milk with onion, thyme and 500 ml water 10 minutes.",
+    "Add chopped vegetables and cook 20 minutes.",
+    "Add flour dumplings and cook 15 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Dhal Puri",
+   "aliases": [
+    "Dhal Puri"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegan",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Flatbread filled with ground yellow split pea.",
+   "prepMin": 40,
+   "cookMin": 25,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yellow split peas",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ground cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil peas 30 minutes and grind with cumin.",
+    "Fill dough balls with peas and roll out.",
+    "Cook 3 minutes per side on a tawa."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Curry Duck",
+   "aliases": [
+    "Duck Curry"
+   ],
+   "category": "main",
+   "tags": [
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Duck in curry sauce.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Duck",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Season and brown duck 12 minutes.",
+    "Add curry, onions and 400 ml water.",
+    "Simmer 70 minutes.",
+    "Add potatoes last 25 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Garlic Pork",
+   "aliases": [
+    "Garlic Pork"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Christmas pork pickled with garlic and vinegar.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pork",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 10,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Thyme",
+     "amount": 4,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate pork with garlic, vinegar and thyme 2 days.",
+    "Simmer 40 minutes.",
+    "Fry in a little oil 5 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Chow Mein",
+   "aliases": [
+    "Guyanese Chow Mein"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Stir-fried noodles with chicken and vegetables.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Egg noodles",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Stir-fry chicken 8 minutes.",
+    "Add vegetables 4 minutes.",
+    "Add noodles and soy sauce 5 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Pholourie",
+   "aliases": [
+    "Pholourie"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "vegetarian",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Fried split pea dough balls served with tamarind chutney.",
+   "prepMin": 30,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Split pea flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix flours, turmeric, yeast, salt and 250 ml water into a thick batter and rest 20 minutes.",
+    "Heat oil to 180C.",
+    "Drop spoonfuls and fry 4 minutes until golden."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Baigan Choka",
+   "aliases": [
+    "Aubergine Choka"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 1,
+   "description": "Smoked aubergine mash with garlic and pepper.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Aubergines",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Hot pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Roast aubergines at 220C 30 minutes.",
+    "Mash with garlic and pepper.",
+    "Fry briefly 3 minutes."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Aloo Pie",
+   "aliases": [
+    "Aloo Pie"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Fried potato-filled pastry.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil potatoes 15 minutes and mash with cumin.",
+    "Fill dough rounds.",
+    "Fry 4 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Cassava Pone",
+   "aliases": [
+    "Cassava Pone"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked cassava and coconut cake.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Grated cassava",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Grated coconut",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix cassava, coconut, sugar and cinnamon.",
+    "Press into a greased tin.",
+    "Bake at 180C 60 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Black Cake",
+   "aliases": [
+    "Guyanese Black Cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "festive",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Dense Christmas fruit cake made with soaked fruit.",
+   "prepMin": 60,
+   "cookMin": 120,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Mixed dried fruit",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend soaked fruit to a paste.",
+    "Cream butter and sugar and beat in eggs.",
+    "Fold in flour and fruit.",
+    "Bake at 150C 2 hours."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Egg Ball",
+   "aliases": [
+    "Egg Ball"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled egg wrapped in seasoned cassava and deep fried.",
+   "prepMin": 30,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cassava",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil eggs 8 minutes and peel.",
+    "Boil and mash cassava 20 minutes and season.",
+    "Wrap around eggs.",
+    "Fry 4 minutes."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Salara",
+   "aliases": [
+    "Salara"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet coconut-filled bread roll.",
+   "prepMin": 40,
+   "cookMin": 25,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Grated coconut",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dry yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rise dough 1 hour.",
+    "Fill and roll.",
+    "Bake at 180C 25 minutes."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Tennis Roll",
+   "aliases": [
+    "Tennis Roll"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft sweet bread roll.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dry yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make dough and rise 1 hour.",
+    "Shape rolls.",
+    "Bake at 190C 20 minutes."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Cheese Roll",
+   "aliases": [
+    "Cheese Roll"
+   ],
+   "category": "snack",
+   "tags": [
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Bread roll filled with cheese.",
+   "prepMin": 40,
+   "cookMin": 20,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cheddar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dry yeast",
+     "amount": 5,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rise dough 1 hour.",
+    "Fill with cheese.",
+    "Bake at 190C 20 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Fish Curry",
+   "aliases": [
+    "Guyanese Fish Curry"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Curried fish steaks.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fish steaks",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion and curry 5 minutes.",
+    "Add tomato and 200 ml water, simmer 10 minutes.",
+    "Add fish 10 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Sweet Potato Pudding",
+   "aliases": [
+    "Sweet Potato Pudding"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked sweet potato pudding with coconut and nutmeg.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Sweet potato",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Grate or mash potato.",
+    "Mix with coconut milk, sugar, nutmeg.",
+    "Bake at 180C 50 minutes."
+   ],
+   "kcalPerServing": 270
+  },
+  {
+   "name": "Cow Heel Soup",
+   "aliases": [
+    "Cowheel Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Slow-simmered cow heel soup with provisions.",
+   "prepMin": 30,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cow heel",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Plantain",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cassava",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer cow heel 120 minutes in 2 litres water.",
+    "Add provisions 40 minutes.",
+    "Season."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Pumpkin Fry",
+   "aliases": [
+    "Pumpkin Fry"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Pumpkin sautéed with garlic.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pumpkin",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cube pumpkin.",
+    "Fry garlic 1 minute.",
+    "Add pumpkin and cook 15 minutes."
+   ],
+   "kcalPerServing": 140
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Mauby",
+   "aliases": [
+    "Mauby"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Slightly bitter chilled drink made from mauby tree bark with spices and sugar.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Mauby bark",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cloves",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Simmer bark and spices 20 minutes.",
+    "Strain and sweeten.",
+    "Chill 2 hours."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Ginger Beer Zero",
+   "aliases": [
+    "Non-alcoholic Ginger Beer"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan",
+    "spicy"
+   ],
+   "spiceLevel": 1,
+   "description": "Fiery fresh ginger drink sweetened and chilled.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Fresh ginger",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil grated ginger in water 15 minutes.",
+    "Strain and add sugar and lime juice.",
+    "Chill."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Peanut Punch",
+   "aliases": [
+    "Peanut Punch"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy peanut drink.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Peanut butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 750,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Put the peanut butter, milk, sugar and nutmeg in a blender.",
+    "Blend for 1 minute until completely smooth.",
+    "Chill for 1 hour and serve over ice."
+   ],
+   "kcalPerServing": 240,
+   "isHot": false
+  },
+  {
+   "name": "Sorrel",
+   "aliases": [
+    "Sorrel Drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "festive",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Sorrel Christmas drink.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried sorrel",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil sorrel and ginger 15 minutes.",
+    "Strain and sweeten.",
+    "Chill."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Coconut Water",
+   "aliases": [
+    "Coconut Water"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh coconut water.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Young coconut",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "slice",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Chop the top off.",
+    "Pour over ice.",
+    "Add lime."
+   ],
+   "kcalPerServing": 45,
+   "isHot": false
+  }
+ ]
+}

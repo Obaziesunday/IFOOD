@@ -1,0 +1,9032 @@
+{
+ "foods": [
+  {
+   "name": "Okonomiyaki (Osaka-style)",
+   "aliases": [
+    "Japanese savoury pancake"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A savoury cabbage pancake cooked on a griddle and painted with sweet brown sauce, Kewpie mayo and bonito flakes.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Dashi stock",
+     "amount": 120,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "White cabbage",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thin pork belly slices",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Okonomiyaki sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Kewpie mayonnaise",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Katsuobushi",
+     "amount": 5,
+     "unit": "g",
+     "aisle": "fish"
+    }
+   ],
+   "steps": [
+    "Whisk the flour and dashi until smooth, then rest the batter for 10 minutes.",
+    "Fold in the eggs, finely shredded cabbage and spring onions.",
+    "Spoon half into an oiled pan over medium heat, lay pork slices on top and cook for 5 minutes.",
+    "Flip and cook for 5 minutes more, then flip again for 2 minutes.",
+    "Brush with sauce, zigzag with mayo and scatter bonito flakes. Repeat with the rest."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Hiroshima Okonomiyaki",
+   "aliases": [
+    "Hiroshima-yaki"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Hiroshima's layered version: thin crepe, a tower of cabbage, pork, fried noodles and egg.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "White cabbage",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thin pork belly slices",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Yakisoba noodles",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Okonomiyaki sauce",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix flour and water into a thin batter and spread a 20 cm crepe in an oiled pan; cook for 1 minute.",
+    "Pile on shredded cabbage, bean sprouts and pork, drizzle with 1 tbsp batter and flip; steam-cook for 8 minutes.",
+    "Fry the noodles beside it for 3 minutes with a little sauce, then slide the cabbage stack on top.",
+    "Crack an egg into the pan, break the yolk, set the stack on it and cook for 2 minutes.",
+    "Flip so the egg is on top, brush with sauce and serve."
+   ],
+   "kcalPerServing": 720
+  },
+  {
+   "name": "Takoyaki",
+   "aliases": [
+    "octopus balls"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "seafood",
+    "party",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Crispy-outside, molten-inside batter balls filled with octopus, Osaka's favourite street snack.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Dashi stock",
+     "amount": 450,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cooked octopus",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pickled red ginger",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tenkasu (tempura bits)",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Takoyaki sauce",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Katsuobushi",
+     "amount": 5,
+     "unit": "g",
+     "aisle": "fish"
+    }
+   ],
+   "steps": [
+    "Whisk flour, eggs and dashi into a thin batter; rest for 10 minutes.",
+    "Heat an oiled takoyaki pan until smoking hot and fill the holes to the brim.",
+    "Drop in a cube of octopus, spring onion, ginger and tenkasu into each.",
+    "After 2 minutes, turn each ball 90 degrees with a skewer, tucking in the batter; keep turning for 6-8 minutes until round and golden.",
+    "Top with sauce, mayo, bonito flakes and aonori."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Oyakodon",
+   "aliases": [
+    "chicken and egg rice bowl"
+   ],
+   "category": "rice",
+   "tags": [
+    "chicken",
+    "rice",
+    "comfort",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "'Parent and child' bowl: chicken and softly set egg simmered in sweet dashi over rice.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Boneless chicken thigh",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dashi stock",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cooked Japanese rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mitsuba or spring onion",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer dashi, soy, mirin and sugar in a small pan, add sliced onion and cook for 3 minutes.",
+    "Add bite-sized chicken and simmer for 6 minutes, turning once.",
+    "Pour over two-thirds of the lightly beaten eggs, cover and cook for 1 minute.",
+    "Add the remaining egg, cook for 30 seconds more so it stays silky, then slide over hot rice."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Katsudon",
+   "aliases": [
+    "pork cutlet rice bowl"
+   ],
+   "category": "rice",
+   "tags": [
+    "pork",
+    "rice",
+    "fried",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A crisp pork cutlet simmered with onion and egg in sweet soy dashi over rice - a student's good-luck meal before exams.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Pork loin steaks",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Panko",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dashi stock",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cooked Japanese rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Flour, egg and panko the pork; fry at 170°C for 3 minutes each side and slice.",
+    "Simmer dashi, soy and mirin with sliced onion for 4 minutes.",
+    "Lay the sliced katsu on top, pour over 2 beaten eggs and cover for 1 minute.",
+    "Slide onto bowls of rice and serve straight away."
+   ],
+   "kcalPerServing": 880
+  },
+  {
+   "name": "Gyudon",
+   "aliases": [
+    "beef bowl"
+   ],
+   "category": "rice",
+   "tags": [
+    "beef",
+    "rice",
+    "comfort",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin beef and onion simmered in sweet soy dashi over rice - Japan's fast-food staple.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Thinly sliced beef",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dashi stock",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cooked Japanese rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pickled red ginger",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer dashi, soy, mirin, sugar and grated ginger with sliced onion for 5 minutes.",
+    "Add the beef, separating the slices, and simmer for 3 minutes, skimming foam.",
+    "Spoon beef, onion and some sauce over hot rice and top with red ginger."
+   ],
+   "kcalPerServing": 690
+  },
+  {
+   "name": "Yakitori (Negima)",
+   "aliases": [
+    "chicken and leek skewers"
+   ],
+   "category": "street",
+   "tags": [
+    "chicken",
+    "grill",
+    "street-food",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Charcoal-grilled chicken thigh and leek skewers glazed with tare - the taste of an izakaya evening.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Boneless chicken thigh",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Leek or thick spring onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sake for cooking",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bamboo skewers",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak the skewers in water for 20 minutes.",
+    "Simmer soy, mirin, sake and sugar for 5 minutes until syrupy - this is the tare.",
+    "Thread 3 cm chicken pieces alternating with 3 cm leek pieces.",
+    "Grill over high heat for 8 minutes, turning, then brush with tare and grill 1 minute more; repeat twice."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Tsukune",
+   "aliases": [
+    "chicken meatball skewers"
+   ],
+   "category": "street",
+   "tags": [
+    "chicken",
+    "grill",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Juicy minced chicken skewers glazed in sweet soy, often dipped in raw egg yolk.",
+   "prepMin": 20,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken mince",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Potato starch",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead mince, chopped spring onion, ginger, egg and starch for 2 minutes until sticky.",
+    "Shape into long ovals around soaked skewers and chill for 10 minutes.",
+    "Grill or pan-fry over medium heat for 8 minutes, turning.",
+    "Simmer soy, mirin and sugar for 2 minutes and brush over for the last 2 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Teriyaki Salmon",
+   "aliases": [
+    "sake no teriyaki"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "healthy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Pan-seared salmon in a glossy soy-mirin glaze, an everyday Japanese home dinner.",
+   "prepMin": 5,
+   "cookMin": 12,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Salmon fillets",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sake for cooking",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pat the salmon dry and dust lightly with flour.",
+    "Fry skin-side down in oil over medium heat for 4 minutes, flip and cook for 3 minutes.",
+    "Wipe out excess oil, add soy, mirin, sake and sugar and bubble for 2 minutes, spooning the glaze over until sticky."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Teriyaki Chicken",
+   "aliases": [
+    "tori no teriyaki"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "comfort",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp-skinned chicken thigh lacquered in sweet soy glaze - the original, not the gloopy takeaway version.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Chicken thighs skin-on boneless",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sake for cooking",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Prick the chicken skin with a fork and start it skin-side down in a cold oiled pan.",
+    "Cook over medium heat for 10 minutes until the skin is very crisp, pressing it flat.",
+    "Flip and cook for 5 minutes; pour off the fat.",
+    "Add soy, mirin, sake and sugar and reduce for 3 minutes, turning to coat, then slice."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Shrimp and Vegetable Tempura",
+   "aliases": [
+    "tempura moriawase"
+   ],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "fried",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Light, lacy, crisp-battered prawns and vegetables with tentsuyu dipping sauce.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Large prawns",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Sweet potato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Aubergine",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Shiitake mushrooms",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ice-cold sparkling water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Vegetable oil for deep frying",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dashi stock",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make tentsuyu: simmer dashi, soy and 50 ml mirin for 2 minutes.",
+    "Score the prawn bellies so they stay straight; slice vegetables 5 mm thick.",
+    "Heat oil to 175°C. Mix egg and ice-cold water, then stir in flour with chopsticks for 10 seconds - lumps are good.",
+    "Dip and fry vegetables for 2-3 minutes and prawns for 90 seconds, a few at a time.",
+    "Drain on a rack and serve immediately with the dipping sauce."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Onigiri (Salmon)",
+   "aliases": [
+    "omusubi",
+    "rice ball"
+   ],
+   "category": "snack",
+   "tags": [
+    "rice",
+    "fish",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Hand-shaped rice triangles with salted salmon inside, wrapped in nori - the bento and convenience-store icon.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cooked Japanese rice",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salmon fillet",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Nori sheets",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Toasted sesame seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Salt the salmon and grill for 8-10 minutes until cooked; flake it.",
+    "Wet your hands and rub them with a pinch of salt.",
+    "Take 150 g warm rice, press a dent, add a spoon of salmon, close and press into a triangle with 3-4 firm squeezes.",
+    "Wrap the base in a strip of nori and sprinkle with sesame."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Tamagoyaki",
+   "aliases": [
+    "rolled omelette",
+    "dashimaki"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "vegetarian",
+    "gluten-free",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "A sweet-savoury rolled omelette made in thin layers, a bento box essential.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dashi stock",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Light soy sauce",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Beat the eggs gently with dashi, sugar, soy and mirin without making foam.",
+    "Oil a square or small round pan over medium-low heat and pour in a thin layer.",
+    "When just set (about 30 seconds), roll it to one end; oil the pan and pour another layer, lifting the roll so egg flows under.",
+    "Repeat 4-5 times, then shape in a bamboo mat for 5 minutes and slice."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Chicken Karaage",
+   "aliases": [
+    "Japanese fried chicken"
+   ],
+   "category": "snack",
+   "tags": [
+    "chicken",
+    "fried",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Ginger-soy marinated chicken thigh, double-fried in potato starch until shatteringly crisp.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Boneless chicken thigh",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sake for cooking",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 15,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato starch",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil for frying",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cut the chicken into 4 cm pieces and marinate in soy, sake, grated ginger and garlic for 30 minutes.",
+    "Toss in potato starch, shaking off excess.",
+    "Fry at 160°C for 3 minutes, then rest on a rack for 4 minutes.",
+    "Fry again at 180°C for 1 minute until deep golden. Serve with lemon wedges."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Nikujaga",
+   "aliases": [
+    "meat and potato stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Beef, potato and onion gently simmered in sweet soy - Japan's ultimate mum's-cooking dish.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Thinly sliced beef",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Shirataki noodles",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dashi stock",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry the beef in oil for 2 minutes until it changes colour.",
+    "Add onion wedges, potato and carrot chunks and stir for 2 minutes.",
+    "Add dashi, sugar and mirin; lay a small lid or baking paper directly on top and simmer for 10 minutes.",
+    "Add soy sauce and shirataki and simmer for 15 minutes more until the potatoes are tender and glazed."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Kitsune Udon",
+   "aliases": [
+    "fox udon"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "vegetarian",
+    "comfort",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick udon in light dashi broth topped with sweet simmered fried tofu - the fox's favourite, as the story goes.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Frozen udon noodles",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Aburaage (fried tofu pouches)",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Kombu dashi",
+     "amount": 700,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Light soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Pour boiling water over the aburaage to remove oil, then simmer in 100 ml dashi, 1 tbsp soy, mirin and sugar for 8 minutes.",
+    "Heat the remaining dashi with 1 tbsp soy for the broth.",
+    "Boil the udon for 1-2 minutes and drain.",
+    "Serve noodles in broth topped with the sweet tofu and spring onions."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Zaru Soba",
+   "aliases": [
+    "cold buckwheat noodles"
+   ],
+   "category": "main",
+   "tags": [
+    "vegan",
+    "healthy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled buckwheat noodles on a bamboo tray dipped into cold tsuyu - pure summer refreshment.",
+   "prepMin": 10,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Dried soba noodles",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Kombu dashi",
+     "amount": 240,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Wasabi",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Nori sheet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make tsuyu: simmer dashi, soy and mirin for 2 minutes, then chill for 20 minutes or over ice.",
+    "Boil the soba for 4-5 minutes (check the packet), stirring.",
+    "Drain and rinse under cold water, rubbing gently to remove starch, then dunk in ice water.",
+    "Serve on a tray topped with shredded nori, with dipping sauce, spring onion and wasabi."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Sukiyaki",
+   "aliases": [
+    "Japanese hot pot"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "festive",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "A celebratory table-top hot pot of marbled beef, tofu and vegetables in sweet soy, dipped in beaten egg.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Marbled beef sliced thin",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Firm tofu",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Napa cabbage",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Shiitake mushrooms",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Leek",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Shirataki noodles",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make warishita: simmer soy, mirin, sugar and 100 ml water for 2 minutes.",
+    "Heat a cast-iron pan at the table, melt a little beef fat and sear a few slices of beef for 30 seconds.",
+    "Pour in some warishita and arrange tofu, vegetables and shirataki in sections; simmer for 8-10 minutes.",
+    "Dip each cooked bite in beaten raw egg and keep adding beef and sauce as you eat."
+   ],
+   "kcalPerServing": 690
+  },
+  {
+   "name": "Shabu-shabu",
+   "aliases": [
+    "swish-swish hot pot"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "healthy",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Paper-thin beef swished through kombu broth at the table, dipped in sesame and ponzu sauces.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Thinly sliced beef or pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Kombu",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Napa cabbage",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Enoki mushrooms",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Firm tofu",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ponzu sauce",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sesame dipping sauce",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak kombu in 1.5 l water for 30 minutes, then heat until just below boiling and remove the kombu.",
+    "Simmer the vegetables and tofu in the broth for 5 minutes.",
+    "Swish each slice of meat in the simmering broth for 10-15 seconds until just pink-free.",
+    "Dip in ponzu or sesame sauce and finish with udon cooked in the leftover broth."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Yakisoba",
+   "aliases": [
+    "fried noodles"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "pork",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Festival-stall fried noodles with pork, cabbage and tangy Worcester-style sauce.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Yakisoba noodles",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Thin pork belly slices",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "White cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Yakisoba sauce",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pickled red ginger",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry the pork in oil over high heat for 2 minutes.",
+    "Add onion, carrot and cabbage and stir-fry for 3 minutes.",
+    "Add the noodles with 2 tbsp water, loosen and fry for 3 minutes.",
+    "Toss with sauce for 1 minute and serve with red ginger and aonori."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Yaki Udon",
+   "aliases": [
+    "stir-fried udon"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Chewy udon stir-fried with pork and vegetables in soy and butter, finished with bonito flakes.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Frozen udon noodles",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Thin pork slices",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "White cabbage",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Shiitake mushrooms",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Katsuobushi",
+     "amount": 3,
+     "unit": "g",
+     "aisle": "fish"
+    }
+   ],
+   "steps": [
+    "Defrost the udon in boiling water for 1 minute and drain.",
+    "Stir-fry pork for 2 minutes, add cabbage and mushrooms and cook for 3 minutes.",
+    "Add udon, soy, mirin and butter and toss for 2 minutes.",
+    "Serve topped with spring onion and bonito flakes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Tonkatsu",
+   "aliases": [
+    "pork cutlet"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "fried",
+    "comfort",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick panko-crumbed pork loin, fried golden and served with shredded cabbage and tonkatsu sauce.",
+   "prepMin": 15,
+   "cookMin": 12,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Pork loin steaks 2 cm thick",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Panko",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Vegetable oil for frying",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "White cabbage",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tonkatsu sauce",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Snip the fat edge of the pork in 3 places so it stays flat; season with salt and pepper.",
+    "Coat in flour, egg and panko, pressing firmly.",
+    "Fry at 170°C for 4 minutes per side, then rest on a rack for 3 minutes.",
+    "Slice and serve with finely shredded cabbage and tonkatsu sauce."
+   ],
+   "kcalPerServing": 690
+  },
+  {
+   "name": "Ebi Fry",
+   "aliases": [
+    "panko fried prawns"
+   ],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "fried",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Straight, crunchy panko-coated prawns served with tartare sauce - a yoshoku diner favourite.",
+   "prepMin": 15,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Large prawns",
+     "amount": 10,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Panko",
+     "amount": 70,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Vegetable oil for frying",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Kewpie mayonnaise",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Boiled egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Pickled gherkin",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Peel the prawns, keep the tails, and make 4 shallow cuts on the belly; press to straighten.",
+    "Coat in flour, egg and panko.",
+    "Fry at 175°C for 2-3 minutes until golden.",
+    "Mix mayo, chopped boiled egg and gherkin for tartare and serve alongside."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Korokke",
+   "aliases": [
+    "Japanese croquettes"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Crumbed potato and minced beef croquettes sold hot from butcher shops all over Japan.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef mince",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Panko",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Vegetable oil for frying",
+     "amount": 750,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tonkatsu sauce",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the potatoes for 15 minutes until soft, then mash.",
+    "Fry onion and beef for 5 minutes, season with salt, pepper and 1 tsp sugar, and mix into the mash.",
+    "Shape into 8 ovals and chill for 15 minutes.",
+    "Coat in flour, egg and panko and fry at 180°C for 3 minutes until golden. Serve with sauce."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Menchi Katsu",
+   "aliases": [
+    "minced meat cutlet"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "pork",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "A juicy minced-meat patty in a crunchy panko coat - like a hamburger and a croquette in one.",
+   "prepMin": 20,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef and pork mince",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Panko",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Vegetable oil for frying",
+     "amount": 750,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "White cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak 20 g panko in the milk; mix with mince, finely chopped onion, 1 egg, salt and pepper for 2 minutes.",
+    "Shape 4 thick patties and chill for 10 minutes.",
+    "Coat in flour, beaten egg and remaining panko.",
+    "Fry at 170°C for 5-6 minutes, turning, until cooked through. Serve with shredded cabbage."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Hambagu",
+   "aliases": [
+    "Japanese hamburg steak",
+    "hambaagu"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Tender minced-meat steak with a glossy ketchup-Worcestershire pan sauce, a family-restaurant classic.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef and pork mince",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Panko",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ketchup",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Worcestershire sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Fry the finely chopped onion for 5 minutes and cool.",
+    "Mix mince, onion, panko soaked in milk, egg, nutmeg, salt and pepper; knead for 2 minutes and shape 4 ovals with a dent in the centre.",
+    "Fry for 3 minutes per side, then add 50 ml water, cover and steam for 6 minutes.",
+    "Remove patties, add ketchup, Worcestershire and butter to the pan and bubble for 1 minute; pour over."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Omurice",
+   "aliases": [
+    "omelette rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "chicken",
+    "rice",
+    "comfort",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Ketchup chicken fried rice wrapped in a soft omelette - a cafe and kids' favourite.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Cooked Japanese rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Boneless chicken thigh",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Frozen peas",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Ketchup",
+     "amount": 5,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Fry diced chicken and onion in half the butter for 5 minutes, add peas and 4 tbsp ketchup and cook for 1 minute.",
+    "Add the rice and stir-fry for 3 minutes until evenly red; shape into two ovals on plates.",
+    "Beat 2 eggs with 1 tbsp milk and cook in butter for 1 minute, stirring, until barely set.",
+    "Drape the omelette over the rice and finish with a zigzag of ketchup. Repeat."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Beef Curry Rice",
+   "aliases": [
+    "kare raisu"
+   ],
+   "category": "rice",
+   "tags": [
+    "beef",
+    "rice",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "The everyday Japanese home curry with tender beef, thickened with roux and served over rice.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef chuck",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Japanese curry roux",
+     "amount": 115,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cooked Japanese rice",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown the beef chunks in oil for 5 minutes and remove.",
+    "Fry sliced onions for 10 minutes until golden, return beef, add water and simmer for 30 minutes.",
+    "Add carrot and potato and simmer for 15 minutes.",
+    "Turn off the heat, melt in the roux, then simmer for 5 minutes, stirring. Serve over rice."
+   ],
+   "kcalPerServing": 720
+  },
+  {
+   "name": "Chirashi Sushi",
+   "aliases": [
+    "chirashizushi",
+    "scattered sushi"
+   ],
+   "category": "rice",
+   "tags": [
+    "fish",
+    "seafood",
+    "festive",
+    "rice"
+   ],
+   "spiceLevel": 0,
+   "description": "Colourful sushi rice scattered with sashimi, egg ribbons and vegetables, made for Girls' Day (Hinamatsuri).",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sushi rice",
+     "amount": 450,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice vinegar",
+     "amount": 75,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sushi-grade salmon",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Cooked prawns",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mangetout",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salmon roe",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "fish"
+    }
+   ],
+   "steps": [
+    "Cook and season sushi rice as for maki (12 minutes cooking, 10 minutes resting, then fold in sushi vinegar).",
+    "Make thin omelettes from the eggs, 1 minute each, and slice into ribbons.",
+    "Blanch mangetout for 1 minute and slice; dice the salmon and cucumber.",
+    "Spread rice in a wide dish and scatter everything over the top, finishing with salmon roe."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Nigiri Sushi",
+   "aliases": [
+    "nigirizushi"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Hand-pressed fingers of sushi rice topped with slices of fresh fish, the Edo-style original.",
+   "prepMin": 40,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sushi rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice vinegar",
+     "amount": 70,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 25,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sushi-grade salmon",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Sushi-grade tuna",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Cooked prawns",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Wasabi",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook and season the sushi rice and cool to body temperature (about 35 minutes in total).",
+    "Slice the fish against the grain into 3 x 7 cm pieces, 5 mm thick.",
+    "With wet hands, shape 20 g of rice into a firm oblong.",
+    "Dab wasabi on a fish slice, lay the rice on it and press gently with two fingers to shape. Serve with soy."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Temaki",
+   "aliases": [
+    "hand rolls"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "DIY cone-shaped hand rolls that everyone fills themselves at the table.",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sushi rice",
+     "amount": 450,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice vinegar",
+     "amount": 75,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Nori sheets",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sushi-grade salmon",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Avocado",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Crab sticks",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Kewpie mayonnaise",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook and season sushi rice (12 minutes cooking, 10 minutes resting).",
+    "Cut fillings into thin batons and halve the nori sheets.",
+    "Spread 50 g rice on the left third of a nori half, add fillings diagonally.",
+    "Fold the bottom-left corner over and roll into a cone. Eat at once while the nori is crisp."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Inari Sushi",
+   "aliases": [
+    "inarizushi"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "rice",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet simmered tofu pouches stuffed with sushi rice, a picnic and bento staple.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sushi rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice vinegar",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Aburaage (fried tofu pouches)",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Kombu dashi",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Toasted sesame seeds",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cook and season the sushi rice (about 25 minutes including resting).",
+    "Halve the aburaage, blanch for 1 minute and squeeze.",
+    "Simmer pouches in dashi, soy, sugar and mirin for 15 minutes until absorbed; cool.",
+    "Mix sesame into the rice, stuff each pouch with 40 g rice and fold closed."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Maguro Zuke Don",
+   "aliases": [
+    "marinated tuna bowl"
+   ],
+   "category": "rice",
+   "tags": [
+    "fish",
+    "rice",
+    "healthy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Sashimi tuna briefly marinated in soy and mirin, served over warm sushi rice.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Sushi-grade tuna",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cooked sushi rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Nori sheet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Wasabi",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil the mirin for 30 seconds to cook off alcohol and mix with soy.",
+    "Slice the tuna 5 mm thick and marinate for 10-15 minutes.",
+    "Top warm rice with shredded nori and tuna, add spring onion and wasabi."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Unadon",
+   "aliases": [
+    "eel rice bowl",
+    "unagi don"
+   ],
+   "category": "rice",
+   "tags": [
+    "fish",
+    "rice",
+    "impressive",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Grilled freshwater eel glazed in sweet kabayaki sauce over rice, eaten for stamina in midsummer.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Kabayaki eel fillet (pre-grilled)",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cooked Japanese rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sansho pepper",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer soy, mirin and sugar for 4 minutes until syrupy.",
+    "Brush the eel with sauce and grill for 3-4 minutes until bubbling.",
+    "Drizzle sauce over rice, top with sliced eel and a pinch of sansho."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Tendon",
+   "aliases": [
+    "tempura rice bowl"
+   ],
+   "category": "rice",
+   "tags": [
+    "seafood",
+    "fried",
+    "rice"
+   ],
+   "spiceLevel": 0,
+   "description": "Freshly fried tempura on rice, drenched in a sweet, thick soy sauce.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Large prawns",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Sweet potato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ice-cold water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Vegetable oil for frying",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cooked Japanese rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer soy, mirin, 1 tbsp sugar and 3 tbsp dashi for 3 minutes for the sauce.",
+    "Make a lumpy tempura batter with egg, ice water and flour.",
+    "Fry vegetables for 2-3 minutes and prawns for 90 seconds at 175°C.",
+    "Dip each piece briefly in the sauce, arrange over rice and drizzle a little more."
+   ],
+   "kcalPerServing": 780
+  },
+  {
+   "name": "Shoyu Ramen",
+   "aliases": [
+    "Tokyo ramen"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Clear, savoury chicken-and-soy broth with curly noodles - Tokyo's classic style.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken carcasses",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Ginger",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 120,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh ramen noodles",
+     "amount": 520,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Menma",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Nori sheets",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Blanch chicken carcasses for 5 minutes, rinse, then simmer gently with ginger and spring onion in 3 l water for 2 hours.",
+    "Strain to get about 2 l clear broth.",
+    "Mix soy and mirin as tare and boil eggs for 6.5 minutes.",
+    "Cook noodles for 2 minutes; put 2 tbsp tare and 450 ml broth in each bowl, add noodles and toppings."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Miso Ramen",
+   "aliases": [
+    "Sapporo ramen"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Hokkaido's hearty ramen with a rich miso broth, stir-fried pork mince, sweetcorn and butter.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Pork mince",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red or mixed miso",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken stock",
+     "amount": 900,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bean sprouts",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweetcorn",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Fresh ramen noodles",
+     "amount": 260,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Butter",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Fry pork mince with garlic and ginger for 4 minutes, add bean sprouts and cook for 1 minute.",
+    "Stir in the miso, then add the stock and simmer for 5 minutes.",
+    "Boil the noodles for 2 minutes and drain.",
+    "Pour broth over noodles and top with pork, corn and a knob of butter."
+   ],
+   "kcalPerServing": 720
+  },
+  {
+   "name": "Shio Ramen",
+   "aliases": [
+    "salt ramen"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "seafood",
+    "chicken"
+   ],
+   "spiceLevel": 0,
+   "description": "Delicate, golden salt-seasoned broth from Hakodate, the lightest of the ramen styles.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken wings",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Kombu",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dried shiitake",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sea salt",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sake for cooking",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh ramen noodles",
+     "amount": 520,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Menma",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer chicken wings in 3 l water for 90 minutes, skimming often; add kombu and shiitake for the last 20 minutes.",
+    "Strain the broth and make shio tare by dissolving salt in sake and 100 ml broth.",
+    "Cook the noodles for 2 minutes.",
+    "Add 2 tbsp tare to each bowl, then 400 ml broth and noodles; top with spring onion and menma."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Tsukemen",
+   "aliases": [
+    "dipping ramen"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Thick, chilled noodles dipped into an intense, concentrated hot broth.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Thick ramen noodles",
+     "amount": 360,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Chicken stock",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice vinegar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Katsuobushi",
+     "amount": 5,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chashu pork",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Simmer stock, soy, vinegar, sugar and bonito flakes for 10 minutes, then strain - it should taste strong.",
+    "Boil the noodles for 5-6 minutes, then rinse in cold water.",
+    "Warm sliced chashu in the dipping broth for 2 minutes.",
+    "Serve noodles on a plate with halved eggs, and the hot broth in a bowl for dipping."
+   ],
+   "kcalPerServing": 780
+  },
+  {
+   "name": "Hiyashi Chuka",
+   "aliases": [
+    "chilled ramen salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "pork",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold ramen noodles under colourful strips of ham, egg and cucumber with a sweet sesame-vinegar dressing.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Fresh ramen noodles",
+     "amount": 260,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Ham",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "meat"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice vinegar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Toasted sesame oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk soy, vinegar, sugar, sesame oil and 2 tbsp water for the dressing and chill.",
+    "Make thin omelettes, about 1 minute each, and cut into strips.",
+    "Boil the noodles for 2 minutes, rinse in cold water and drain well.",
+    "Arrange ham, egg, cucumber and tomato in rows over the noodles and pour over the dressing."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Tantanmen",
+   "aliases": [
+    "Japanese dan dan noodles"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "pork",
+    "spicy",
+    "quick"
+   ],
+   "spiceLevel": 3,
+   "description": "Japan's creamy take on Sichuan dan dan noodles: sesame-rich spicy broth with seasoned pork mince.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Pork mince",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chinese sesame paste or tahini",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli oil (rayu)",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken stock",
+     "amount": 700,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh ramen noodles",
+     "amount": 260,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Pak choi",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry pork mince with garlic and 1 tbsp soy for 4 minutes until crisp.",
+    "Whisk sesame paste, chilli oil and 1 tbsp soy in the serving bowls.",
+    "Heat stock and soy milk for 3 minutes without boiling; blanch pak choi for 1 minute.",
+    "Boil noodles for 2 minutes, pour hot broth into the bowls, stir, add noodles, pork and pak choi."
+   ],
+   "kcalPerServing": 750
+  },
+  {
+   "name": "Nabeyaki Udon",
+   "aliases": [
+    "clay pot udon"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "chicken",
+    "comfort",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Udon simmered in its own clay pot with chicken, egg, mushrooms and a prawn tempura - a winter warmer.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Frozen udon noodles",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Dashi stock",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Boneless chicken thigh",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Shiitake mushrooms",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Kamaboko fish cake",
+     "amount": 6,
+     "unit": "slice",
+     "aisle": "fish"
+    }
+   ],
+   "steps": [
+    "Bring dashi, soy and mirin to a simmer in a donabe or small pot.",
+    "Add sliced chicken and mushrooms and simmer for 6 minutes.",
+    "Add the udon and kamaboko and cook for 3 minutes.",
+    "Crack in the eggs, cover and cook for 2 minutes; top with spring onion and serve in the pot."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Curry Udon",
+   "aliases": [
+    "kare udon"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "pork",
+    "comfort",
+    "quick"
+   ],
+   "spiceLevel": 1,
+   "description": "Thick udon in dashi-thinned Japanese curry, a favourite way to use leftover curry.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Frozen udon noodles",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Thin pork slices",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dashi stock",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Japanese curry roux",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer sliced onion and pork in dashi for 6 minutes.",
+    "Turn off the heat, dissolve the roux, soy and mirin, then simmer for 4 minutes until thick.",
+    "Boil udon for 1-2 minutes, drain and top with the curry and spring onions."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Tempura Soba",
+   "aliases": [
+    "tensoba"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "seafood",
+    "fried",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot buckwheat noodles in dark soy broth crowned with crunchy prawn tempura, eaten on New Year's Eve.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Dried soba noodles",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dashi stock",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Large prawns",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Ice-cold water",
+     "amount": 90,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Vegetable oil for frying",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer dashi, soy and mirin for 3 minutes for the broth.",
+    "Fry prawns in a lumpy ice-water batter at 175°C for 90 seconds.",
+    "Boil the soba for 4-5 minutes, rinse briefly and reheat in hot water.",
+    "Serve soba in broth topped with tempura and spring onion."
+   ],
+   "kcalPerServing": 590
+  },
+  {
+   "name": "Somen",
+   "aliases": [
+    "hiyashi somen",
+    "cold somen"
+   ],
+   "category": "main",
+   "tags": [
+    "vegan",
+    "refreshing",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Hair-thin wheat noodles served icy cold with dipping sauce - the classic heatwave lunch.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Somen noodles",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Kombu dashi",
+     "amount": 240,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice cubes",
+     "amount": 2,
+     "unit": "cup",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Simmer dashi, soy and mirin for 2 minutes, then chill.",
+    "Boil somen for 90 seconds, stirring.",
+    "Rinse under cold water, rubbing to remove starch, then serve on ice.",
+    "Dip into the sauce with grated ginger and spring onion."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Oden",
+   "aliases": [
+    "Japanese winter hot pot"
+   ],
+   "category": "stew",
+   "tags": [
+    "fish",
+    "comfort",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Daikon, eggs, fish cakes and konjac simmered for hours in light dashi, sold at winter street stalls and convenience stores.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Daikon radish",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Assorted fish cakes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Konnyaku",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Kombu",
+     "amount": 15,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dashi stock",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Light soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Japanese mustard",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Peel daikon into 3 cm rounds and pre-boil for 20 minutes; hard-boil the eggs for 10 minutes and peel.",
+    "Score and blanch the konnyaku for 3 minutes; pour boiling water over the fish cakes to remove oil.",
+    "Simmer everything gently in seasoned dashi with knotted kombu for 60 minutes without boiling.",
+    "Rest off the heat for 30 minutes if you can, then serve with mustard."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Chawanmushi",
+   "aliases": [
+    "savoury egg custard"
+   ],
+   "category": "side",
+   "tags": [
+    "seafood",
+    "gluten-free",
+    "healthy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Silky steamed egg custard with prawn, chicken and mushroom hidden inside, served in lidded cups.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dashi stock",
+     "amount": 360,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Light soy sauce",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Small prawns",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Chicken breast",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Shiitake mushrooms",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mitsuba or parsley",
+     "amount": 4,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Beat eggs gently, mix with cooled dashi, soy, mirin and a pinch of salt, then sieve.",
+    "Divide prawns, chicken and mushroom between 4 cups and pour over the egg mixture.",
+    "Cover each cup with foil and steam over low heat for 12-15 minutes until just set and wobbly.",
+    "Top with mitsuba and serve hot."
+   ],
+   "kcalPerServing": 120
+  },
+  {
+   "name": "Agedashi Tofu",
+   "aliases": [
+    "fried tofu in broth"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "fried",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp starch-coated tofu sitting in warm dashi broth with grated daikon and ginger.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Firm silken tofu",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Potato starch",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil for frying",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dashi stock",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Daikon radish",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Drain tofu wrapped in paper towel for 10 minutes and cut into 6 cubes.",
+    "Simmer dashi, soy and mirin for 1 minute.",
+    "Coat tofu in starch and fry at 175°C for 3 minutes until crisp.",
+    "Place in bowls, pour broth around and top with grated daikon and ginger."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Hiyayakko",
+   "aliases": [
+    "chilled tofu"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "healthy",
+    "refreshing",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "A block of cold silken tofu topped with ginger, spring onion, bonito and soy - zero cooking summer side.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Silken tofu",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Katsuobushi",
+     "amount": 3,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Chill the tofu for at least 30 minutes, then drain and halve.",
+    "Top with grated ginger, sliced spring onion and bonito flakes.",
+    "Drizzle with soy just before eating."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Edamame",
+   "aliases": [
+    "salted soybeans"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "healthy",
+    "gluten-free",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Young soybeans boiled in their pods and salted, the izakaya snack you can't stop eating.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Frozen edamame in pods",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Sea salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Shichimi togarashi (optional)",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Bring the water to a boil with 1 tsp salt.",
+    "Boil the edamame for 4-5 minutes until tender.",
+    "Drain and toss with the remaining salt while hot."
+   ],
+   "kcalPerServing": 120
+  },
+  {
+   "name": "Harumaki",
+   "aliases": [
+    "Japanese spring rolls"
+   ],
+   "category": "snack",
+   "tags": [
+    "pork",
+    "fried",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin, blistered spring rolls stuffed with pork, cabbage and glass noodles in a savoury sauce.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Spring roll wrappers",
+     "amount": 10,
+     "unit": "piece",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Pork mince",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Glass noodles",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Shiitake mushrooms",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oyster sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potato starch",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil for frying",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak glass noodles for 10 minutes and cut short.",
+    "Stir-fry pork and vegetables for 4 minutes, add noodles, sauces and 100 ml water; thicken with starch mixed in water. Cool for 15 minutes.",
+    "Roll 2 tbsp filling in each wrapper, sealing with flour paste.",
+    "Fry at 170°C for 4-5 minutes until golden and blistered."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Kinpira Gobo",
+   "aliases": [
+    "braised burdock and carrot"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy",
+    "quick"
+   ],
+   "spiceLevel": 1,
+   "description": "Matchsticks of burdock root and carrot stir-fried in sweet soy with a touch of chilli.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Burdock root",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Toasted sesame oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1.5,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dried chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Toasted sesame seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cut burdock and carrot into matchsticks; soak burdock in water for 5 minutes.",
+    "Stir-fry with sliced chilli in sesame oil for 4 minutes.",
+    "Add soy, mirin and sugar and cook for 3 minutes until the liquid is gone.",
+    "Sprinkle with sesame seeds."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Hijiki no Nimono",
+   "aliases": [
+    "simmered hijiki seaweed"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Black hijiki seaweed simmered with carrot, fried tofu and edamame - an iron-rich home side dish.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried hijiki",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Aburaage (fried tofu pouch)",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Edamame beans",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Kombu dashi",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak hijiki in water for 30 minutes and drain.",
+    "Stir-fry hijiki, carrot strips and sliced aburaage in oil for 3 minutes.",
+    "Add dashi, soy and sugar and simmer for 10 minutes until most liquid is absorbed.",
+    "Stir in edamame and cook for 1 minute."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Horenso no Goma-ae",
+   "aliases": [
+    "spinach with sesame dressing"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Blanched spinach tossed in a sweet, nutty ground sesame dressing.",
+   "prepMin": 10,
+   "cookMin": 2,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Spinach",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "White sesame seeds",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Toast sesame seeds for 2 minutes and grind roughly.",
+    "Blanch spinach for 1 minute, plunge into cold water and squeeze dry.",
+    "Mix sesame with soy, sugar and mirin, then toss with 4 cm lengths of spinach."
+   ],
+   "kcalPerServing": 70
+  },
+  {
+   "name": "Ohitashi",
+   "aliases": [
+    "spinach in dashi"
+   ],
+   "category": "side",
+   "tags": [
+    "healthy",
+    "fish",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Greens soaked in seasoned dashi and topped with bonito flakes - simple and elegant.",
+   "prepMin": 10,
+   "cookMin": 2,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Spinach",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dashi stock",
+     "amount": 120,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Light soy sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Katsuobushi",
+     "amount": 2,
+     "unit": "g",
+     "aisle": "fish"
+    }
+   ],
+   "steps": [
+    "Blanch spinach for 1 minute, cool in iced water and squeeze dry.",
+    "Mix dashi, soy and mirin and soak the spinach for 10 minutes.",
+    "Cut into 4 cm bundles, spoon over a little liquid and top with bonito."
+   ],
+   "kcalPerServing": 30
+  },
+  {
+   "name": "Kyuri no Sunomono",
+   "aliases": [
+    "cucumber vinegar salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "vegan",
+    "refreshing",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Paper-thin cucumber in sweet rice vinegar with wakame - a palate cleanser for any meal.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cucumber",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Dried wakame",
+     "amount": 3,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice vinegar",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Light soy sauce",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Toasted sesame seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Slice cucumber very thinly, salt and leave for 10 minutes, then squeeze.",
+    "Soak wakame for 5 minutes and drain.",
+    "Dissolve sugar in vinegar and soy, toss everything and sprinkle with sesame."
+   ],
+   "kcalPerServing": 35
+  },
+  {
+   "name": "Asazuke",
+   "aliases": [
+    "quick Japanese pickles"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Lightly salted crunchy cucumber, cabbage and carrot pickled with kombu and chilli in a bag overnight.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Napa cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Kombu",
+     "amount": 5,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dried chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Yuzu or lemon zest",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cut vegetables into bite-sized pieces.",
+    "Put in a zip bag with salt, snipped kombu, chilli and zest and massage for 1 minute.",
+    "Squeeze out air and chill for at least 1 hour (overnight is best). Squeeze and serve."
+   ],
+   "kcalPerServing": 20
+  },
+  {
+   "name": "Japanese Potato Salad",
+   "aliases": [
+    "potesara"
+   ],
+   "category": "salad",
+   "tags": [
+    "vegetarian",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy, half-mashed potato salad with cucumber, carrot and egg, made rich with Kewpie mayo.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Kewpie mayonnaise",
+     "amount": 5,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice vinegar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil potato chunks and sliced carrot for 15 minutes; boil eggs for 10 minutes.",
+    "Drain, sprinkle the potatoes with vinegar and half-mash while hot.",
+    "Salt thin cucumber slices for 5 minutes and squeeze.",
+    "Cool to room temperature, then fold in mayo, cucumber, carrot and chopped egg."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Kabocha no Nimono",
+   "aliases": [
+    "simmered pumpkin"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy",
+    "sweet",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Japanese pumpkin simmered in sweet soy dashi until tender and glossy.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Kabocha squash",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Kombu dashi",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1.5,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1.5,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cut kabocha into 4 cm pieces, leaving skin on and bevelling edges.",
+    "Place skin-side down with dashi, sugar and mirin; cover with a drop lid and simmer for 8 minutes.",
+    "Add soy and simmer for 6 minutes more, then cool in the liquid."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Nasu Dengaku",
+   "aliases": [
+    "miso-glazed aubergine"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "grill",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Halved aubergines grilled until creamy, then lacquered with sweet miso glaze.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Aubergines",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "White miso paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Toasted sesame seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Halve aubergines and score the flesh in a criss-cross.",
+    "Brush with oil and roast cut-side down at 200°C for 15 minutes.",
+    "Mix miso, mirin and sugar, spread on the flesh and grill for 3-4 minutes until bubbling.",
+    "Sprinkle with sesame."
+   ],
+   "kcalPerServing": 130
+  },
+  {
+   "name": "Saba no Misoni",
+   "aliases": [
+    "mackerel simmered in miso"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "healthy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Mackerel fillets simmered in a sweet ginger-miso sauce that tames the rich fish.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Mackerel fillets",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sake for cooking",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1.5,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Miso paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Score the skin and pour boiling water over the fish to remove odour.",
+    "Bring water, sake, sugar and sliced ginger to a boil and add the fish skin-side up.",
+    "Cover with a drop lid and simmer for 8 minutes.",
+    "Dissolve the miso in some liquid, add with mirin and simmer for 8 minutes more, spooning sauce over."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Saba Shioyaki",
+   "aliases": [
+    "salt-grilled mackerel"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "grill",
+    "healthy",
+    "gluten-free",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Mackerel simply salted and grilled until the skin blisters - the heart of a Japanese breakfast.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Mackerel fillets",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Sea salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Daikon radish",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Salt the mackerel and leave for 15 minutes; pat dry.",
+    "Grill skin-side up under a hot grill for 8-10 minutes until blistered.",
+    "Serve with grated daikon and lemon."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Buri Teriyaki",
+   "aliases": [
+    "yellowtail teriyaki"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Rich yellowtail steaks glazed in teriyaki sauce, a winter fish classic.",
+   "prepMin": 5,
+   "cookMin": 12,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Yellowtail or amberjack steaks",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sake for cooking",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Salt the fish for 10 minutes, pat dry and dust with flour.",
+    "Fry for 3 minutes per side.",
+    "Add the sauce ingredients and reduce for 2 minutes, basting until glossy."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Buta no Shogayaki",
+   "aliases": [
+    "ginger pork"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin pork slices fried in a punchy ginger-soy glaze, the most popular set-meal in Japan.",
+   "prepMin": 10,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Thin pork loin slices",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sake for cooking",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "White cabbage",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix grated ginger, soy, mirin and sake.",
+    "Fry the pork and sliced onion in oil over high heat for 3 minutes.",
+    "Pour in the sauce and toss for 2 minutes until glossy.",
+    "Serve with shredded cabbage and rice."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Buta no Kakuni",
+   "aliases": [
+    "braised pork belly"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "comfort",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Nagasaki-style pork belly cubes braised for hours in soy, sake and sugar until melting.",
+   "prepMin": 15,
+   "cookMin": 180,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork belly",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sake for cooking",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 80,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Sear 5 cm cubes of belly for 8 minutes until browned all over.",
+    "Simmer in water with ginger and spring onion for 90 minutes; drain and rinse.",
+    "Simmer again in 400 ml water, sake, sugar, mirin and soy under a drop lid for 60 minutes.",
+    "Add peeled boiled eggs and simmer for 20 minutes until glossy."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Chicken Nanban",
+   "aliases": [
+    "nanban chicken"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "fried",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Miyazaki's egg-battered fried chicken soaked in sweet vinegar and smothered in tartare sauce.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Boneless chicken thighs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vegetable oil for frying",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice vinegar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Kewpie mayonnaise",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pickles",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer vinegar, soy and sugar for 1 minute for nanban sauce.",
+    "Season the chicken, dust with flour and dip in beaten egg.",
+    "Shallow-fry at 170°C for 4 minutes per side.",
+    "Dip the hot chicken in the sauce, slice and top with tartare made from mayo, chopped boiled egg and pickles."
+   ],
+   "kcalPerServing": 680
+  },
+  {
+   "name": "Tebasaki",
+   "aliases": [
+    "Nagoya chicken wings"
+   ],
+   "category": "snack",
+   "tags": [
+    "chicken",
+    "fried",
+    "spicy",
+    "party",
+    "quick"
+   ],
+   "spiceLevel": 2,
+   "description": "Nagoya's double-fried wings glazed in sweet soy and coated with lots of pepper and sesame.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken wings",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 1,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Toasted sesame seeds",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil for frying",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer soy, mirin, sugar and garlic for 3 minutes.",
+    "Fry the wings at 160°C for 8 minutes, rest 3 minutes, then fry at 190°C for 2 minutes.",
+    "Brush with sauce while hot and coat generously with pepper and sesame."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Hayashi Rice",
+   "aliases": [
+    "hashed beef rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "beef",
+    "rice",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin beef and mushrooms in a rich demi-glace style tomato sauce over rice - a yoshoku classic.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Thinly sliced beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mushrooms",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Tinned tomatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ketchup",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Worcestershire sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cooked Japanese rice",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry sliced onions in butter for 10 minutes until brown.",
+    "Add the beef and mushrooms and cook for 3 minutes; stir in the flour for 1 minute.",
+    "Add tomatoes, ketchup, Worcestershire and 200 ml water and simmer for 15 minutes.",
+    "Season and serve over rice."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Doria",
+   "aliases": [
+    "Japanese rice gratin"
+   ],
+   "category": "rice",
+   "tags": [
+    "chicken",
+    "baked",
+    "dairy",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Buttery rice baked under creamy béchamel and cheese - a cosy yoshoku café dish.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Cooked Japanese rice",
+     "amount": 350,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken breast",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mushrooms",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Grated cheese",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Fry diced chicken, onion and mushroom in 10 g butter for 5 minutes, then mix with rice and a little ketchup.",
+    "Melt the remaining butter, stir in flour for 1 minute, whisk in milk and cook for 5 minutes until thick.",
+    "Put rice in a dish, cover with sauce and cheese.",
+    "Bake at 220°C for 12-15 minutes until bubbling and golden."
+   ],
+   "kcalPerServing": 720
+  },
+  {
+   "name": "Chahan",
+   "aliases": [
+    "Japanese fried rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "pork",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Fast, fluffy egg fried rice with char siu or ham, the ramen shop's perfect side.",
+   "prepMin": 5,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Cooked Japanese rice (day old)",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ham or chashu",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "White pepper",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Heat a wok until smoking, add oil and the beaten eggs and stir for 10 seconds.",
+    "Add the rice immediately and toss for 3 minutes until every grain is coated.",
+    "Add diced ham and spring onion and fry for 2 minutes; season and pour soy around the edge of the wok for 30 seconds."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Takikomi Gohan",
+   "aliases": [
+    "mixed rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "chicken",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice cooked together with chicken, mushrooms and root vegetables in seasoned dashi.",
+   "prepMin": 40,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Japanese rice",
+     "amount": 450,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Boneless chicken thigh",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Shiitake mushrooms",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Aburaage",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dashi stock",
+     "amount": 480,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rinse rice and drain for 30 minutes.",
+    "Put rice in the pot with dashi, soy and mirin, then lay diced chicken and sliced vegetables on top without stirring.",
+    "Bring to a boil, then cook covered on the lowest heat for 13 minutes; rest for 10 minutes.",
+    "Fold gently and serve."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Ochazuke",
+   "aliases": [
+    "tea over rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "fish",
+    "comfort",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot green tea or dashi poured over rice with salmon and nori - Japan's soothing late-night bowl.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Cooked Japanese rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salted salmon",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Hot green tea or dashi",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Nori sheet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Wasabi",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Toasted sesame seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Grill the salmon for 8 minutes and flake.",
+    "Put rice in bowls and top with salmon, shredded nori and sesame.",
+    "Pour over hot tea and add a dab of wasabi."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Tamago Kake Gohan",
+   "aliases": [
+    "TKG",
+    "egg over rice"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "rice",
+    "vegetarian",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot rice mixed with a raw egg and soy sauce - beloved, simple Japanese breakfast. Use fresh, pasteurised eggs.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Hot cooked Japanese rice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Very fresh egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Make a well in very hot rice and crack in the egg.",
+    "Add soy sauce and whip with chopsticks for 30 seconds until fluffy.",
+    "Top with spring onion and eat at once."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Kare Pan",
+   "aliases": [
+    "curry bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "fried",
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Deep-fried panko-crusted bread buns filled with thick Japanese curry, a bakery best-seller.",
+   "prepMin": 90,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Bread flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Instant yeast",
+     "amount": 5,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Sugar",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 180,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 25,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Thick leftover Japanese curry",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Panko",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Vegetable oil for frying",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead flour, yeast, sugar, warm milk, butter and a pinch of salt for 10 minutes; prove for 60 minutes.",
+    "Divide into 8, flatten, fill each with 35 g cold curry and pinch tightly closed.",
+    "Brush with egg, roll in panko and prove for 20 minutes.",
+    "Fry at 170°C for 3-4 minutes, turning, until golden."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Melon Pan",
+   "aliases": [
+    "melonpan"
+   ],
+   "category": "bread",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft milk bun under a crackly sugar-cookie crust scored like a melon.",
+   "prepMin": 100,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Bread flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Instant yeast",
+     "amount": 4,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 90,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 70,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 130,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Granulated sugar for coating",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead bread flour, yeast, milk, 20 g sugar, 20 g butter and a pinch of salt for 10 minutes; prove for 60 minutes.",
+    "Make cookie dough from 50 g butter, 70 g sugar, egg and plain flour; chill for 30 minutes.",
+    "Wrap each of 8 dough balls in a thin disc of cookie dough, dip in sugar and score a grid.",
+    "Prove for 30 minutes, then bake at 180°C for 13-15 minutes."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Shokupan",
+   "aliases": [
+    "Japanese milk bread",
+    "Hokkaido milk bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Cloud-soft, tall, square white loaf made with a tangzhong roux for extra moisture.",
+   "prepMin": 150,
+   "cookMin": 30,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Bread flour",
+     "amount": 350,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Instant yeast",
+     "amount": 6,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 6,
+     "unit": "g",
+     "aisle": "spices"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Cook 20 g flour with 100 ml milk for 2 minutes until a thick paste (tangzhong); cool.",
+    "Knead everything together for 12-15 minutes until silky; prove for 60 minutes.",
+    "Shape into three rolls in a loaf tin and prove for 50 minutes until near the rim.",
+    "Brush with egg and bake at 180°C for 28-30 minutes."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Katsu Sando",
+   "aliases": [
+    "pork cutlet sandwich"
+   ],
+   "category": "snack",
+   "tags": [
+    "pork",
+    "fried",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "A thick tonkatsu cutlet in crustless milk bread with tonkatsu sauce and mustard.",
+   "prepMin": 10,
+   "cookMin": 12,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Pork loin steak",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Panko",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Vegetable oil for frying",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Shokupan slices",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Tonkatsu sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "English mustard",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Crumb the pork in flour, egg and panko and fry at 170°C for 4 minutes per side; rest 3 minutes.",
+    "Spread mustard and butter on the bread.",
+    "Dip the cutlet in tonkatsu sauce, sandwich, press for 2 minutes and trim the crusts. Cut in half."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Tamago Sando",
+   "aliases": [
+    "egg salad sandwich"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Fluffy milk bread with a creamy Kewpie egg salad - the konbini sandwich people travel for.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Kewpie mayonnaise",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Shokupan slices",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Butter",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil eggs for 10 minutes, cool in iced water and peel.",
+    "Mash with mayo, sugar, milk, salt and pepper.",
+    "Spread on buttered bread, sandwich and trim the crusts."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Fruit Sando",
+   "aliases": [
+    "fruit cream sandwich"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "dairy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Whipped cream and strawberries, kiwi and mango in soft white bread, cut to show the fruit pattern.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Shokupan slices",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Double cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 15,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Strawberries",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Kiwi",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mango",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Whip cream with sugar to stiff peaks.",
+    "Spread on two slices, arrange fruit in a diagonal line, cover with more cream and top slices.",
+    "Wrap tightly in cling film and chill for 30 minutes, then cut along the fruit line."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Kinako Mochi",
+   "aliases": [
+    "abekawa mochi"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "vegan",
+    "gluten-free",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft, chewy rice cakes rolled in sweet roasted soybean flour.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Kirimochi rice cakes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Kinako (roasted soy flour)",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix kinako, sugar and salt on a plate.",
+    "Grill or microwave the mochi in a little water for 1-2 minutes until puffed and soft.",
+    "Dip briefly in hot water and roll in the kinako mixture. Cut small and chew carefully."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Dorayaki",
+   "aliases": [
+    "red bean pancakes"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "vegetarian",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Two honey pancakes sandwiching sweet red bean paste - Doraemon's favourite snack.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 70,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Water",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sweet red bean paste (anko)",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk eggs, sugar and honey until pale, then fold in flour and baking powder; rest for 15 minutes.",
+    "Loosen with the water and cook 3 tbsp per pancake in a lightly oiled pan over low heat for 2 minutes, then 30 seconds on the other side.",
+    "Cover pancakes with a damp cloth as you go so they stay soft.",
+    "Sandwich two pancakes with a thick layer of anko."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Ichigo Daifuku",
+   "aliases": [
+    "strawberry mochi"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "vegan",
+    "gluten-free",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "A whole strawberry wrapped in red bean paste and soft mochi - a spring favourite.",
+   "prepMin": 20,
+   "cookMin": 5,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Glutinous rice flour (shiratamako)",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sweet red bean paste (anko)",
+     "amount": 180,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Strawberries",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato starch for dusting",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Wrap each hulled strawberry in 30 g anko, leaving the tip showing.",
+    "Mix rice flour, sugar and water and microwave for 1 minute, stir, then 1 more minute and 30 seconds until translucent.",
+    "Tip onto a starch-dusted surface, cut into 6 and stretch each around a strawberry, pinching closed.",
+    "Eat the same day."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Mitarashi Dango",
+   "aliases": [
+    "sweet soy dumplings"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "vegan",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Grilled chewy rice dumplings on skewers coated in a sweet-salty soy glaze.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Glutinous rice flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Silken tofu or water",
+     "amount": 110,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potato starch",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Knead rice flour with tofu into a soft dough and roll 16 balls.",
+    "Boil for 3-4 minutes until they float plus 1 minute; cool in water.",
+    "Thread 4 on each skewer and grill for 2-3 minutes until lightly charred.",
+    "Simmer soy, sugar, water and starch for 2 minutes until glossy and pour over."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Taiyaki",
+   "aliases": [
+    "fish-shaped cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "street-food",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp fish-shaped waffle cakes stuffed with sweet red bean, a winter street treat.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Sugar",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 180,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sweet red bean paste (anko)",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk the batter ingredients and rest for 10 minutes.",
+    "Heat and oil a taiyaki mould on both sides over medium-low heat.",
+    "Fill one side halfway with batter, add a spoon of anko and cover with more batter.",
+    "Close, cook for 2 minutes, flip and cook for 2-3 minutes more until golden."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Japanese Souffle Cheesecake",
+   "aliases": [
+    "jiggly cheesecake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked",
+    "dairy",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "A wobbly, cotton-light cheesecake baked gently in a water bath.",
+   "prepMin": 30,
+   "cookMin": 70,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Cream cheese",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Cornflour",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Melt cream cheese, butter and milk together, then whisk in yolks, flours and lemon juice.",
+    "Whisk whites with sugar to soft, glossy peaks and fold in gently in three additions.",
+    "Pour into a lined 18 cm tin in a water bath and bake at 160°C for 25 minutes, then 140°C for 45 minutes.",
+    "Leave in the turned-off oven for 15 minutes before removing."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Matcha Ice Cream",
+   "aliases": [
+    "green tea ice cream"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "dairy",
+    "gluten-free",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy, slightly bitter green tea ice cream, the classic end to a Japanese meal.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Double cream",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg yolks",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 90,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Matcha powder",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Heat milk until steaming; whisk yolks with sugar and matcha.",
+    "Pour the milk over the yolks, return to the pan and stir over low heat for 6-8 minutes until it coats a spoon.",
+    "Cool, stir in the cream and chill for 2 hours.",
+    "Churn in an ice-cream machine for 25 minutes, then freeze for 2 hours."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Purin",
+   "aliases": [
+    "Japanese custard pudding"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "dairy",
+    "baked",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Silky caramel custard pudding, a cafe and convenience-store favourite.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg yolk",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 90,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vanilla extract",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Cook 50 g sugar with water for 5 minutes to an amber caramel and divide between 4 ramekins.",
+    "Warm milk with remaining sugar, whisk into eggs, add vanilla and sieve.",
+    "Pour into ramekins, cover with foil and bake in a water bath at 150°C for 30 minutes.",
+    "Chill for at least 3 hours and turn out."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Anmitsu",
+   "aliases": [
+    "agar jelly dessert"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "vegan",
+    "gluten-free",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Cubes of agar jelly with fruit, red bean paste and dark brown sugar syrup.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Agar powder",
+     "amount": 4,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sweet red bean paste (anko)",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mandarin segments",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Kiwi",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dark brown sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Shiratama dumplings",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil agar in 400 ml water for 2 minutes, pour into a tray and chill for 1 hour; cut into cubes.",
+    "Simmer brown sugar in 100 ml water for 5 minutes for kuromitsu syrup; cool.",
+    "Arrange jelly, fruit, anko and dumplings in bowls and pour over syrup."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Kakigori",
+   "aliases": [
+    "shaved ice"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "refreshing",
+    "vegetarian",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Snow-fine shaved ice drenched in fruit syrup and condensed milk - summer festival magic.",
+   "prepMin": 15,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ice",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Strawberries",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Condensed milk",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Simmer strawberries, sugar and lemon for 5 minutes, crush and chill.",
+    "Shave the ice as finely as possible with a shaver or blender in short pulses.",
+    "Mound into chilled bowls, pour over syrup and condensed milk and eat fast."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Castella",
+   "aliases": [
+    "kasutera",
+    "Nagasaki sponge cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Nagasaki's honey sponge cake, introduced by Portuguese traders in the 16th century.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bread flour",
+     "amount": 130,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Whisk eggs and sugar over warm water for 10 minutes until thick and pale.",
+    "Add honey warmed with milk, then fold in sifted flour in three additions.",
+    "Pour into a lined square tin and bake at 160°C for 45-50 minutes.",
+    "Wrap in cling film while warm and rest overnight for the moist texture."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Zenzai",
+   "aliases": [
+    "oshiruko",
+    "red bean soup"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm sweet adzuki bean soup with toasted mochi, made for cold days and New Year.",
+   "prepMin": 5,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Adzuki beans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Kirimochi rice cakes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil beans for 5 minutes, drain, then simmer in fresh water for 80 minutes until very soft.",
+    "Add the sugar and salt and simmer for 10 minutes.",
+    "Grill the mochi for 5 minutes until puffed and add to bowls of soup."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Warabi Mochi",
+   "aliases": [
+    "bracken starch mochi"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "vegan",
+    "gluten-free",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Wobbly, jelly-like starch mochi dusted with kinako and drizzled with brown sugar syrup.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Warabi or potato starch",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Kinako",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dark brown sugar syrup",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix starch, sugar and water in a pan.",
+    "Stir over medium heat for 5-8 minutes until thick, clear and stretchy.",
+    "Drop spoonfuls into iced water for 5 minutes, drain, coat with kinako and drizzle with syrup."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Imagawayaki",
+   "aliases": [
+    "obanyaki"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "street-food",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick round griddle cakes filled with red bean or custard, sold at train stations and festivals.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 160,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sweet red bean paste (anko)",
+     "amount": 240,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk batter ingredients and rest for 10 minutes.",
+    "Oil an imagawayaki pan (or egg-ring pan) and half-fill with batter; cook for 2 minutes.",
+    "Add anko to half the rounds, top with plain rounds and cook for 2 minutes more until golden."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Tonjiru",
+   "aliases": [
+    "butajiru",
+    "pork miso soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "pork",
+    "comfort",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "A hearty miso soup loaded with pork belly and root vegetables, a winter staple.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Thin pork belly slices",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Daikon radish",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Burdock root",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Konnyaku",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dashi stock",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Miso paste",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Toasted sesame oil",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry pork in sesame oil for 2 minutes.",
+    "Add sliced vegetables and konnyaku and stir for 2 minutes.",
+    "Add dashi and simmer for 15 minutes, skimming.",
+    "Turn off the heat, dissolve the miso and top with spring onions."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Kenchinjiru",
+   "aliases": [
+    "temple vegetable soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "A Zen temple soup of tofu and root vegetables in kombu-shiitake dashi seasoned with soy.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Firm tofu",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Daikon radish",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Taro or potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried shiitake",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Kombu dashi",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Toasted sesame oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak shiitake for 20 minutes and slice; keep the soaking liquid.",
+    "Stir-fry vegetables in sesame oil for 3 minutes and crumble in the tofu.",
+    "Add dashi and mushroom liquid and simmer for 15 minutes.",
+    "Season with soy and simmer for 2 minutes."
+   ],
+   "kcalPerServing": 130
+  },
+  {
+   "name": "Ozoni",
+   "aliases": [
+    "zoni",
+    "New Year mochi soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "chicken",
+    "festive",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "The New Year's morning soup with grilled mochi, chicken and greens in clear dashi.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Kirimochi rice cakes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Boneless chicken thigh",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Dashi stock",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Light soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrot",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spinach",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Kamaboko fish cake",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "fish"
+    },
+    {
+     "name": "Yuzu or lemon zest",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer diced chicken and carrot in dashi for 10 minutes; season with soy and salt.",
+    "Grill the mochi for 5-6 minutes until puffed.",
+    "Blanch spinach for 1 minute.",
+    "Put mochi in bowls, ladle over the soup and garnish with spinach, kamaboko and zest."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Kuromame",
+   "aliases": [
+    "sweet black soybeans"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "sweet",
+    "festive",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Glossy sweet black soybeans eaten at New Year for health and hard work in the year ahead.",
+   "prepMin": 720,
+   "cookMin": 240,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Black soybeans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil water with sugar, soy and salt, pour over the rinsed beans and soak for 12 hours.",
+    "Bring to a boil, skim, then cover with a drop lid and simmer very gently for 4 hours, topping up so beans stay covered.",
+    "Cool in the syrup overnight before serving."
+   ],
+   "kcalPerServing": 160
+  },
+  {
+   "name": "Okayu",
+   "aliases": [
+    "Japanese rice porridge"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "rice",
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Gentle rice porridge eaten when unwell or after New Year feasting, with umeboshi on top.",
+   "prepMin": 5,
+   "cookMin": 40,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Japanese rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 700,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Umeboshi (pickled plum)",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Rinse the rice and soak in the water for 30 minutes.",
+    "Bring to a boil, then simmer covered on very low heat for 35-40 minutes without stirring.",
+    "Season with salt and serve topped with umeboshi and spring onion."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Natto Gohan",
+   "aliases": [
+    "natto rice"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "breakfast",
+    "rice",
+    "vegan",
+    "healthy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Sticky fermented soybeans whipped with mustard and soy over hot rice - love it or hate it.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Natto",
+     "amount": 45,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Hot cooked Japanese rice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Japanese mustard",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spring onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Stir the natto with chopsticks about 50 times until very stringy.",
+    "Add soy and mustard and stir 10 times more.",
+    "Spoon over hot rice and top with spring onion."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Yudofu",
+   "aliases": [
+    "simmered tofu hot pot"
+   ],
+   "category": "main",
+   "tags": [
+    "vegan",
+    "healthy",
+    "gluten-free",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Kyoto's temple hot pot: silky tofu gently warmed in kombu water, dipped in ponzu.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Silken tofu",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Kombu",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ponzu sauce",
+     "amount": 80,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak kombu in the water in a pot for 15 minutes.",
+    "Heat gently and add tofu in large cubes.",
+    "Warm for 5-6 minutes until the tofu just starts to wobble - don't boil.",
+    "Lift out and dip in ponzu with spring onion and ginger."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Kushikatsu",
+   "aliases": [
+    "kushiage"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "fried",
+    "pork",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Osaka's crumbed and fried skewers of meat and vegetables, dipped once in communal sauce.",
+   "prepMin": 25,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork loin",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Prawns",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Shiitake mushrooms",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Panko",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Vegetable oil for frying",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tonkatsu sauce",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cut everything into bite-sized pieces and thread onto skewers.",
+    "Mix flour, egg and 80 ml water into a batter, dip skewers and roll in fine panko.",
+    "Fry at 175°C for 2-3 minutes until golden.",
+    "Dip in sauce - no double-dipping!"
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Ikayaki",
+   "aliases": [
+    "grilled squid"
+   ],
+   "category": "street",
+   "tags": [
+    "seafood",
+    "grill",
+    "street-food",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Whole squid grilled and brushed with soy-mirin glaze, a festival stall favourite.",
+   "prepMin": 10,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Whole squid cleaned",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sake for cooking",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 5,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Score the squid body and skewer it to keep flat.",
+    "Mix soy, mirin, sake and grated ginger.",
+    "Grill over high heat for 3 minutes per side, brushing with sauce, until lightly charred."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Yaki Imo",
+   "aliases": [
+    "roasted sweet potato"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "sweet",
+    "gluten-free",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Japanese sweet potatoes slow-roasted until caramelised and custardy, sold from trucks in winter.",
+   "prepMin": 2,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Japanese sweet potatoes (satsumaimo)",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Black sesame seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Wash the potatoes and wrap each in damp paper then foil.",
+    "Roast at 160°C for 90 minutes - slow heat turns the starch into sugar.",
+    "Unwrap and eat plain or with a little butter and salt."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Monjayaki",
+   "aliases": [
+    "monja"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "seafood",
+    "party",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Tokyo's runny griddle dish of cabbage and batter, scraped up with tiny spatulas.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Dashi stock",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Worcestershire sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "White cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Squid or prawns",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tenkasu (tempura bits)",
+     "amount": 15,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mentaiko or cheese",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "fish"
+    }
+   ],
+   "steps": [
+    "Mix flour, dashi and Worcestershire into a thin liquid.",
+    "Stir-fry cabbage and seafood on an oiled griddle for 3 minutes, then form a ring.",
+    "Pour the liquid into the ring and let it bubble for 2 minutes, then mix everything and spread thin.",
+    "Cook for 3 minutes more and eat straight from the griddle when crisp at the edges."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Chikuzenni",
+   "aliases": [
+    "gameni"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "healthy",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Chicken and root vegetables simmered in sweet soy dashi, a New Year osechi dish from Fukuoka.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Boneless chicken thigh",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lotus root",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Burdock root",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried shiitake",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Konnyaku",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dashi stock",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak shiitake for 20 minutes; cut everything into chunks.",
+    "Stir-fry chicken for 3 minutes, then add vegetables and konnyaku for 2 minutes.",
+    "Add dashi, mushroom liquid, sugar and mirin and simmer under a drop lid for 10 minutes.",
+    "Add soy and simmer for 10 minutes until glossy and nearly dry."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Gindara Saikyo-yaki",
+   "aliases": [
+    "miso-marinated black cod"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "grill",
+    "impressive",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Black cod cured in sweet Kyoto white miso for two days, then grilled until caramelised.",
+   "prepMin": 10,
+   "cookMin": 12,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black cod or cod fillets",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "White miso paste",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sake for cooking",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix miso, sake, mirin and sugar; coat the fish and marinate in the fridge for 24-48 hours.",
+    "Wipe off most of the miso.",
+    "Grill on lined tray under medium heat for 10-12 minutes until deeply browned and flaky."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Sashimi Platter",
+   "aliases": [
+    "otsukuri"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood",
+    "healthy",
+    "gluten-free",
+    "impressive",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Slices of the freshest raw fish served with daikon, shiso, wasabi and soy.",
+   "prepMin": 25,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Sushi-grade tuna",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Sushi-grade salmon",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Sushi-grade sea bream",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Daikon radish",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Shiso leaves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Wasabi",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 40,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Shred the daikon very finely and soak in iced water for 10 minutes; drain.",
+    "With a long sharp knife, slice fish 7-8 mm thick in one pulling stroke.",
+    "Arrange on chilled plates over daikon and shiso with wasabi and soy."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Tori Soboro Don",
+   "aliases": [
+    "three-colour rice bowl",
+    "sanshoku don"
+   ],
+   "category": "rice",
+   "tags": [
+    "chicken",
+    "rice",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "A bento-style bowl of sweet soy chicken mince, scrambled egg and green beans over rice.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Chicken mince",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 5,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Green beans",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cooked Japanese rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook chicken with soy, mirin, 1 tsp sugar and ginger, stirring with 4 chopsticks, for 6 minutes until crumbly.",
+    "Scramble the eggs with 1 tsp sugar over low heat for 3 minutes into fine crumbs.",
+    "Blanch beans for 2 minutes and slice.",
+    "Arrange in three stripes over rice."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Goya Champuru",
+   "aliases": [
+    "bitter melon stir-fry"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "healthy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Okinawa's stir-fry of bitter melon, tofu, pork and egg - linked to the island's famous longevity.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Bitter melon (goya)",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Firm tofu",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Thin pork belly slices",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Katsuobushi",
+     "amount": 3,
+     "unit": "g",
+     "aisle": "fish"
+    }
+   ],
+   "steps": [
+    "Halve the goya, scoop out the seeds, slice thinly, salt for 10 minutes and squeeze.",
+    "Fry tofu pieces in oil for 3 minutes and set aside; fry pork for 2 minutes.",
+    "Add goya and stir-fry for 2 minutes, return tofu, add soy.",
+    "Pour in beaten eggs, toss for 1 minute and top with bonito."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Taco Rice",
+   "aliases": [
+    "takoraisu"
+   ],
+   "category": "rice",
+   "tags": [
+    "beef",
+    "rice",
+    "spicy",
+    "quick"
+   ],
+   "spiceLevel": 2,
+   "description": "Okinawa's fusion born near US bases: taco-spiced beef, lettuce, cheese and salsa over rice.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Beef mince",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ground cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ketchup",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lettuce",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Grated cheese",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cooked Japanese rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onion and beef for 6 minutes; add spices, ketchup and soy and cook for 3 minutes.",
+    "Shred lettuce and dice tomato.",
+    "Layer rice, beef, lettuce, cheese and tomato. Add hot sauce if you like."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Okinawa Soki Soba",
+   "aliases": [
+    "soki soba"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick wheat noodles in pork-bonito broth topped with melt-tender braised pork spare ribs.",
+   "prepMin": 15,
+   "cookMin": 120,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork spare ribs",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Katsuobushi",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cooking sake",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Thick wheat noodles",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Pickled red ginger",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blanch ribs for 5 minutes, rinse, then simmer in 2.5 l water for 90 minutes.",
+    "Remove ribs and simmer them in 200 ml broth with soy, sugar and sake for 30 minutes.",
+    "Add bonito to the remaining broth, steep for 5 minutes, strain and season with salt.",
+    "Cook noodles for 2-3 minutes and serve in broth with ribs, ginger and spring onion."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Tori Mizutaki",
+   "aliases": [
+    "chicken hot pot"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "soup",
+    "healthy",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Fukuoka's milky chicken hot pot with cabbage and tofu, dipped in ponzu.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Bone-in chicken pieces",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Kombu",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Napa cabbage",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Firm tofu",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Leek",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Shiitake mushrooms",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ponzu sauce",
+     "amount": 120,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blanch chicken for 3 minutes and rinse.",
+    "Simmer with kombu in 2 l water for 45 minutes until the broth is cloudy, removing kombu after 10 minutes.",
+    "Add vegetables and tofu and simmer for 10 minutes at the table.",
+    "Sip the broth first, then dip chicken and vegetables in ponzu."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Yakiniku",
+   "aliases": [
+    "Japanese BBQ"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "grill",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Bite-sized slices of beef grilled at the table and dipped in a soy-garlic sauce.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Thinly sliced beef (short rib or sirloin)",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 80,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mirin",
+     "amount": 40,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Toasted sesame oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lettuce leaves",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix the soy sauce, mirin, sugar, grated garlic and sesame oil and simmer for 3 minutes, then cool for the dipping sauce.",
+    "Marinate half the beef in a few spoons of the sauce for 15 minutes.",
+    "Grill the beef on a very hot pan or grill for 30 to 60 seconds per side.",
+    "Dip in the sauce and eat with rice and lettuce."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Sekihan",
+   "aliases": [
+    "Red bean rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "vegetarian",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Pink-red sticky rice cooked with azuki beans, served at celebrations and birthdays.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Glutinous rice (mochigome)",
+     "amount": 360,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Azuki beans",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black sesame seeds",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil the azuki beans in water for 5 minutes, discard the water and simmer in fresh water for 25 minutes until just tender, keeping the pink cooking liquid.",
+    "Soak the rice for 30 minutes and drain.",
+    "Mix with the beans and 450 ml cooled bean liquid topped up with water and cook in a rice cooker or covered pot for 25 minutes.",
+    "Steam 10 minutes, then serve sprinkled with salt and black sesame."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Shumai",
+   "aliases": [
+    "Shao mai",
+    "Steamed pork dumplings"
+   ],
+   "category": "snack",
+   "tags": [
+    "pork",
+    "party",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Open-topped steamed pork dumplings with shiitake and onion, a Japanese Chinese-restaurant favourite.",
+   "prepMin": 30,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced pork",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Shumai wrappers",
+     "amount": 24,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried shiitake",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Soy sauce",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potato starch",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Peas",
+     "amount": 24,
+     "unit": "piece",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Soak the shiitake for 20 minutes and mince with the onion.",
+    "Knead the pork with the vegetables, soy sauce, starch and a pinch of salt for 2 minutes until sticky.",
+    "Place a spoonful in each wrapper, gather the sides and top with a pea.",
+    "Steam over boiling water for 12 minutes and serve with soy and mustard."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Yokan",
+   "aliases": [
+    "Azuki bean jelly"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "vegan",
+    "dessert"
+   ],
+   "spiceLevel": 0,
+   "description": "A firm, glossy jelly of sweet azuki bean paste and agar, served with green tea.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Koshian (smooth red bean paste)",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Agar powder",
+     "amount": 4,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk the agar into the water and simmer for 2 minutes until fully dissolved.",
+    "Add the sugar, bean paste and salt and cook for 8 minutes, stirring, until thick.",
+    "Pour into a wet loaf tin and cool, then chill for 2 hours until set and slice."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Daifuku",
+   "aliases": [
+    "Mochi with sweet bean filling"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "vegan",
+    "dessert"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft, chewy mochi parcels filled with sweet red bean paste.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Shiratamako (glutinous rice flour)",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Tsubuan (chunky red bean paste)",
+     "amount": 240,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potato starch",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix the flour, sugar and water until smooth and microwave in a covered bowl for 2 minutes, stir, and microwave 1 minute more.",
+    "Knead the hot mochi dough with a wet spatula until glossy.",
+    "Dust the bench with potato starch, divide the dough into 6, flatten each, wrap around 40 g bean paste and pinch closed.",
+    "Brush off the starch and eat the same day."
+   ],
+   "kcalPerServing": 180
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Hojicha",
+   "aliases": [
+    "roasted green tea"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "vegan",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Roasted green tea with a toasty, caramel aroma and very little bitterness - low in caffeine.",
+   "prepMin": 2,
+   "cookMin": 3,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Hojicha leaves",
+     "amount": 6,
+     "unit": "g",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Dorayaki or wagashi to serve",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Honey (optional)",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Bring water to the boil (hojicha likes it hot, 90-100°C).",
+    "Pour over the leaves in a teapot and steep for 30-60 seconds.",
+    "Pour out every drop, alternating between cups."
+   ],
+   "kcalPerServing": 2,
+   "isHot": true
+  },
+  {
+   "name": "Genmaicha",
+   "aliases": [
+    "brown rice tea",
+    "popcorn tea"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "vegan",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Green tea mixed with toasted rice kernels, nutty and comforting.",
+   "prepMin": 2,
+   "cookMin": 3,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Genmaicha leaves",
+     "amount": 6,
+     "unit": "g",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Rice crackers (senbei) to serve",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Matcha powder (optional for matcha-iri)",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Heat water to 85°C (boiled water rested for 2 minutes).",
+    "Steep the leaves for 1 minute.",
+    "Pour completely into cups; re-steep twice for 30 seconds each."
+   ],
+   "kcalPerServing": 2,
+   "isHot": true
+  },
+  {
+   "name": "Sencha",
+   "aliases": [
+    "Japanese green tea"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "vegan",
+    "healthy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Japan's everyday steamed green tea - grassy, sweet and refreshing.",
+   "prepMin": 2,
+   "cookMin": 3,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Sencha leaves",
+     "amount": 6,
+     "unit": "g",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice cubes for cold-brew option",
+     "amount": 1,
+     "unit": "cup",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Wagashi sweets to serve",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Boil the water and let it cool for 3-4 minutes to about 75°C.",
+    "Steep the leaves for 60 seconds.",
+    "Pour into cups in turns until the last drop, the sweetest part."
+   ],
+   "kcalPerServing": 2,
+   "isHot": true
+  },
+  {
+   "name": "Mugicha",
+   "aliases": [
+    "barley tea"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Caffeine-free roasted barley tea kept in every Japanese fridge all summer.",
+   "prepMin": 2,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Roasted barley tea bag",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice cubes",
+     "amount": 2,
+     "unit": "cup",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Sugar (optional)",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the water, add the tea bag and simmer for 5 minutes.",
+    "Remove the bag and cool for 30 minutes.",
+    "Chill in a jug for 2 hours and serve over ice."
+   ],
+   "kcalPerServing": 1,
+   "isHot": false
+  },
+  {
+   "name": "Yogurt Soda (Calpis-style)",
+   "aliases": [
+    "calpis soda style"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "dairy",
+    "sweet",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "A homemade take on Japan's tangy-sweet cultured milk soda.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain yogurt",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilled sparkling water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice cubes",
+     "amount": 1,
+     "unit": "cup",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Heat sugar and water for 2 minutes to make syrup; cool for 10 minutes.",
+    "Whisk syrup, yogurt and lemon juice until smooth.",
+    "Pour 70 ml base over ice in each glass and top slowly with sparkling water."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  },
+  {
+   "name": "Amazake",
+   "aliases": [
+    "sweet rice koji drink"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "sweet",
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "A naturally sweet, non-alcoholic fermented rice drink made with koji, served warm with ginger.",
+   "prepMin": 10,
+   "cookMin": 480,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cooked Japanese rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice koji",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix warm rice (60°C) with water and crumbled koji.",
+    "Keep at 55-60°C for 8 hours in a rice cooker on 'keep warm' with the lid ajar, stirring every 2 hours.",
+    "Blend until smooth, warm through for 2 minutes and serve with grated ginger."
+   ],
+   "kcalPerServing": 140,
+   "isHot": true
+  },
+  {
+   "name": "Yuzu-cha",
+   "aliases": [
+    "yuzu honey tea"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "sweet",
+    "vegetarian",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot water stirred into a marmalade of yuzu citrus and honey - soothing for winter throats.",
+   "prepMin": 15,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Yuzu or lemons",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Honey",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Hot water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Slice the yuzu thinly, discard seeds and mix with honey and sugar; leave for 1 day (or simmer for 5 minutes).",
+    "Spoon 2 tbsp into each mug.",
+    "Top with 200 ml hot water and stir."
+   ],
+   "kcalPerServing": 90,
+   "isHot": true
+  },
+  {
+   "name": "Kombucha (Kelp Tea)",
+   "aliases": [
+    "konbu-cha"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "healthy",
+    "vegan",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Not the fermented drink - Japan's savoury, salty kelp tea, sipped like a light broth.",
+   "prepMin": 2,
+   "cookMin": 2,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Powdered kombu tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Hot water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Umeboshi (pickled plum)",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Toasted rice (arare) to garnish",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Add 1 tsp kombu powder to each cup.",
+    "Pour over 150 ml hot water and stir for 30 seconds.",
+    "Add a piece of umeboshi if you like."
+   ],
+   "kcalPerServing": 5,
+   "isHot": true
+  },
+  {
+   "name": "Ume Juice",
+   "aliases": [
+    "umejuice",
+    "plum syrup soda"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan",
+    "sweet",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Green ume plums steeped in sugar into a sweet-sour syrup, topped up with water or soda.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Green ume plums (or firm apricots)",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Rock sugar",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice vinegar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilled sparkling water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Wash, dry and freeze the plums for 1 day.",
+    "Layer frozen plums with sugar and vinegar in a jar; shake daily for 10-14 days until the sugar dissolves.",
+    "Mix 1 part syrup with 4 parts sparkling water over ice."
+   ],
+   "kcalPerServing": 100,
+   "isHot": false
+  },
+  {
+   "name": "Royal Milk Tea",
+   "aliases": [
+    "roiyaru miruku tii"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy",
+    "sweet",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Japanese-style black tea simmered in milk, rich and gently sweet.",
+   "prepMin": 2,
+   "cookMin": 6,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Assam or black tea leaves",
+     "amount": 8,
+     "unit": "g",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Whole milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the water, add tea and simmer for 2 minutes.",
+    "Add milk and heat for 3 minutes until just steaming.",
+    "Strain into cups and stir in sugar."
+   ],
+   "kcalPerServing": 160,
+   "isHot": true
+  },
+  {
+   "name": "Melon Cream Soda",
+   "aliases": [
+    "kuriimu sooda"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "sweet",
+    "dairy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Retro kissaten float: bright green melon soda topped with vanilla ice cream and a cherry.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Melon syrup",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Chilled sparkling water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Vanilla ice cream",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Glacé cherries",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice cubes",
+     "amount": 1,
+     "unit": "cup",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Fill tall glasses with ice and add 30 ml melon syrup each.",
+    "Top slowly with sparkling water and stir once.",
+    "Float a scoop of ice cream and a cherry on top; serve within 2 minutes."
+   ],
+   "kcalPerServing": 260,
+   "isHot": false
+  },
+  {
+   "name": "Kyoto Cold Brew Coffee",
+   "aliases": [
+    "Kyoto-style iced coffee"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "caffeinated",
+    "vegan",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-drip or overnight cold-brewed coffee - smooth, sweet and low in acidity.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Medium-coarse ground coffee",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cold water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice cubes",
+     "amount": 2,
+     "unit": "cup",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Milk or gum syrup (optional)",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Stir coffee into cold water in a jar.",
+    "Cover and steep in the fridge for 12 hours.",
+    "Strain through a paper filter and serve over ice."
+   ],
+   "kcalPerServing": 5,
+   "isHot": false
+  },
+  {
+   "name": "Sakurayu",
+   "aliases": [
+    "cherry blossom tea"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "festive",
+    "vegan",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Salt-pickled cherry blossoms blooming in hot water, served at weddings and celebrations.",
+   "prepMin": 5,
+   "cookMin": 1,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Salt-pickled sakura blossoms",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Hot water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Rinsing water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sakura mochi or wagashi to serve",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Rinse the blossoms in water for 1 minute to remove excess salt.",
+    "Place 2 in each cup and pour over hot water.",
+    "Watch them open for 1 minute, then sip."
+   ],
+   "kcalPerServing": 2,
+   "isHot": true
+  },
+  {
+   "name": "Aka Shiso Juice",
+   "aliases": [
+    "red shiso juice"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan",
+    "healthy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "A ruby-red summer cordial made from red shiso leaves, turned pink with a splash of vinegar.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Red shiso leaves",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice vinegar",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the leaves in the water for 10 minutes until green, then strain.",
+    "Add sugar and simmer for 3 minutes; cool for 20 minutes.",
+    "Stir in vinegar - it turns bright pink. Dilute 1:3 with cold water or soda."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Shogayu",
+   "aliases": [
+    "hot ginger drink"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "vegan",
+    "healthy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Grated ginger and honey in hot water with a little kuzu starch, a folk remedy for colds.",
+   "prepMin": 5,
+   "cookMin": 3,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Fresh ginger",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Kuzu or potato starch",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Mix starch with 2 tbsp cold water.",
+    "Heat the rest of the water with grated ginger for 2 minutes.",
+    "Stir in starch and honey and cook for 1 minute until slightly thickened."
+   ],
+   "kcalPerServing": 60,
+   "isHot": true
+  },
+  {
+   "name": "Fruit Milk",
+   "aliases": [
+    "furutsu gyunyu",
+    "bathhouse fruit milk"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "sweet",
+    "dairy",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "The nostalgic fruit-flavoured milk drunk after a soak at the public bath (sento).",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Cold whole milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Banana",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tinned peaches",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend everything for 30 seconds until smooth.",
+    "Chill for 20 minutes.",
+    "Serve in small glass bottles, ideally after a hot bath."
+   ],
+   "kcalPerServing": 180,
+   "isHot": false
+  }
+ ]
+}

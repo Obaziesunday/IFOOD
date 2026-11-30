@@ -2,9 +2,12 @@ import 'package:flutter/material.dart';
 
 /// IFOOD design tokens — clean, soft, premium, calm.
 class Ds {
-  static const blue = Color(0xFF4A7DFF);
-  static const blueLight = Color(0xFF6BA8E8);
-  static const sky = Color(0xFFA8C8E8);
+  /// Brand: deep blue gradient #1E3A8A → #2563EB.
+  static const blueDeep = Color(0xFF1E3A8A);
+  static const blue = Color(0xFF2563EB);
+  static const blueLight = Color(0xFF60A5FA);
+  static const sky = Color(0xFFBFD3F5);
+  static const pillGrey = Color(0xFF374151);
   static const navy = Color(0xFF1A2A4A);
   static const bg = Color(0xFFF5F8FC);
   static const card = Colors.white;
@@ -16,7 +19,7 @@ class Ds {
   static const rHero = 24.0;
   static const rPill = 28.0;
 
-  static const blueGradient = LinearGradient(colors: [blue, blueLight], begin: Alignment.topLeft, end: Alignment.bottomRight);
+  static const blueGradient = LinearGradient(colors: [blueDeep, blue], begin: Alignment.topLeft, end: Alignment.bottomRight);
 
   static List<BoxShadow> shadow(BuildContext context) => Theme.of(context).brightness == Brightness.dark
       ? const []

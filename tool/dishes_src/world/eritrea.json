@@ -1,0 +1,1141 @@
+{
+ "foods": [
+  {
+   "name": "Zigni",
+   "aliases": [
+    "Tsebhi Zigni",
+    "Spicy Beef Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "spicy",
+    "festive"
+   ],
+   "spiceLevel": 3,
+   "description": "Eritrea's classic beef stew simmered in berbere and onions, eaten from a shared plate of injera.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 5,
+   "ingredients": [
+    {
+     "name": "Beef stewing meat",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Red onions",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Berbere",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Niter kibbeh or ghee",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cook finely chopped onions dry for 15 minutes, then add the butter.",
+    "Stir in garlic, berbere and tomato paste, cooking 5 minutes.",
+    "Add beef, salt and 400 ml water.",
+    "Cover and simmer 70 minutes until the meat is tender."
+   ],
+   "kcalPerServing": 470,
+   "signature": true
+  },
+  {
+   "name": "Shiro",
+   "aliases": [
+    "Shiro Wat"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Silky stew of ground chickpea flour with onion, garlic and berbere.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Shiro powder",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Berbere",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry onion in oil for 8 minutes.",
+    "Add garlic and berbere and cook 2 minutes.",
+    "Whisk shiro into 600 ml water and pour in.",
+    "Simmer for 15 minutes, stirring often, until thick."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Injera",
+   "aliases": [
+    "Taita"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegan",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Spongy, sour fermented flatbread made from teff and used as plate and utensil.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Teff flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 700,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix flour with water and ferment covered at room temperature for 2 to 3 days.",
+    "Stir in salt and thin with water to a pouring batter.",
+    "Pour a thin spiral onto a hot non-stick pan.",
+    "Cover and cook 2 minutes without flipping."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Ful",
+   "aliases": [
+    "Ful Medames",
+    "Eritrean Fava Beans"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Mashed fava beans with olive oil, cumin, chilli and lemon, eaten with bread.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Cooked fava beans",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 1,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Warm beans in a pan for 8 minutes with a splash of water.",
+    "Mash roughly with cumin and garlic.",
+    "Top with oil, lemon juice and chilli."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Hilbet",
+   "aliases": [
+    "Hilbeh"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Smooth paste of ground fenugreek and lentils or fava beans spiced with garlic.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried broad beans, soaked",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fenugreek seeds",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the soaked beans for 40 minutes until soft.",
+    "Whisk fenugreek in warm water to a paste.",
+    "Blend beans, fenugreek paste, garlic, lemon and salt.",
+    "Serve with chilli on top."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Tsebhi Dorho",
+   "aliases": [
+    "Doro Wat",
+    "Chicken Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "spicy",
+    "festive"
+   ],
+   "spiceLevel": 3,
+   "description": "Slow-cooked chicken and boiled eggs in a spicy berbere and onion sauce.",
+   "prepMin": 20,
+   "cookMin": 75,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Berbere",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Niter kibbeh",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook finely chopped onions dry for 15 minutes then add the butter.",
+    "Stir in garlic, berbere and tomato paste, cooking 10 minutes.",
+    "Add chicken and 400 ml water and simmer 40 minutes.",
+    "Add peeled boiled eggs and simmer 10 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Tsebhi Birsen",
+   "aliases": [
+    "Red Lentil Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegan",
+    "healthy",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Red lentils simmered with onion, garlic and berbere into a thick stew.",
+   "prepMin": 10,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Red lentils",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Berbere",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry onion in oil for 8 minutes.",
+    "Add garlic and berbere and cook 2 minutes.",
+    "Add rinsed lentils and 700 ml water.",
+    "Simmer for 25 minutes until thick."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Alicha",
+   "aliases": [
+    "Mild Vegetable Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Mild turmeric-spiced stew of potatoes, carrots and cabbage.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onion in oil for 6 minutes.",
+    "Add turmeric, potatoes, carrots and 300 ml water and simmer 15 minutes.",
+    "Add cabbage and cook 10 minutes."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Tsebhi Derho Alicha",
+   "aliases": [
+    "Mild Chicken Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken in a mild onion and turmeric sauce without berbere.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cook chopped onions in oil for 10 minutes.",
+    "Add garlic, turmeric and chicken and brown 8 minutes.",
+    "Add 300 ml water and salt.",
+    "Simmer 30 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Kitcha Fitfit",
+   "aliases": [
+    "Kitcha Firfir"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian",
+    "quick",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Shredded flatbread tossed in spiced clarified butter and served with yoghurt.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Kitcha or chapati",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Spiced clarified butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Berbere",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Plain yoghurt",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Tear bread into small pieces.",
+    "Warm the butter with berbere for 2 minutes.",
+    "Toss bread in the butter for 3 minutes.",
+    "Serve with yoghurt."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Hamli",
+   "aliases": [
+    "Eritrean Greens"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Sautéed collard greens or spinach cooked with onion and butter.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Collard greens or spinach",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry onion in butter 5 minutes.",
+    "Add garlic and greens and cook 8 minutes until wilted.",
+    "Season with salt."
+   ],
+   "kcalPerServing": 140
+  },
+  {
+   "name": "Shiro Fit-fit",
+   "aliases": [
+    "Shiro Firfir"
+   ],
+   "category": "main",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Shiro stew mixed with torn pieces of injera.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Shiro powder",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Injera",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Berbere",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry onion in oil for 6 minutes.",
+    "Whisk shiro into 600 ml water and add with berbere.",
+    "Simmer 15 minutes until thick.",
+    "Fold in torn injera and warm 2 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Kicha",
+   "aliases": [
+    "Kitcha"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegan",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin unleavened flatbread cooked on a dry griddle.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix flour, salt, oil and water into a soft dough and rest 15 minutes.",
+    "Divide and roll into thin rounds.",
+    "Cook 2 minutes per side on a hot dry pan."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Tsebhi Sga",
+   "aliases": [
+    "Beef Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "spicy"
+   ],
+   "spiceLevel": 3,
+   "description": "Beef simmered in a rich berbere and onion sauce.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 5,
+   "ingredients": [
+    {
+     "name": "Beef stewing meat",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Berbere",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook chopped onions in oil 12 minutes.",
+    "Add garlic, berbere and tomato paste for 5 minutes.",
+    "Add beef and 400 ml water.",
+    "Simmer 75 minutes until tender."
+   ],
+   "kcalPerServing": 470
+  },
+  {
+   "name": "Ades",
+   "aliases": [
+    "Red Lentil Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Spiced red lentil soup finished with lemon.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Red lentils",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion and garlic in oil 5 minutes.",
+    "Add cumin and lentils with 1 litre water.",
+    "Simmer 25 minutes.",
+    "Finish with lemon juice."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Genfo",
+   "aliases": [
+    "Eritrean Porridge"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "comfort",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick barley porridge with a well of spiced butter in the centre.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Barley flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Berbere",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil water with salt.",
+    "Stir in flour and cook 15 minutes, beating until smooth.",
+    "Shape in a bowl and make a well.",
+    "Fill with butter and berbere."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Sambusa",
+   "aliases": [
+    "Eritrean Samosa"
+   ],
+   "category": "snack",
+   "tags": [
+    "spicy",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 2,
+   "description": "Crisp fried pastry triangles filled with spiced lentils.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Spring roll pastry sheets",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Cooked lentils",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook onion, chilli, cumin and lentils for 8 minutes.",
+    "Fold spoonfuls into pastry triangles.",
+    "Deep fry 3 minutes until crisp."
+   ],
+   "kcalPerServing": 220
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Spris",
+   "aliases": [
+    "Spris"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Layered drink of fresh mango and papaya or avocado juice popular in Eritrean juice bars.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Mango",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Papaya",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend mango with sugar and half the milk.",
+    "Blend papaya with the rest of the milk.",
+    "Layer in a glass."
+   ],
+   "kcalPerServing": 230,
+   "isHot": false
+  },
+  {
+   "name": "Eritrean Coffee",
+   "aliases": [
+    "Bun"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Coffee roasted and brewed in a clay jebena during the traditional coffee ceremony.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green coffee beans",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Roast beans in a pan for 8 minutes.",
+    "Grind and add to a jebena with water.",
+    "Simmer 5 minutes and pour through the spout.",
+    "Serve with sugar."
+   ],
+   "kcalPerServing": 10,
+   "isHot": true
+  },
+  {
+   "name": "Shai",
+   "aliases": [
+    "Eritrean Spiced Tea"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Black tea brewed with sugar and cardamom or cloves.",
+   "prepMin": 3,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cardamom pods",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil water with cardamom for 2 minutes.",
+    "Add tea and steep 4 minutes.",
+    "Strain and sweeten."
+   ],
+   "kcalPerServing": 60,
+   "isHot": true
+  }
+ ]
+}

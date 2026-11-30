@@ -1,0 +1,1147 @@
+{
+ "foods": [
+  {
+   "name": "Koshari",
+   "aliases": [
+    "Kushari"
+   ],
+   "category": "main",
+   "tags": [
+    "vegan",
+    "comfort",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Egypt's national dish of rice, lentils, macaroni and chickpeas with spiced tomato sauce and crisp onions.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Brown lentils",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Macaroni",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chickpeas",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato sauce",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook lentils 20 minutes, then rice with lentils 18 minutes.",
+    "Boil macaroni.",
+    "Fry onions until crisp 15 minutes.",
+    "Simmer tomato sauce with cumin and vinegar 15 minutes and layer all."
+   ],
+   "kcalPerServing": 620,
+   "signature": true
+  },
+  {
+   "name": "Ful Medames",
+   "aliases": [
+    "Foul",
+    "Fava beans"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Slow-cooked fava beans dressed with oil, lemon, garlic and cumin.",
+   "prepMin": 10,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried fava beans",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak beans overnight.",
+    "Simmer 80 minutes.",
+    "Mash lightly and dress."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Ta'ameya",
+   "aliases": [
+    "Egyptian falafel"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Fava bean falafel with herbs.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried fava beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sesame seeds",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak beans overnight.",
+    "Grind with herbs.",
+    "Shape and fry 4 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Molokhia",
+   "aliases": [
+    "Mulukhiyah"
+   ],
+   "category": "soup",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Jute leaf soup with garlic and coriander served with rice.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Molokhia leaves",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ghee",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Simmer chicken 40 minutes.",
+    "Add leaves 5 minutes.",
+    "Fry garlic and coriander in ghee and stir in."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Mahshi",
+   "aliases": [
+    "Stuffed vegetables"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Courgettes, peppers and vine leaves stuffed with herbed rice.",
+   "prepMin": 60,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Courgettes",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Rice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix rice with herbs.",
+    "Stuff vegetables.",
+    "Simmer in tomato broth 45 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Fatta",
+   "aliases": [
+    "Egyptian fatta"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Layered rice, crisp bread and lamb in garlic-vinegar tomato sauce.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pita",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato sauce",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer lamb 70 minutes.",
+    "Toast bread.",
+    "Layer with rice, sauce and lamb."
+   ],
+   "kcalPerServing": 760
+  },
+  {
+   "name": "Hawawshi",
+   "aliases": [
+    "Hawawshi"
+   ],
+   "category": "street",
+   "tags": [
+    "beef",
+    "baked",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Spiced minced beef baked inside baladi bread.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pita",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix meat with onion, pepper.",
+    "Stuff bread.",
+    "Bake 20 minutes at 200C."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Kofta",
+   "aliases": [
+    "Egyptian kofta"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Grilled minced beef with parsley and onion.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix.",
+    "Shape.",
+    "Grill 12 minutes."
+   ],
+   "kcalPerServing": 490
+  },
+  {
+   "name": "Bamya",
+   "aliases": [
+    "Okra stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Okra stewed with tomato and meat.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Okra",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown meat.",
+    "Add paste, okra, water.",
+    "Simmer 45 minutes."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Egyptian Lentil Soup",
+   "aliases": [
+    "Shorbet ads"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Pureed yellow lentil soup with cumin and lemon.",
+   "prepMin": 10,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Red lentils",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer 30 minutes.",
+    "Blend.",
+    "Season."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Egyptian Rice with Vermicelli",
+   "aliases": [
+    "Roz bel shaareya"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice cooked with toasted vermicelli.",
+   "prepMin": 5,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vermicelli",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Toast noodles in butter 2 minutes.",
+    "Add rice and water 600 ml.",
+    "Cook 18 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Aish Baladi",
+   "aliases": [
+    "Baladi bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegan",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Whole wheat pita bread baked hot.",
+   "prepMin": 120,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Whole wheat flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 330,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Knead and prove 1 hour.",
+    "Bake at 250C for 6 minutes."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Feteer Meshaltet",
+   "aliases": [
+    "Egyptian pastry"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Flaky layered pastry with ghee.",
+   "prepMin": 90,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ghee",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Make dough.",
+    "Stretch with ghee.",
+    "Bake at 220C for 20 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Basbousa",
+   "aliases": [
+    "Basbousa"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Semolina cake with syrup.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Semolina",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yoghurt",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Coconut",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix batter.",
+    "Bake 30 minutes at 180C.",
+    "Pour syrup."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Om Ali",
+   "aliases": [
+    "Umm Ali"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Egyptian bread pudding with milk, nuts and cream.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Puff pastry",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Nuts",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Layer pastry and nuts.",
+    "Pour milk and cream.",
+    "Bake 20 minutes at 200C."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Kunafa",
+   "aliases": [
+    "Kunafa"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Shredded pastry with cheese and syrup.",
+   "prepMin": 30,
+   "cookMin": 35,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Kataifi dough",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cheese",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Layer dough and cheese.",
+    "Bake 30 minutes at 190C.",
+    "Soak in syrup."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Roz bel Laban",
+   "aliases": [
+    "Egyptian rice pudding"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy rice pudding.",
+   "prepMin": 5,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vanilla",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer rice in milk 40 minutes, stirring.",
+    "Add sugar and vanilla and chill."
+   ],
+   "kcalPerServing": 290
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Karkadeh",
+   "aliases": [
+    "Hibiscus tea"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Hibiscus infusion served hot or cold.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Dried hibiscus",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Steep 10 minutes.",
+    "Sweeten.",
+    "Chill."
+   ],
+   "kcalPerServing": 80
+  },
+  {
+   "name": "Sahlab",
+   "aliases": [
+    "Salep"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot milk pudding drink with nuts and cinnamon.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sahlab powder",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Pistachios",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk powder in milk.",
+    "Heat 8 minutes.",
+    "Top."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Asab",
+   "aliases": [
+    "Sugarcane juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh pressed sugarcane juice.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Sugarcane",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Press.",
+    "Add lime."
+   ],
+   "kcalPerServing": 140
+  },
+  {
+   "name": "Tamarind Drink",
+   "aliases": [
+    "Tamr hindi"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled tamarind drink.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 6,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Tamarind",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil and strain.",
+    "Chill."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Sobia",
+   "aliases": [
+    "Coconut rice drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy Ramadan drink of rice, coconut, milk.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend and strain.",
+    "Chill."
+   ],
+   "kcalPerServing": 200
+  }
+ ]
+}

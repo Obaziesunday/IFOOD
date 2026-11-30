@@ -1,0 +1,1407 @@
+{
+ "foods": [
+  {
+   "name": "Pastel de Choclo",
+   "aliases": [
+    "Chilean corn pie"
+   ],
+   "category": "main",
+   "tags": [
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Beef, onion, olive and egg pino baked under a sweet fresh corn puree crust.",
+   "prepMin": 40,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Fresh corn kernels",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chicken pieces",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Hard-boiled eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Black olives",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Basil",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend corn with basil and cook 15 minutes into a thick puree.",
+    "Fry onions with beef, cumin and cooked chicken for 20 minutes.",
+    "Layer pino with egg and olives, top with corn and sugar.",
+    "Bake at 200C for 30 minutes."
+   ],
+   "kcalPerServing": 580,
+   "signature": true
+  },
+  {
+   "name": "Empanadas de Pino",
+   "aliases": [
+    "Pino empanadas"
+   ],
+   "category": "snack",
+   "tags": [
+    "baked",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Baked turnovers filled with spiced beef, onion, egg, olive and raisin.",
+   "prepMin": 60,
+   "cookMin": 25,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Hard-boiled eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Black olives",
+     "amount": 10,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Make dough with flour, butter and warm water and rest 30 minutes.",
+    "Cook onions and beef with cumin for 20 minutes.",
+    "Fill rounds with pino, egg, olive and raisin.",
+    "Bake at 220C for 25 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Cazuela",
+   "aliases": [
+    "Chilean cazuela"
+   ],
+   "category": "soup",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Hearty soup of beef or chicken with a corn cob, potato, pumpkin and rice.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef ribs",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Corn cobs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Rice",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Green beans",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer beef in 1.5 litres water for 30 minutes.",
+    "Add pumpkin, potato, corn and rice.",
+    "Cook 25 minutes and add beans and coriander."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Completo",
+   "aliases": [
+    "Chilean hot dog"
+   ],
+   "category": "street",
+   "tags": [
+    "pork",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot dog loaded with avocado, chopped tomato and mayonnaise.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Hot dog buns",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Frankfurters",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Avocado",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mayonnaise",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sauerkraut",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mash avocado.",
+    "Dice tomato.",
+    "Heat sausages 5 minutes.",
+    "Assemble on buns with mayonnaise."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Curanto",
+   "aliases": [
+    "Curanto en olla"
+   ],
+   "category": "stew",
+   "tags": [
+    "seafood",
+    "festive",
+    "impressive"
+   ],
+   "spiceLevel": 1,
+   "description": "Chiloé's layered pot of shellfish, pork, sausage, chicken and potato milcao.",
+   "prepMin": 40,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Mussels",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Clams",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Pork ribs",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chicken",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked sausage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cabbage leaves",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Layer cabbage leaves in a pot.",
+    "Add pork, sausage, chicken and potatoes and cook 50 minutes.",
+    "Add shellfish and steam 15 minutes."
+   ],
+   "kcalPerServing": 700
+  },
+  {
+   "name": "Pebre",
+   "aliases": [
+    "Chilean salsa"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "quick"
+   ],
+   "spiceLevel": 1,
+   "description": "Chilean fresh salsa of tomato, onion, coriander, chilli and oil.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Dice vegetables finely.",
+    "Mix with oil, vinegar, salt.",
+    "Rest 20 minutes."
+   ],
+   "kcalPerServing": 40
+  },
+  {
+   "name": "Humitas",
+   "aliases": [
+    "Chilean humitas"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh corn paste with basil and onion steamed in corn husks.",
+   "prepMin": 40,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Fresh corn kernels",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Basil",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Corn husks",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blend corn then cook with fried onion and basil 10 minutes.",
+    "Spoon into husks and tie.",
+    "Boil or steam 40 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Porotos Granados",
+   "aliases": [
+    "Fresh bean stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Summer stew of cranberry beans, corn and pumpkin.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cranberry beans",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Corn kernels",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Basil",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer beans with onion and paprika 25 minutes.",
+    "Add pumpkin and corn and simmer 25 minutes.",
+    "Add basil."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Charquicán",
+   "aliases": [
+    "Charquican"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Stew of potato, pumpkin, charqui or minced beef, corn and onion.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Corn kernels",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Fry beef and onion 10 minutes.",
+    "Add diced potato, pumpkin, corn and water.",
+    "Simmer 25 minutes and mash lightly.",
+    "Top with fried eggs."
+   ],
+   "kcalPerServing": 470
+  },
+  {
+   "name": "Chorrillana",
+   "aliases": [
+    "Chorrillana"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "fried",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Platter of fries topped with beef strips, fried onion and eggs.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef strips",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry fries.",
+    "Sauté onion and beef 10 minutes.",
+    "Top fries and finish with fried eggs."
+   ],
+   "kcalPerServing": 820
+  },
+  {
+   "name": "Sopaipillas",
+   "aliases": [
+    "Sopaipillas"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Pumpkin-dough fried discs eaten with pebre or chancaca syrup.",
+   "prepMin": 30,
+   "cookMin": 10,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pumpkin puree",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix dough and rest 20 minutes.",
+    "Roll thin and cut discs, prick.",
+    "Fry 2 minutes per side."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Pan Amasado",
+   "aliases": [
+    "Chilean bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Rustic round wheat bread baked in a wood oven.",
+   "prepMin": 90,
+   "cookMin": 25,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 350,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lard",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead dough and prove 1 hour.",
+    "Shape rolls.",
+    "Bake at 220C for 25 minutes."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Pastel de Jaiba",
+   "aliases": [
+    "Crab pie"
+   ],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilean baked crab pie with cream, cheese and breadcrumbs.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Crab meat",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Grated cheese",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Fry onion in butter 5 minutes.",
+    "Add crab, cream and crumbs and mix.",
+    "Top with cheese and bake at 200C for 15 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Machas a la Parmesana",
+   "aliases": [
+    "Razor clams parmesan"
+   ],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Razor clams grilled with butter, lemon and parmesan.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Razor clams",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Parmesan",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Open clams and top with butter, parmesan and lemon.",
+    "Grill 8 minutes until browned."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Pernil de Cerdo",
+   "aliases": [
+    "Roast pork leg sandwich"
+   ],
+   "category": "street",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-roasted pork leg served in a bun with sauce.",
+   "prepMin": 20,
+   "cookMin": 150,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Pork leg",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Bread rolls",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Rub pork with garlic and cumin.",
+    "Roast at 160C for 2.5 hours.",
+    "Slice and serve in rolls."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Asado Chileno",
+   "aliases": [
+    "Chilean barbecue"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "grill",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Weekend barbecue of beef, chorizo and pork ribs.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef ribs",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chorizo",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pork ribs",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Salt meats well.",
+    "Grill ribs for 50 minutes over coals.",
+    "Grill chorizo 15 minutes."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Ceviche Chileno",
+   "aliases": [
+    "Chilean ceviche"
+   ],
+   "category": "salad",
+   "tags": [
+    "fish",
+    "refreshing"
+   ],
+   "spiceLevel": 1,
+   "description": "Raw sea bass cured in lime and lemon with onion, coriander and chilli.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sea bass",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Limes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cube fish.",
+    "Marinate in lime juice, onion and chilli 15 minutes.",
+    "Add coriander."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Caldillo de Congrio",
+   "aliases": [
+    "Conger eel soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "fish",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Pablo Neruda's beloved conger eel soup with potato, onion and cream.",
+   "prepMin": 20,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Conger eel",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer vegetables 15 minutes.",
+    "Add eel 15 minutes.",
+    "Finish with cream and coriander."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Alfajores Chilenos",
+   "aliases": [
+    "Chilean alfajores"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Tender cornstarch cookies filled with manjar (dulce de leche) and rolled in coconut.",
+   "prepMin": 30,
+   "cookMin": 12,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Cornstarch",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg yolks",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Manjar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Desiccated coconut",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rub butter into flours and mix with yolks into dough.",
+    "Roll and cut rounds, bake at 180C for 12 minutes.",
+    "Sandwich with manjar and roll the edges in coconut."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Leche Asada",
+   "aliases": [
+    "Chilean baked custard"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dairy",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked milk custard with a caramel top.",
+   "prepMin": 10,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 700,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vanilla",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Caramelise 50 g sugar in the dish.",
+    "Whisk eggs, milk, rest of sugar, vanilla.",
+    "Bake in a water bath at 160C for 45 minutes."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Calzones Rotos",
+   "aliases": [
+    "Torn pants"
+   ],
+   "category": "dessert",
+   "tags": [
+    "fried",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilean fried dough twists dusted with sugar.",
+   "prepMin": 30,
+   "cookMin": 10,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough with flour, butter, egg and sugar and rest 20 minutes.",
+    "Cut strips and knot.",
+    "Fry 2 minutes per side and dust with sugar."
+   ],
+   "kcalPerServing": 230
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Mote con Huesillo",
+   "aliases": [
+    "Peach and wheat drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "sweet",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet cold peach nectar served with dried peaches and cooked husked wheat.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 4,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Dried peaches",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Husked wheat (mote)",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak peaches overnight.",
+    "Boil with sugar and cinnamon for 30 minutes.",
+    "Cook mote separately 40 minutes.",
+    "Chill and serve together."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Chilean Chocolate",
+   "aliases": [
+    "Chocolate caliente"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick drinking chocolate made with milk.",
+   "prepMin": 5,
+   "cookMin": 8,
+   "servings": 2,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat milk.",
+    "Whisk in chocolate until melted.",
+    "Sweeten."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Jugo de Frambuesa",
+   "aliases": [
+    "Raspberry juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "sweet",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh raspberry juice with sugar.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Raspberries",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend and strain.",
+    "Sweeten.",
+    "Chill."
+   ],
+   "kcalPerServing": 100
+  },
+  {
+   "name": "Té con Leche",
+   "aliases": [
+    "Chilean tea with milk"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Tea with milk, served at the afternoon once.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 1,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Steep tea 3 minutes.",
+    "Add milk.",
+    "Sweeten."
+   ],
+   "kcalPerServing": 100
+  }
+ ]
+}

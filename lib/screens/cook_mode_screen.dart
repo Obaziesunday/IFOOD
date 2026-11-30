@@ -66,7 +66,7 @@ List<String> glossaryFor(RecipeStep s) {
 /// Entry point: resume an in-progress session or pick Beginner / Chef first.
 Future<void> startCooking(BuildContext context, Recipe r) async {
   final session = context.read<CookSessionProvider>();
-  final nav = Navigator.of(context);
+  final nav = Navigator.of(context, rootNavigator: true);
   if (session.active && session.recipe?.id == r.id) {
     nav.push(MaterialPageRoute(builder: (_) => const CookModeScreen()));
     return;

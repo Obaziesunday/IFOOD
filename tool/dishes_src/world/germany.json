@@ -1,0 +1,2064 @@
+{
+ "foods": [
+  {
+   "name": "Schnitzel",
+   "aliases": [
+    "Wiener Schnitzel"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "fried",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin breaded cutlet pan-fried in butter until golden, served with lemon.",
+   "prepMin": 15,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork cutlets",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Pound cutlets to 5 mm thick and season with salt.",
+    "Dredge in flour, beaten egg and breadcrumbs.",
+    "Fry in butter 5 minutes per side until golden.",
+    "Serve with lemon wedges."
+   ],
+   "kcalPerServing": 620,
+   "signature": true
+  },
+  {
+   "name": "Sauerbraten",
+   "aliases": [
+    "Pot Roast in Vinegar"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Beef marinated for days in vinegar and spices, braised and served with a gingersnap gravy.",
+   "prepMin": 30,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef roast",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Red wine vinegar",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bay leaves",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Juniper berries",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Gingersnap biscuits",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate beef in vinegar, water, vegetables and spices for 3 days in the fridge.",
+    "Brown the dried beef 10 minutes.",
+    "Braise in the strained marinade 2.5 hours at 160C.",
+    "Thicken gravy with crumbled gingersnaps 5 minutes."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Käsespätzle",
+   "aliases": [
+    "Cheese Spätzle"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft egg noodles layered with Emmental and topped with crispy fried onions.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Emmental",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onions",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Beat flour, eggs, milk and salt into a stretchy batter.",
+    "Press into boiling water and cook 3 minutes.",
+    "Layer noodles with cheese in a warm pan to melt 5 minutes.",
+    "Top with onions fried in butter 12 minutes."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Kartoffelsalat",
+   "aliases": [
+    "German Potato Salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm potato salad dressed in stock, vinegar and onion.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Waxy potatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable stock",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "White wine vinegar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mustard",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chives",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil potatoes 20 minutes and slice warm.",
+    "Heat stock with vinegar, mustard and onion 3 minutes.",
+    "Pour over potatoes and add oil.",
+    "Rest 20 minutes and add chives."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Apfelstrudel",
+   "aliases": [
+    "Apple Strudel"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin pastry rolled around cinnamon apples, raisins and breadcrumbs.",
+   "prepMin": 40,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Strudel dough or filo",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Apples",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Raisins",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Toss sliced apples with sugar, cinnamon and raisins.",
+    "Brush pastry with butter and spread filling.",
+    "Roll up and brush with butter.",
+    "Bake at 190C 40 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Bratwurst",
+   "aliases": [
+    "Grilled Bratwurst"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "grill",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Seasoned pork sausage grilled and served in a roll with mustard.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Bratwurst",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Bread rolls",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Mustard",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Prick the sausages lightly and brush with oil.",
+    "Grill over medium heat 12 to 15 minutes, turning often.",
+    "Serve in rolls with mustard."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Currywurst",
+   "aliases": [
+    "Currywurst"
+   ],
+   "category": "street",
+   "tags": [
+    "pork",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Sliced fried sausage in curry-spiced tomato sauce.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Bratwurst",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Ketchup",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer ketchup with curry and onion 8 minutes.",
+    "Fry sausages 12 minutes.",
+    "Slice and pour sauce over."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Rouladen",
+   "aliases": [
+    "Beef Rolls"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin beef slices rolled around bacon, pickle and mustard and braised.",
+   "prepMin": 25,
+   "cookMin": 100,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef slices",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Bacon",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pickles",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mustard",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef stock",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Spread mustard on beef and add bacon, onion and pickle.",
+    "Roll and tie.",
+    "Brown 8 minutes.",
+    "Braise in stock 90 minutes."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Schweinshaxe",
+   "aliases": [
+    "Roast Pork Knuckle"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Crispy roasted pork knuckle with caraway.",
+   "prepMin": 20,
+   "cookMin": 150,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork knuckle",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Caraway seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Season knuckle with salt and caraway.",
+    "Roast on onion at 180C for 2 hours.",
+    "Raise oven to 220C for 20 minutes to crisp the skin."
+   ],
+   "kcalPerServing": 750
+  },
+  {
+   "name": "Königsberger Klopse",
+   "aliases": [
+    "Meatballs in Caper Sauce"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Poached veal meatballs in white caper sauce.",
+   "prepMin": 25,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced veal and pork",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Capers",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bread roll",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Stock",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix meat, soaked roll, egg and salt, shape balls.",
+    "Simmer in stock 20 minutes.",
+    "Thicken sauce with flour and cream 5 minutes.",
+    "Add capers."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Kartoffelpuffer",
+   "aliases": [
+    "Potato Pancakes"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "vegetarian",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Crispy grated potato pancakes with apple sauce.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grate and squeeze potatoes and onion.",
+    "Mix with egg, flour and salt.",
+    "Fry spoonfuls 4 minutes per side."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Semmelknödel",
+   "aliases": [
+    "Bread Dumplings"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Bread dumplings with parsley.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Stale bread rolls",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak diced bread in warm milk with egg, onion and parsley 15 minutes.",
+    "Shape into balls.",
+    "Simmer 20 minutes."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Rotkohl",
+   "aliases": [
+    "Braised Red Cabbage"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet-sour red cabbage braised with apple and cloves.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Red cabbage",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Apples",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red wine vinegar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cloves",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Shred the cabbage and dice the apples and onion.",
+    "Cook onion 5 minutes in a pot.",
+    "Add cabbage, apples, vinegar, sugar, cloves and 100 ml water.",
+    "Cover and braise 55 minutes."
+   ],
+   "kcalPerServing": 140
+  },
+  {
+   "name": "Brezel",
+   "aliases": [
+    "Soft Pretzel"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegan",
+    "baked",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Salted pretzel dipped in baking soda bath.",
+   "prepMin": 60,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Bread flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dry yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking soda",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coarse salt",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Make dough, rise 1 hour.",
+    "Shape pretzels.",
+    "Dip in boiling soda water 30 seconds.",
+    "Bake at 220C 15 minutes."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Maultaschen",
+   "aliases": [
+    "Swabian Pasta Pockets"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Large pasta squares with meat and spinach filling.",
+   "prepMin": 45,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pasta dough",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Spinach",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix filling.",
+    "Fill pasta squares.",
+    "Simmer 15 minutes in broth."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Linsensuppe",
+   "aliases": [
+    "Lentil Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Lentil soup with vegetables and sausage.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Brown lentils",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked sausage",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer lentils and vegetables 35 minutes.",
+    "Add sliced sausage 5 minutes.",
+    "Season with vinegar."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Gulaschsuppe",
+   "aliases": [
+    "Goulash Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Paprika-rich beef soup.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red peppers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown beef and onions 10 minutes.",
+    "Add paprika and 1.5 litres water, simmer 60 minutes.",
+    "Add peppers and potatoes 20 minutes."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Kartoffelsuppe",
+   "aliases": [
+    "Potato Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy potato soup with sausage.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Leek",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sausage",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Stock",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer vegetables in stock 25 minutes.",
+    "Mash partly.",
+    "Add sliced sausage 5 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Labskaus",
+   "aliases": [
+    "Hamburg Labskaus"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Mashed corned beef, potato and beetroot topped with fried egg.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Corned beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beetroot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil potatoes 20 minutes and mash.",
+    "Mix with corned beef, onion and chopped beetroot.",
+    "Fry eggs 3 minutes and place on top."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Leberkäse",
+   "aliases": [
+    "Bavarian Meatloaf"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Finely ground meat loaf baked and sliced.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Minced pork and beef",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Marjoram",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix and shape into a loaf.",
+    "Bake at 180C 60 minutes.",
+    "Slice and serve."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Weißwurst",
+   "aliases": [
+    "Bavarian White Sausage"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Mild veal sausage eaten before noon with sweet mustard and a pretzel.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Weisswurst",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sweet mustard",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pretzels",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Heat water to just below simmering.",
+    "Steep the sausages 10 minutes without boiling.",
+    "Serve with sweet mustard and pretzels."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Schwarzwälder Kirschtorte",
+   "aliases": [
+    "Black Forest Cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Chocolate sponge layered with cherries and whipped cream.",
+   "prepMin": 60,
+   "cookMin": 35,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cocoa powder",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sour cherries",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Whipping cream",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk eggs and sugar 8 minutes and fold in flour and cocoa.",
+    "Bake at 180C for 35 minutes and cool.",
+    "Slice into three layers.",
+    "Layer with cherries and whipped cream and decorate with chocolate shavings."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Berliner",
+   "aliases": [
+    "Berliner Doughnut"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Jam-filled doughnut.",
+   "prepMin": 90,
+   "cookMin": 10,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dry yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Jam",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough, rise 1 hour.",
+    "Fry 3 minutes per side.",
+    "Fill with jam."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Lebkuchen",
+   "aliases": [
+    "German Gingerbread"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Spiced honey cookies baked for Christmas.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 20,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Gingerbread spice",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ground almonds",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Warm the honey and mix with flour, almonds, egg and spice.",
+    "Rest dough 1 hour.",
+    "Shape small rounds on a tray.",
+    "Bake at 180C 15 minutes."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Stollen",
+   "aliases": [
+    "Christmas Stollen"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Fruit and marzipan loaf.",
+   "prepMin": 60,
+   "cookMin": 50,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Raisins",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Marzipan",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dry yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough, rise 1 hour.",
+    "Shape.",
+    "Bake at 175C 50 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Bienenstich",
+   "aliases": [
+    "Bee Sting Cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Yeast cake with almond topping and custard.",
+   "prepMin": 40,
+   "cookMin": 30,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 350,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Almonds",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Custard",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make dough, top with almonds.",
+    "Bake at 180C 30 minutes.",
+    "Fill with custard."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Rote Grütze",
+   "aliases": [
+    "Red Berry Pudding"
+   ],
+   "category": "dessert",
+   "tags": [
+    "vegan",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Red berries thickened into a pudding.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Red berries",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cornflour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer berries and sugar 5 minutes.",
+    "Thicken with cornflour 3 minutes.",
+    "Chill."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Zwetschgenkuchen",
+   "aliases": [
+    "Plum Cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Yeast cake with plums.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Plums",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough.",
+    "Top with plums.",
+    "Bake at 180C 40 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Frikadellen",
+   "aliases": [
+    "German Meatballs"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Flat pan-fried meatballs served with potato salad or mustard.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef and pork",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mustard",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix all ingredients with salt and pepper.",
+    "Shape into 8 flat patties.",
+    "Fry 7 minutes per side over medium heat."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Fischbrötchen",
+   "aliases": [
+    "Fish Roll"
+   ],
+   "category": "street",
+   "tags": [
+    "fish",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Bread roll with pickled herring, onion and gherkin from the north coast.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Bread rolls",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Matjes herring fillets",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Red onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pickled gherkins",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Remoulade",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Slice the rolls and spread with remoulade.",
+    "Add herring, onion rings and sliced gherkin.",
+    "Serve immediately."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Flammkuchen",
+   "aliases": [
+    "Tarte Flambée"
+   ],
+   "category": "main",
+   "tags": [
+    "baked",
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin crust with crème fraîche, bacon and onion.",
+   "prepMin": 20,
+   "cookMin": 12,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Dough",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Crème fraîche",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Bacon",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Roll thin.",
+    "Spread and top.",
+    "Bake at 250C 12 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Spätzle",
+   "aliases": [
+    "Swabian Egg Noodles"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft egg noodles.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Beat batter.",
+    "Press into boiling water 3 minutes.",
+    "Toss in butter."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Sauerkraut",
+   "aliases": [
+    "German Sauerkraut"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Sauerkraut cooked slowly with onion and caraway.",
+   "prepMin": 5,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sauerkraut",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Caraway seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sunflower oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry the diced onion in oil 5 minutes.",
+    "Add sauerkraut, caraway and 100 ml water.",
+    "Simmer covered 25 minutes."
+   ],
+   "kcalPerServing": 60
+  },
+  {
+   "name": "Grießbrei",
+   "aliases": [
+    "Semolina Porridge"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "sweet",
+    "comfort",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy semolina porridge served with cinnamon sugar or fruit.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Semolina",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Bring milk to the boil with sugar and butter.",
+    "Rain in the semolina, whisking.",
+    "Simmer 8 minutes until thick and serve with cinnamon sugar."
+   ],
+   "kcalPerServing": 290
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Apfelschorle",
+   "aliases": [
+    "Apple Spritzer"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Apple juice mixed half and half with sparkling mineral water.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Apple juice",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sparkling mineral water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fill a glass with ice.",
+    "Pour in the juice.",
+    "Top with sparkling water."
+   ],
+   "kcalPerServing": 60,
+   "isHot": false
+  },
+  {
+   "name": "Heiße Schokolade",
+   "aliases": [
+    "German Hot Chocolate"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot chocolate with milk and dark chocolate.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat milk gently.",
+    "Whisk in chocolate and sugar.",
+    "Simmer 5 minutes."
+   ],
+   "kcalPerServing": 280,
+   "isHot": true
+  },
+  {
+   "name": "Kaffee",
+   "aliases": [
+    "German Filter Coffee"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Filter coffee served with milk, often with cake in the afternoon.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Add coffee to a paper filter.",
+    "Pour over water just off the boil.",
+    "Let it drip 5 minutes and serve with milk."
+   ],
+   "kcalPerServing": 10,
+   "isHot": true
+  },
+  {
+   "name": "Kinderpunsch",
+   "aliases": [
+    "Children's Punch"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "festive",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Spiced non-alcoholic fruit punch served at Christmas markets.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Apple juice",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Orange juice",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cinnamon sticks",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cloves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Orange",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Pour juices into a pot with cinnamon, cloves and orange slices.",
+    "Warm 15 minutes without boiling.",
+    "Strain and serve hot."
+   ],
+   "kcalPerServing": 110,
+   "isHot": true
+  },
+  {
+   "name": "Spezi",
+   "aliases": [
+    "Cola-Orange Mix"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Cola and orange soda mixed in equal parts.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Cola",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Orange soda",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fill glasses with ice.",
+    "Pour in cola and orange soda in equal parts.",
+    "Stir gently."
+   ],
+   "kcalPerServing": 100,
+   "isHot": false
+  }
+ ]
+}

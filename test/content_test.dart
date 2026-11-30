@@ -19,9 +19,9 @@ void main() {
       final all = await repo.recipes(RecipeQuery(countryId: c.id), limit: 5000);
       final drinks = await repo.recipes(RecipeQuery(countryId: c.id, kind: RecipeKind.drink), limit: 5000);
       expect(sig.items.length, greaterThanOrEqualTo(5), reason: c.id);
-      // Signature-only: every recipe shown is a Signature recipe.
-      expect(all.items.length, sig.items.length, reason: c.id);
-      expect(drinks.items.every((d) => d.isSignature), isTrue, reason: c.id);
+      // Every dish ships: the curated Signature recipes plus the rest of the country's dishes.
+      expect(all.items.length, greaterThan(sig.items.length), reason: c.id);
+      expect(all.items.first.isSignature, isTrue, reason: c.id);
       expect(drinks.items.length, greaterThanOrEqualTo(2), reason: c.id);
       for (final r in sig.items) {
         expect(r.steps.length, greaterThanOrEqualTo(6), reason: r.id);

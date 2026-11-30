@@ -1,0 +1,1638 @@
+{
+ "foods": [
+  {
+   "name": "Plokkfiskur (Fish Stew)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "A comforting mash of poached white fish, potatoes and white sauce.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish fillets",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil the potatoes for 15 minutes, then poach the fish in simmering water for 6 minutes.",
+    "Soften the onion in butter for 5 minutes, stir in the flour, then add the milk and cook for 5 minutes.",
+    "Fold in the flaked fish and chopped potato and heat for 3 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Kjötsúpa (Lamb Soup)",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Hearty lamb and root vegetable soup, a staple of Icelandic homes.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb shoulder on the bone",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Swede",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Rice",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cover the lamb with 2 litres of water, bring to the boil and skim for 5 minutes.",
+    "Add the rice and onion and simmer for 45 minutes.",
+    "Add the chopped vegetables and simmer for 30 minutes until tender."
+   ],
+   "kcalPerServing": 380,
+   "signature": true
+  },
+  {
+   "name": "Rúgbrauð (Rye Bread)",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Dark, sweet, dense rye bread traditionally baked slowly in the ground near hot springs.",
+   "prepMin": 15,
+   "cookMin": 480,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Rye flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Golden syrup",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix all the ingredients into a loose batter and pour into a lidded tin.",
+    "Bake at 100C for 8 hours.",
+    "Cool for 1 hour and serve sliced with butter."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Skyr with Berries",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian",
+    "healthy",
+    "quick",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick, tangy Icelandic cultured dairy topped with berries and a little honey.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Skyr",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Blueberries",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oats",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Spoon the skyr into two bowls.",
+    "Top with berries, honey and oats and serve straight away."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Pylsur (Icelandic Hot Dog)",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "The national snack: a lamb-based sausage in a bun with crispy onions and sweet mustard.",
+   "prepMin": 5,
+   "cookMin": 8,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb hot dogs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "meat"
+    },
+    {
+     "name": "Hot dog buns",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Crispy fried onions",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raw onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet brown mustard",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Remoulade",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer the sausages for 6 minutes.",
+    "Warm the buns for 2 minutes.",
+    "Fill with sausage, both onions, mustard and remoulade."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Hangikjöt (Smoked Lamb)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Birch- or dung-smoked lamb, boiled and served cold or hot, traditionally at Christmas.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Smoked lamb leg",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "White sauce mix",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Green peas",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Cover the smoked lamb with cold water and simmer for 75 minutes.",
+    "Boil the potatoes for 20 minutes.",
+    "Make a béchamel from butter, flour and milk by cooking for 8 minutes.",
+    "Slice the lamb and serve with potatoes, peas and sauce."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Saltkjöt og Baunir (Salted Lamb and Pea Soup)",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Salted lamb simmered with yellow split peas, eaten on Sprengidagur before Lent.",
+   "prepMin": 15,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Salted lamb",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Yellow split peas",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrots",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Swede",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak the lamb for 3 hours and the peas overnight.",
+    "Simmer the lamb and peas in water for 60 minutes.",
+    "Add the vegetables and simmer for 40 minutes more.",
+    "Slice the meat and serve with the soup."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Fiskibollur (Icelandic Fish Balls)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft haddock or cod balls fried or simmered and served with potatoes and onion sauce.",
+   "prepMin": 25,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish fillet",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato starch",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mince the fish with the onion, starch, milk, egg and salt into a soft paste.",
+    "Shape into balls and fry in butter for 4 minutes per side.",
+    "Serve with boiled potatoes."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Saltfiskur (Salt Cod)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood"
+   ],
+   "spiceLevel": 0,
+   "description": "Desalted salt cod baked with tomatoes and olive oil, an Icelandic export dish.",
+   "prepMin": 20,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Salt cod soaked",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak the cod in cold water for 24 hours, changing the water.",
+    "Soften the onion and garlic in oil for 5 minutes, add tomatoes and simmer for 10 minutes.",
+    "Layer with sliced potatoes and cod and bake at 190C for 30 minutes."
+   ],
+   "kcalPerServing": 410
+  },
+  {
+   "name": "Soðin Ýsa (Boiled Haddock)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "healthy",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Plainly boiled haddock with potatoes and melted butter, an everyday Icelandic dinner.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Haddock fillets",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the potatoes for 20 minutes.",
+    "Poach the haddock in salted water for 6 minutes.",
+    "Serve with melted butter and parsley."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Humarsúpa (Langoustine Soup)",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "seafood",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "A creamy langoustine soup from the south coast fishing town of Höfn.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Langoustines",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Fish stock",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Shell the langoustines and roast the shells in butter for 5 minutes.",
+    "Add the onion, carrot and tomato paste, cook 5 minutes, then add stock and simmer for 25 minutes.",
+    "Strain, stir in cream and poach the langoustine tails for 3 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Lambalæri (Roast Leg of Lamb)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Icelandic mountain lamb roasted with herbs and served with brown sauce.",
+   "prepMin": 15,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Leg of lamb",
+     "amount": 2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Thyme",
+     "amount": 4,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 900,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lamb stock",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rub the lamb with butter, garlic and thyme.",
+    "Roast at 180C for 1 hour 45 minutes.",
+    "Roast the potatoes alongside for the last 50 minutes.",
+    "Rest the lamb 15 minutes and make a sauce from the juices and stock."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Harðfiskur með Smjöri (Dried Fish with Butter)",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fish",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Wind-dried haddock or cod served in shreds with butter, Iceland's favourite snack.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried fish harðfiskur",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Salted butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Rye bread",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Tear the dried fish into pieces by hand.",
+    "Serve with generous salted butter on rye bread."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Hákarl (Fermented Shark)",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fish"
+   ],
+   "spiceLevel": 0,
+   "description": "Greenland shark cured by fermentation and hanging for months, eaten in small cubes.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Hákarl cubes",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Toothpicks",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rye bread",
+     "amount": 6,
+     "unit": "slice",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Cut the cured shark into small cubes.",
+    "Serve chilled with rye bread."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Slátur (Icelandic Offal Sausage)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Lamb liver sausage and blood pudding sewn into stomach casing and boiled.",
+   "prepMin": 60,
+   "cookMin": 150,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Lamb liver",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rye flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oats",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Suet",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mince the liver and onion and mix with rye flour, oats, suet and salt.",
+    "Fill sewn cloth or casing bags two thirds full.",
+    "Simmer for 2 hours and serve warm or cold."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Svið (Singed Sheep Head)",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "A traditional boiled sheep head served with mashed swede and potatoes, especially at Þorrablót.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sheep head halved",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Swede",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cover the cleaned heads with water and simmer for 90 minutes with salt.",
+    "Boil the swede and potatoes for 20 minutes and mash.",
+    "Serve the meat with the mash."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Bjúgu",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Smoked sausages boiled and served with white sauce and potatoes.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Bjúgu sausages",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Green peas",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Simmer the sausages for 15 minutes.",
+    "Boil the potatoes for 20 minutes.",
+    "Make a white sauce from butter, flour and milk by cooking for 8 minutes and serve all together."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Flatkökur",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin soft rye flatbreads cooked on a griddle and served with smoked lamb or butter.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Rye flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Boiling water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix the flours with boiling water and salt into a dough.",
+    "Roll thin and cut into rounds.",
+    "Dry-fry on a hot pan for 3 minutes per side."
+   ],
+   "kcalPerServing": 140
+  },
+  {
+   "name": "Laufabrauð (Leaf Bread)",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "festive",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Paper-thin fried dough circles with cut leaf patterns, made at Christmas.",
+   "prepMin": 60,
+   "cookMin": 15,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk hot",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead a dough from flour, hot milk, butter, sugar, baking powder and salt and rest for 20 minutes.",
+    "Roll out each piece wafer-thin and cut patterns with a knife.",
+    "Fry in hot oil for 30 seconds per side."
+   ],
+   "kcalPerServing": 170
+  },
+  {
+   "name": "Kleinur",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Icelandic twisted fried doughnuts flavoured with cardamom.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix the dry ingredients and stir in eggs and milk to a soft dough, then rest for 30 minutes.",
+    "Roll and cut diamonds with a slit, pulling one corner through.",
+    "Fry in oil at 175C for 2 minutes per side."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Pönnukökur (Icelandic Pancakes)",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin crepe-like pancakes rolled with sugar or whipped cream and jam.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter melted",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Strawberry jam",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Whisk flour, eggs, milk, sugar and butter into a thin batter.",
+    "Cook thin pancakes in a hot pan for 1 minute per side.",
+    "Roll or fold with sugar or jam."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Skyrterta (Skyr Cake)",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "A no-bake cheesecake-style dessert of skyr and cream on a biscuit base.",
+   "prepMin": 25,
+   "cookMin": 0,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Skyr",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Digestive biscuits",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Whipping cream",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Blueberries",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Crush the biscuits and mix with melted butter and press into a tin.",
+    "Whip the cream, fold in skyr and sugar and spread over the base.",
+    "Chill for 4 hours and top with blueberries."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Hjónabandssæla (Happy Marriage Cake)",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "An oat and rhubarb jam bar loved as an afternoon coffee treat.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Oats",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rhubarb jam",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix oats, flour, sugar and baking powder and rub in butter, then bind with egg.",
+    "Press two thirds into a tin and spread with jam.",
+    "Crumble the rest on top and bake at 180C for 30 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Vínarterta",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "A tall layered cardamom cookie cake sandwiched with prune filling, made at Christmas.",
+   "prepMin": 60,
+   "cookMin": 60,
+   "servings": 16,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Prunes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook the prunes with sugar and water for 30 minutes and puree.",
+    "Make a dough from flour, butter, sugar, eggs and cardamom and bake 6 thin layers at 180C for 10 minutes each.",
+    "Layer with filling and rest for 24 hours."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Grjónagrautur (Rice Pudding)",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "comfort",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy pudding rice served with cinnamon sugar and a dash of cold milk.",
+   "prepMin": 5,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Short-grain rice",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer the rice in water for 10 minutes.",
+    "Add the milk and simmer for 35 minutes, stirring often.",
+    "Serve with cinnamon sugar."
+   ],
+   "kcalPerServing": 310
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Hot Chocolate (Heitt súkkulaði)",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "sweet",
+    "dairy",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Warming cocoa with cream for the long Nordic winter.",
+   "prepMin": 5,
+   "cookMin": 6,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cocoa powder",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Whipped cream",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Warm the milk with cocoa and sugar for 5 minutes, whisking.",
+    "Pour into mugs and top with cream."
+   ],
+   "kcalPerServing": 280,
+   "isHot": true,
+   "category": "drink"
+  },
+  {
+   "name": "Malt and Appelsín",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "sweet",
+    "refreshing",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "The classic Icelandic Christmas mix of malt drink and orange soda.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Malt drink",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Orange soda",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Pour the malt drink and orange soda over ice.",
+    "Stir gently and serve straight away."
+   ],
+   "kcalPerServing": 150,
+   "isHot": false,
+   "category": "drink"
+  },
+  {
+   "name": "Kaffi (Icelandic Coffee)",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong filter coffee, drunk constantly through the day in Iceland.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Brew the coffee with hot water for 4 minutes.",
+    "Serve hot with a splash of milk."
+   ],
+   "kcalPerServing": 20,
+   "isHot": true
+  },
+  {
+   "name": "Jólaöl (Christmas Malt and Orange)",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "The Christmas mix of malt drink and orange soda poured over ice.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Malt drink",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Orange soda",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pour equal parts malt drink and orange soda over ice.",
+    "Stir gently and serve."
+   ],
+   "kcalPerServing": 130,
+   "isHot": false
+  },
+  {
+   "name": "Skyr Drink with Berries",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "healthy",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "A thin skyr drink blended with berries.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Skyr",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Blueberries",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend the skyr, milk, berries and honey until smooth for 1 minute.",
+    "Serve chilled."
+   ],
+   "kcalPerServing": 170,
+   "isHot": false
+  }
+ ]
+}

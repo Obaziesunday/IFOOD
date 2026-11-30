@@ -1,0 +1,1220 @@
+{
+ "foods": [
+  {
+   "name": "Gallo Pinto",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian",
+    "comfort",
+    "rice"
+   ],
+   "spiceLevel": 1,
+   "description": "Rice and black beans sautéed with onion, pepper and cilantro, the national breakfast.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cooked rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cooked black beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salsa Lizano",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry the chopped onion and pepper in oil for 5 minutes.",
+    "Add the beans with a splash of their liquid and cook for 3 minutes.",
+    "Stir in the rice and Lizano sauce and heat for 5 minutes.",
+    "Finish with cilantro and serve with eggs."
+   ],
+   "kcalPerServing": 380,
+   "signature": true
+  },
+  {
+   "name": "Casado",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "comfort",
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "A balanced plate of rice, beans, plantain, salad and a protein, the typical lunch.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Chicken breast",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black beans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plantain",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cook the rice and heat the beans for 15 minutes.",
+    "Pan-fry the seasoned chicken for 8 minutes per side.",
+    "Fry sliced ripe plantain for 3 minutes per side.",
+    "Plate with cabbage and tomato salad."
+   ],
+   "kcalPerServing": 720
+  },
+  {
+   "name": "Olla de Carne",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Hearty beef and root vegetable soup, a Sunday family favourite.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef shin",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cassava",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet potato",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Corn on the cob",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chayote",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer the beef with onion in 2 litres water for 60 minutes.",
+    "Add cassava, sweet potato and corn and cook for 30 minutes.",
+    "Add chayote and cilantro and cook for 20 minutes.",
+    "Season and serve with rice."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Arroz con Pollo",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "chicken",
+    "rice",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Golden rice cooked with chicken, peas and carrots.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Chicken thighs",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peas",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Red pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown the chicken for 8 minutes and set aside.",
+    "Fry onion, pepper and garlic for 5 minutes, then stir in the rice for 2 minutes.",
+    "Add 800 ml stock, the chicken and carrots and cook covered for 25 minutes.",
+    "Add peas and rest for 5 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Tres Leches Cake",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Sponge soaked in three milks and topped with cream.",
+   "prepMin": 25,
+   "cookMin": 35,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Evaporated milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Condensed milk",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Whole milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cream",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Whisk eggs and sugar for 8 minutes, then fold in the flour.",
+    "Bake in a tin at 180C for 30 minutes and cool.",
+    "Pour the three milks over the pricked sponge and chill for 4 hours.",
+    "Top with whipped cream."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Sopa Negra",
+   "aliases": [
+    "Black bean soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "A rich black bean soup flavoured with sweet pepper and cilantro and topped with a poached egg.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried black beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Soak beans overnight and drain.",
+    "Boil beans with water for 50 minutes until tender.",
+    "Blend part of the beans with sauteed onion, pepper and garlic and stir back in.",
+    "Poach an egg in each bowl portion for 4 minutes and top with cilantro."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Picadillo de Papa",
+   "aliases": [
+    "Potato picadillo"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Diced potatoes cooked with onion, sweet pepper and cilantro, a common side dish.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Dice the potatoes into small cubes.",
+    "Fry onion and pepper in oil for 5 minutes.",
+    "Add potatoes and 100 ml water and cook covered for 15 minutes.",
+    "Stir in cilantro and salt."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Tamales Ticos",
+   "aliases": [
+    "Tamal",
+    "Costa Rican tamales"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Corn masa parcels filled with pork, rice and vegetables, wrapped in banana leaves and eaten at Christmas.",
+   "prepMin": 60,
+   "cookMin": 120,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Masa harina",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork shoulder",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Cook the pork in seasoned water for 60 minutes and shred.",
+    "Make a dough of masa and pork broth.",
+    "Fill banana leaf squares with dough, pork, rice, carrot and pepper and tie.",
+    "Boil for 90 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Chifrijo",
+   "aliases": [
+    "Rice and beans with pork"
+   ],
+   "category": "snack",
+   "tags": [
+    "pork",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "A bar snack layering rice, red beans, fried pork, pico de gallo and tortilla chips.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cooked rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cooked red beans",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork belly",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tortilla chips",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cut pork into cubes and fry for 15 minutes until crisp.",
+    "Mix chopped tomato, onion and lime juice into pico de gallo.",
+    "Layer rice, beans and pork in bowls.",
+    "Top with pico de gallo and chips."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Ceviche Tico",
+   "aliases": [
+    "Costa Rican ceviche"
+   ],
+   "category": "salad",
+   "tags": [
+    "fish",
+    "seafood",
+    "refreshing",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Raw white fish cured in lime juice with onion, sweet pepper and cilantro.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish fillets",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Limes",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Dice the fish.",
+    "Cover with lime juice and refrigerate for 30 minutes.",
+    "Mix in chopped onion, pepper and cilantro.",
+    "Serve with crackers."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Gallos de Tortilla",
+   "aliases": [
+    "Tortilla tacos"
+   ],
+   "category": "snack",
+   "tags": [
+    "street-food",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Soft corn tortillas filled with shredded beef or picadillo.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Corn tortillas",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer beef for 40 minutes and shred.",
+    "Cook it with onion and tomato for 10 minutes.",
+    "Fill warm tortillas and top with cilantro."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Rondón",
+   "aliases": [
+    "Rundown",
+    "Rice and beans caribbean"
+   ],
+   "category": "stew",
+   "tags": [
+    "seafood",
+    "fish",
+    "comfort"
+   ],
+   "spiceLevel": 2,
+   "description": "A Caribbean-coast stew of fish, root vegetables and plantain simmered in coconut milk.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fish steaks",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yuca",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green plantains",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer coconut milk with water for 15 minutes.",
+    "Add yuca, plantains and onion and cook 25 minutes.",
+    "Add the fish and chilli and cook 15 minutes more."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Patacones",
+   "aliases": [
+    "Fried green plantain"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Twice-fried green plantain discs, crisp and salted.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green plantains",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Peel and cut plantains into chunks.",
+    "Fry for 4 minutes until pale golden.",
+    "Press flat, then fry for 3 minutes per side until crisp.",
+    "Sprinkle with salt."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Arroz con Leche",
+   "aliases": [
+    "Rice pudding"
+   ],
+   "category": "dessert",
+   "tags": [
+    "dairy",
+    "sweet",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy rice pudding simmered with milk, cinnamon and sugar.",
+   "prepMin": 5,
+   "cookMin": 35,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer rice in 300 ml water for 10 minutes.",
+    "Add milk, sugar and cinnamon.",
+    "Cook for 25 minutes, stirring often, until creamy."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Cajeta de Coco",
+   "aliases": [
+    "Coconut candy"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Chewy coconut sweet cooked with panela until sticky.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Grated coconut",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Panela",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Melt panela with water and cinnamon for 8 minutes.",
+    "Add coconut and cook for 20 minutes until thick.",
+    "Cool on a tray and cut into squares."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Pan Dulce de Queso",
+   "aliases": [
+    "Cheese bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft baked bread, often with a cheese filling, eaten with coffee.",
+   "prepMin": 90,
+   "cookMin": 25,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dry yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cheese",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Knead flour, yeast, sugar, butter and warm water into dough.",
+    "Let rise 1 hour.",
+    "Shape, fill with cheese and rise 20 minutes.",
+    "Bake at 180C for 25 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Sopa de Mondongo",
+   "aliases": [
+    "Tripe soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Hearty tripe soup with root vegetables, simmered for hours.",
+   "prepMin": 30,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef tripe",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Yuca",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Corn cobs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chayote",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil tripe for 90 minutes until tender and slice.",
+    "Add vegetables and onion with water.",
+    "Simmer for 30 minutes."
+   ],
+   "kcalPerServing": 410
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Agua Dulce",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot drink of unrefined cane sugar dissolved in water, often with milk.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Panela",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat the water with panela for 5 minutes until dissolved.",
+    "Add warm milk if you like and serve hot.",
+    "Pour into glasses and serve hot."
+   ],
+   "kcalPerServing": 110,
+   "isHot": true
+  },
+  {
+   "name": "Horchata Tica",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet rice and cinnamon drink.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak the rice and cinnamon in water for 4 hours.",
+    "Blend and strain.",
+    "Sweeten and chill before serving."
+   ],
+   "kcalPerServing": 140,
+   "isHot": false
+  },
+  {
+   "name": "Café Chorreado",
+   "aliases": [
+    "Chorreador coffee"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Coffee brewed by pouring hot water through a cloth filter on a wooden stand.",
+   "prepMin": 3,
+   "cookMin": 3,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Hot water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Place coffee in the cloth filter.",
+    "Pour hot water slowly through the grounds over 3 minutes.",
+    "Serve black or with milk."
+   ],
+   "kcalPerServing": 5,
+   "isHot": true
+  },
+  {
+   "name": "Refresco de Cas",
+   "aliases": [
+    "Cas juice"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "A tart juice of cas fruit blended with water and sugar.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cas fruits",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend fruits with water.",
+    "Strain and sweeten.",
+    "Chill for 1 hour."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  },
+  {
+   "name": "Resbaladera",
+   "aliases": [
+    "Resbaladera de Cartago"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Traditional chilled drink of toasted rice, cinnamon and panela.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Panela",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Toast rice dry for 5 minutes and grind.",
+    "Soak in water with cinnamon and panela for 1 hour.",
+    "Strain and serve over ice."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  }
+ ]
+}

@@ -1,0 +1,1424 @@
+{
+ "foods": [
+  {
+   "name": "Pepián",
+   "aliases": [
+    "Pepián"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "festive"
+   ],
+   "spiceLevel": 2,
+   "description": "Guatemala's national dish: meat stewed in a roasted seed, chile and tomato sauce.",
+   "prepMin": 40,
+   "cookMin": 75,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pumpkin seeds",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sesame seeds",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Guaque chiles",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Chayote",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Corn tortilla",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Simmer chicken in 1 litre water 20 minutes.",
+    "Toast seeds, chiles, tortilla and tomatoes and blend into a sauce.",
+    "Add sauce, chayote and potatoes to the pot.",
+    "Simmer 40 minutes."
+   ],
+   "kcalPerServing": 560,
+   "signature": true
+  },
+  {
+   "name": "Kak'ik",
+   "aliases": [
+    "Kaq'ik"
+   ],
+   "category": "soup",
+   "tags": [
+    "chicken",
+    "spicy",
+    "festive"
+   ],
+   "spiceLevel": 2,
+   "description": "Mayan turkey soup in a deep-red sauce of tomato, chile and achiote.",
+   "prepMin": 30,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Turkey or chicken pieces",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cobán chiles",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Achiote",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil the turkey in 2 litres water 40 minutes.",
+    "Blend roasted tomatoes, chiles, onion and achiote.",
+    "Add to the pot and simmer 40 minutes.",
+    "Finish with cilantro."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Jocon",
+   "aliases": [
+    "Jocón"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken in a green sauce of tomatillo, cilantro and ground pumpkin seeds.",
+   "prepMin": 25,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatillos",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pumpkin seeds",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sesame seeds",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Corn tortilla",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Simmer chicken 20 minutes.",
+    "Blend boiled tomatillos with cilantro and toasted seeds and tortilla.",
+    "Add sauce and simmer 25 minutes."
+   ],
+   "kcalPerServing": 470
+  },
+  {
+   "name": "Tamales Colorados",
+   "aliases": [
+    "Red Tamales"
+   ],
+   "category": "snack",
+   "tags": [
+    "festive",
+    "pork"
+   ],
+   "spiceLevel": 1,
+   "description": "Masa tamales filled with pork in a red tomato and chile sauce, steamed in banana leaves.",
+   "prepMin": 60,
+   "cookMin": 120,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Masa harina",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork shoulder",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried guajillo chiles",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 10,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lard",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    }
+   ],
+   "steps": [
+    "Simmer pork 40 minutes and dice.",
+    "Blend tomatoes and chiles into a sauce.",
+    "Mix masa with lard and broth.",
+    "Fill leaves with masa, pork and sauce and fold.",
+    "Steam 90 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Rellenitos",
+   "aliases": [
+    "Plantain Rellenitos"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried mashed plantain croquettes filled with sweet black bean paste.",
+   "prepMin": 30,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Ripe plantains",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Black beans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil and mash plantains 15 minutes.",
+    "Mash beans with sugar and cinnamon.",
+    "Fill and shape plantain patties.",
+    "Fry 3 minutes per side."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Tamales Negros",
+   "aliases": [
+    "Black Tamales"
+   ],
+   "category": "snack",
+   "tags": [
+    "festive",
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet-savoury tamales with chocolate and prune sauce.",
+   "prepMin": 60,
+   "cookMin": 120,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Masa",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Raisins",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 10,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Make a sauce with tomato, chocolate and raisins.",
+    "Cook pork in it 20 minutes.",
+    "Fill masa, wrap and steam 2 hours."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Chuchitos",
+   "aliases": [
+    "Chuchitos"
+   ],
+   "category": "street",
+   "tags": [
+    "pork",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Small firm corn tamales with pork and tomato sauce.",
+   "prepMin": 40,
+   "cookMin": 60,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Masa",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Guaque chile",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Corn husks",
+     "amount": 16,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Make sauce and cook pork 20 minutes.",
+    "Fill husks.",
+    "Steam 1 hour."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Paches",
+   "aliases": [
+    "Potato Tamales"
+   ],
+   "category": "main",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 1,
+   "description": "Potato-dough tamales filled with pork in red sauce.",
+   "prepMin": 40,
+   "cookMin": 90,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pork shoulder",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Achiote",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Masa",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil and mash potatoes and knead with masa and salt.",
+    "Cook diced pork in tomato and achiote sauce 20 minutes.",
+    "Fill leaves with dough and pork and wrap.",
+    "Steam 60 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Hilachas",
+   "aliases": [
+    "Shredded Beef Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Shredded beef in tomato-chile sauce with potatoes.",
+   "prepMin": 20,
+   "cookMin": 130,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Guaque chile",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer beef 90 minutes and shred.",
+    "Blend tomatoes, chile and onion.",
+    "Cook sauce with beef and potatoes 25 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Subanik",
+   "aliases": [
+    "Subanik"
+   ],
+   "category": "stew",
+   "tags": [
+    "festive",
+    "chicken"
+   ],
+   "spiceLevel": 2,
+   "description": "Ceremonial stew of meats in a chili sauce wrapped in leaves.",
+   "prepMin": 40,
+   "cookMin": 120,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Pork",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried chiles",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Make the sauce from roasted tomatoes and chiles.",
+    "Cook meats in it 60 minutes.",
+    "Wrap in leaves and steam 60 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Fiambre",
+   "aliases": [
+    "Fiambre"
+   ],
+   "category": "salad",
+   "tags": [
+    "festive",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold salad with cured meats and vegetables eaten on All Saints' Day.",
+   "prepMin": 120,
+   "cookMin": 30,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Cold cuts",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Beetroot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cauliflower",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peas",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pickles",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cheese",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Cook and pickle the vegetables for 30 minutes.",
+    "Slice meats and cheese.",
+    "Mix and chill 4 hours."
+   ],
+   "kcalPerServing": 550
+  },
+  {
+   "name": "Pulique",
+   "aliases": [
+    "Pulique"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken stew thickened with masa.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pumpkin seeds",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Masa",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chiles",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer chicken 20 minutes.",
+    "Blend tomato, chile, seeds, masa.",
+    "Add sauce and simmer 25 minutes."
+   ],
+   "kcalPerServing": 390
+  },
+  {
+   "name": "Chiles Rellenos",
+   "aliases": [
+    "Stuffed Peppers"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Peppers stuffed with minced meat and vegetables and fried in egg batter.",
+   "prepMin": 40,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Poblano peppers",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Roast and peel the peppers.",
+    "Cook meat and carrot 10 minutes and stuff.",
+    "Dip in flour and egg.",
+    "Fry 6 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Frijoles Volteados",
+   "aliases": [
+    "Refried Black Beans"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Mashed black beans fried until thick.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cooked black beans",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onion 4 minutes.",
+    "Add beans and mash.",
+    "Cook 10 minutes until a thick paste."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Tapado",
+   "aliases": [
+    "Seafood Coconut Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Garifuna soup with fish, shrimp and plantain.",
+   "prepMin": 25,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Fish",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Shrimp",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Plantain",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil plantains in water 15 minutes.",
+    "Add coconut milk and fish 10 minutes.",
+    "Add shrimp and cilantro 5 minutes."
+   ],
+   "kcalPerServing": 490
+  },
+  {
+   "name": "Tostadas",
+   "aliases": [
+    "Tostadas"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp tortillas topped with beans, avocado and tomato.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Corn tortillas",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Refried black beans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Avocado",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry tortillas 2 minutes per side.",
+    "Spread beans.",
+    "Top with avocado and tomato."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Pan de Banano",
+   "aliases": [
+    "Banana Bread"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Banana loaf.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Bananas",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mash bananas and mix with others.",
+    "Pour into a tin.",
+    "Bake at 175C 50 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Molletes",
+   "aliases": [
+    "Molletes"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet bread rolls soaked in egg and cooked in spiced syrup.",
+   "prepMin": 30,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Sweet bread rolls",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Panela",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Slice and dip rolls in egg.",
+    "Fry 3 minutes per side.",
+    "Simmer in panela syrup 15 minutes."
+   ],
+   "kcalPerServing": 390
+  },
+  {
+   "name": "Canillitas de Leche",
+   "aliases": [
+    "Milk Candy"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Milk candy shaped like small fingers.",
+   "prepMin": 10,
+   "cookMin": 45,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer milk, sugar and cinnamon 40 minutes until thick.",
+    "Cool 10 minutes.",
+    "Shape and roll in sugar."
+   ],
+   "kcalPerServing": 130
+  },
+  {
+   "name": "Revolcado",
+   "aliases": [
+    "Revolcado"
+   ],
+   "category": "stew",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 1,
+   "description": "Pork stew in a chile sauce.",
+   "prepMin": 15,
+   "cookMin": 70,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried chiles",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer pork 40 minutes.",
+    "Blend sauce ingredients.",
+    "Cook together 25 minutes."
+   ],
+   "kcalPerServing": 460
+  },
+  {
+   "name": "Dobladas",
+   "aliases": [
+    "Dobladas"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Folded fried corn tortillas with filling.",
+   "prepMin": 30,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Masa harina",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Shredded chicken",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato salsa",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make masa rounds.",
+    "Fill and fold.",
+    "Fry 4 minutes until golden."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Mole de Plátano",
+   "aliases": [
+    "Plantains in Mole"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried plantains in a chocolate and sesame sauce.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ripe plantains",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sesame seeds",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry plantains 3 minutes per side.",
+    "Melt chocolate with cinnamon and water 5 minutes.",
+    "Pour over and sprinkle with sesame."
+   ],
+   "kcalPerServing": 380
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Rosa de Jamaica",
+   "aliases": [
+    "Hibiscus Drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Tart ruby hibiscus cooler.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried hibiscus flowers",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil flowers 10 minutes.",
+    "Strain, sweeten, add lime.",
+    "Chill."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Atol de Elote",
+   "aliases": [
+    "Sweet Corn Atol"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm thick drink of fresh corn, milk, cinnamon and sugar.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Sweet corn kernels",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Blend corn with milk and strain.",
+    "Simmer with sugar and cinnamon 15 minutes, stirring.",
+    "Serve hot."
+   ],
+   "kcalPerServing": 230,
+   "isHot": true
+  },
+  {
+   "name": "Ponche de Frutas",
+   "aliases": [
+    "Fruit Punch"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot fruit punch with cinnamon.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Mixed fruit",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cinnamon sticks",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Chop fruit.",
+    "Simmer with cinnamon and sugar 40 minutes.",
+    "Serve hot."
+   ],
+   "kcalPerServing": 130,
+   "isHot": true
+  },
+  {
+   "name": "Horchata Guatemalteca",
+   "aliases": [
+    "Rice Horchata"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled rice and spice drink.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak rice and cinnamon 4 hours.",
+    "Blend and strain.",
+    "Sweeten and chill."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  },
+  {
+   "name": "Chocolate Caliente",
+   "aliases": [
+    "Hot Chocolate"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Spiced hot chocolate.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chocolate tablet",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Heat milk with cinnamon 5 minutes.",
+    "Whisk in chocolate.",
+    "Simmer 5 minutes."
+   ],
+   "kcalPerServing": 240,
+   "isHot": true
+  }
+ ]
+}

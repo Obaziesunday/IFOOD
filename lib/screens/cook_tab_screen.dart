@@ -38,7 +38,7 @@ class CookTabScreen extends StatelessWidget {
           Card(
             color: t.colorScheme.primary,
             child: InkWell(
-              onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const CookModeScreen())),
+              onTap: () => Navigator.of(context, rootNavigator: true).push(MaterialPageRoute(builder: (_) => const CookModeScreen())),
               child: Padding(
                 padding: const EdgeInsets.all(16),
                 child: Row(children: [

@@ -5,6 +5,7 @@ import '../widgets/ifee_icon.dart';
 import '../core/design.dart';
 import '../core/l10n.dart';
 import '../services/auth_service.dart';
+import '../services/firebase_bootstrap.dart';
 import '../state/settings_provider.dart';
 import '../widgets/sheets.dart';
 import 'onboarding_screen.dart';
@@ -34,7 +35,7 @@ Future<bool> requireLogin(BuildContext context, String reasonKey) async {
     ),
   );
   if (go != true || !context.mounted) return false;
-  await Navigator.of(context).push(MaterialPageRoute(builder: (_) => const LoginScreen(returnAfter: true)));
+  await Navigator.of(context, rootNavigator: true).push(MaterialPageRoute(builder: (_) => const LoginScreen(returnAfter: true)));
   return context.mounted && context.read<AuthService>().isSignedIn;
 }
 
@@ -138,12 +139,15 @@ class _LoginScreenState extends State<LoginScreen> {
           const SizedBox(height: 6),
           Text(context.tr('welcome_sub'), textAlign: TextAlign.center, style: t.textTheme.bodyLarge?.copyWith(color: Ds.grey)),
           const SizedBox(height: 28),
+          // Google / Apple need the account service (Firebase); hidden until it is connected.
+          if (FirebaseBootstrap.ready) ...[
           btn(context.tr('continue_with_google'),
               const Text('G', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 20, color: Color(0xFF4285F4))),
               () => _run(auth.signInWithGoogle)),
           btn(context.tr('continue_with_apple'), Icon(Icons.apple, color: dark ? Colors.black : Colors.white),
               () => _run(auth.signInWithApple),
               bg: dark ? Colors.white : Colors.black, fg: dark ? Colors.black : Colors.white, side: BorderSide.none),
+          ],
           btn(context.tr('continue_with_email'), const Icon(Icons.mail_outline_rounded), _email),
           const SizedBox(height: 4),
           TextButton(

@@ -156,7 +156,7 @@ class _Header extends StatelessWidget {
           else
             Expanded(
               child: FilledButton(
-                onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const LoginScreen(returnAfter: true))),
+                onPressed: () => Navigator.of(context, rootNavigator: true).push(MaterialPageRoute(builder: (_) => const LoginScreen(returnAfter: true))),
                 child: Text(context.tr('log_in_or_sign_up')),
               ),
             ),
@@ -635,7 +635,7 @@ class _AllergiesTab extends StatelessWidget {
             Text(context.tr('login_reason_allergy'), textAlign: TextAlign.center),
             const SizedBox(height: 8),
             FilledButton(
-              onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const LoginScreen(returnAfter: true))),
+              onPressed: () => Navigator.of(context, rootNavigator: true).push(MaterialPageRoute(builder: (_) => const LoginScreen(returnAfter: true))),
               child: Text(context.tr('log_in_or_sign_up')),
             ),
           ]),
@@ -769,7 +769,7 @@ class _SettingsTab extends StatelessWidget {
           if (ok != true || !context.mounted) return;
           await auth.signOut();
           if (context.mounted) {
-            Navigator.of(context).pushAndRemoveUntil(MaterialPageRoute(builder: (_) => const SplashScreen()), (_) => false);
+            Navigator.of(context, rootNavigator: true).pushAndRemoveUntil(MaterialPageRoute(builder: (_) => const SplashScreen()), (_) => false);
           }
         },
       ),

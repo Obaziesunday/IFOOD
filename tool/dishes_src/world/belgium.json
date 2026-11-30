@@ -1,0 +1,962 @@
+{
+ "foods": [
+  {
+   "name": "Moules-Frites",
+   "aliases": [
+    "Mussels and fries"
+   ],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Mussels steamed with celery, onion and white wine-free stock, served with fries.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Mussels",
+     "amount": 2,
+     "unit": "kg",
+     "aisle": "fish"
+    },
+    {
+     "name": "Celery",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Vegetable stock",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Scrub and debeard mussels.",
+    "Soften onion and celery in butter 5 minutes.",
+    "Add stock and mussels, cover and steam 6 minutes.",
+    "Fry cut potatoes twice, 6 minutes at 160C then 3 minutes at 190C."
+   ],
+   "kcalPerServing": 700,
+   "signature": true
+  },
+  {
+   "name": "Carbonnade Flamande",
+   "aliases": [
+    "Stoofvlees"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Beef stew braised in malty brown stock with onions and mustard bread.",
+   "prepMin": 20,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef chuck",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef stock",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mustard",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Gingerbread",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown beef in batches 10 minutes.",
+    "Cook onions 15 minutes.",
+    "Add stock, sugar, vinegar, and mustard-spread gingerbread.",
+    "Simmer 2 hours."
+   ],
+   "kcalPerServing": 540
+  },
+  {
+   "name": "Waterzooi",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Ghent creamy chicken and vegetable stew.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Leek",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg yolks",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Chicken stock",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer chicken in stock 25 minutes.",
+    "Add vegetables 15 minutes.",
+    "Stir in yolks and cream and heat gently 3 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Belgian Waffles",
+   "aliases": [
+    "Gaufres"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Light yeast waffles with deep pockets.",
+   "prepMin": 90,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pearl sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix batter and rise 60 minutes.",
+    "Cook in waffle iron 4 minutes each."
+   ],
+   "kcalPerServing": 390
+  },
+  {
+   "name": "Stoemp",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Mashed potato with vegetables.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Leek",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil potatoes and carrots 25 minutes.",
+    "Mash with butter, milk and sautéed leek."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Boulets à la Liégeoise",
+   "aliases": [
+    "Meatballs in sirop"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Large meatballs in sweet-sour sauce.",
+   "prepMin": 25,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef pork",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Liège syrup",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef stock",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Shape balls and brown 8 minutes.",
+    "Add syrup, stock.",
+    "Simmer 30 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Vol-au-vent",
+   "aliases": [
+    "Koninginnehapje"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 0,
+   "description": "Puff pastry cases filled with creamy chicken, mushrooms and meatballs.",
+   "prepMin": 25,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Puff pastry cases",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Chicken breast",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Mushrooms",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken stock",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Poach chicken in stock 15 minutes, then dice.",
+    "Fry mushrooms in butter 5 minutes.",
+    "Stir in flour and stock and simmer 8 minutes, add cream and chicken.",
+    "Warm the cases at 180C for 8 minutes and fill."
+   ],
+   "kcalPerServing": 600
+  },
+  {
+   "name": "Witloof au Gratin",
+   "aliases": [
+    "Chicons au gratin"
+   ],
+   "category": "main",
+   "tags": [
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Endive wrapped in ham and baked in cheese sauce.",
+   "prepMin": 20,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicory",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ham",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "meat"
+    },
+    {
+     "name": "Gruyere",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Braise chicory in a little water and butter for 15 minutes.",
+    "Wrap each in a slice of ham.",
+    "Make a white sauce and add cheese.",
+    "Cover and bake at 200C for 20 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Filet Américain",
+   "aliases": [
+    "Steak tartare"
+   ],
+   "category": "snack",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Seasoned raw minced beef served on bread or with fries.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Fresh beef",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Egg yolk",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Capers",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Worcestershire sauce",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bread",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Chop onion and capers finely.",
+    "Mix thoroughly with beef, yolk and sauce.",
+    "Serve immediately on bread."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Frites",
+   "aliases": [
+    "Frietjes"
+   ],
+   "category": "street",
+   "tags": [
+    "fried",
+    "street-food",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Twice-fried potato chips served in a paper cone with mayonnaise.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Bintje potatoes",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Frying oil",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mayonnaise",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cut potatoes into thick sticks and dry well.",
+    "Fry at 160C for 6 minutes.",
+    "Rest 10 minutes, then fry at 180C for 3 minutes.",
+    "Salt and serve with mayonnaise."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Tomate aux Crevettes",
+   "aliases": [
+    "Tomatoes with grey shrimp"
+   ],
+   "category": "salad",
+   "tags": [
+    "seafood"
+   ],
+   "spiceLevel": 0,
+   "description": "Tomatoes stuffed with peeled North Sea grey shrimp in mayonnaise.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tomatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Grey shrimp",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Mayonnaise",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Hollow out tomatoes.",
+    "Mix shrimp, mayonnaise, lemon and parsley.",
+    "Fill and chill 15 minutes."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Speculoos",
+   "aliases": [
+    "Biscoff biscuits"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Spiced shortcrust biscuits.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 24,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cloves",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix dough and rest 30 minutes.",
+    "Roll and cut shapes.",
+    "Bake at 180C for 15 minutes."
+   ],
+   "kcalPerServing": 80
+  },
+  {
+   "name": "Dame Blanche",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Vanilla ice cream with hot dark chocolate sauce.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Vanilla ice cream",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Dark chocolate",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cream",
+     "amount": 80,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Warm cream 2 minutes and melt in chocolate.",
+    "Pour over ice cream."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Liège Waffles",
+   "aliases": [
+    "Gaufres de Liège"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Dense yeast waffles with caramelised pearl sugar.",
+   "prepMin": 120,
+   "cookMin": 10,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Pearl sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make dough and rise 90 minutes.",
+    "Fold in pearl sugar.",
+    "Cook in waffle iron 4 minutes each."
+   ],
+   "kcalPerServing": 360
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Hot Chocolate",
+   "aliases": [
+    "Chocolat chaud"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick Belgian chocolate melted into milk.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Belgian chocolate",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Heat milk 3 minutes.",
+    "Whisk in chocolate."
+   ],
+   "kcalPerServing": 320,
+   "isHot": true
+  },
+  {
+   "name": "Café Liégeois",
+   "aliases": [
+    "Iced coffee dessert"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Iced coffee with ice cream and cream.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Cold coffee",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Vanilla ice cream",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Whipped cream",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Pour coffee over ice cream.",
+    "Top with cream."
+   ],
+   "kcalPerServing": 300,
+   "isHot": false
+  },
+  {
+   "name": "Citron Pressé",
+   "aliases": [
+    "Fresh lemonade"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Freshly pressed lemon juice with sugar and water.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lemon",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Juice the lemons.",
+    "Stir with sugar and water and chill for 30 minutes."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  }
+ ]
+}

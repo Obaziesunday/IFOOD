@@ -1,0 +1,3114 @@
+{
+ "foods": [
+  {
+   "name": "Nihari",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "A slow-cooked beef shank stew, a breakfast of Lahore and Karachi.",
+   "prepMin": 20,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef shank",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Ghee",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Nihari masala",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ginger paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onions in ghee for 10 minutes, add ginger and meat and brown for 8 minutes.",
+    "Stir in masala and 1.5 litres water and simmer for 2.5 hours.",
+    "Whisk flour in water, stir in and cook for 15 minutes to thicken."
+   ],
+   "kcalPerServing": 560,
+   "signature": true
+  },
+  {
+   "name": "Chicken Karahi",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Chicken cooked in a wok with tomatoes, ginger and green chilli.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger, sliced",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green chillies",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garam masala",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Heat oil and brown the chicken for 8 minutes.",
+    "Add tomatoes, ginger, chillies and salt and cook covered for 15 minutes.",
+    "Uncover and cook for 10 minutes to reduce, then add garam masala."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Seekh Kebab",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "beef",
+    "grill",
+    "street-food"
+   ],
+   "spiceLevel": 2,
+   "description": "Spiced minced meat grilled on skewers and served with naan and chutney.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green chillies",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garam masala",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix mince, grated onion, chillies, spices and coriander.",
+    "Shape onto skewers.",
+    "Grill for 12 to 15 minutes, turning often."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Haleem",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Thick slow-cooked stew of meat, lentils and wheat, popular in Ramadan.",
+   "prepMin": 20,
+   "cookMin": 240,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cracked wheat",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mixed lentils",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garam masala",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak wheat and lentils overnight.",
+    "Simmer all with meat, ginger and garam masala in 2 litres water for 4 hours.",
+    "Beat to a smooth thick consistency and top with fried onion."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Aloo Paratha",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "breakfast"
+   ],
+   "spiceLevel": 1,
+   "description": "Golden flatbread stuffed with spiced mashed potato, served with yogurt.",
+   "prepMin": 25,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Wholemeal flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Green chillies",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ghee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Knead flour with water into a dough; rest for 15 minutes.",
+    "Boil and mash potatoes with spices.",
+    "Stuff dough balls, roll flat and cook on a pan for 3 minutes per side with ghee."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Chicken Biryani",
+   "aliases": [
+    "Biryani"
+   ],
+   "category": "rice",
+   "tags": [
+    "chicken",
+    "spicy",
+    "party"
+   ],
+   "spiceLevel": 2,
+   "description": "Layered basmati rice and spiced chicken steamed together, Karachi style.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Basmati rice",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Yoghurt",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Biryani masala",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ginger garlic paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry sliced onions until brown and marinate chicken with yoghurt, masala and paste for 1 hour.",
+    "Cook chicken with tomato for 25 minutes.",
+    "Par-boil rice for 6 minutes, layer over chicken and steam on low for 20 minutes."
+   ],
+   "kcalPerServing": 680
+  },
+  {
+   "name": "Chicken Pulao",
+   "aliases": [
+    "Yakhni Pulao"
+   ],
+   "category": "rice",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Fragrant rice cooked in spiced chicken stock.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 5,
+   "ingredients": [
+    {
+     "name": "Basmati rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cloves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ghee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil chicken with whole spices in 1.2 litres water for 25 minutes and strain the stock.",
+    "Fry onions golden in ghee, add chicken and rice.",
+    "Pour in stock, cover and cook for 15 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Chana Masala",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegan",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Chickpeas simmered in tomato-onion masala.",
+   "prepMin": 10,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chickpeas cooked",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garam masala",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Chilli powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onion until golden and add ginger and tomato.",
+    "Add spices and cook 10 minutes.",
+    "Add chickpeas and water and simmer for 20 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Palak Paneer",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "dairy"
+   ],
+   "spiceLevel": 1,
+   "description": "Soft cheese in spiced spinach purée.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Spinach",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paneer",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cream",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blanch spinach for 2 minutes and blend.",
+    "Fry onion, garlic and chilli, add spinach purée and simmer for 10 minutes.",
+    "Add paneer and cream and heat for 5 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Karahi Gosht",
+   "aliases": [
+    "Mutton Karahi"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "goat",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Goat meat wok-cooked with tomatoes, ginger and green chilli.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 5,
+   "ingredients": [
+    {
+     "name": "Goat meat",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green chilli",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 5,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry meat with garlic in oil for 10 minutes.",
+    "Add tomatoes and cook covered for 45 minutes until the meat is tender.",
+    "Finish with ginger, chilli and pepper for 5 minutes."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Paya",
+   "aliases": [
+    "Siri Paye"
+   ],
+   "category": "stew",
+   "tags": [
+    "goat",
+    "comfort"
+   ],
+   "spiceLevel": 2,
+   "description": "Slow-cooked trotters in spicy broth, a weekend breakfast speciality.",
+   "prepMin": 20,
+   "cookMin": 240,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Goat trotters",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger garlic paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli powder",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garam masala",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 3,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Clean trotters and boil for 10 minutes, discard the water.",
+    "Fry onion and paste, add spices and trotters.",
+    "Add 3 litres water and simmer for 4 hours until gelatinous."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Chapli Kebab",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "beef",
+    "spicy",
+    "street-food"
+   ],
+   "spiceLevel": 2,
+   "description": "Flat spiced minced beef patties from Peshawar, fried until crisp.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander seeds",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Pomegranate seeds dried",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix beef with chopped tomato, onion, crushed spices and egg.",
+    "Shape into flat patties.",
+    "Shallow-fry for 5 minutes per side."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Bihari Kebab",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "grill"
+   ],
+   "spiceLevel": 2,
+   "description": "Thin strips of beef marinated with papaya and spices, grilled on skewers.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef sirloin",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Raw papaya paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain yoghurt",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garam masala",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Mustard oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Slice the beef thinly across the grain and pound lightly.",
+    "Mix papaya, yoghurt, garlic, spices, salt and oil and marinate the beef 4 hours.",
+    "Thread onto skewers.",
+    "Grill over high heat 10 to 12 minutes, turning, brushing with oil.",
+    "Serve with onion and lemon."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Chicken Tikka",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "grill",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Yoghurt and spice marinated chicken grilled on skewers.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken thighs",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Plain yoghurt",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tikka masala",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger garlic paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Red chilli powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cut the chicken into large cubes and mix with yoghurt, masala, lemon, paste, chilli, oil and salt.",
+    "Marinate 3 hours in the fridge.",
+    "Thread onto skewers and heat the oven to 230C.",
+    "Roast 18 to 20 minutes turning once, until charred at the edges.",
+    "Serve with chutney and naan."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Malai Boti",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Creamy marinated chicken pieces grilled until tender.",
+   "prepMin": 20,
+   "cookMin": 18,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken breast",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Single cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain yoghurt",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Green chillies",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cream cheese",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Blend cream, yoghurt, cream cheese, chillies, garlic and pepper with salt.",
+    "Coat the cubed chicken and marinate 2 hours.",
+    "Skewer and grill over medium heat 15 to 18 minutes, turning every 5 minutes.",
+    "Rest 3 minutes and serve."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Reshmi Kebab",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "grill"
+   ],
+   "spiceLevel": 1,
+   "description": "Silky minced chicken kebabs enriched with cream and egg.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced chicken",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Single cream",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ginger garlic paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garam masala",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cashew nuts",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blend the cashews with the cream to a paste.",
+    "Mix with the mince, egg, paste, garam masala, coriander and salt and knead 3 minutes.",
+    "Chill 30 minutes, then mould around skewers.",
+    "Grill 12 to 15 minutes turning until cooked and lightly golden."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Sajji",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "festive",
+    "impressive"
+   ],
+   "spiceLevel": 1,
+   "description": "Balochi whole leg of lamb or chicken roasted with salt and spice over embers.",
+   "prepMin": 20,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb leg",
+     "amount": 2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coarse salt",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Raw papaya paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Pierce the lamb all over with a knife.",
+    "Rub with salt, pepper, cumin, papaya and crushed garlic and marinate overnight, 8 hours.",
+    "Roast at 170C for 2 hours 30 minutes, basting every 30 minutes.",
+    "Rest 15 minutes and carve; serve with rice."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Nargisi Kofta",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef",
+    "party"
+   ],
+   "spiceLevel": 1,
+   "description": "Egg-stuffed meatballs in a tomato curry.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 5,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Eggs boiled",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garam masala",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Wrap each boiled egg in seasoned mince.",
+    "Fry onion, tomato and spices into a gravy and simmer 10 minutes.",
+    "Add koftas and cook for 25 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Aloo Gosht",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 2,
+   "description": "Beef and potato curry, an everyday family dish.",
+   "prepMin": 15,
+   "cookMin": 70,
+   "servings": 5,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potato",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger garlic paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chilli powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown onion, add paste and beef and fry for 10 minutes.",
+    "Add tomato, spices and water and simmer for 40 minutes.",
+    "Add potatoes and cook for 20 minutes."
+   ],
+   "kcalPerServing": 540
+  },
+  {
+   "name": "Butter Chicken",
+   "aliases": [
+    "Murgh Makhani"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Tandoori chicken in a silky tomato-butter sauce.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato puree",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ginger garlic paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Kasuri methi",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garam masala",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Grill marinated chicken for 15 minutes.",
+    "Simmer tomato puree, butter and spices for 15 minutes.",
+    "Add chicken and cream and cook for 5 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Sarson Ka Saag",
+   "aliases": [
+    "Saag"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Slow-cooked mustard greens, served with makki di roti.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Mustard greens",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spinach",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cornmeal",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ginger",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green chilli",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ghee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Simmer chopped greens, ginger and chilli for 45 minutes.",
+    "Add cornmeal and mash to a rough purée, cook 10 minutes.",
+    "Top with ghee."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Makki Di Roti",
+   "aliases": [
+    "Cornmeal Flatbread"
+   ],
+   "category": "bread",
+   "tags": [
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Rustic cornmeal flatbread from Punjab.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Maize flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Warm water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ghee",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Knead flour, water and salt into a soft dough.",
+    "Pat into rounds and cook on a griddle for 3 minutes per side.",
+    "Brush with ghee."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Naan",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Leavened oven-baked bread.",
+   "prepMin": 90,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain yoghurt",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Instant yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Warm water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix the yeast, sugar and warm water and stand 10 minutes until foamy.",
+    "Knead with flour, yoghurt and salt for 8 minutes and let rise 1 hour.",
+    "Divide into 6 and roll into ovals.",
+    "Cook on a very hot pan or at 250C for 3 minutes per side until puffed and spotted.",
+    "Brush with butter."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Roti",
+   "aliases": [
+    "Chapati"
+   ],
+   "category": "bread",
+   "tags": [
+    "quick"
+   ],
+   "spiceLevel": 0,
+   "description": "Everyday unleavened wholemeal flatbread.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Wholemeal flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Warm water",
+     "amount": 220,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ghee",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Knead the flour, water and salt into a soft dough for 5 minutes and rest 15 minutes.",
+    "Divide into 8 balls and roll thin.",
+    "Cook each on a hot tawa 1 minute per side, then hold directly over flame until puffed.",
+    "Brush with ghee."
+   ],
+   "kcalPerServing": 160
+  },
+  {
+   "name": "Paratha",
+   "aliases": [
+    "Plain Paratha"
+   ],
+   "category": "bread",
+   "tags": [
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Layered flaky flatbread fried in ghee.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Wholemeal flour",
+     "amount": 350,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ghee",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead dough and rest for 20 minutes.",
+    "Roll, brush with ghee and fold into layers.",
+    "Fry in ghee for 3 minutes per side."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Halwa Puri Cholay",
+   "aliases": [
+    "Halwa Puri"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Sweet semolina halwa with puffed fried puri and spicy chickpeas, the classic weekend breakfast.",
+   "prepMin": 30,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Semolina",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ghee",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chickpeas cooked",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Toast semolina in ghee for 5 minutes, add sugar and 400 ml water and cook 10 minutes.",
+    "Knead flour into dough and deep-fry puris for 1 minute each.",
+    "Simmer chickpeas with spices for 15 minutes and serve all together."
+   ],
+   "kcalPerServing": 780
+  },
+  {
+   "name": "Anda Paratha Roll",
+   "aliases": [
+    "Egg Paratha Roll"
+   ],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "quick"
+   ],
+   "spiceLevel": 1,
+   "description": "Paratha wrapped around spiced fried egg.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Frozen paratha",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Green chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red onion",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tamarind chutney",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook the parathas on a hot pan 2 minutes per side.",
+    "Whisk eggs with chopped chilli, onion and salt.",
+    "Fry the egg mixture in oil 2 to 3 minutes until set and fold over.",
+    "Place the egg on the paratha, drizzle chutney and roll tightly."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Samosa",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "street-food",
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Crisp pastry triangles filled with spiced potato and peas.",
+   "prepMin": 40,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potato",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peas",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Cumin seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Coriander seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make a dough with flour, oil and water and rest for 20 minutes.",
+    "Mash cooked potato with peas and spices.",
+    "Fill triangles and deep-fry for 6 minutes until golden."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Pakora",
+   "aliases": [
+    "Pakoray"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Gram flour fritters of onion, potato and spinach.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Gram flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spinach",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Chilli powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Slice the onion, potato and spinach.",
+    "Mix with gram flour, spices, salt and about 150 ml water to a thick batter.",
+    "Heat oil to 175C.",
+    "Fry spoonfuls 4 to 5 minutes until golden and crisp; drain.",
+    "Serve hot with chutney."
+   ],
+   "kcalPerServing": 270
+  },
+  {
+   "name": "Dahi Bhalla",
+   "aliases": [
+    "Dahi Baray"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Soft lentil dumplings soaked in yoghurt with tamarind chutney.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Urad dal soaked",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yoghurt",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tamarind chutney",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grind dal to a paste and whip it.",
+    "Fry spoonfuls for 4 minutes.",
+    "Soak in warm water, squeeze and top with yoghurt, chutney and cumin."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Aloo Chaat",
+   "aliases": [
+    "Chaat"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegan",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Tangy spiced potato and chickpea snack.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cooked chickpeas",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chaat masala",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tamarind chutney",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil the potatoes 15 minutes, cool and cube.",
+    "Fry the cubes in a little oil 6 minutes until crisp, optional.",
+    "Toss with chickpeas, onion and chaat masala.",
+    "Add tamarind chutney, lemon juice and coriander and serve at once."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Gol Gappay",
+   "aliases": [
+    "Pani Puri"
+   ],
+   "category": "street",
+   "tags": [
+    "vegan",
+    "street-food"
+   ],
+   "spiceLevel": 2,
+   "description": "Hollow crisp shells filled with spiced tamarind water, potato and chickpeas.",
+   "prepMin": 30,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Puri shells",
+     "amount": 24,
+     "unit": "piece",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tamarind paste",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chaat masala",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Boiled potato",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cooked chickpeas",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Blend the mint, tamarind, chaat masala, black salt and 600 ml cold water; strain and chill 30 minutes.",
+    "Mash potato with chickpeas and a pinch of salt.",
+    "Crack the top of each shell and spoon in the filling.",
+    "Pour in the spiced water just before eating."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Gulab Jamun",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried milk-solid dumplings soaked in rose and cardamom syrup.",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Milk powder",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil sugar, water and cardamom for 8 minutes to make syrup.",
+    "Knead milk powder, flour and milk into balls and fry on low heat for 8 minutes.",
+    "Soak in warm syrup for 1 hour."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Kheer",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-cooked rice pudding with cardamom and nuts.",
+   "prepMin": 10,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Basmati rice",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Whole milk",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Green cardamom",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Almonds",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pistachios",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Wash the rice and soak 20 minutes.",
+    "Boil the milk, add the rice and cardamom and simmer on low 45 minutes, stirring often.",
+    "Add the sugar and cook 5 minutes more.",
+    "Garnish with sliced nuts and serve warm or chilled."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Gajar Ka Halwa",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Grated carrot slowly cooked in milk and ghee.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Carrots",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Whole milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ghee",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Green cardamom",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Almonds",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grate the carrots.",
+    "Simmer in the milk for 30 to 35 minutes, stirring, until the milk is absorbed.",
+    "Add the ghee and sugar and fry 15 minutes until the halwa darkens and leaves the pan.",
+    "Stir in cardamom, almonds and raisins and serve warm."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Jalebi",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp spirals of fermented batter dipped in saffron syrup.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yoghurt",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Saffron",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Ferment a batter of flour, yoghurt and water for 12 hours.",
+    "Boil syrup for 8 minutes.",
+    "Pipe spirals into hot oil, fry 2 minutes and dunk in syrup."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Shahi Tukda",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried bread slices soaked in saffron milk rabri.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "White bread",
+     "amount": 6,
+     "unit": "slice",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Milk",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ghee",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Pistachios",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Reduce milk with sugar and cardamom for 35 minutes.",
+    "Fry bread in ghee until golden.",
+    "Pour the rabri over the bread and top with nuts."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Kulfi",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Dense traditional frozen milk dessert with pistachio.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Milk",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Pistachios",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Condensed milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Reduce milk for 40 minutes to two thirds.",
+    "Add sugar, cardamom, condensed milk and nuts.",
+    "Freeze in moulds for 6 hours."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Sheer Khurma",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Eid vermicelli pudding with milk, dates and nuts.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Vermicelli",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dates",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Almonds",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ghee",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Toast vermicelli in ghee for 3 minutes.",
+    "Add milk and simmer 20 minutes.",
+    "Add dates, sugar and nuts and cook 5 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Lahori Fried Fish",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 2,
+   "description": "Spice-crusted fried fish from Lahore.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish fillets",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Gram flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carom seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Red chilli powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger garlic paste",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cut the fish into large pieces and rub with paste, chilli, carom, lemon juice and salt; rest 30 minutes.",
+    "Mix in the gram flour and a splash of water to coat.",
+    "Heat oil to 175C.",
+    "Fry 4 minutes per side until crisp and golden.",
+    "Serve with chutney and lemon."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Kabuli Pulao",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Rice with lamb, carrots and raisins in Afghan style, common in Peshawar.",
+   "prepMin": 20,
+   "cookMin": 70,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Basmati rice",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrot",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Raisins",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 80,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown onions and lamb in oil for 10 minutes and simmer with water for 40 minutes.",
+    "Fry julienned carrots and raisins.",
+    "Add rice and stock and cook covered 20 minutes, topping with carrots."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Daal Chawal",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Yellow lentils tempered with garlic and cumin, served with rice.",
+   "prepMin": 10,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Yellow lentils",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ghee",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Basmati rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil lentils with turmeric for 30 minutes until soft.",
+    "Fry cumin, garlic and onion in ghee for 5 minutes and pour over the lentils.",
+    "Serve with steamed rice."
+   ],
+   "kcalPerServing": 470
+  },
+  {
+   "name": "Nan Khatai",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Crumbly cardamom shortbread biscuits.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ghee",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Icing sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fine semolina",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ground cardamom",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Pistachios",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Beat the ghee and icing sugar 4 minutes until pale.",
+    "Mix in flour, semolina and cardamom to a soft dough.",
+    "Roll 12 balls, flatten slightly and press a pistachio on each.",
+    "Bake at 170C for 15 minutes until lightly golden and cool on the tray."
+   ],
+   "kcalPerServing": 150
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Doodh Patti Chai",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy",
+    "quick"
+   ],
+   "description": "Strong tea simmered with plenty of milk, a daily ritual.",
+   "prepMin": 2,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil water with the tea for 3 minutes.",
+    "Add milk and sugar and simmer for 5 minutes.",
+    "Strain."
+   ],
+   "kcalPerServing": 140,
+   "isHot": true
+  },
+  {
+   "name": "Rooh Afza Sharbat",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Rose-scented syrup drink, a Ramadan favourite.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Rooh Afza syrup",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cold water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice cubes",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Fresh mint",
+     "amount": 1,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Stir the syrup into the cold water.",
+    "Add lemon juice.",
+    "Fill glasses with ice and pour over.",
+    "Garnish with mint."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  },
+  {
+   "name": "Lassi",
+   "aliases": [
+    "Sweet Lassi"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Thick chilled yoghurt drink, served sweet or salted.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Plain yoghurt",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cold water",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ground cardamom",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ice cubes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Blend the yoghurt, water, sugar and cardamom for 1 minute until frothy.",
+    "Add ice and blend 15 seconds more.",
+    "Pour into tall glasses."
+   ],
+   "kcalPerServing": 180,
+   "isHot": false
+  },
+  {
+   "name": "Mango Lassi",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Yoghurt and mango blended smooth.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ripe mango pulp",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Plain yoghurt",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Whole milk",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ground cardamom",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Blend the mango, yoghurt, milk, sugar and cardamom 1 minute until smooth.",
+    "Taste and adjust the sweetness.",
+    "Chill 20 minutes and serve."
+   ],
+   "kcalPerServing": 210,
+   "isHot": false
+  },
+  {
+   "name": "Kashmiri Chai",
+   "aliases": [
+    "Noon Chai"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Pink salted tea with milk and cardamom.",
+   "prepMin": 5,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Gunpowder green tea",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Baking soda",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Whole milk",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Green cardamom",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Pistachios",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the tea in water with baking soda for 30 minutes, until deep red and reduced by half.",
+    "Add the milk and crushed cardamom and simmer 8 minutes.",
+    "Add salt and sieve into cups.",
+    "Top with crushed pistachios."
+   ],
+   "kcalPerServing": 120,
+   "isHot": true
+  },
+  {
+   "name": "Sugarcane Juice",
+   "aliases": [
+    "Ganne Ka Ras"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Freshly pressed sugarcane juice with lime and ginger.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Fresh sugarcane",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh ginger",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh mint",
+     "amount": 1,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice cubes",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Peel the cane and cut into pieces that fit a juicer.",
+    "Press the cane with the ginger.",
+    "Add lime juice and stir.",
+    "Serve over ice with mint."
+   ],
+   "kcalPerServing": 130,
+   "isHot": false
+  },
+  {
+   "name": "Falooda",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Rose milk with vermicelli, basil seeds and ice cream.",
+   "prepMin": 15,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Whole milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Rose syrup",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Falooda sev vermicelli",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Basil seeds",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vanilla ice cream",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Pistachios",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak the basil seeds in water 15 minutes.",
+    "Cook the sev in boiling water 5 minutes, drain and cool.",
+    "Layer syrup, basil seeds and sev in tall glasses.",
+    "Pour in cold milk and top with ice cream and chopped pistachios."
+   ],
+   "kcalPerServing": 380,
+   "isHot": false
+  },
+  {
+   "name": "Jaljeera",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 1,
+   "description": "Cumin-mint-tamarind summer cooler.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cumin seeds",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Fresh mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tamarind paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cold water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Dry roast the cumin 2 minutes and grind.",
+    "Blend the mint, tamarind, cumin, black salt, sugar and 200 ml water.",
+    "Strain into a jug with the lemon juice and remaining water.",
+    "Chill 30 minutes and serve over ice."
+   ],
+   "kcalPerServing": 50,
+   "isHot": false
+  }
+ ]
+}

@@ -60,11 +60,11 @@ function communityFromCatalog(countryId, e, drink) {
   if (total > 0 && total <= 30) tags.add('quick');
   const category = drink ? 'drink' : e.category || 'main';
   return {
-    id: `${countryId}-${drink ? 'cd' : 'c'}-${slug}`,
+    id: e.id || `${countryId}-${drink ? 'cd' : 'c'}-${slug}`,
     countryId, title: e.name, slug,
     emoji: drink ? (e.isHot ? '☕' : '🥤') : EMOJI[category] || '🍛',
-    difficulty: 'beginner', prepMin: e.prepMin || 0, cookMin: e.cookMin || 0, servings: e.servings || 2,
-    story: e.description || '', description: e.description || '', type: 'community', kind: drink ? 'drink' : 'food',
+    difficulty: e.difficulty || 'beginner', prepMin: e.prepMin || 0, cookMin: e.cookMin || 0, servings: e.servings || 2,
+    story: e.description || '', description: e.description || '', type: e.signature ? 'signature' : 'community', kind: drink ? 'drink' : 'food',
     category, tags: [...tags], aliases: e.aliases || [], spiceLevel: e.spiceLevel ?? (tags.has('spicy') ? 3 : 0),
     ingredients: (e.ingredients || []).map((i) => ({ ...i, key: slugify(i.name) })),
     steps: (e.steps || []).map((s, i) => ({ order: i + 1, instruction: s, chefInstruction: s, timerSec: parseTimerSec(s), tip: '' })),
@@ -91,7 +91,8 @@ async function main() {
   const countries = read('countries.json', []);
   const videos = read('videos.json', {});
   const trending = read('trending.json', {});
-  // Signature-only: unverified community drafts (tool/unverified_catalog) are never uploaded.
+  // Every dish of every country (assets/data/dishes.json, built by tool/build_dishes.py).
+  const dishes = read('dishes.json', []);
   const writes = []; // [collection, id, data]
   for (const c of countries) {
     const ckw = new Set();
@@ -105,6 +106,10 @@ async function main() {
       [p.name, ...(p.aliases || []), ...Object.values(p.nameTranslations || {})].forEach((t) => normalize(t).split(' ').filter(Boolean).forEach((w) => { for (let i = Math.min(3, w.length); i <= w.length; i++) kw.add(w.slice(0, i)); }));
       writes.push(['pantry', p.id, { ...p, searchKeywords: [...kw] }]);
     }
+  }
+  for (const e of dishes) {
+    const d = communityFromCatalog(e.countryId, e, e.drink);
+    writes.push([e.drink ? 'drinks' : 'recipes', d.id, finalize(d, e.drink ? 'drink' : 'food', videos)]);
   }
   for (const [loc, t] of Object.entries(trending)) writes.push(['trending', loc, t]);
 

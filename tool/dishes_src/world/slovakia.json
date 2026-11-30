@@ -1,0 +1,1028 @@
+{
+ "foods": [
+  {
+   "name": "Bryndzové Halušky",
+   "aliases": [
+    "Halusky"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort",
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Potato dumplings with sheep cheese bryndza and crispy bacon.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bryndza or feta",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Smoked bacon",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grate potatoes and mix with flour and salt into a batter.",
+    "Press into boiling water and cook for 4 minutes.",
+    "Toss with bryndza and top with fried bacon."
+   ],
+   "kcalPerServing": 650,
+   "signature": true
+  },
+  {
+   "name": "Kapustnica",
+   "aliases": [
+    "Sauerkraut Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "pork",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Christmas sauerkraut soup with sausage, dried mushrooms and smoked meat.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Sauerkraut",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Smoked sausage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Smoked ribs",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Dried mushrooms",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sour cream",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Simmer ribs and mushrooms 40 minutes.",
+    "Add sauerkraut and sausage; cook 40 minutes.",
+    "Finish with paprika and sour cream."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Pirohy",
+   "aliases": [
+    "Pierogi"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Dumplings filled with potato and cheese.",
+   "prepMin": 45,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bryndza",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make dough and rest 20 minutes.",
+    "Fill with mashed potato and cheese.",
+    "Boil 6 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Segedínsky Guláš",
+   "aliases": [
+    "Segedin Goulash"
+   ],
+   "category": "stew",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Pork and sauerkraut goulash finished with cream.",
+   "prepMin": 20,
+   "cookMin": 70,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork shoulder",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sauerkraut",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cream",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Brown pork and onion 10 minutes.",
+    "Add paprika, sauerkraut and 300 ml water; simmer 60 minutes.",
+    "Stir in cream."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Lokše",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Potato flatbreads with goose fat or poppy seeds.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Goose fat or butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil and mash potatoes.",
+    "Make dough and roll thin.",
+    "Griddle 2 minutes per side."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Strapačky",
+   "aliases": [
+    "Strapacky"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Potato noodles with sauerkraut and bacon.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potato dough noodles",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sauerkraut",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bacon",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil noodles 5 minutes.",
+    "Fry bacon and onion 8 minutes.",
+    "Toss with sauerkraut."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Zemiakové Placky",
+   "aliases": [
+    "Bramboráky"
+   ],
+   "category": "street",
+   "tags": [],
+   "spiceLevel": 0,
+   "description": "Garlicky potato pancakes.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Marjoram",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Grate potatoes and mix.",
+    "Fry flat patties 4 minutes per side.",
+    "Drain."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Vyprážaný Syr",
+   "aliases": [
+    "Fried Cheese"
+   ],
+   "category": "main",
+   "tags": [
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Breaded fried Edam or Oštiepok with tartar sauce.",
+   "prepMin": 10,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Edam cheese",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Flour",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Coat in flour, egg and crumbs.",
+    "Fry 3 minutes per side.",
+    "Serve with potatoes."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Kuracie Paprikáš",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken in paprika sauce with dumplings.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 900,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cream",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onions 8 minutes.",
+    "Add chicken, paprika and water; simmer 35 minutes.",
+    "Stir in cream."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Fazuľová Polievka",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Smoky bean soup.",
+   "prepMin": 15,
+   "cookMin": 80,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Smoked meat",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak beans.",
+    "Simmer 70 minutes.",
+    "Season."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Cesnaková Polievka",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "vegetarian"
+   ],
+   "spiceLevel": 1,
+   "description": "Garlic soup with croutons and cheese.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Garlic",
+     "amount": 8,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Stock",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bread",
+     "amount": 4,
+     "unit": "slice",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Simmer garlic and potato 20 minutes.",
+    "Blend.",
+    "Serve with croutons."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Držková Polievka",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Tripe soup with paprika.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Tripe",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer tripe 90 minutes.",
+    "Add paprika and thickening.",
+    "Cook 20 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Parené Buchty",
+   "aliases": [
+    "Steamed Buns"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert"
+   ],
+   "spiceLevel": 0,
+   "description": "Steamed sweet yeast buns with plum jam and poppy seed.",
+   "prepMin": 40,
+   "cookMin": 25,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plum jam",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Poppy seeds",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough, prove 1 hour.",
+    "Fill buns.",
+    "Steam 25 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Šúlance",
+   "aliases": [
+    "Sulance"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert"
+   ],
+   "spiceLevel": 0,
+   "description": "Potato finger dumplings with poppy seed and sugar.",
+   "prepMin": 25,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Poppy seeds",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix dough and roll fingers.",
+    "Boil 5 minutes.",
+    "Toss with butter, poppy seed and sugar."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Trdelník",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Rolled sweet dough baked over charcoal with sugar and walnuts.",
+   "prepMin": 40,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough; prove 1 hour.",
+    "Wrap round roller.",
+    "Bake 20 minutes at 200C."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Makovník",
+   "aliases": [
+    "Poppy Seed Roll"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet yeast roll with poppy seed filling.",
+   "prepMin": 40,
+   "cookMin": 40,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Poppy seeds",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough; prove 1 hour.",
+    "Roll with filling.",
+    "Bake 40 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Bratislavské Rožky",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Crescent pastries with walnut or poppy filling.",
+   "prepMin": 60,
+   "cookMin": 25,
+   "servings": 16,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make dough; rest 1 hour.",
+    "Fill and shape.",
+    "Bake 25 minutes."
+   ],
+   "kcalPerServing": 230
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Horúci Čaj",
+   "aliases": [
+    "Hot Tea"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Herbal tea with honey.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Tea bags",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil water.",
+    "Steep 5 minutes.",
+    "Sweeten."
+   ],
+   "kcalPerServing": 25,
+   "isHot": true
+  },
+  {
+   "name": "Bazový Sirup",
+   "aliases": [
+    "Elderflower Syrup"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Elderflower syrup drink.",
+   "prepMin": 15,
+   "cookMin": 5,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Elderflowers",
+     "amount": 20,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil sugar and water.",
+    "Steep flowers 24 hours.",
+    "Dilute."
+   ],
+   "kcalPerServing": 100,
+   "isHot": false
+  },
+  {
+   "name": "Malinovka",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Raspberry syrup soda.",
+   "prepMin": 3,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Raspberry syrup",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sparkling water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 0.5,
+     "unit": "cup",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Pour syrup.",
+    "Add water.",
+    "Stir."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  }
+ ]
+}

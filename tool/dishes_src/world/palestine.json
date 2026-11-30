@@ -1,0 +1,2557 @@
+{
+ "foods": [
+  {
+   "name": "Maqluba",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "chicken",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "The 'upside-down' pot of spiced rice, chicken and fried vegetables, flipped at the table.",
+   "prepMin": 30,
+   "cookMin": 70,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Basmati rice",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken pieces",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Aubergine, sliced",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cauliflower",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Baharat",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry aubergine and cauliflower in oil for 10 minutes.",
+    "Simmer chicken in 1 litre of water with baharat for 25 minutes.",
+    "Layer the chicken, vegetables and rice in the pot, add 600 ml of the broth, cook for 30 minutes.",
+    "Rest for 10 minutes, then flip onto a platter."
+   ],
+   "kcalPerServing": 610
+  },
+  {
+   "name": "Musakhan",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "baked",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Roast chicken piled on taboon bread with sumac, caramelised onions and olive oil.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onions",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sumac",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 6,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Taboon or flatbread",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Toasted pine nuts",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook onions in olive oil for 25 minutes until soft and golden, stir in sumac.",
+    "Rub chicken with oil and sumac and roast at 200C for 40 minutes.",
+    "Spread onions on the bread, top with chicken and pine nuts and bake for 10 minutes."
+   ],
+   "kcalPerServing": 640,
+   "signature": true
+  },
+  {
+   "name": "Maftoul",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "comfort",
+    "chicken"
+   ],
+   "spiceLevel": 0,
+   "description": "Hand-rolled Palestinian couscous with chicken, chickpeas and onions.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Maftoul pearl couscous",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken thighs",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chickpeas cooked",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Caraway seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Brown the chicken in oil 6 minutes with one sliced onion.",
+    "Add caraway, cinnamon, salt and 1 litre water and simmer 35 minutes.",
+    "Steam the maftoul over the broth or boil in it for 20 minutes until tender.",
+    "Add chickpeas for the last 5 minutes.",
+    "Serve the maftoul topped with chicken and broth."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Falafel",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "vegan",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Crisp fried chickpea fritters, best in warm pita with tahini.",
+   "prepMin": 25,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried chickpeas, soaked overnight",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ground cumin",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pulse chickpeas, onion, garlic, parsley and spices into a coarse paste.",
+    "Chill for 30 minutes and shape into balls.",
+    "Fry for 4 minutes until deep golden."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Knafeh Nabulsiya",
+   "aliases": [
+    "Kunafa"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert",
+    "dairy",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm, stretchy white cheese under crisp shredded pastry, soaked in syrup.",
+   "prepMin": 25,
+   "cookMin": 30,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Shredded kataifi pastry",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Akkawi or mozzarella cheese",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter, melted",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Rosewater",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer sugar and water for 10 minutes and add rosewater.",
+    "Mix pastry with butter and press half into a tray.",
+    "Cover with cheese and the remaining pastry.",
+    "Bake at 200C for 30 minutes and drench in syrup."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Mansaf",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "festive",
+    "impressive"
+   ],
+   "spiceLevel": 1,
+   "description": "Lamb cooked in fermented dried yoghurt sauce served over rice on flatbread.",
+   "prepMin": 30,
+   "cookMin": 120,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Lamb shoulder",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Jameed dried yoghurt",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pine nuts",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Almonds",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Shrak bread",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Ghee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Soak jameed overnight and blend smooth.",
+    "Simmer lamb in water for 60 minutes then add jameed and cook 45 minutes.",
+    "Cook rice with ghee, spread over bread with lamb and nuts."
+   ],
+   "kcalPerServing": 820
+  },
+  {
+   "name": "Mujaddara",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Lentils and rice topped with caramelised onions.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Brown lentils",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 80,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer lentils for 15 minutes.",
+    "Add rice, cumin and water and cook 20 minutes.",
+    "Fry onions slowly in oil for 25 minutes until dark and spread on top."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Waraq Enab",
+   "aliases": [
+    "Stuffed Grape Leaves"
+   ],
+   "category": "side",
+   "tags": [
+    "rice",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Grape leaves rolled around lemony rice.",
+   "prepMin": 60,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Grape leaves",
+     "amount": 40,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Rice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 80,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix rice, tomato, parsley, oil and salt.",
+    "Roll in leaves and pack in a pot.",
+    "Add lemon juice and water and simmer for 45 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Kousa Mahshi",
+   "aliases": [
+    "Stuffed Zucchini"
+   ],
+   "category": "main",
+   "tags": [
+    "rice",
+    "lamb"
+   ],
+   "spiceLevel": 0,
+   "description": "Courgettes stuffed with spiced rice and minced meat in tomato sauce.",
+   "prepMin": 40,
+   "cookMin": 50,
+   "servings": 5,
+   "ingredients": [
+    {
+     "name": "Courgettes",
+     "amount": 10,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced lamb",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Allspice",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato juice",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Core the courgettes.",
+    "Mix mince, rice, allspice and salt and fill.",
+    "Simmer in tomato juice for 45 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Sayadieh",
+   "aliases": [
+    "Fish and Rice"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood",
+    "rice"
+   ],
+   "spiceLevel": 1,
+   "description": "Spiced fish served over caramelised onion rice.",
+   "prepMin": 20,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 80,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pine nuts",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry fish seasoned with cumin for 4 minutes per side.",
+    "Brown onions deeply for 25 minutes and cook rice in the onion broth for 20 minutes.",
+    "Serve fish on top with pine nuts."
+   ],
+   "kcalPerServing": 600
+  },
+  {
+   "name": "Shakshuka Gazawiyya",
+   "aliases": [
+    "Gazan Shakshuka"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "spicy",
+    "vegetarian"
+   ],
+   "spiceLevel": 2,
+   "description": "Gaza-style eggs with tomato, dill, garlic and hot chilli in a clay pan.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Eggs",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 5,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green chillies",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Chop the tomatoes and crush the garlic with the chillies.",
+    "Heat oil and fry the garlic and chilli 1 minute.",
+    "Add the tomatoes and cook 10 minutes until thick.",
+    "Stir in dill, make 6 wells and break in the eggs.",
+    "Cover and cook 5 to 6 minutes until set; serve in the pan with bread."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Sumaqiyya",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "vegetarian",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Ramadan stew of sumac, tahini and chard.",
+   "prepMin": 30,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Tahini",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sumac",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "spices"
+    },
+    {
+     "name": "Beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Swiss chard",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak sumac in water and strain.",
+    "Mix tahini and flour with sumac water and cook for 20 minutes.",
+    "Add boiled beef and sautéed chard and simmer 30 minutes."
+   ],
+   "kcalPerServing": 460
+  },
+  {
+   "name": "Fatteh",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Toasted bread layered with chickpeas, garlic yoghurt and tahini.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pita bread",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Chickpeas cooked",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yoghurt",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tahini",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pine nuts",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Toast pita pieces in the oven for 8 minutes.",
+    "Layer with warm chickpeas, yoghurt-tahini-garlic sauce.",
+    "Top with pine nuts fried in butter."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Hummus",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Smooth chickpea and tahini dip.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cooked chickpeas",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tahini",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 1,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ice water",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Drain the chickpeas, keeping a little of the liquid.",
+    "Blend the tahini, lemon juice, garlic and salt 1 minute until pale.",
+    "Add the chickpeas, cumin and ice water and blend 3 minutes until very smooth.",
+    "Spoon into a bowl, make a swirl and top with oil."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Musabbaha",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm whole chickpeas in tahini and lemon sauce.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cooked chickpeas",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tahini",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Warm the chickpeas gently with a ladle of their liquid for 5 minutes.",
+    "Whisk the tahini, lemon juice, garlic, cumin and salt with a little water into a creamy sauce.",
+    "Crush some of the chickpeas roughly.",
+    "Stir the sauce in, top with oil and parsley."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Baba Ghanoush",
+   "aliases": [
+    "Mutabbal"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Smoky roasted aubergine mashed with tahini.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Aubergines",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tahini",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 1,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pomegranate seeds",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Prick the aubergines and roast at 220C for 40 minutes, turning once, until collapsed.",
+    "Cool 10 minutes, scoop out the flesh and drain 5 minutes.",
+    "Mix with tahini, lemon, crushed garlic and salt.",
+    "Top with oil and pomegranate seeds."
+   ],
+   "kcalPerServing": 170
+  },
+  {
+   "name": "Tabbouleh",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Finely chopped parsley salad with bulgur, tomato and lemon.",
+   "prepMin": 25,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flat-leaf parsley",
+     "amount": 3,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fine bulgur",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak the bulgur in the lemon juice 15 minutes.",
+    "Chop the parsley and mint finely and dice the tomatoes and spring onions.",
+    "Toss everything with the oil, salt and bulgur.",
+    "Rest 10 minutes before serving."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Fattoush",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp vegetable salad with fried pita and sumac.",
+   "prepMin": 15,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cucumbers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Radishes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Little gem lettuce",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pita bread",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Sumac",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Pomegranate molasses",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Tear the pita and bake at 200C for 8 minutes until crisp.",
+    "Chop the vegetables.",
+    "Whisk oil, molasses, sumac, lemon and salt.",
+    "Toss everything and add the pita at the last minute."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Arabic Salad",
+   "aliases": [
+    "Salatet Khiyar wa Banadoura"
+   ],
+   "category": "salad",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Diced cucumber and tomato with lemon and olive oil.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cucumbers",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Fresh mint",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Dice the cucumbers and tomatoes into 1 cm pieces.",
+    "Slice the onion thinly and soak 5 minutes.",
+    "Whisk lemon juice, oil and salt.",
+    "Toss all with the mint and serve at once."
+   ],
+   "kcalPerServing": 110
+  },
+  {
+   "name": "Kofta bi Tahini",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Baked beef kofta in tahini sauce with potatoes.",
+   "prepMin": 25,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tahini",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix mince with parsley, onion and spice and shape fingers.",
+    "Bake with potatoes at 200C for 25 minutes.",
+    "Pour over tahini-lemon sauce and bake 10 minutes."
+   ],
+   "kcalPerServing": 580
+  },
+  {
+   "name": "Mashawi",
+   "aliases": [
+    "Grilled Meat Platter"
+   ],
+   "category": "main",
+   "tags": [
+    "grill",
+    "beef",
+    "lamb"
+   ],
+   "spiceLevel": 1,
+   "description": "Charcoal-grilled lamb, kofta and chicken skewers with onions and tomatoes.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb cubes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chicken thighs",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sumac",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Season meats and skewer.",
+    "Grill for 15 minutes turning often with halved tomatoes.",
+    "Serve with sumac onions."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Shawarma Dajaj",
+   "aliases": [
+    "Chicken Shawarma"
+   ],
+   "category": "street",
+   "tags": [
+    "chicken",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Spiced marinated chicken wrapped with garlic sauce and pickles.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken thighs",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Yoghurt",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Allspice",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Pita",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Pickles",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate chicken in yoghurt, garlic and spices for 3 hours.",
+    "Roast at 220C for 25 minutes and slice.",
+    "Wrap in pita with pickles."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Za'atar Manakish",
+   "aliases": [
+    "Manakish"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "baked",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Flatbread topped with thyme and olive oil.",
+   "prepMin": 90,
+   "cookMin": 12,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Zaatar",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 80,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead dough and prove for 1 hour.",
+    "Roll into rounds and spread with zaatar-oil mixture.",
+    "Bake at 240C for 10 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Ka'ak bi Simsim",
+   "aliases": [
+    "Ka'ak"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Sesame bread ring sold across Jerusalem.",
+   "prepMin": 90,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Instant yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Warm water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sesame seeds",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix the yeast with water and sugar and stand 10 minutes.",
+    "Knead with flour, salt and oil 8 minutes and rise 1 hour.",
+    "Shape into long rings and brush with water.",
+    "Coat in sesame seeds and bake at 220C for 18 minutes until golden."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Falafel Sandwich",
+   "aliases": [
+    "Falafel Wrap"
+   ],
+   "category": "street",
+   "tags": [
+    "vegan",
+    "street-food",
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Falafel in pita with tahini, tomato and pickles.",
+   "prepMin": 15,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Falafel balls",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Pita bread",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Tahini",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pickled cucumbers",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry the falafel at 180C for 4 minutes until crisp.",
+    "Stir the tahini with lemon juice, salt and a little water.",
+    "Warm the pita and open it.",
+    "Fill with falafel, sliced tomato, pickles and parsley and drizzle tahini."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Ful Medames",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Mashed fava beans with olive oil, lemon, garlic and cumin.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cooked fava beans",
+     "amount": 2,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ground cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Heat the beans with their liquid and the garlic 10 minutes.",
+    "Mash roughly with a fork.",
+    "Stir in lemon juice, cumin and salt.",
+    "Serve topped with oil, diced tomato and parsley."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Labneh",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "vegetarian",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Strained yoghurt cheese with olive oil.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain yoghurt",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Zaatar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Fresh mint",
+     "amount": 1,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix the yoghurt with the salt.",
+    "Hang in a muslin cloth over a bowl in the fridge 24 hours.",
+    "Spread in a bowl, make a well and add oil.",
+    "Sprinkle with zaatar and mint."
+   ],
+   "kcalPerServing": 140
+  },
+  {
+   "name": "Qatayef",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Stuffed Ramadan pancakes filled with cheese or walnuts and dipped in syrup.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Warm water",
+     "amount": 350,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar syrup",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make a thin batter and cook small pancakes on one side only.",
+    "Fill with walnuts and pinch shut.",
+    "Fry for 3 minutes and dip in syrup."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Baklava",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Layered phyllo with nuts and syrup.",
+   "prepMin": 40,
+   "cookMin": 45,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Phyllo",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter melted",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Layer phyllo with butter and nut filling.",
+    "Bake at 180C for 45 minutes.",
+    "Pour cooled syrup over the hot baklava."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Awameh",
+   "aliases": [
+    "Luqaimat"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp fried dough balls soaked in syrup.",
+   "prepMin": 70,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Warm water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar syrup",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rest a loose batter for 1 hour.",
+    "Fry spoonfuls at 180C for 3 minutes.",
+    "Toss in syrup."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Ma'amoul",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Semolina cookies filled with dates or nuts for Eid.",
+   "prepMin": 60,
+   "cookMin": 25,
+   "servings": 20,
+   "ingredients": [
+    {
+     "name": "Semolina",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Plain flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dates paste",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Orange blossom water",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rub butter into semolina and flour and add water to form dough.",
+    "Fill with date paste and mould.",
+    "Bake at 180C for 20 minutes."
+   ],
+   "kcalPerServing": 160
+  },
+  {
+   "name": "Muhallabiya",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Milk pudding with rose water and pistachios.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Whole milk",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cornflour",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rose water",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pistachios",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Orange blossom water",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Dissolve the cornflour in 150 ml of the cold milk.",
+    "Heat the rest of the milk with sugar until hot.",
+    "Whisk in the cornflour mix and cook 10 minutes until thick.",
+    "Stir in rose and blossom waters, pour into 6 cups and chill 2 hours.",
+    "Top with pistachios."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Sfiha",
+   "aliases": [
+    "Sfeeha"
+   ],
+   "category": "snack",
+   "tags": [
+    "lamb",
+    "baked"
+   ],
+   "spiceLevel": 1,
+   "description": "Small open pies of spiced minced lamb.",
+   "prepMin": 90,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced lamb",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pomegranate molasses",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Prove a dough for 1 hour.",
+    "Mix lamb with tomato, onion and molasses and spread on rounds.",
+    "Bake at 230C for 15 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Qidra",
+   "aliases": [
+    "Hebron Lamb and Rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "lamb",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Hebron specialty of lamb with chickpeas and rice slowly cooked in a clay pot.",
+   "prepMin": 30,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chickpeas cooked",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Allspice",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Ghee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Brown lamb in ghee and add spices and 1 litre water.",
+    "Simmer 90 minutes.",
+    "Add chickpeas and rice and cook covered for 25 minutes."
+   ],
+   "kcalPerServing": 780
+  },
+  {
+   "name": "Freekeh Chicken",
+   "aliases": [
+    "Freekeh"
+   ],
+   "category": "rice",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Smoky green wheat cooked with chicken.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cracked freekeh",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken thighs",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Allspice",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Pine nuts",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown the chicken and onion in butter 8 minutes.",
+    "Add allspice, salt and water and simmer 20 minutes.",
+    "Add the rinsed freekeh and cook 25 minutes until tender and the liquid is absorbed.",
+    "Toast the pine nuts 2 minutes and scatter over."
+   ],
+   "kcalPerServing": 520
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Tamarind Drink",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "quick"
+   ],
+   "description": "Sweet-sour chilled tamarind drink, popular in Ramadan.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Tamarind block",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rosewater",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak tamarind in 500 ml hot water for 30 minutes, then mash and strain.",
+    "Boil with sugar for 5 minutes.",
+    "Add remaining water and rosewater and chill."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  },
+  {
+   "name": "Sage Tea",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "quick"
+   ],
+   "description": "Aromatic hot tea of fresh sage leaves with a little honey.",
+   "prepMin": 2,
+   "cookMin": 8,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Fresh sage leaves",
+     "amount": 10,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Bring the water to the boil.",
+    "Add the sage and steep 5 minutes.",
+    "Strain into cups, stir in honey and add lemon."
+   ],
+   "kcalPerServing": 30,
+   "isHot": true
+  },
+  {
+   "name": "Qamar al-Din",
+   "aliases": [
+    "Apricot Drink"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled apricot paste drink, a Ramadan favourite.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Apricot paste sheet",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Orange blossom water",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Tear the sheet into pieces.",
+    "Soak in the warm water 1 hour.",
+    "Blend until smooth with the sugar and blossom water.",
+    "Chill 2 hours and serve over ice."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  },
+  {
+   "name": "Arabic Coffee",
+   "aliases": [
+    "Qahwa Sada"
+   ],
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Cardamom-spiced bitter coffee served in small cups.",
+   "prepMin": 3,
+   "cookMin": 8,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lightly roasted ground coffee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cardamom pods",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Saffron",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Bring the water and crushed cardamom to a boil.",
+    "Add the coffee, stir and bring back to the boil twice, 5 minutes total.",
+    "Rest 2 minutes and pour gently into small cups."
+   ],
+   "kcalPerServing": 5,
+   "isHot": true
+  },
+  {
+   "name": "Jallab",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Date, grape molasses and rose water drink with pine nuts.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Jallab syrup",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cold water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Pine nuts",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Crushed ice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Rose water",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Stir the syrup into the cold water with the rose water.",
+    "Fill glasses with crushed ice.",
+    "Pour the drink over and top with pine nuts and raisins."
+   ],
+   "kcalPerServing": 150,
+   "isHot": false
+  },
+  {
+   "name": "Limonana",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Frozen blended lemon and mint.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Lemons",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Fresh mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Ice cubes",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Squeeze the lemons.",
+    "Blend the juice with mint, sugar and water for 30 seconds.",
+    "Add ice and blend 20 seconds until slushy.",
+    "Strain if desired and serve."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Carob Drink",
+   "aliases": [
+    "Kharoub"
+   ],
+   "category": "drink",
+   "tags": [
+    "cold-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled sweet carob syrup drink.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Carob syrup",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cold water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice cubes",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Stir the syrup into the water.",
+    "Add the lemon juice.",
+    "Serve over ice."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Anise Tea",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Hot aniseed infusion.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Aniseed",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the water with aniseed and cinnamon 5 minutes.",
+    "Steep off the heat 3 minutes.",
+    "Strain and sweeten."
+   ],
+   "kcalPerServing": 40,
+   "isHot": true
+  }
+ ]
+}

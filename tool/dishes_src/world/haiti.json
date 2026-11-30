@@ -1,0 +1,1257 @@
+{
+ "foods": [
+  {
+   "name": "Griot",
+   "aliases": [
+    "Haitian Fried Pork"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "fried",
+    "festive"
+   ],
+   "spiceLevel": 2,
+   "description": "Pork shoulder marinated in sour orange and epis, simmered then fried until crisp.",
+   "prepMin": 30,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pork shoulder",
+     "amount": 1.2,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sour orange or lime juice",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Epis",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate pork with citrus, epis and thyme overnight.",
+    "Simmer with 500 ml water 60 minutes until tender.",
+    "Fry the cubes in hot oil 10 minutes.",
+    "Serve with pikliz."
+   ],
+   "kcalPerServing": 620,
+   "signature": true
+  },
+  {
+   "name": "Diri ak Djon Djon",
+   "aliases": [
+    "Black Mushroom Rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegetarian",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice cooked in the dark broth of dried djon djon mushrooms.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Djon djon mushrooms",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Long-grain rice",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Green peas",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer mushrooms in 800 ml water 15 minutes and strain.",
+    "Fry garlic in oil 2 minutes.",
+    "Add rice, peas, thyme and the black liquid.",
+    "Cover and cook 25 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Soup Joumou",
+   "aliases": [
+    "Haitian Pumpkin Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "beef",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Independence Day soup of pumpkin, beef, vegetables and pasta.",
+   "prepMin": 30,
+   "cookMin": 120,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Kabocha squash",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pasta",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Epis",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer beef with epis in 2.5 litres water 60 minutes.",
+    "Boil squash separately 20 minutes and blend.",
+    "Add squash, vegetables and cook 25 minutes.",
+    "Add pasta 10 minutes."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Pikliz",
+   "aliases": [
+    "Haitian Pikliz"
+   ],
+   "category": "salad",
+   "tags": [
+    "spicy",
+    "vegan"
+   ],
+   "spiceLevel": 3,
+   "description": "Fiery pickled cabbage and carrot relish with scotch bonnet.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Cabbage",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cloves",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Shred vegetables and pepper.",
+    "Pack into a jar with cloves.",
+    "Cover with vinegar and lime juice.",
+    "Pickle 3 days."
+   ],
+   "kcalPerServing": 40
+  },
+  {
+   "name": "Accra",
+   "aliases": [
+    "Malanga Fritters"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "vegan",
+    "street-food"
+   ],
+   "spiceLevel": 2,
+   "description": "Fried malanga fritters with garlic and pepper.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Grated malanga",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 0.5,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Peel and finely grate the malanga and squeeze out excess liquid.",
+    "Mix with crushed garlic, chopped pepper, parsley and salt.",
+    "Heat the oil to 180C.",
+    "Fry spoonfuls for 4 minutes per side until golden."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Diri Kole ak Pwa",
+   "aliases": [
+    "Rice and Beans"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Rice cooked with red beans.",
+   "prepMin": 10,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Red beans",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer beans 40 minutes.",
+    "Add rice and thyme.",
+    "Cook covered 20 minutes."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Legim",
+   "aliases": [
+    "Haitian Vegetable Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Beef and vegetable stew.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Aubergine",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spinach",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer beef 30 minutes.",
+    "Add vegetables 25 minutes.",
+    "Mash lightly."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Poulet Creole",
+   "aliases": [
+    "Creole Chicken"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "spicy"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken in tomato sauce.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Peppers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Epis",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate in epis.",
+    "Brown 10 minutes.",
+    "Add rest and 200 ml water.",
+    "Simmer 35 minutes."
+   ],
+   "kcalPerServing": 460
+  },
+  {
+   "name": "Tasso",
+   "aliases": [
+    "Fried Goat Tasso"
+   ],
+   "category": "main",
+   "tags": [
+    "goat",
+    "fried"
+   ],
+   "spiceLevel": 2,
+   "description": "Marinated goat simmered then fried.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Goat",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Limes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Epis",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Marinate overnight.",
+    "Simmer 70 minutes.",
+    "Fry 10 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Bouyon",
+   "aliases": [
+    "Haitian Bouillon"
+   ],
+   "category": "soup",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Beef bouillon with provisions.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Plantain",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Malanga",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer beef 50 minutes.",
+    "Add vegetables 30 minutes.",
+    "Season."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Bannann Peze",
+   "aliases": [
+    "Fried Plantains"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Twice-fried green plantains.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green plantains",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry slices 3 minutes.",
+    "Smash flat.",
+    "Fry again 3 minutes and salt."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Mayi Moulen",
+   "aliases": [
+    "Cornmeal with Beans"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Cornmeal porridge with bean sauce.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Black beans",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook cornmeal in water 25 minutes.",
+    "Warm beans 5 minutes.",
+    "Serve together."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Labouyi",
+   "aliases": [
+    "Haitian Porridge"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Spiced sweet porridge.",
+   "prepMin": 5,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 750,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk cornmeal into water.",
+    "Simmer with milk and spices 25 minutes.",
+    "Sweeten."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Pate Kode",
+   "aliases": [
+    "Pate Kode"
+   ],
+   "category": "snack",
+   "tags": [
+    "baked",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Filled flaky pastries.",
+   "prepMin": 40,
+   "cookMin": 25,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Puff pastry",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Smoked herring",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry herring and onion 5 minutes.",
+    "Fill pastry.",
+    "Bake at 200C 25 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Lambi",
+   "aliases": [
+    "Haitian Conch Stew"
+   ],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Conch in Creole sauce.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Conch",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Peppers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Epis",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Pound the conch and boil it for 40 minutes until tender.",
+    "Fry the epis, peppers and tomato paste in a pan for 5 minutes.",
+    "Add the conch and 200 ml water and simmer for 20 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Marinad",
+   "aliases": [
+    "Marinad"
+   ],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 2,
+   "description": "Spiced fried dough balls.",
+   "prepMin": 30,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Epis",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix the flour with epis, chopped scotch bonnet, salt and about 150 ml water into a thick batter.",
+    "Rest for 15 minutes.",
+    "Heat the oil to 180C.",
+    "Drop spoonfuls and fry for 4 minutes until golden."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Lalo",
+   "aliases": [
+    "Jute Leaf Stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Jute leaf stew with crab.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Jute leaves",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Crab",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Pork",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    }
+   ],
+   "steps": [
+    "Simmer the diced pork in 600 ml water for 20 minutes.",
+    "Add the chopped jute leaves and crab.",
+    "Cook for 30 minutes, stirring now and then, until thick."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Poisson Gros Sel",
+   "aliases": [
+    "Salted Fish"
+   ],
+   "category": "main",
+   "tags": [
+    "fish"
+   ],
+   "spiceLevel": 1,
+   "description": "Fish in sauce.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fish",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Peppers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Epis",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Rub the fish with coarse salt and lime juice.",
+    "Fry the fish for 10 minutes until golden.",
+    "Simmer the peppers, epis, vinegar and 100 ml water 10 minutes and pour over the fish.",
+    "Cook together for 10 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Dous Makos",
+   "aliases": [
+    "Haitian Milk Fudge"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet milk fudge.",
+   "prepMin": 5,
+   "cookMin": 60,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Condensed milk",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vanilla",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Pour the condensed milk into a heavy pan with the sugar.",
+    "Cook on low heat for 40 minutes, stirring constantly, until thick and fudgy.",
+    "Stir in the vanilla and pour into a greased tray.",
+    "Cool for 30 minutes and cut into squares."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Pen Patat",
+   "aliases": [
+    "Sweet Potato Pudding"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet potato cake.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Sweet potatoes",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Peel and finely mash the sweet potatoes.",
+    "Mix with the coconut milk and sugar into a thick batter.",
+    "Pour into a greased tin.",
+    "Bake at 180C for 60 minutes until set."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Tablet Pistach",
+   "aliases": [
+    "Peanut Brittle"
+   ],
+   "category": "dessert",
+   "tags": [
+    "vegan",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Peanut brittle.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Peanuts",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook sugar until golden.",
+    "Add nuts.",
+    "Cool."
+   ],
+   "kcalPerServing": 160
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Akasan",
+   "aliases": [
+    "Akasan"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm cornmeal drink with milk, cinnamon and vanilla.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 700,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vanilla",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk cornmeal with cold water.",
+    "Simmer with milk and spices 15 minutes, stirring.",
+    "Sweeten."
+   ],
+   "kcalPerServing": 240,
+   "isHot": true
+  },
+  {
+   "name": "Jus de Citronnelle",
+   "aliases": [
+    "Lemongrass Drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled lemongrass infusion.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lemongrass",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil lemongrass 10 minutes.",
+    "Add sugar and lime.",
+    "Chill."
+   ],
+   "kcalPerServing": 60,
+   "isHot": false
+  },
+  {
+   "name": "Chokola Peyi",
+   "aliases": [
+    "Haitian Hot Chocolate"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Spiced cocoa drink.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cocoa ball",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cinnamon stick",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Grate the cocoa ball into the milk in a saucepan.",
+    "Add cinnamon and nutmeg and simmer for 12 minutes, whisking now and then.",
+    "Strain and serve hot."
+   ],
+   "kcalPerServing": 220,
+   "isHot": true
+  },
+  {
+   "name": "Jus de Corossol",
+   "aliases": [
+    "Soursop Juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Creamy soursop juice.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Soursop",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Remove the black seeds from the soursop pulp.",
+    "Blend the pulp with the water and sugar for 1 minute.",
+    "Strain and chill for 1 hour."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  }
+ ]
+}

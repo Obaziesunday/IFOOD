@@ -2,7 +2,7 @@
 """Validate world-country files written for PRD v3.0.
 
 Usage: python3 tool/validate_world.py <batch.json>   (list of [iso2, name, id])
-Checks tool/world_meta/<id>.json and assets/data/catalog/<id>.json for each country.
+Checks tool/world_meta/<id>.json and tool/dishes_src/world/<id>.json for each country.
 """
 import json, os, re, sys
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
@@ -18,7 +18,7 @@ def num(v): return isinstance(v,(int,float)) and not isinstance(v,bool)
 
 def check(iso, name, cid):
     mp = os.path.join(ROOT,'tool','world_meta',f'{cid}.json')
-    cp = os.path.join(ROOT,'assets','data','catalog',f'{cid}.json')
+    cp = os.path.join(ROOT,'tool','dishes_src','world',f'{cid}.json')
     for p in (mp,cp):
         if not os.path.exists(p): err(cid, f'missing {os.path.relpath(p, ROOT)}'); return
     try: m = json.load(open(mp,encoding='utf-8')); c = json.load(open(cp,encoding='utf-8'))
@@ -32,7 +32,9 @@ def check(iso, name, cid):
     nt = m.get('nameTranslations') or {}
     for l in LANGS:
         if not nt.get(l): err(cid,f'meta.nameTranslations.{l}')
-    for kind, mn in (('foods',4),('drinks',2)):
+    sig=[f for f in c.get('foods',[]) if f.get('signature') is True]
+    if len(sig)!=1: err(cid,f'exactly one food needs "signature": true (found {len(sig)})')
+    for kind, mn in (('foods',1),('drinks',0)):
         lst = c.get(kind) or []
         if len(lst) < mn: err(cid, f'{kind}: {len(lst)} < {mn}')
         names=set()
@@ -47,12 +49,12 @@ def check(iso, name, cid):
             if kind=='foods' and d.get('category') not in CATS: err(w,'bad category')
             if kind=='drinks' and not isinstance(d.get('isHot'),bool): err(w,'isHot bool')
             ings=d.get('ingredients',[])
-            if not (3<=len(ings)<=12): err(w,'ingredients 3-12')
+            if not (2<=len(ings)<=12): err(w,'ingredients 2-12')
             for ing in ings:
                 if ing.get('unit') not in UNITS or ing.get('aisle') not in AISLES or not num(ing.get('amount')) or not ing.get('name'):
                     err(w,f'bad ingredient {ing}')
             st=d.get('steps',[])
-            if not (2<=len(st)<=8) or not all(isinstance(s,str) and s for s in st): err(w,'steps 2-8 strings')
+            if not ((1 if kind=='drinks' else 2)<=len(st)<=8) or not all(isinstance(s,str) and s for s in st): err(w,'steps: foods 2-8, drinks 1-8')
 
 batch = json.load(open(sys.argv[1]))
 for iso,name,cid in batch: check(iso,name,cid)

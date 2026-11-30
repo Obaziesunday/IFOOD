@@ -1,0 +1,949 @@
+{
+ "foods": [
+  {
+   "name": "Cachupa",
+   "aliases": [
+    "Cachupa rica",
+    "Katchupa"
+   ],
+   "category": "stew",
+   "tags": [
+    "comfort",
+    "pork",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Cape Verde's national slow-cooked stew of hominy corn, beans, pork, sausage and cassava.",
+   "prepMin": 30,
+   "cookMin": 180,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Dried hominy corn",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Kidney beans",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork belly",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chouriço sausage",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Sweet potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cassava",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak corn and beans overnight.",
+    "Boil with the pork for 90 minutes until corn is soft.",
+    "Add sausage, cassava, sweet potato, cabbage and onion and simmer for 60 minutes until thick and the corn is tender."
+   ],
+   "kcalPerServing": 620,
+   "signature": true
+  },
+  {
+   "name": "Cachupa Refogada",
+   "aliases": [
+    "Fried cachupa"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "comfort",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Leftover cachupa pan-fried with onion and topped with a fried egg, a classic breakfast.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Leftover cachupa",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion and garlic in oil for 4 minutes.",
+    "Add cachupa and fry for 8 minutes until crusty.",
+    "Fry eggs for 3 minutes and serve on top."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Pastel com Diabo Dentro",
+   "aliases": [
+    "Pastel de atum",
+    "Tuna pastry"
+   ],
+   "category": "snack",
+   "tags": [
+    "fish",
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Crisp fried turnovers filled with spiced tuna, onion and tomato.",
+   "prepMin": 40,
+   "cookMin": 20,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Tuna in oil",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make a dough with flour, a pinch of salt and 150 ml warm water and rest for 20 minutes.",
+    "Cook onion, garlic, tomato, chilli and tuna for 10 minutes.",
+    "Roll out circles, fill, seal and fry for 3 minutes per side."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Jagacida",
+   "aliases": [
+    "Jagasida",
+    "Jag"
+   ],
+   "category": "rice",
+   "tags": [
+    "comfort",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice and beans cooked together with onion, tomato and sometimes sausage, a daily one-pot dish.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cooked beans",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chouriço sausage",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    }
+   ],
+   "steps": [
+    "Fry onion, garlic and tomato in oil for 6 minutes.",
+    "Add sausage, beans and rice with 600 ml water.",
+    "Simmer covered for 20 minutes."
+   ],
+   "kcalPerServing": 450
+  },
+  {
+   "name": "Grilled Tuna",
+   "aliases": [
+    "Atum grelhado"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "grill",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh tuna steaks marinated in garlic and lemon and grilled, served with boiled cassava or rice.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tuna steaks",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Marinate tuna in garlic, lemon, oil and salt for 20 minutes.",
+    "Grill for 3 minutes per side.",
+    "Serve with boiled sweet potato."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Caldo de Peixe",
+   "aliases": [
+    "Fish soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "fish",
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Cape Verdean fish soup with cassava, sweet potato and a squeeze of lime.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Cassava",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet potato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soften onion, garlic and tomato in oil for 5 minutes.",
+    "Add roots and 1.2 litres water and simmer for 15 minutes.",
+    "Add fish and cook for 10 minutes then finish with lime juice."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Canja de Galinha",
+   "aliases": [
+    "Chicken rice soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "chicken",
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Light chicken and rice soup with lemon, served to the sick and at celebrations.",
+   "prepMin": 10,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer the chicken with onion and carrot in 1.5 litres water for 30 minutes.",
+    "Add rice and cook for 15 minutes.",
+    "Shred the chicken back in and finish with lemon juice."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Cuscuz de Milho",
+   "aliases": [
+    "Cuscuz",
+    "Cape Verdean cornmeal cake"
+   ],
+   "category": "breakfast",
+   "tags": [
+    "sweet",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Steamed cornmeal cake sweetened with sugar and served with milk or butter for breakfast.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Butter",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix cornmeal with salt, sugar and warm water.",
+    "Steam in a perforated pot for 25 minutes.",
+    "Serve with butter or hot milk."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Xerém",
+   "aliases": [
+    "Xerem"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Coarse stone-ground cornmeal cooked with pork or fish into a thick porridge.",
+   "prepMin": 10,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Coarse cornmeal",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bay leaf",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Simmer pork with onion, garlic and bay for 25 minutes.",
+    "Stir in cornmeal and 800 ml water.",
+    "Cook for 30 minutes, stirring, until soft."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Feijoada à Cabo-Verdiana",
+   "aliases": [
+    "Cape Verdean feijoada"
+   ],
+   "category": "stew",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Bean stew with pork, sausage and cabbage, cousin of the Portuguese feijoada.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Kidney beans",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork ribs",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Chouriço sausage",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak beans overnight and simmer for 60 minutes.",
+    "Add pork, sausage, onion and garlic and simmer for 45 minutes.",
+    "Add cabbage and cook for 15 minutes."
+   ],
+   "kcalPerServing": 650
+  },
+  {
+   "name": "Lagosta Grelhada",
+   "aliases": [
+    "Grilled lobster"
+   ],
+   "category": "main",
+   "tags": [
+    "seafood",
+    "grill",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Spiny lobster from Sal and Boa Vista grilled with garlic butter.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Spiny lobster",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "fish"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Halve the lobsters.",
+    "Brush with garlic butter.",
+    "Grill for 12 minutes and serve with lemon."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Bolo de Mandioca",
+   "aliases": [
+    "Cassava cake"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Moist grated cassava cake with coconut and sugar.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Grated cassava",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix all ingredients into a batter.",
+    "Pour into a greased tin.",
+    "Bake at 180C for 45 minutes."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Doce de Papaia",
+   "aliases": [
+    "Papaya jam"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-cooked papaya jam, served with fresh cheese.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Green papaya",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Grate the papaya.",
+    "Simmer with sugar, lemon and cinnamon for 40 minutes until thick.",
+    "Cool and jar."
+   ],
+   "kcalPerServing": 170
+  },
+  {
+   "name": "Queijo de Cabra com Doce",
+   "aliases": [
+    "Goat cheese with jam"
+   ],
+   "category": "snack",
+   "tags": [
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh goat cheese from Santo Antão served with papaya jam.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Fresh goat cheese",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Papaya jam",
+     "amount": 4,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Crackers",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Slice the cheese.",
+    "Top with jam.",
+    "Serve with crackers."
+   ],
+   "kcalPerServing": 240
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Cabo Verdean Coffee",
+   "aliases": [
+    "Café de Fogo"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong coffee from the volcanic island of Fogo.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "isHot": true,
+   "ingredients": [
+    {
+     "name": "Ground coffee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil water.",
+    "Add coffee and simmer for 3 minutes.",
+    "Settle and sweeten."
+   ],
+   "kcalPerServing": 60
+  },
+  {
+   "name": "Sugarcane Juice",
+   "aliases": [
+    "Caldo de cana"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh pressed sugarcane juice with a squeeze of lime.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Sugarcane stalks",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Peel and press the stalks.",
+    "Add lime juice.",
+    "Serve over ice."
+   ],
+   "kcalPerServing": 140
+  },
+  {
+   "name": "Mango Juice",
+   "aliases": [
+    "Sumo de manga"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "sweet",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Blended ripe mango with water and sugar.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "isHot": false,
+   "ingredients": [
+    {
+     "name": "Ripe mangoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Peel and blend mango with water and sugar.",
+    "Strain.",
+    "Chill 30 minutes."
+   ],
+   "kcalPerServing": 120
+  }
+ ]
+}

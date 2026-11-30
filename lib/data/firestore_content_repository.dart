@@ -91,8 +91,8 @@ class FirestoreContentRepository extends ContentRepository {
 
   Recipe _toRecipe(DocumentSnapshot<Map<String, dynamic>> d) => Recipe.fromJson({...d.data()!, 'id': d.id});
 
-  /// Signature-only rule: anything not marked `type: signature` is never shown.
-  static bool _publishable(Recipe r) => r.isSignature;
+  /// Every published dish ships (Signature and the rest of each country's dishes).
+  static bool _publishable(Recipe r) => true;
 
   @override
   Future<PageResult<Recipe>> recipes(RecipeQuery q, {Object? cursor, int limit = kPageSize}) async {

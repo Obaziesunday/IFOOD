@@ -1,0 +1,1180 @@
+{
+ "foods": [
+  {
+   "name": "Plov",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "lamb",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Uzbek national pilaf.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry onion and meat 15 minutes.",
+    "Add carrots 10 minutes.",
+    "Add rice and water, steam 40 minutes."
+   ],
+   "kcalPerServing": 700,
+   "signature": true
+  },
+  {
+   "name": "Samsa",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "baked",
+    "lamb"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked meat pastries.",
+   "prepMin": 40,
+   "cookMin": 35,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Puff pastry",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Lamb",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix filling.",
+    "Fold into triangles.",
+    "Bake 35 minutes at 200C."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Lagman",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "beef",
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Hand-pulled noodles in beef broth.",
+   "prepMin": 25,
+   "cookMin": 60,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Noodles",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Peppers",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown beef 10 minutes.",
+    "Add veg and water 40 minutes.",
+    "Boil noodles 6 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Manti",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Steamed dumplings.",
+   "prepMin": 45,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Make dough.",
+    "Fill.",
+    "Steam 45 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Shashlik",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "grill"
+   ],
+   "spiceLevel": 0,
+   "description": "Marinated skewered lamb grilled over charcoal with onions.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cube the lamb and marinate with sliced onions, vinegar, salt and cumin 2 hours.",
+    "Thread onto skewers.",
+    "Grill over hot coals 12 minutes, turning every 3 minutes."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Mastava",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice and vegetable soup with lamb.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown lamb with onion 10 minutes.",
+    "Add vegetables and 1.5 litres of water, simmer 25 minutes.",
+    "Add rice and cook 15 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Shurpa",
+   "aliases": [
+    "Shorpo"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "lamb"
+   ],
+   "spiceLevel": 0,
+   "description": "Lamb and vegetable broth with large chunks.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb on bone",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer lamb in 2 litres of water 60 minutes, skimming.",
+    "Add whole vegetables and cook 25 minutes.",
+    "Serve with dill."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Naryn",
+   "aliases": [
+    "Norin"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 0,
+   "description": "Hand-cut noodles with boiled horse or beef and onion broth.",
+   "prepMin": 30,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil beef 80 minutes.",
+    "Roll dough thin, cut into diamonds, and boil in the broth 5 minutes.",
+    "Slice meat, top with sliced onions and pepper."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Chuchvara",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "lamb"
+   ],
+   "spiceLevel": 0,
+   "description": "Tiny boiled dumplings served in broth.",
+   "prepMin": 50,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 350,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced lamb",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Make dough from flour, egg, water and salt; rest 20 minutes.",
+    "Fill small squares with spiced lamb and fold.",
+    "Boil in broth 8 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Kabob Uzbek",
+   "aliases": [
+    "Lula Kebab"
+   ],
+   "category": "main",
+   "tags": [
+    "grill",
+    "lamb"
+   ],
+   "spiceLevel": 1,
+   "description": "Minced lamb kebabs grilled on skewers.",
+   "prepMin": 20,
+   "cookMin": 12,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Minced lamb",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix and knead meat with onion and spices 5 minutes.",
+    "Shape on skewers.",
+    "Grill 10 minutes turning."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Tandir Kabob",
+   "aliases": [
+    "Tandoor Lamb"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "grill"
+   ],
+   "spiceLevel": 0,
+   "description": "Lamb roasted slowly in tandoor-style oven.",
+   "prepMin": 20,
+   "cookMin": 150,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb leg",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Rub lamb with salt and cumin; marinate 4 hours.",
+    "Roast at 160C for 150 minutes basting every 30 minutes.",
+    "Rest 15 minutes and serve with onions."
+   ],
+   "kcalPerServing": 620
+  },
+  {
+   "name": "Dolma Uzbek",
+   "aliases": [
+    "Dolma"
+   ],
+   "category": "main",
+   "tags": [
+    "lamb"
+   ],
+   "spiceLevel": 0,
+   "description": "Grape leaves stuffed with lamb and rice.",
+   "prepMin": 40,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Grape leaves",
+     "amount": 40,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced lamb",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix lamb, rice, onion and herbs.",
+    "Roll in leaves.",
+    "Simmer covered in water 45 minutes."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Achichuk",
+   "aliases": [
+    "Achik-Chuchuk"
+   ],
+   "category": "salad",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Thinly sliced tomato and onion salad.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Tomatoes",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chili",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Slice the tomatoes and onion thin.",
+    "Toss with chili and salt.",
+    "Rest 10 minutes."
+   ],
+   "kcalPerServing": 50
+  },
+  {
+   "name": "Lepyoshka",
+   "aliases": [
+    "Non",
+    "Uzbek Bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Round tandoor bread with stamped patterns.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 350,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sesame seeds",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Knead dough 10 minutes and rise 1 hour.",
+    "Shape discs, stamp centers, add sesame.",
+    "Bake at 250C for 15 minutes."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Sumalak",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "vegan",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Wheat sprout pudding stirred overnight for Navruz.",
+   "prepMin": 60,
+   "cookMin": 720,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Wheat sprouts",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 3,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Grind sprouts with water and strain juice.",
+    "Mix juice with flour and oil in a cauldron.",
+    "Cook on very low heat stirring for 12 hours."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Halva Uzbek",
+   "aliases": [
+    "Halvaitar"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Flour halva fried in butter and sweetened.",
+   "prepMin": 5,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Toast flour in butter 8 minutes.",
+    "Heat sugar and water 5 minutes.",
+    "Pour into flour and cook 8 minutes until thick."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Pakhlava",
+   "aliases": [
+    "Baklava"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Layered pastry with nuts and syrup.",
+   "prepMin": 40,
+   "cookMin": 35,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Phyllo",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Layer phyllo with butter and nuts.",
+    "Bake at 180C for 35 minutes.",
+    "Pour over syrup."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Qatlama",
+   "aliases": [
+    "Katlama"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegetarian",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Flaky fried layered flatbread.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Make dough, roll thin and brush with butter.",
+    "Roll into coil and flatten.",
+    "Fry 3 minutes per side."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Moshkichiri",
+   "aliases": [
+    "Mash Kichiri"
+   ],
+   "category": "rice",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice and mung bean porridge.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Mung beans",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 40,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carrots",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion and carrot 8 minutes.",
+    "Add beans and water, simmer 15 minutes.",
+    "Add rice and cook 20 minutes."
+   ],
+   "kcalPerServing": 420
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Green Tea",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Uzbek green tea (kok choy).",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green tea",
+     "amount": 3,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Hot water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Dried fruit",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Warm teapot.",
+    "Add tea and water.",
+    "Steep 5 minutes."
+   ],
+   "kcalPerServing": 5,
+   "isHot": true
+  },
+  {
+   "name": "Compote",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled fruit compote of apricots and apples.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried apricots",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Apples",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Slice the apples.",
+    "Simmer all 20 minutes.",
+    "Chill."
+   ],
+   "kcalPerServing": 110,
+   "isHot": false
+  },
+  {
+   "name": "Choy",
+   "aliases": [
+    "Uzbek Green Tea"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Black tea shared in teapots.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 3,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Warm pot.",
+    "Steep 5 minutes.",
+    "Serve with sugar."
+   ],
+   "kcalPerServing": 20,
+   "isHot": true
+  },
+  {
+   "name": "Ayran Uzbek",
+   "aliases": [
+    "Ayron"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Salted yogurt drink.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain yogurt",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cold water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk until frothy.",
+    "Chill 30 minutes.",
+    "Serve cold."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  }
+ ]
+}

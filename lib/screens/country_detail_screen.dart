@@ -7,20 +7,24 @@ import '../core/design.dart';
 import '../core/l10n.dart';
 import '../widgets/ifee_icon.dart';
 import '../models/country.dart';
-import '../models/filters.dart';
 import '../models/recipe.dart';
+import '../data/local_content_repository.dart';
+import '../services/allergy_checker.dart';
 import '../services/analytics_service.dart';
+import '../services/dish_facts.dart';
+import '../state/allergy_provider.dart';
+import '../widgets/food_image.dart';
+import 'cook_mode_screen.dart';
 import '../state/content_provider.dart';
-import '../state/recipe_pager.dart';
 import '../state/settings_provider.dart';
 import '../widgets/recipe_card.dart';
 import '../widgets/search_fallback.dart';
 import '../services/auth_service.dart';
 import '../state/library_provider.dart';
-import '../widgets/sheets.dart';
 import 'login_screen.dart';
 
-/// Signature carousel + search any dish + filters + infinite "Explore all".
+/// Country page: header (flag, name, greeting, "X dishes"), the Signature dish, and every
+/// dish in 5 tabs (empty tabs hidden) with search + Veggie / Budget / Allergy-safe / Quick.
 class CountryDetailScreen extends StatefulWidget {
   const CountryDetailScreen({super.key, required this.countryId, this.initialSearch});
   final String countryId;
@@ -30,62 +34,26 @@ class CountryDetailScreen extends StatefulWidget {
   State<CountryDetailScreen> createState() => _CountryDetailScreenState();
 }
 
+enum DishFilter { veggie, budget, allergySafe, quick }
+
 class _CountryDetailScreenState extends State<CountryDetailScreen> {
-  late RecipePager _signature;
-  late RecipePager _explore;
-  final _scroll = ScrollController();
-  final _sigScroll = ScrollController();
+  List<Recipe>? _all;
+  DishTab? _tab;
+  final _filters = <DishFilter>{};
   late final TextEditingController _search = TextEditingController(text: widget.initialSearch ?? '');
-  RecipeFilter _filter = RecipeFilter.all;
   Timer? _debounce;
-  String _loggedQuery = '';
 
   @override
   void initState() {
     super.initState();
-    final content = context.read<ContentProvider>();
-    _signature = RecipePager(content.repo, RecipeQuery(countryId: widget.countryId, filter: RecipeFilter.signature),
-        pageSize: 10, onLoaded: content.remember)
-      ..loadMore();
-    _explore = RecipePager(content.repo, _query(), onLoaded: content.remember)
-      ..addListener(_logSearch)
-      ..loadMore();
-    _scroll.addListener(() {
-      if (_scroll.position.pixels > _scroll.position.maxScrollExtent - 600) _explore.loadMore();
-    });
-    _sigScroll.addListener(() {
-      if (_sigScroll.position.pixels > _sigScroll.position.maxScrollExtent - 300) _signature.loadMore();
-    });
-  }
-
-  RecipeQuery _query() => RecipeQuery(
-        countryId: widget.countryId,
-        filter: _filter,
-        kind: _filter == RecipeFilter.drinks ? RecipeKind.drink : RecipeKind.food,
-        search: _search.text,
-      );
-
-  void _logSearch() {
-    final q = _search.text.trim();
-    if (q.isEmpty || !_explore.loadedOnce || _explore.loading || q == _loggedQuery) return;
-    _loggedQuery = q;
-    context.read<AnalyticsService>().dishSearched(q, widget.countryId, _explore.items.length);
-  }
-
-  void _onSearchChanged(String _) {
-    _debounce?.cancel();
-    _debounce = Timer(const Duration(milliseconds: 280), () {
-      if (mounted) setState(() => _explore.setQuery(_query()));
+    context.read<ContentProvider>().countryDishes(widget.countryId).then((all) {
+      if (mounted) setState(() => _all = all);
     });
   }
 
   @override
   void dispose() {
     _debounce?.cancel();
-    _signature.dispose();
-    _explore.dispose();
-    _scroll.dispose();
-    _sigScroll.dispose();
     _search.dispose();
     super.dispose();
   }
@@ -97,207 +65,267 @@ class _CountryDetailScreenState extends State<CountryDetailScreen> {
     );
   }
 
+  bool _passes(Recipe r, String location, AllergyProfile allergies) {
+    for (final f in _filters) {
+      final ok = switch (f) {
+        DishFilter.veggie => r.isVegetarian,
+        DishFilter.budget => isBudget(r, location),
+        DishFilter.allergySafe => allergies.isEmpty || AllergyChecker.recipeHits(r, allergies).definite.isEmpty,
+        DishFilter.quick => r.isQuick,
+      };
+      if (!ok) return false;
+    }
+    return true;
+  }
+
   @override
   Widget build(BuildContext context) {
     final content = context.watch<ContentProvider>();
     final country = content.country(widget.countryId);
-    if (country == null) return const Scaffold(body: Center(child: CircularProgressIndicator()));
     final t = Theme.of(context);
+    if (country == null) return const Scaffold(body: Center(child: IfeeLoading()));
     final lang = context.lang;
-    final searching = _search.text.trim().isNotEmpty;
+    final location = context.watch<SettingsProvider>().location;
+    final allergies = context.watch<AllergyProvider>().profile;
+    final all = _all;
+    final q = _search.text.trim();
+
+    // Group by tab; hide empty tabs.
+    final byTab = <DishTab, List<Recipe>>{};
+    for (final r in all ?? const <Recipe>[]) {
+      (byTab[DishTab.of(r)] ??= []).add(r);
+    }
+    final tabs = DishTab.values.where((d) => byTab[d]?.isNotEmpty ?? false).toList();
+    final tab = q.isNotEmpty ? null : (tabs.contains(_tab) ? _tab : null);
+    Iterable<Recipe> shown = all ?? const [];
+    if (q.isNotEmpty) {
+      final scored = shown.map((r) => (r, LocalContentRepository.score(r, q))).where((e) => e.$2 > 0).toList()
+        ..sort((a, b) => b.$2.compareTo(a.$2));
+      shown = scored.map((e) => e.$1);
+    } else if (tab != null) {
+      shown = byTab[tab]!;
+    }
+    final list = shown.where((r) => _passes(r, location, allergies)).toList();
+    final signature = (all ?? const <Recipe>[]).where((r) => r.isSignature && !r.isDrink).toList();
+    final count = all?.length ?? country.dishCount;
 
     return Scaffold(
-      body: CustomScrollView(controller: _scroll, slivers: [
-        SliverAppBar(
-          pinned: true,
-          expandedHeight: 236,
-          backgroundColor: t.colorScheme.surface,
-          title: Text(country.localizedName(lang)),
-          flexibleSpace: FlexibleSpaceBar(
-            collapseMode: CollapseMode.pin,
-            background: SafeArea(
-              bottom: false,
-              child: Padding(
-                padding: const EdgeInsets.fromLTRB(16, kToolbarHeight, 16, 6),
-                child: Container(
-                  decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(Ds.rHero),
-                    boxShadow: Ds.shadow(context),
-                    gradient: LinearGradient(
-                      begin: Alignment.topLeft,
-                      end: Alignment.bottomRight,
-                      colors: [
-                        t.colorScheme.surfaceContainerLowest,
-                        Color.lerp(country.primaryColor, t.colorScheme.surfaceContainerLowest, 0.86)!,
-                      ],
-                    ),
-                  ),
-                  padding: const EdgeInsets.all(20),
-                  child: Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
-                    Expanded(
-                      child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisAlignment: MainAxisAlignment.center, children: [
-                        CapsLabel(country.region.isEmpty ? country.name : '${country.region} · ${country.name}'),
-                        const SizedBox(height: 4),
-                        Text(country.greeting, style: t.textTheme.headlineMedium),
-                        Text(country.greetingMeaning, style: t.textTheme.bodyMedium?.copyWith(color: Ds.grey)),
-                        const SizedBox(height: 10),
-                        Container(
-                          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-                          decoration: BoxDecoration(color: Ds.blue.withValues(alpha: 0.1), borderRadius: BorderRadius.circular(20)),
-                          child: Text(
-                            context.tr('measured_in_${country.measurementDefault.name}').toUpperCase(),
-                            style: const TextStyle(color: Ds.blue, fontSize: 10.5, fontWeight: FontWeight.w700, letterSpacing: 0.8),
-                          ),
-                        ),
-                      ]),
-                    ),
-                    Text(country.flagEmoji, style: const TextStyle(fontSize: 64)),
-                  ]),
-                ),
-              ),
-            ),
-          ),
-        ),
-        SliverToBoxAdapter(child: _CommunityActions(country: country)),
-        // A. Signature dishes — horizontal, paginated, no fixed length.
-        if (country.signature) ...[
-        SliverToBoxAdapter(
-          child: SectionHeader(context.tr('signature_dishes_from', {'country': country.localizedName(lang)})),
-        ),
-        SliverToBoxAdapter(
-          child: SizedBox(
-            height: 236,
-            child: ListenableBuilder(
-              listenable: _signature,
-              builder: (ctx, _) => ListView.separated(
-                controller: _sigScroll,
-                scrollDirection: Axis.horizontal,
-                padding: const EdgeInsets.symmetric(horizontal: 20),
-                itemCount: _signature.items.length + (_signature.hasMore ? 1 : 0),
-                separatorBuilder: (_, _) => const SizedBox(width: 12),
-                itemBuilder: (ctx, i) => i >= _signature.items.length
-                    ? const SizedBox(width: 60, child: Center(child: CircularProgressIndicator()))
-                    : RecipeCard(recipe: _signature.items[i], width: 180, imageHeight: 140),
-              ),
-            ),
-          ),
-        ),
-        ],
-        // B. Explore all / search any dish — only once a country has verified recipes.
-        if (country.signature) ...[
-        SliverToBoxAdapter(child: SectionHeader(context.tr('explore_all'))),
+      appBar: AppBar(title: Text(country.localizedName(lang))),
+      body: CustomScrollView(slivers: [
+        // Header: flag, country, greeting, "X dishes".
         SliverToBoxAdapter(
           child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 20),
-            child: TextField(
-              controller: _search,
-              onChanged: _onSearchChanged,
-              textInputAction: TextInputAction.search,
-              decoration: InputDecoration(
-                prefixIcon: const Icon(Icons.search_rounded),
-                hintText: context.tr('search_any_dish_in', {'adjective': country.adjective}),
-                suffixIcon: searching
-                    ? IconButton(
-                        icon: const Icon(Icons.close_rounded),
-                        onPressed: () {
-                          _search.clear();
-                          _onSearchChanged('');
-                        },
-                      )
-                    : null,
+            padding: const EdgeInsets.fromLTRB(16, 4, 16, 0),
+            child: Container(
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(Ds.rHero),
+                gradient: Ds.blueGradient,
+                boxShadow: Ds.shadow(context),
               ),
-            ),
-          ),
-        ),
-        SliverToBoxAdapter(
-          child: SizedBox(
-            height: 56,
-            child: ListView(
-              scrollDirection: Axis.horizontal,
-              padding: const EdgeInsets.fromLTRB(20, 10, 20, 6),
-              children: [
-                for (final f in RecipeFilter.values.where((f) => f != RecipeFilter.community))
-                  Padding(
-                    padding: const EdgeInsets.only(right: 8),
-                    child: ChoiceChip(
-                      label: Text(context.tr(f.l10nKey)),
-                      selected: _filter == f,
-                      onSelected: (_) => setState(() {
-                        _filter = f;
-                        _explore.setQuery(_query());
-                      }),
+              padding: const EdgeInsets.all(20),
+              child: Row(children: [
+                Expanded(
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    CapsLabel(country.region.isEmpty ? country.name : '${country.region} · ${country.name}',
+                        color: Colors.white.withValues(alpha: 0.8)),
+                    const SizedBox(height: 4),
+                    Text(country.greeting, style: t.textTheme.headlineMedium?.copyWith(color: Colors.white)),
+                    Text(country.greetingMeaning, style: t.textTheme.bodyMedium?.copyWith(color: Colors.white.withValues(alpha: 0.85))),
+                    const SizedBox(height: 10),
+                    Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 5),
+                      decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(20)),
+                      child: Text(context.tr('n_dishes', {'n': count}),
+                          style: const TextStyle(color: Ds.blueDeep, fontSize: 13, fontWeight: FontWeight.w700)),
                     ),
-                  ),
-              ],
+                  ]),
+                ),
+                Text(country.flagEmoji, style: const TextStyle(fontSize: 64)),
+              ]),
             ),
           ),
         ),
-        ListenableBuilder(
-          listenable: _explore,
-          builder: (ctx, _) {
-            if (_explore.loadedOnce && _explore.items.isEmpty && !_explore.loading) {
-              return SliverPadding(
-                padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
-                sliver: SliverToBoxAdapter(
-                  child: searching
-                      ? SearchFallback(
-                          query: _search.text,
-                          country: country,
-                          kind: _filter == RecipeFilter.drinks ? RecipeKind.drink : RecipeKind.food,
-                          onSwitchCountry: _switchCountry,
-                        )
-                      : _NoFilterMatch(onReset: () => setState(() {
-                            _filter = RecipeFilter.all;
-                            _explore.setQuery(_query());
-                          })),
-                ),
-              );
-            }
-            return SliverPadding(
-              padding: const EdgeInsets.fromLTRB(20, 6, 20, 24),
-              sliver: SliverList.builder(
-                itemCount: _explore.items.length + 1,
-                itemBuilder: (ctx, i) {
-                  if (i == _explore.items.length) {
-                    if (!_explore.hasMore && searching) {
-                      return Padding(
-                        padding: const EdgeInsets.only(top: 8),
-                        child: TextButton.icon(
-                          icon: const Icon(Icons.add_circle_outline_rounded),
-                          label: Text(context.tr('cant_find_request', {'dish': _search.text.trim()})),
-                          onPressed: () => showModalBottomSheet(
-                            context: context,
-                            isScrollControlled: true,
-                            builder: (_) => SingleChildScrollView(
-                              padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
-                              child: SearchFallback(
-                                query: _search.text,
-                                country: country,
-                                kind: _filter == RecipeFilter.drinks ? RecipeKind.drink : RecipeKind.food,
-                                onSwitchCountry: (c, q) {
-                                  Navigator.pop(context);
-                                  _switchCountry(c, q);
-                                },
-                              ),
-                            ),
-                          ),
-                        ),
-                      );
-                    }
-                    return LoadMoreIndicator(pager: _explore);
-                  }
-                  return Padding(
-                    padding: const EdgeInsets.only(bottom: 10),
-                    child: RecipeTile(recipe: _explore.items[i]),
-                  );
+        if (all == null)
+          const SliverToBoxAdapter(child: Padding(padding: EdgeInsets.all(40), child: Center(child: IfeeLoading())))
+        else ...[
+          // The Signature dish, cookable straight away.
+          for (final s in signature.take(1))
+            SliverToBoxAdapter(child: _SignatureCard(recipe: s)),
+          // Search this country.
+          SliverToBoxAdapter(
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(16, 16, 16, 0),
+              child: TextField(
+                controller: _search,
+                textInputAction: TextInputAction.search,
+                onChanged: (_) {
+                  _debounce?.cancel();
+                  _debounce = Timer(const Duration(milliseconds: 250), () => mounted ? setState(() {}) : null);
                 },
+                decoration: InputDecoration(
+                  prefixIcon: const Icon(Icons.search_rounded),
+                  hintText: context.tr('search_any_dish_in', {'adjective': country.adjective}),
+                  suffixIcon: q.isEmpty
+                      ? null
+                      : IconButton(
+                          icon: const Icon(Icons.close_rounded),
+                          onPressed: () => setState(_search.clear),
+                        ),
+                ),
               ),
-            );
-          },
-        ),
+            ),
+          ),
+          // Tabs (empty ones hidden).
+          if (q.isEmpty)
+            SliverToBoxAdapter(
+              child: SizedBox(
+                height: 54,
+                child: ListView(
+                  scrollDirection: Axis.horizontal,
+                  padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),
+                  children: [
+                    _TabPill(
+                      label: '${context.tr('tab_all')} · ${all.length}',
+                      selected: tab == null,
+                      onTap: () => setState(() => _tab = null),
+                    ),
+                    for (final d in tabs)
+                      _TabPill(
+                        label: '${context.tr(d.l10nKey)} · ${byTab[d]!.length}',
+                        selected: tab == d,
+                        onTap: () => setState(() => _tab = d),
+                      ),
+                  ],
+                ),
+              ),
+            ),
+          // Filters.
+          SliverToBoxAdapter(
+            child: SizedBox(
+              height: 50,
+              child: ListView(
+                scrollDirection: Axis.horizontal,
+                padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
+                children: [
+                  for (final f in DishFilter.values)
+                    Padding(
+                      padding: const EdgeInsets.only(right: 8),
+                      child: FilterChip(
+                        label: Text(context.tr('dish_filter_${f.name}')),
+                        selected: _filters.contains(f),
+                        onSelected: (on) => setState(() => on ? _filters.add(f) : _filters.remove(f)),
+                      ),
+                    ),
+                ],
+              ),
+            ),
+          ),
+          if (list.isEmpty)
+            SliverPadding(
+              padding: const EdgeInsets.fromLTRB(16, 12, 16, 8),
+              sliver: SliverToBoxAdapter(
+                child: q.isNotEmpty
+                    ? SearchFallback(query: q, country: country, kind: RecipeKind.food, onSwitchCountry: _switchCountry)
+                    : _NoFilterMatch(onReset: () => setState(_filters.clear)),
+              ),
+            )
+          else
+            SliverPadding(
+              padding: const EdgeInsets.fromLTRB(16, 10, 16, 0),
+              sliver: SliverList.builder(
+                itemCount: list.length,
+                itemBuilder: (ctx, i) => Padding(
+                  padding: const EdgeInsets.only(bottom: 10),
+                  child: RecipeTile(recipe: list[i]),
+                ),
+              ),
+            ),
+          SliverToBoxAdapter(child: _CommunityActions(country: country)),
         ],
         const SliverToBoxAdapter(child: SizedBox(height: 32)),
       ]),
+    );
+  }
+}
+
+class _TabPill extends StatelessWidget {
+  const _TabPill({required this.label, required this.selected, required this.onTap});
+  final String label;
+  final bool selected;
+  final VoidCallback onTap;
+  @override
+  Widget build(BuildContext context) => Padding(
+        padding: const EdgeInsets.only(right: 8),
+        child: Semantics(
+          button: true,
+          selected: selected,
+          child: Material(
+            color: selected ? Ds.blue : Ds.pillGrey,
+            borderRadius: BorderRadius.circular(Ds.rPill),
+            child: InkWell(
+              borderRadius: BorderRadius.circular(Ds.rPill),
+              onTap: onTap,
+              child: Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 14),
+                child: Center(
+                  child: Text(label, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w600, fontSize: 13)),
+                ),
+              ),
+            ),
+          ),
+        ),
+      );
+}
+
+/// The country's Signature dish with "Cook This Signature".
+class _SignatureCard extends StatelessWidget {
+  const _SignatureCard({required this.recipe});
+  final Recipe recipe;
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final r = recipe;
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(16, 16, 16, 0),
+      child: SoftCard(
+        padding: EdgeInsets.zero,
+        onTap: () => openRecipe(context, r),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          Stack(children: [
+            FoodImage(recipe: r, height: 170, radius: 0, emojiSize: 64),
+            Positioned(
+              left: 12,
+              top: 12,
+              child: Container(
+                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                decoration: BoxDecoration(gradient: Ds.blueGradient, borderRadius: BorderRadius.circular(20)),
+                child: Text('★ ${context.tr('badge_signature')}',
+                    style: const TextStyle(color: Colors.white, fontSize: 12, fontWeight: FontWeight.w700)),
+              ),
+            ),
+          ]),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 12, 16, 16),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(r.localizedTitle(context.lang), style: t.textTheme.titleLarge),
+              if ((r.description.isNotEmpty ? r.description : r.story).isNotEmpty)
+                Padding(
+                  padding: const EdgeInsets.only(top: 4),
+                  child: Text(r.description.isNotEmpty ? r.description : r.story,
+                      maxLines: 2, overflow: TextOverflow.ellipsis, style: t.textTheme.bodyMedium?.copyWith(color: Ds.grey)),
+                ),
+              const SizedBox(height: 6),
+              Text('${timeLabel(context, r.totalMin)} • ${context.tr(difficultyKey(r))}', style: t.textTheme.bodySmall),
+              const SizedBox(height: 12),
+              FilledButton.icon(
+                onPressed: () => startCooking(context, r),
+                icon: const Icon(Icons.soup_kitchen_rounded),
+                label: Text(context.tr('cook_this_signature')),
+              ),
+            ]),
+          ),
+        ]),
+      ),
     );
   }
 }
@@ -306,21 +334,18 @@ class _NoFilterMatch extends StatelessWidget {
   const _NoFilterMatch({required this.onReset});
   final VoidCallback onReset;
   @override
-  Widget build(BuildContext context) => Card(
-        child: Padding(
-          padding: const EdgeInsets.all(18),
-          child: Column(children: [
-            const Text('🍽️', style: TextStyle(fontSize: 36)),
-            const SizedBox(height: 8),
-            Text(context.tr('filter_no_match'), textAlign: TextAlign.center),
-            TextButton(onPressed: onReset, child: Text(context.tr('show_all_dishes'))),
-          ]),
-        ),
+  Widget build(BuildContext context) => SoftCard(
+        padding: const EdgeInsets.all(18),
+        child: Column(children: [
+          const IfeeIcon(pose: IfeePose.bowl, dimension: 72),
+          const SizedBox(height: 8),
+          Text(context.tr('filter_no_match'), textAlign: TextAlign.center),
+          TextButton(onPressed: onReset, child: Text(context.tr('show_all_dishes'))),
+        ]),
       );
 }
 
-/// Request a dish + "Be the first to add a recipe" (every country; prominent for
-/// countries that aren't fully curated yet).
+/// "Missing a dish?" Request it or add your own recipe (reviewed before it goes live).
 class _CommunityActions extends StatelessWidget {
   const _CommunityActions({required this.country});
   final Country country;
@@ -355,41 +380,26 @@ class _CommunityActions extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final t = Theme.of(context);
-    final buttons = Wrap(spacing: 10, runSpacing: 8, children: [
-      FilledButton.icon(
-        onPressed: () => _request(context),
-        icon: const Icon(Icons.how_to_vote_outlined),
-        label: Text(context.tr('request_a_dish')),
-      ),
-      OutlinedButton.icon(
-        onPressed: () => showAddRecipeSheet(context, country),
-        icon: const Icon(Icons.add_rounded),
-        label: Text(context.tr('be_first_to_add')),
-      ),
-    ]);
-    if (country.signature) {
-      return Padding(padding: const EdgeInsets.fromLTRB(20, 16, 20, 0), child: buttons);
-    }
     return Padding(
-      padding: const EdgeInsets.fromLTRB(0, 16, 0, 0),
-      child: Card(
-        color: t.colorScheme.surfaceContainerLowest,
-        child: Padding(
-          padding: const EdgeInsets.all(18),
-          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Row(children: [
-              const IfeeIcon(pose: IfeePose.waving, dimension: 76),
-              const SizedBox(width: 8),
-              Expanded(child: Text(context.tr('coming_soon_title'), style: t.textTheme.titleLarge)),
-            ]),
-            const SizedBox(height: 6),
-            Text(context.tr('coming_soon_body', {'country': country.localizedName(context.lang)}), style: t.textTheme.bodyLarge),
-            const SizedBox(height: 4),
-            Text(context.tr('coming_soon_sub'), style: t.textTheme.bodySmall),
-            const SizedBox(height: 12),
-            buttons,
+      padding: const EdgeInsets.fromLTRB(16, 16, 16, 0),
+      child: SoftCard(
+        padding: const EdgeInsets.all(16),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Text(context.tr('missing_a_dish'), style: t.textTheme.titleMedium),
+          const SizedBox(height: 10),
+          Wrap(spacing: 10, runSpacing: 8, children: [
+            FilledButton.tonalIcon(
+              onPressed: () => _request(context),
+              icon: const Icon(Icons.how_to_vote_outlined),
+              label: Text(context.tr('request_a_dish')),
+            ),
+            OutlinedButton.icon(
+              onPressed: () => showAddRecipeSheet(context, country),
+              icon: const Icon(Icons.add_rounded),
+              label: Text(context.tr('add_your_recipe')),
+            ),
           ]),
-        ),
+        ]),
       ),
     );
   }
@@ -462,10 +472,3 @@ Future<void> showAddRecipeSheet(BuildContext context, Country country) async {
   }
 }
 
-/// "Coming Soon — We're verifying recipes with cooks from [country]" + Request Dish.
-class ComingSoonCard extends StatelessWidget {
-  const ComingSoonCard({super.key, required this.country});
-  final Country country;
-  @override
-  Widget build(BuildContext context) => _CommunityActions(country: country);
-}

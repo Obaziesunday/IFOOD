@@ -1,0 +1,1038 @@
+{
+ "foods": [
+  {
+   "name": "Fungi and Pepperpot",
+   "aliases": [
+    "Fungie",
+    "Funche"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Cornmeal and okra fungi served with a stew of greens, pumpkin and salted meat, the national dish.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cornmeal",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Okra",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spinach or callaloo",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salted pork",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak the salted pork, then boil it for 30 minutes in fresh water.",
+    "Add chopped greens, pumpkin, onion, thyme and pepper and simmer for 30 minutes until a thick stew forms.",
+    "Boil sliced okra in 700 ml water for 10 minutes, then stir in cornmeal and beat for 8 minutes until smooth.",
+    "Shape the fungi into balls and serve with the pepperpot."
+   ],
+   "kcalPerServing": 420,
+   "signature": true
+  },
+  {
+   "name": "Ducana",
+   "aliases": [
+    "Dukuna"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "sweet",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Grated sweet potato and coconut dumplings steamed in banana leaf or foil.",
+   "prepMin": 30,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Sweet potato",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut grated",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Banana leaves or foil",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Grate the sweet potato and mix with coconut, flour, sugar and spices.",
+    "Spoon into banana leaf or foil parcels and tie.",
+    "Boil in water for 45 minutes.",
+    "Cool slightly and serve with saltfish."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Saltfish Sauté",
+   "aliases": [
+    "Saltfish and Eggplant"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Flaked salted cod sautéed with onion, tomato and sweet peppers.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Salt cod",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sweet pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 2,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak the salt cod overnight, boil for 15 minutes and flake.",
+    "Sauté onion, pepper and thyme in oil for 5 minutes.",
+    "Add tomato and fish and cook for 8 minutes."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Johnny Cakes",
+   "aliases": [
+    "Journey cakes"
+   ],
+   "category": "bread",
+   "tags": [
+    "fried",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Lightly sweet fried or baked dough rounds eaten with saltfish or at breakfast.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Baking powder",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 180,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix flour, baking powder, sugar and salt and rub in the butter.",
+    "Add water to form a soft dough and rest for 15 minutes.",
+    "Shape into discs and fry for 4 minutes per side."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Pumpkin Soup",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "vegetarian",
+    "comfort",
+    "soup"
+   ],
+   "spiceLevel": 0,
+   "description": "Smooth Caribbean pumpkin soup with thyme, onion and a little scotch bonnet.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pumpkin",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable stock",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Sauté onion and garlic for 5 minutes.",
+    "Add pumpkin, carrot, thyme, whole pepper and stock.",
+    "Simmer for 25 minutes until soft.",
+    "Remove thyme and pepper and blend until smooth."
+   ],
+   "kcalPerServing": 140
+  },
+  {
+   "name": "Goat Water",
+   "aliases": [
+    "Goat stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "goat",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Peppery clove-scented goat stew with breadfruit or dumplings.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Goat meat",
+     "amount": 900,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cloves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Scotch bonnet",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Season the goat with garlic, thyme and cloves for 30 minutes.",
+    "Brown in a pot for 10 minutes.",
+    "Add onion, tomato, pepper and 1.5 litres of water.",
+    "Simmer for 2 hours until the meat is tender."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Antigua Black Pineapple Salad",
+   "aliases": [
+    "Black pineapple"
+   ],
+   "category": "salad",
+   "tags": [
+    "healthy",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet Antigua black pineapple chunks with lime and mint.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pineapple",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Peel, core and cube the pineapple.",
+    "Toss with lime juice, sugar and torn mint.",
+    "Chill for 20 minutes before serving."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Seasoned Rice",
+   "aliases": [
+    "Seasoned rice"
+   ],
+   "category": "rice",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Rice cooked with chicken, vegetables and browning, a Sunday staple.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 5,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken thighs",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bell pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Thyme",
+     "amount": 3,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chicken stock",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Brown the seasoned chicken in a pot for 10 minutes.",
+    "Add onion, pepper, tomato paste and thyme and cook for 5 minutes.",
+    "Add rice and stock, cover and cook on low for 20 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Stewed Saltfish and Dumplings",
+   "aliases": [
+    "Boiled dumplings"
+   ],
+   "category": "main",
+   "tags": [
+    "fish",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Plain flour dumplings served with stewed salted fish.",
+   "prepMin": 25,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Salt cod",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Thyme",
+     "amount": 2,
+     "unit": "sprig",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil the soaked salt cod for 15 minutes and flake.",
+    "Knead flour with water into a dough and shape small dumplings.",
+    "Boil the dumplings for 12 minutes.",
+    "Sauté onion and tomato for 5 minutes, stir in fish and serve over dumplings."
+   ],
+   "kcalPerServing": 500
+  },
+  {
+   "name": "Coconut Tart",
+   "aliases": [
+    "Coconut turnover"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked",
+    "dessert"
+   ],
+   "spiceLevel": 0,
+   "description": "Flaky pastry filled with spiced sweetened coconut.",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Coconut grated",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Rub butter into flour and bind with cold water.",
+    "Simmer coconut with sugar and nutmeg for 5 minutes.",
+    "Cut pastry rounds, fill and fold.",
+    "Bake at 190C for 25 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Sweet Potato Pudding",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked",
+    "dessert",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Dense baked pudding of grated sweet potato, coconut milk and spice.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Sweet potato",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Grate the sweet potato and mix with coconut milk, sugar and spices.",
+    "Stir in melted butter.",
+    "Pour into a tin and bake at 180C for 60 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Callaloo Soup",
+   "aliases": [
+    "Callaloo"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "healthy"
+   ],
+   "spiceLevel": 1,
+   "description": "Green callaloo leaves simmered with okra, pumpkin and thyme into a velvety soup.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Callaloo or spinach",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Okra",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pumpkin",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Thyme",
+     "amount": 2,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer onion, pumpkin, okra and thyme in 800 ml water for 20 minutes.",
+    "Add callaloo and coconut milk and cook for 8 minutes.",
+    "Blend roughly and serve."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Antiguan Bread",
+   "aliases": [
+    "Antigua bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft white loaf traditionally baked in wood-fired ovens.",
+   "prepMin": 120,
+   "cookMin": 30,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Bread flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Warm water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix all ingredients and knead for 10 minutes.",
+    "Let the dough rise for 60 minutes.",
+    "Shape into loaves, rest for 30 minutes and bake at 200C for 30 minutes."
+   ],
+   "kcalPerServing": 260
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Sorrel Drink",
+   "aliases": [
+    "Sorrel"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "festive",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Hibiscus petals steeped with ginger, clove and sugar and served chilled.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Dried sorrel hibiscus",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 20,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cloves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil water with ginger and cloves for 5 minutes.",
+    "Add sorrel and steep for 8 hours or overnight.",
+    "Strain, sweeten and serve over ice."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false
+  },
+  {
+   "name": "Ginger Beer",
+   "aliases": [
+    "Ginger drink"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 1,
+   "description": "Non-alcoholic spiced ginger drink sweetened and served cold.",
+   "prepMin": 15,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Fresh ginger",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 120,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lime",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cloves",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Blend ginger with 500 ml water and strain.",
+    "Simmer the pulp with cloves and remaining water for 10 minutes.",
+    "Combine, add sugar and lime juice and chill for 2 hours."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Tamarind Juice",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet-sour tamarind pulp drink common across the Caribbean.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Tamarind pulp",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Nutmeg",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak tamarind in 500 ml hot water for 15 minutes and strain.",
+    "Add sugar and remaining water, stir and chill for 1 hour."
+   ],
+   "kcalPerServing": 85,
+   "isHot": false
+  },
+  {
+   "name": "Guava Juice",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh pink guava blended with water and a little sugar.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Guava",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blend chopped guava with water.",
+    "Strain, add sugar and lime juice and serve chilled."
+   ],
+   "kcalPerServing": 100,
+   "isHot": false
+  }
+ ]
+}

@@ -1,0 +1,1088 @@
+{
+ "foods": [
+  {
+   "name": "Kokoda",
+   "aliases": [],
+   "category": "salad",
+   "tags": [
+    "seafood",
+    "healthy",
+    "quick"
+   ],
+   "spiceLevel": 1,
+   "description": "Fijian ceviche of fish in lime juice and coconut milk.",
+   "prepMin": 20,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Lime",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Red onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate the fish in lime for 20 minutes.",
+    "Drain and mix with coconut milk and vegetables.",
+    "Chill for 10 minutes."
+   ],
+   "kcalPerServing": 300,
+   "signature": true
+  },
+  {
+   "name": "Lovo Chicken",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "impressive"
+   ],
+   "spiceLevel": 0,
+   "description": "Chicken wrapped in leaves and cooked in an earth oven, adapted to an oven.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Banana leaves",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Taro leaves",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Wrap the chicken with taro leaves and coconut milk in banana leaf.",
+    "Bake at 180C for 90 minutes.",
+    "Taste, adjust the seasoning and serve."
+   ],
+   "kcalPerServing": 540
+  },
+  {
+   "name": "Rourou",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Taro leaves in coconut milk.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Taro leaves",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil leaves for 10 minutes.",
+    "Add coconut milk and onion.",
+    "Simmer for 25 minutes."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Fijian Curry",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "chicken",
+    "spicy",
+    "comfort"
+   ],
+   "spiceLevel": 2,
+   "description": "Indo-Fijian chicken curry with potatoes.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion and garlic for 8 minutes.",
+    "Add curry powder and chicken for 8 minutes.",
+    "Add tomato, potatoes and water and simmer for 25 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Cassava Pudding",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet baked cassava with coconut milk.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Grated cassava",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vanilla",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix all ingredients.",
+    "Bake at 180C for 45 minutes.",
+    "Cool and slice."
+   ],
+   "kcalPerServing": 350
+  },
+  {
+   "name": "Palusami",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Taro leaves wrapped around coconut cream and onion, then baked until soft.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Taro leaves",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Chop the onion and mix with coconut cream and salt.",
+    "Fill taro leaves with the mixture and fold into parcels.",
+    "Wrap in foil and bake at 180C for 45 minutes.",
+    "Serve hot."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Ika Vakalolo",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "fish",
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Fish simmered in coconut milk with onion, lime and chilli.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish fillets",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion, garlic and chilli for 5 minutes.",
+    "Add coconut milk and simmer for 5 minutes.",
+    "Add fish and cook gently for 10 minutes.",
+    "Finish with lime juice and salt."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Fijian Dhal Soup",
+   "aliases": [
+    "Dhal Soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Spiced yellow split pea soup popular in Indo-Fijian homes.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Yellow split peas",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cumin seeds",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil the split peas with turmeric in water for 30 minutes until soft.",
+    "Blend lightly and season with salt.",
+    "Fry cumin, onion and garlic in oil for 5 minutes.",
+    "Stir the tempering into the dhal and serve."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Fijian Roti",
+   "aliases": [
+    "Paratha Roti"
+   ],
+   "category": "bread",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft Indo-Fijian flatbread cooked on a griddle and brushed with oil.",
+   "prepMin": 20,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 220,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead flour, water, salt and 1 tbsp oil into a dough and rest for 20 minutes.",
+    "Divide into 6 balls and roll thin.",
+    "Cook on a hot griddle for 2 minutes per side.",
+    "Brush with oil and keep warm in a cloth."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Fijian Fish Soup",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "fish",
+    "soup",
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Light coconut and lime fish soup with root vegetables.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Taro",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer onion, ginger, taro and 600 ml water for 12 minutes.",
+    "Add coconut milk and fish pieces.",
+    "Simmer for 10 minutes until the fish is cooked.",
+    "Add lime juice and season."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Duruka",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Fiji asparagus-like sugarcane flower shoots cooked in coconut milk.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Duruka shoots",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Trim and boil the shoots for 5 minutes.",
+    "Fry onion and chilli for 4 minutes.",
+    "Add coconut milk and shoots and simmer for 10 minutes.",
+    "Season and serve with rice."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Fijian Prawn Curry",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "spicy",
+    "seafood"
+   ],
+   "spiceLevel": 2,
+   "description": "Prawns cooked in a fragrant Indo-Fijian curry sauce.",
+   "prepMin": 15,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Prawns",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onion and garlic in oil for 5 minutes.",
+    "Add curry powder and tomatoes and cook for 8 minutes.",
+    "Add prawns and 100 ml water and simmer for 6 minutes.",
+    "Season and serve with rice."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Taro with Coconut Cream",
+   "aliases": [
+    "Dalo ni Niu"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Boiled dalo (taro) served with creamy coconut sauce.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Taro",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Peel and cut taro; boil for 25 minutes until tender.",
+    "Warm coconut cream with chopped onion and salt for 5 minutes.",
+    "Pour over the taro and serve."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Vakalolo",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Steamed cassava and coconut pudding sweetened with sugar.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Grated cassava",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut cream",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Banana leaf",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix cassava, 200 ml coconut cream and sugar.",
+    "Spread onto banana leaves and wrap in parcels.",
+    "Steam or bake for 40 minutes.",
+    "Pour over the remaining coconut cream and serve."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Fijian Banana Fritters",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "fried",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Mashed bananas fried in small batter cakes.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ripe bananas",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mash the bananas and mix with flour and sugar.",
+    "Heat oil and drop in spoonfuls.",
+    "Fry for 3 minutes per side until golden.",
+    "Drain and serve warm."
+   ],
+   "kcalPerServing": 230
+  },
+  {
+   "name": "Sweet Potato Cake",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "dessert",
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Soft Fijian-style kumala cake baked with coconut.",
+   "prepMin": 20,
+   "cookMin": 45,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Sweet potato",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Flour",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil and mash the sweet potato for 20 minutes total.",
+    "Mix with sugar, coconut, flour and eggs.",
+    "Bake in a tin at 180C for 45 minutes.",
+    "Cool before slicing."
+   ],
+   "kcalPerServing": 270
+  },
+  {
+   "name": "Fiji Chicken Roti Wrap",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "street-food",
+    "chicken"
+   ],
+   "spiceLevel": 2,
+   "description": "Roti rolled around chicken curry, a common Fijian street lunch.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Roti",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Chicken thigh",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Potato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Fry onion and garlic for 5 minutes.",
+    "Add chicken, curry powder and diced potato with 150 ml water.",
+    "Simmer for 20 minutes until thick.",
+    "Fill the rotis and roll."
+   ],
+   "kcalPerServing": 420
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Fresh Coconut Water",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Straight from the nut.",
+   "prepMin": 2,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Young coconuts",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "sprig",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Chill the coconuts for 1 hour.",
+    "Open and drink.",
+    "Pour into glasses and serve well chilled."
+   ],
+   "kcalPerServing": 45,
+   "isHot": false
+  },
+  {
+   "name": "Ginger Lemon Tea",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm ginger and lemon infusion.",
+   "prepMin": 5,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Ginger",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer ginger for 10 minutes.",
+    "Add lemon and honey.",
+    "Pour into glasses and serve hot."
+   ],
+   "kcalPerServing": 25,
+   "isHot": true
+  },
+  {
+   "name": "Yaqona",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Traditional Fijian kava drink made from ground kava root steeped in water.",
+   "prepMin": 10,
+   "cookMin": 0,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Ground kava root",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Cloth strainer",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Place the kava root in a cloth.",
+    "Knead it in the water for 10 minutes.",
+    "Strain until the liquid is muddy.",
+    "Serve in coconut shells."
+   ],
+   "kcalPerServing": 10,
+   "isHot": false
+  },
+  {
+   "name": "Pineapple Coconut Cooler",
+   "aliases": [],
+   "category": "drink",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled blend of pineapple and coconut water.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Pineapple",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coconut water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Blend pineapple with coconut water until smooth.",
+    "Add lime juice.",
+    "Serve over ice."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  }
+ ]
+}

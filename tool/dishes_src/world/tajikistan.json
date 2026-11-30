@@ -1,0 +1,1173 @@
+{
+ "foods": [
+  {
+   "name": "Oshi Palov",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "beef",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Tajik pilaf with beef, carrots and chickpeas.",
+   "prepMin": 20,
+   "cookMin": 75,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrots",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chickpeas",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onion in oil 8 minutes.",
+    "Brown beef 10 minutes.",
+    "Add carrots and cook 15 minutes.",
+    "Add rice and water and steam 35 minutes."
+   ],
+   "kcalPerServing": 680,
+   "signature": true
+  },
+  {
+   "name": "Qurutob",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Flatbread with whey ball, vegetables and onion.",
+   "prepMin": 25,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flatbread",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Qurut whey balls",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cucumber",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onion 10 minutes.",
+    "Dissolve qurut in water 5 minutes.",
+    "Layer bread with the sauce, tomatoes and cucumber."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Mastoba",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "rice",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Tajik rice and lamb soup with potatoes.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer lamb and onion for 40 minutes.",
+    "Add rice and potatoes and cook for 20 minutes.",
+    "Stir in dill."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Sambusa",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked pastries stuffed with lamb and onion.",
+   "prepMin": 40,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lamb",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make dough and rest 20 minutes.",
+    "Fill with lamb and onion.",
+    "Bake at 200C for 30 minutes."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Shurbo",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Tajik lamb and vegetable soup with potatoes, carrots and tomatoes, finished with fresh herbs.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb on the bone",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Place the lamb in a pot with 2 litres of cold water, bring to a boil and skim for 5 minutes.",
+    "Add the whole onion and simmer gently for 50 minutes.",
+    "Add quartered potatoes, carrots and tomatoes and cook for 25 minutes until tender.",
+    "Season with salt, stir in chopped dill and rest 5 minutes before serving."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Ugra Oshi",
+   "aliases": [
+    "Ugro"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Home-style noodle soup with lamb or beef and vegetables.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 5,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead flour, egg, water and salt into a firm dough and rest it for 20 minutes.",
+    "Simmer the lamb with onion for 40 minutes in 2 litres of water.",
+    "Add diced potatoes, carrots and tomatoes and cook 15 minutes.",
+    "Roll the dough thin, cut into small squares and boil them in the soup for 8 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Fatir",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "comfort",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Layered, flaky pan-baked flatbread enriched with fat, served with tea.",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Milk",
+     "amount": 150,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix flour, milk, egg and salt into a dough and rest for 20 minutes.",
+    "Roll thin, brush with melted butter, roll up into a coil and flatten.",
+    "Bake in a covered pan or oven at 200C for 20 minutes until golden."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Chakka",
+   "aliases": [
+    "Suzma"
+   ],
+   "category": "side",
+   "tags": [
+    "vegetarian",
+    "healthy",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Strained thick yogurt served with garlic and fresh dill alongside bread or qurutob.",
+   "prepMin": 15,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain yogurt",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Line a sieve with cheesecloth, add the yogurt and tie up the corners.",
+    "Hang or leave to drain in the refrigerator for 8 hours until thick like soft cheese.",
+    "Mix with crushed garlic, chopped dill and salt.",
+    "Chill 30 minutes before serving."
+   ],
+   "kcalPerServing": 140
+  },
+  {
+   "name": "Tuhumbarak",
+   "aliases": [
+    "Tukhum Barak"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Small meat dumplings boiled and served in broth.",
+   "prepMin": 40,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced lamb",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Knead flour, egg, water and salt into a dough and rest it for 20 minutes.",
+    "Mix the minced lamb with grated onion, salt and pepper.",
+    "Roll the dough thin, cut squares, fill and fold into small dumplings.",
+    "Boil in salted water for 10 minutes and serve with broth."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Kabob",
+   "aliases": [
+    "Shashlik Tajik"
+   ],
+   "category": "main",
+   "tags": [
+    "grill",
+    "beef",
+    "lamb"
+   ],
+   "spiceLevel": 1,
+   "description": "Skewered grilled lamb or beef with onions.",
+   "prepMin": 20,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cube the meat and marinate with sliced onion, vinegar, salt and cumin for 2 hours.",
+    "Thread onto skewers.",
+    "Grill over hot coals for 12 minutes, turning often."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Kuurdak",
+   "aliases": [
+    "Kavurdak"
+   ],
+   "category": "main",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Fried lamb and potatoes with onion, a rustic skillet dish.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry the lamb in hot oil for 15 minutes until browned.",
+    "Add sliced onion and cook for 8 minutes.",
+    "Add potatoes, cumin and salt, cover and cook on low for 20 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Dimlama",
+   "aliases": [
+    "Dumlama"
+   ],
+   "category": "stew",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Slowly steamed layered stew of lamb and seasonal vegetables.",
+   "prepMin": 30,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Potatoes",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrots",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Layer lamb, onions, carrots, potatoes, cabbage and tomatoes in a heavy pot without stirring.",
+    "Season each layer with salt and cover tightly.",
+    "Cook on low heat for 2 hours in its own juices."
+   ],
+   "kcalPerServing": 470
+  },
+  {
+   "name": "Lagman Tajik",
+   "aliases": [
+    "Lagmon"
+   ],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Hand-pulled noodles in a lamb and vegetable broth.",
+   "prepMin": 40,
+   "cookMin": 60,
+   "servings": 5,
+   "ingredients": [
+    {
+     "name": "Lamb",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Noodles",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bell pepper",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Vegetable oil",
+     "amount": 50,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry lamb and onion in oil for 10 minutes.",
+    "Add pepper, tomatoes and garlic and simmer with 1 litre of water for 40 minutes.",
+    "Boil the noodles for 5 minutes and serve topped with the sauce."
+   ],
+   "kcalPerServing": 610
+  },
+  {
+   "name": "Halvo",
+   "aliases": [
+    "Semolina Halva"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm semolina sweet cooked in butter.",
+   "prepMin": 5,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Semolina",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Toast the semolina in butter for 6 minutes until golden.",
+    "Boil water and sugar and pour into semolina stirring.",
+    "Cook for 5 minutes until thick."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Nishalda",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dessert",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet foam made of whipped soapwort root and sugar syrup.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Sugar",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg white",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lemon juice",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil sugar and water for 20 minutes into a syrup.",
+    "Whip the egg whites to stiff peaks.",
+    "Pour the syrup slowly while whipping, add lemon juice and serve."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Non",
+   "aliases": [
+    "Tajik Bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Round tandoor-baked bread stamped with a pattern.",
+   "prepMin": 30,
+   "cookMin": 20,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 350,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Yeast",
+     "amount": 7,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Sesame seeds",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix flour, water, yeast and salt and knead for 10 minutes.",
+    "Rise for 1 hour, shape into discs and stamp the centers.",
+    "Sprinkle sesame and bake at 250C for 15 minutes."
+   ],
+   "kcalPerServing": 260
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Green Tea",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Plain green tea, the everyday hospitality drink of Tajikistan, poured back into the pot three times before serving.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green tea leaves",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Hot water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Dried apricots",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Warm the teapot with hot water and discard it.",
+    "Add the tea leaves and pour in water just off the boil.",
+    "Pour a cup and return it to the pot three times, then steep 4 minutes.",
+    "Serve with dried apricots on the side."
+   ],
+   "kcalPerServing": 5,
+   "isHot": true
+  },
+  {
+   "name": "Kefir Drink",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Cold salted kefir, thinned with water and sprinkled with dried mint.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Kefir",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cold water",
+     "amount": 100,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Dried mint",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk kefir with cold water and salt until smooth.",
+    "Chill for 30 minutes.",
+    "Sprinkle with mint just before serving."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Doogh",
+   "aliases": [
+    "Ayran"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Chilled, lightly salted yogurt drink, popular in hot summers.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain yogurt",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cold water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Dried mint",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk the yogurt with the water and salt until frothy.",
+    "Stir in the mint.",
+    "Chill for 30 minutes and serve over ice if desired."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Black Tea with Jam",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Strong black tea served with spoonfuls of fruit jam, a traditional way of sweetening it.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Black tea leaves",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Boiling water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Apricot jam",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Lemon",
+     "amount": 2,
+     "unit": "slice",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Put the tea leaves in a warmed teapot and add boiling water.",
+    "Steep for 5 minutes.",
+    "Pour into glasses and serve with jam in small bowls and lemon slices."
+   ],
+   "kcalPerServing": 60,
+   "isHot": true
+  },
+  {
+   "name": "Shir Chai",
+   "aliases": [
+    "Milk Tea"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Salted milk tea, boiled until pale tan and often served with a lump of butter.",
+   "prepMin": 3,
+   "cookMin": 8,
+   "servings": 3,
+   "ingredients": [
+    {
+     "name": "Black tea leaves",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil the water with tea leaves for 3 minutes.",
+    "Add the milk and salt and simmer 4 minutes.",
+    "Strain into bowls and add a little butter on top."
+   ],
+   "kcalPerServing": 110,
+   "isHot": true
+  }
+ ]
+}

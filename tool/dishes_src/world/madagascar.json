@@ -1,0 +1,810 @@
+{
+ "foods": [
+  {
+   "name": "Romazava",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Beef and leafy greens stew with ginger.",
+   "prepMin": 15,
+   "cookMin": 75,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Mixed greens",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomatoes",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown beef for 10 minutes.",
+    "Add the rest and 500 ml water and simmer for 1 hour."
+   ],
+   "kcalPerServing": 350,
+   "signature": true
+  },
+  {
+   "name": "Ravitoto",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "pork",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Pounded cassava leaves with pork.",
+   "prepMin": 20,
+   "cookMin": 120,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cassava leaves",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pork",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown pork 10 minutes.",
+    "Add leaves and 500 ml water, simmer 1 hour 45 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Vary amin'anana",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Rice porridge with greens.",
+   "prepMin": 10,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Greens",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer rice in water 30 minutes.",
+    "Add greens for 8 minutes."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Koba",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Peanut and rice flour steamed sweet.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Peanuts",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Rice flour",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Brown sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Banana leaf",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Mix.",
+    "Wrap.",
+    "Steam for 60 minutes."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Mofo Gasy",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "sweet",
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet rice flour bread.",
+   "prepMin": 30,
+   "cookMin": 10,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Rice flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Mix batter and rest 30 minutes.",
+    "Cook in a pan 5 minutes per side."
+   ],
+   "kcalPerServing": 150
+  },
+  {
+   "name": "Vary sosoa",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Malagasy rice porridge, the daily breakfast and comfort meal, often eaten with dried meat or sugar.",
+   "prepMin": 5,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1.2,
+     "unit": "l",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Rinse the rice and bring to a boil in the water.",
+    "Simmer for 35 to 40 minutes, stirring, until thick and creamy.",
+    "Season with salt and serve hot."
+   ],
+   "kcalPerServing": 210
+  },
+  {
+   "name": "Akoho sy voanio",
+   "aliases": [
+    "Chicken in coconut milk"
+   ],
+   "category": "main",
+   "tags": [
+    "chicken"
+   ],
+   "spiceLevel": 1,
+   "description": "Chicken cooked in coconut milk with ginger, garlic and tomato.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown the chicken for 8 minutes.",
+    "Add onion, garlic, ginger and tomato and cook for 5 minutes.",
+    "Pour in coconut milk and simmer for 30 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Henomby sy voanio",
+   "aliases": [
+    "Zebu in coconut"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Zebu beef slowly cooked in coconut milk, common on the coast.",
+   "prepMin": 15,
+   "cookMin": 90,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown the beef cubes for 8 minutes.",
+    "Add onion, garlic, ginger and tomato and cook for 5 minutes.",
+    "Add coconut milk and simmer for 1 hour 15 minutes until tender."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Lasopy",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Malagasy vegetable soup with chayote, carrots and potato.",
+   "prepMin": 15,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Carrots",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chayote",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Potato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 1.5,
+     "unit": "l",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Chop all vegetables small.",
+    "Simmer with garlic and salt in the water for 30 minutes.",
+    "Serve hot."
+   ],
+   "kcalPerServing": 160
+  },
+  {
+   "name": "Ravitoto sy henakisoa",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "pork"
+   ],
+   "spiceLevel": 0,
+   "description": "Pounded cassava leaves cooked with pork and coconut milk.",
+   "prepMin": 20,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pounded cassava leaves",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pork belly",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown the pork for 10 minutes.",
+    "Add garlic, onion and water to cover and simmer for 45 minutes.",
+    "Add cassava leaves and coconut milk and cook for 30 minutes."
+   ],
+   "kcalPerServing": 600
+  },
+  {
+   "name": "Sambos",
+   "aliases": [
+    "Sambos"
+   ],
+   "category": "snack",
+   "tags": [
+    "street-food",
+    "fried"
+   ],
+   "spiceLevel": 1,
+   "description": "Fried triangular pastries filled with spiced minced meat.",
+   "prepMin": 30,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Spring roll sheets",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Curry powder",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry beef with onion, garlic and curry for 10 minutes and cool.",
+    "Fold into triangles in the sheets.",
+    "Fry for 3 minutes per side until golden."
+   ],
+   "kcalPerServing": 240
+  },
+  {
+   "name": "Mofo akondro",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "sweet",
+    "street-food",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Banana fritters, a popular street snack.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ripe bananas",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Flour",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mash the bananas with flour and sugar into a thick batter.",
+    "Fry spoonfuls in hot oil for 2 to 3 minutes per side.",
+    "Drain and serve warm."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Mofo Baolina",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "sweet",
+    "street-food",
+    "fried"
+   ],
+   "spiceLevel": 0,
+   "description": "Fried sweet rice-flour balls sold at street stalls.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Rice flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yeast",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix rice flour, sugar, yeast and water into a batter and rest for 1 hour.",
+    "Drop spoonfuls into hot oil.",
+    "Fry for 4 minutes until golden."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Achards de Légumes",
+   "aliases": [
+    "Achards"
+   ],
+   "category": "side",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 1,
+   "description": "Tangy pickled vegetable relish with turmeric and ginger.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cabbage",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green beans",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Vinegar",
+     "amount": 60,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blanch the vegetables for 3 minutes.",
+    "Cook ginger and turmeric in oil for 2 minutes and add vinegar.",
+    "Toss with vegetables and rest for 1 hour."
+   ],
+   "kcalPerServing": 90
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Ranon'apango",
+   "aliases": [],
+   "tags": [
+    "hot-drink",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Toasted rice water.",
+   "prepMin": 2,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Burnt rice crust",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the toasted rice crust in the water for 10 minutes.",
+    "Strain and serve hot."
+   ],
+   "kcalPerServing": 60,
+   "isHot": true,
+   "category": "drink"
+  },
+  {
+   "name": "Ginger Drink",
+   "aliases": [],
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Spicy ginger.",
+   "prepMin": 10,
+   "cookMin": 5,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Ginger",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 1,
+     "unit": "l",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blend and strain.",
+    "Chill."
+   ],
+   "kcalPerServing": 80,
+   "isHot": false,
+   "category": "drink"
+  }
+ ]
+}

@@ -1,0 +1,1371 @@
+{
+ "foods": [
+  {
+   "name": "Khorovats",
+   "aliases": [
+    "Armenian barbecue"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "lamb",
+    "grill",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Marinated pork or lamb skewers grilled over open fire.",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pork neck or lamb",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Black pepper",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lavash",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "bakery"
+    }
+   ],
+   "steps": [
+    "Cut meat into large cubes and toss with onion, salt and pepper.",
+    "Rest 2 hours.",
+    "Thread on skewers and grill 20 to 25 minutes.",
+    "Grill tomatoes and serve with lavash."
+   ],
+   "kcalPerServing": 520,
+   "signature": true
+  },
+  {
+   "name": "Dolma",
+   "aliases": [
+    "Tolma"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Grape leaves stuffed with spiced minced meat and rice.",
+   "prepMin": 45,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Grape leaves",
+     "amount": 40,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dried mint",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix meat, rice, onion and herbs.",
+    "Roll a spoon in each leaf.",
+    "Pack in a pot, add water and tomato paste.",
+    "Simmer 50 minutes."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Harissa",
+   "aliases": [
+    "Harisa"
+   ],
+   "category": "stew",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-cooked wheat and chicken porridge.",
+   "prepMin": 20,
+   "cookMin": 180,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pearl wheat",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Butter",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 2.5,
+     "unit": "l",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Soak wheat overnight.",
+    "Simmer wheat and chicken in water for 2 hours.",
+    "Shred chicken and beat the porridge for 20 minutes.",
+    "Serve with melted butter."
+   ],
+   "kcalPerServing": 460
+  },
+  {
+   "name": "Lahmajoun",
+   "aliases": [
+    "Lahmajo"
+   ],
+   "category": "street",
+   "tags": [
+    "beef",
+    "baked",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Thin flatbread topped with spiced minced meat.",
+   "prepMin": 40,
+   "cookMin": 10,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced lamb",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Paprika",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Make dough and rise 45 minutes.",
+    "Mix meat with chopped vegetables.",
+    "Roll thin rounds and spread topping.",
+    "Bake at 250C for 8 to 10 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Ghapama",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "festive",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Pumpkin stuffed with rice, dried fruit and nuts.",
+   "prepMin": 30,
+   "cookMin": 60,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Pumpkin",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Rice",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dried apricots",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Hollow the pumpkin.",
+    "Cook rice 10 minutes and mix with fruit, nuts, butter, honey.",
+    "Fill pumpkin and bake at 180C for 60 minutes."
+   ],
+   "kcalPerServing": 430
+  },
+  {
+   "name": "Khash",
+   "aliases": [],
+   "category": "soup",
+   "tags": [
+    "beef",
+    "comfort",
+    "soup"
+   ],
+   "spiceLevel": 0,
+   "description": "Slow-cooked cow trotter broth eaten at winter breakfast.",
+   "prepMin": 30,
+   "cookMin": 360,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef trotters",
+     "amount": 1.5,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Lavash",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Radish",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Soak trotters overnight.",
+    "Simmer for 6 hours.",
+    "Serve with garlic, salt and lavash."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Spas",
+   "aliases": [
+    "Yogurt soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "vegetarian",
+    "soup",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Warm yogurt and wheat soup with herbs.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Yogurt",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Pearl wheat",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Simmer wheat in 1 litre water for 30 minutes.",
+    "Whisk yogurt and egg and temper into soup.",
+    "Heat gently 8 minutes and add herbs."
+   ],
+   "kcalPerServing": 220
+  },
+  {
+   "name": "Basturma",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Air-dried spiced cured beef.",
+   "prepMin": 30,
+   "cookMin": 0,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Beef fillet",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Fenugreek",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "spices"
+    },
+    {
+     "name": "Paprika",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Salt the beef for 24 hours.",
+    "Rinse and dry for 3 days.",
+    "Coat in a paste of fenugreek, garlic and paprika.",
+    "Hang for 10 days."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Lavash",
+   "aliases": [],
+   "category": "bread",
+   "tags": [
+    "vegan",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin Armenian flatbread baked in a tonir.",
+   "prepMin": 90,
+   "cookMin": 3,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Yeast",
+     "amount": 3,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix dough and rest for 60 minutes.",
+    "Roll very thin.",
+    "Bake in a very hot oven 250C for 2 to 3 minutes."
+   ],
+   "kcalPerServing": 190
+  },
+  {
+   "name": "Zhingyalov Hats",
+   "aliases": [
+    "Jingalov hats"
+   ],
+   "category": "street",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 1,
+   "description": "Flatbread stuffed with 20 to 30 herbs from Artsakh.",
+   "prepMin": 40,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spinach",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dill",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green onion",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Make a simple dough.",
+    "Chop herbs and mix with oil.",
+    "Fill thin rounds and seal.",
+    "Griddle 3 minutes each side."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Manti",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "lamb",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Baked meat dumplings served with yogurt and tomato broth.",
+   "prepMin": 60,
+   "cookMin": 35,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced lamb",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Yogurt",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Make dough and cut squares.",
+    "Fill with meat and onion.",
+    "Bake at 200C for 20 minutes.",
+    "Add hot stock and simmer 10 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Kufta",
+   "aliases": [
+    "Armenian kofta"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Finely pounded meat dumpling with bulgur and herbs.",
+   "prepMin": 45,
+   "cookMin": 90,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Fine bulgur",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix beef, bulgur and spices to a paste.",
+    "Shape balls.",
+    "Boil in water for 20 minutes."
+   ],
+   "kcalPerServing": 400
+  },
+  {
+   "name": "Boeregs",
+   "aliases": [
+    "Su boreg"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Layered pastry with cheese and parsley.",
+   "prepMin": 40,
+   "cookMin": 30,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Phyllo sheets",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Feta",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cottage cheese",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Mix cheeses, egg and parsley.",
+    "Layer phyllo with butter.",
+    "Spread filling.",
+    "Bake at 180C for 30 minutes."
+   ],
+   "kcalPerServing": 340
+  },
+  {
+   "name": "Yeprakh Sarma",
+   "aliases": [
+    "Stuffed cabbage"
+   ],
+   "category": "main",
+   "tags": [
+    "beef"
+   ],
+   "spiceLevel": 1,
+   "description": "Cabbage rolls stuffed with minced beef and rice.",
+   "prepMin": 40,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cabbage",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Rice",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato paste",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blanch the cabbage leaves.",
+    "Roll with filling.",
+    "Simmer in tomato water for 50 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Pilaf with Vermicelli",
+   "aliases": [
+    "Armenian pilaf"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Buttery rice cooked with toasted vermicelli.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Vermicelli",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Fry vermicelli in butter 3 minutes.",
+    "Add rice and water.",
+    "Cover and cook 18 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Eetch",
+   "aliases": [
+    "Armenian bulgur salad"
+   ],
+   "category": "salad",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 1,
+   "description": "Bulgur tomato and pepper salad with lemon.",
+   "prepMin": 20,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Bulgur",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Pepper",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Parsley",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olive oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Soak bulgur 10 minutes.",
+    "Mix with chopped vegetables.",
+    "Dress with lemon and oil."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Gata",
+   "aliases": [
+    "Armenian gata"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet layered bread filled with khoriz sugar and butter.",
+   "prepMin": 40,
+   "cookMin": 35,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Yogurt",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Make dough with flour, yogurt, butter.",
+    "Fill with butter and sugar paste.",
+    "Bake at 180C for 35 minutes."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Anoushabour",
+   "aliases": [
+    "Armenian Christmas pudding"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet wheat pudding with dried fruits and nuts.",
+   "prepMin": 20,
+   "cookMin": 60,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Pearl wheat",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dried apricots",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Raisins",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cook wheat for 45 minutes.",
+    "Add fruit and sugar and cook 15 minutes.",
+    "Top with nuts."
+   ],
+   "kcalPerServing": 310
+  },
+  {
+   "name": "Sujuk",
+   "aliases": [
+    "Soujouk"
+   ],
+   "category": "snack",
+   "tags": [
+    "beef",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Spiced dry sausage of beef and garlic.",
+   "prepMin": 30,
+   "cookMin": 0,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Beef",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Garlic",
+     "amount": 8,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cumin",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Paprika",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix spices into the minced beef.",
+    "Stuff into casings.",
+    "Dry for two weeks."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Choreg",
+   "aliases": [
+    "Armenian Easter bread"
+   ],
+   "category": "bread",
+   "tags": [
+    "sweet",
+    "baked",
+    "festive"
+   ],
+   "spiceLevel": 0,
+   "description": "Sweet braided bread with mahleb.",
+   "prepMin": 150,
+   "cookMin": 30,
+   "servings": 10,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 250,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Yeast",
+     "amount": 10,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Mahleb",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Make dough and rise 90 minutes.",
+    "Braid and rise 30 minutes.",
+    "Bake at 180C for 30 minutes."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Pakhlava",
+   "aliases": [
+    "Armenian baklava"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Layered nut pastry in sweet syrup.",
+   "prepMin": 40,
+   "cookMin": 45,
+   "servings": 16,
+   "ingredients": [
+    {
+     "name": "Phyllo",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Walnuts",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cinnamon",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Layer phyllo with butter and nuts.",
+    "Bake at 180C for 45 minutes.",
+    "Pour on cold syrup."
+   ],
+   "kcalPerServing": 380
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Tahn",
+   "aliases": [
+    "Tan"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Salted cold yogurt and water drink.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Yogurt",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cold water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Mint",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Whisk yogurt with water and salt.",
+    "Chill and add mint."
+   ],
+   "kcalPerServing": 60,
+   "isHot": false
+  },
+  {
+   "name": "Armenian Coffee",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Finely ground coffee boiled in a small pot.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Fine coffee",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Stir coffee, sugar and cold water in a small pot.",
+    "Heat slowly for 4 minutes until foam rises, then pour into cups and let settle 1 minute."
+   ],
+   "kcalPerServing": 5,
+   "isHot": true
+  },
+  {
+   "name": "Mountain Tea",
+   "aliases": [
+    "Armenian herbal tea"
+   ],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Herbal infusion of mountain thyme.",
+   "prepMin": 2,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Dried thyme",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil water.",
+    "Steep 5 minutes."
+   ],
+   "kcalPerServing": 25,
+   "isHot": true
+  }
+ ]
+}

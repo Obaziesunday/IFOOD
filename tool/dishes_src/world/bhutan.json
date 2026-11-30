@@ -1,0 +1,937 @@
+{
+ "foods": [
+  {
+   "name": "Ema Datshi",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "spicy",
+    "dairy"
+   ],
+   "spiceLevel": 3,
+   "description": "Chillies in cheese sauce, Bhutan's national dish.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Green chillies",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cheese",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Simmer chillies, onion and tomato in 200 ml water for 10 minutes.",
+    "Add cheese and butter and cook for 5 minutes."
+   ],
+   "kcalPerServing": 320,
+   "signature": true
+  },
+  {
+   "name": "Kewa Datshi",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "dairy",
+    "comfort"
+   ],
+   "spiceLevel": 2,
+   "description": "Potatoes in cheese sauce with chilli.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Potatoes",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cheese",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Green chillies",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Simmer sliced potatoes with onion in 200 ml water for 15 minutes.",
+    "Add chillies and cheese.",
+    "Cook for 8 minutes."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Phaksha Paa",
+   "aliases": [],
+   "category": "main",
+   "tags": [
+    "pork",
+    "spicy"
+   ],
+   "spiceLevel": 3,
+   "description": "Pork with dried red chillies and radish.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Pork belly",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Dried red chillies",
+     "amount": 10,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "White radish",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer the pork in water for 20 minutes.",
+    "Add radish and chilli.",
+    "Cook for 25 minutes."
+   ],
+   "kcalPerServing": 470
+  },
+  {
+   "name": "Red Rice",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "rice",
+    "vegan",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Nutty, slightly sweet red rice.",
+   "prepMin": 5,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Bhutanese red rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 600,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Rinse the rice.",
+    "Simmer covered for 30 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Momo",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "pork",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Steamed dumplings filled with meat and cabbage.",
+   "prepMin": 45,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Plain flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Minced pork",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 2,
+     "unit": "clove",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Knead a dough and rest for 20 minutes.",
+    "Fill discs with the pork mix.",
+    "Steam for 15 minutes."
+   ],
+   "kcalPerServing": 370
+  },
+  {
+   "name": "Shamu Datshi",
+   "aliases": [
+    "Mushroom Datshi"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian",
+    "dairy",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "Mushrooms and green chillies simmered in a rich cheese and butter sauce.",
+   "prepMin": 10,
+   "cookMin": 20,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Mushrooms",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green chillies",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cheese",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Simmer sliced mushrooms, onion, garlic and chillies in 150 ml water for 10 minutes.",
+    "Stir in butter and crumbled cheese and cook for 6 minutes until creamy."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Jasha Maroo",
+   "aliases": [
+    "Spicy chicken stew"
+   ],
+   "category": "stew",
+   "tags": [
+    "chicken",
+    "spicy"
+   ],
+   "spiceLevel": 2,
+   "description": "A brothy Bhutanese chicken stew with tomato, chilli, ginger and coriander.",
+   "prepMin": 15,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Chicken pieces",
+     "amount": 600,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Tomato",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Green chillies",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Coriander",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Oil",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Fry onion, ginger and garlic in oil for 5 minutes.",
+    "Add chicken and brown for 8 minutes.",
+    "Add tomato, chillies and 400 ml water and simmer for 25 minutes.",
+    "Finish with chopped coriander."
+   ],
+   "kcalPerServing": 290
+  },
+  {
+   "name": "Hoentay",
+   "aliases": [
+    "Buckwheat dumplings"
+   ],
+   "category": "street",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 1,
+   "description": "Steamed buckwheat dumplings from Haa valley filled with turnip leaves, cheese and spices.",
+   "prepMin": 40,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Buckwheat flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Turnip leaves",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cheese",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli flakes",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Mix flour with 180 ml hot water and knead into a dough, rest for 15 minutes.",
+    "Wilt chopped turnip leaves in butter with ginger for 5 minutes, mix with cheese and chilli.",
+    "Fill small dough rounds, seal and steam for 15 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Puta",
+   "aliases": [
+    "Buckwheat noodles"
+   ],
+   "category": "main",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 1,
+   "description": "Buckwheat noodles of Bumthang, served with chilli, butter and greens.",
+   "prepMin": 15,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Buckwheat noodles",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 4,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Chilli flakes",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil the noodles for 5 minutes and drain.",
+    "Toss with melted butter, sliced spring onions, chilli and salt for 3 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Sikam Paa",
+   "aliases": [
+    "Dried pork with chillies"
+   ],
+   "category": "main",
+   "tags": [
+    "pork",
+    "spicy"
+   ],
+   "spiceLevel": 3,
+   "description": "Dried pork belly stewed with radish and fiery chillies.",
+   "prepMin": 15,
+   "cookMin": 45,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried pork belly",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "spices"
+    },
+    {
+     "name": "Radish",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried red chillies",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cheese",
+     "amount": 80,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Soak the dried pork in warm water for 20 minutes and slice.",
+    "Simmer with radish, chillies, garlic and ginger in 400 ml water for 40 minutes.",
+    "Stir in cheese and cook for 5 minutes."
+   ],
+   "kcalPerServing": 520
+  },
+  {
+   "name": "Shakam Paa",
+   "aliases": [
+    "Dried beef with chillies"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "spicy"
+   ],
+   "spiceLevel": 3,
+   "description": "Dried beef cooked with radish, dried chillies and butter.",
+   "prepMin": 15,
+   "cookMin": 50,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Dried beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "spices"
+    },
+    {
+     "name": "Radish",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dried red chillies",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak the dried beef in warm water for 20 minutes.",
+    "Simmer with radish, chillies, garlic and 400 ml water for 45 minutes.",
+    "Stir in butter and season."
+   ],
+   "kcalPerServing": 380
+  },
+  {
+   "name": "Thukpa",
+   "aliases": [
+    "Bhutanese noodle soup"
+   ],
+   "category": "soup",
+   "tags": [
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "A warming noodle soup with meat, vegetables and ginger.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Noodles",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Beef",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cabbage",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Spring onions",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Simmer beef with ginger and garlic in 1.2 l water for 20 minutes.",
+    "Add carrot and cabbage and cook 5 minutes.",
+    "Add noodles and cook for 4 minutes, garnish with spring onion."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Zow Shungo",
+   "aliases": [
+    "Rice with vegetables"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegetarian",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "A homey dish of red rice cooked with leftover greens and vegetables.",
+   "prepMin": 10,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Red rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Spinach",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carrot",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "to taste",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cook rice in 700 ml water for 20 minutes.",
+    "Sauté onion and carrot in butter for 5 minutes, add spinach for 2 minutes.",
+    "Stir into the rice and season."
+   ],
+   "kcalPerServing": 300
+  },
+  {
+   "name": "Khuli",
+   "aliases": [
+    "Buckwheat pancakes"
+   ],
+   "category": "bread",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Thin buckwheat pancakes from Bumthang, eaten with meals or with egg and cheese.",
+   "prepMin": 10,
+   "cookMin": 15,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Buckwheat flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    },
+    {
+     "name": "Butter",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Whisk flour, egg, salt and 400 ml water into a batter and rest for 10 minutes.",
+    "Fry thin pancakes in butter for 2 minutes per side."
+   ],
+   "kcalPerServing": 210
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Suja",
+   "aliases": [],
+   "category": "drink",
+   "isHot": true,
+   "tags": [
+    "hot-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Salted butter tea.",
+   "prepMin": 3,
+   "cookMin": 10,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 0.5,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Boil tea for 8 minutes.",
+    "Whisk with butter and salt."
+   ],
+   "kcalPerServing": 130
+  },
+  {
+   "name": "Ginger Tea",
+   "aliases": [],
+   "category": "drink",
+   "isHot": true,
+   "tags": [
+    "hot-drink"
+   ],
+   "spiceLevel": 0,
+   "description": "Warming ginger tea.",
+   "prepMin": 3,
+   "cookMin": 10,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Fresh ginger",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Water",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Honey",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer ginger for 8 minutes.",
+    "Strain and sweeten."
+   ],
+   "kcalPerServing": 20
+  },
+  {
+   "name": "Ngaja",
+   "aliases": [
+    "Bhutanese sweet milk tea"
+   ],
+   "isHot": true,
+   "category": "drink",
+   "tags": [
+    "hot-drink",
+    "dairy",
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "A sweet milky tea served with snacks in Bhutanese homes.",
+   "prepMin": 3,
+   "cookMin": 8,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Black tea",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Water",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sugar",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil tea in water for 5 minutes.",
+    "Add milk and sugar and simmer for 3 minutes, then strain."
+   ],
+   "kcalPerServing": 110
+  }
+ ]
+}

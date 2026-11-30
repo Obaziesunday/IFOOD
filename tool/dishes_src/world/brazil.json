@@ -1,0 +1,1445 @@
+{
+ "foods": [
+  {
+   "name": "Feijoada",
+   "aliases": [
+    "Feijoada completa"
+   ],
+   "category": "stew",
+   "tags": [
+    "pork",
+    "beef",
+    "comfort",
+    "festive"
+   ],
+   "spiceLevel": 1,
+   "description": "Black bean stew with smoked pork and beef, served with rice, collards and orange.",
+   "prepMin": 30,
+   "cookMin": 180,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Black beans",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Pork ribs",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Smoked sausage",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Dried beef carne seca",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Bacon",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Garlic",
+     "amount": 6,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bay leaf",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak beans overnight and desalt the dried meats.",
+    "Simmer beans and meats in 2.5 litres water for 2 hours.",
+    "Fry onion, garlic and bacon and stir in.",
+    "Cook 40 minutes more until thick."
+   ],
+   "kcalPerServing": 700,
+   "signature": true
+  },
+  {
+   "name": "Pão de Queijo",
+   "aliases": [
+    "Brazilian cheese bread"
+   ],
+   "category": "snack",
+   "tags": [
+    "vegetarian",
+    "baked",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Chewy cassava-starch cheese puffs.",
+   "prepMin": 15,
+   "cookMin": 25,
+   "servings": 20,
+   "ingredients": [
+    {
+     "name": "Tapioca starch",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 120,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Oil",
+     "amount": 80,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Minas or parmesan cheese",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Boil milk, oil and salt and pour over starch.",
+    "Mix in eggs and cheese into a dough.",
+    "Roll balls and bake at 200C for 25 minutes."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Moqueca",
+   "aliases": [
+    "Moqueca baiana"
+   ],
+   "category": "stew",
+   "tags": [
+    "fish",
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Fish stewed in coconut milk, dendê oil, tomato and peppers.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dendê oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bell pepper",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate fish in lime and salt 15 minutes.",
+    "Layer onion, pepper, tomato in a pot.",
+    "Add fish, coconut milk and oil and simmer 20 minutes.",
+    "Add cilantro."
+   ],
+   "kcalPerServing": 480
+  },
+  {
+   "name": "Coxinha",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "chicken",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Teardrop dough croquettes filled with shredded chicken.",
+   "prepMin": 60,
+   "cookMin": 20,
+   "servings": 16,
+   "ingredients": [
+    {
+     "name": "Chicken breast",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Flour",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken stock",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Breadcrumbs",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook chicken with onion 20 minutes and shred.",
+    "Cook stock, butter, flour into a dough 8 minutes.",
+    "Fill, shape, coat in crumbs.",
+    "Fry 4 minutes until golden."
+   ],
+   "kcalPerServing": 180
+  },
+  {
+   "name": "Brigadeiro",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Fudgy chocolate condensed milk balls rolled in sprinkles.",
+   "prepMin": 10,
+   "cookMin": 12,
+   "servings": 20,
+   "ingredients": [
+    {
+     "name": "Condensed milk",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cocoa",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Butter",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Chocolate sprinkles",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook milk, cocoa and butter 10 minutes until thick.",
+    "Chill 1 hour.",
+    "Roll balls and coat."
+   ],
+   "kcalPerServing": 90
+  },
+  {
+   "name": "Acarajé",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "vegan",
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 1,
+   "description": "Black-eyed pea fritters fried in palm oil and split with vatapá and shrimp.",
+   "prepMin": 40,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Black-eyed peas",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Dendê oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dried shrimp",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Vatapá",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak and peel peas.",
+    "Blend with onion into paste.",
+    "Fry spoonfuls 3 minutes per side.",
+    "Split and fill."
+   ],
+   "kcalPerServing": 360
+  },
+  {
+   "name": "Vatapá",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Bahian bread, shrimp and coconut cream.",
+   "prepMin": 20,
+   "cookMin": 30,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Bread",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Shrimp",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Peanuts",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dendê oil",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ginger",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Soak bread in coconut milk and blend.",
+    "Cook with shrimp and oil 25 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Farofa",
+   "aliases": [],
+   "category": "side",
+   "tags": [
+    "vegetarian"
+   ],
+   "spiceLevel": 0,
+   "description": "Toasted cassava flour with bacon and egg.",
+   "prepMin": 10,
+   "cookMin": 10,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cassava flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Bacon",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Egg",
+     "amount": 2,
+     "unit": "piece",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Fry bacon and onion 6 minutes.",
+    "Scramble the eggs.",
+    "Stir in flour and toast 4 minutes."
+   ],
+   "kcalPerServing": 280
+  },
+  {
+   "name": "Arroz e Feijão",
+   "aliases": [
+    "Rice and beans"
+   ],
+   "category": "rice",
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Everyday rice and stewed carioca beans.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Carioca beans",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Garlic",
+     "amount": 4,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Bay leaf",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "spices"
+    },
+    {
+     "name": "Oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Simmer beans 60 minutes.",
+    "Fry garlic and onion with beans.",
+    "Cook rice with garlic 18 minutes."
+   ],
+   "kcalPerServing": 420
+  },
+  {
+   "name": "Pastel",
+   "aliases": [],
+   "category": "street",
+   "tags": [
+    "fried",
+    "street-food"
+   ],
+   "spiceLevel": 0,
+   "description": "Crisp fried thin pastry filled with cheese or beef.",
+   "prepMin": 30,
+   "cookMin": 10,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Pastel dough sheets",
+     "amount": 16,
+     "unit": "piece",
+     "aisle": "bakery"
+    },
+    {
+     "name": "Minced beef",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Olives",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Oil",
+     "amount": 500,
+     "unit": "ml",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Cook beef and onion 10 minutes.",
+    "Fill sheets and seal.",
+    "Fry 3 minutes until blistered."
+   ],
+   "kcalPerServing": 320
+  },
+  {
+   "name": "Churrasco",
+   "aliases": [
+    "Picanha"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "grill",
+    "party"
+   ],
+   "spiceLevel": 0,
+   "description": "Salt-crusted picanha grilled and sliced at the table.",
+   "prepMin": 10,
+   "cookMin": 30,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Picanha",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "meat"
+    },
+    {
+     "name": "Coarse salt",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Garlic",
+     "amount": 3,
+     "unit": "clove",
+     "aisle": "produce"
+    },
+    {
+     "name": "Farofa",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Salt the beef and thread on skewers.",
+    "Grill over coals 25 to 30 minutes turning.",
+    "Slice thin."
+   ],
+   "kcalPerServing": 640
+  },
+  {
+   "name": "Bobó de Camarão",
+   "aliases": [],
+   "category": "stew",
+   "tags": [
+    "seafood"
+   ],
+   "spiceLevel": 1,
+   "description": "Shrimp in a creamy cassava and coconut stew.",
+   "prepMin": 30,
+   "cookMin": 35,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Cassava",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Shrimp",
+     "amount": 500,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Coconut milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Dendê oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Tomato",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Boil cassava 20 minutes and puree.",
+    "Cook shrimp with onion and tomato 8 minutes.",
+    "Add puree, coconut milk and cook 10 minutes."
+   ],
+   "kcalPerServing": 500
+  },
+  {
+   "name": "Tapioca",
+   "aliases": [],
+   "category": "breakfast",
+   "tags": [
+    "gluten-free",
+    "breakfast"
+   ],
+   "spiceLevel": 0,
+   "description": "Tapioca starch crepe with cheese or coconut.",
+   "prepMin": 5,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Tapioca starch",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cheese",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Salt",
+     "amount": 1,
+     "unit": "pinch",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Sift starch into a hot pan.",
+    "Cook 1 minute then flip.",
+    "Fill and fold."
+   ],
+   "kcalPerServing": 260
+  },
+  {
+   "name": "Pudim de Leite",
+   "aliases": [
+    "Brazilian flan"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Dense condensed milk flan with caramel.",
+   "prepMin": 15,
+   "cookMin": 60,
+   "servings": 8,
+   "ingredients": [
+    {
+     "name": "Condensed milk",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 400,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Eggs",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Caramelise sugar into a mould.",
+    "Blend filling.",
+    "Bake in a water bath 1 hour at 170C."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Beijinho",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet"
+   ],
+   "spiceLevel": 0,
+   "description": "Coconut condensed milk truffles.",
+   "prepMin": 10,
+   "cookMin": 12,
+   "servings": 20,
+   "ingredients": [
+    {
+     "name": "Condensed milk",
+     "amount": 1,
+     "unit": "can",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Cloves",
+     "amount": 10,
+     "unit": "piece",
+     "aisle": "spices"
+    }
+   ],
+   "steps": [
+    "Cook milk, butter and coconut 10 minutes.",
+    "Chill and roll balls."
+   ],
+   "kcalPerServing": 85
+  },
+  {
+   "name": "Moqueca Capixaba",
+   "aliases": [
+    "Moqueca capixaba"
+   ],
+   "category": "stew",
+   "tags": [
+    "fish"
+   ],
+   "spiceLevel": 1,
+   "description": "Espírito Santo fish stew with annatto and no coconut.",
+   "prepMin": 20,
+   "cookMin": 25,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "White fish",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "fish"
+    },
+    {
+     "name": "Tomato",
+     "amount": 3,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Annatto oil",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cilantro",
+     "amount": 1,
+     "unit": "bunch",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Marinate fish with lime and salt 10 minutes.",
+    "Layer onion, tomato and fish in a clay pot.",
+    "Add annatto oil and 100 ml water and simmer covered 20 minutes."
+   ],
+   "kcalPerServing": 330
+  },
+  {
+   "name": "Escondidinho",
+   "aliases": [
+    "Hidden dish"
+   ],
+   "category": "main",
+   "tags": [
+    "beef",
+    "baked",
+    "comfort"
+   ],
+   "spiceLevel": 0,
+   "description": "Mashed cassava or potato over dried beef.",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Cassava",
+     "amount": 800,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Carne seca",
+     "amount": 400,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Cheese",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Butter",
+     "amount": 40,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Boil cassava 25 minutes and mash with butter.",
+    "Cook shredded carne seca with onion 10 minutes.",
+    "Layer beef under mash, top with cheese.",
+    "Bake at 200C for 20 minutes."
+   ],
+   "kcalPerServing": 500
+  },
+  {
+   "name": "Galinhada",
+   "aliases": [],
+   "category": "rice",
+   "tags": [
+    "chicken",
+    "comfort"
+   ],
+   "spiceLevel": 1,
+   "description": "Yellow rice cooked with chicken pieces.",
+   "prepMin": 15,
+   "cookMin": 40,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Rice",
+     "amount": 300,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Chicken",
+     "amount": 700,
+     "unit": "g",
+     "aisle": "meat"
+    },
+    {
+     "name": "Turmeric",
+     "amount": 1,
+     "unit": "tsp",
+     "aisle": "spices"
+    },
+    {
+     "name": "Onion",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Peas",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Brown chicken 10 minutes.",
+    "Add rice and 600 ml water.",
+    "Cook 25 minutes."
+   ],
+   "kcalPerServing": 560
+  },
+  {
+   "name": "Pão de Mel",
+   "aliases": [
+    "Honey bread"
+   ],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "baked"
+   ],
+   "spiceLevel": 0,
+   "description": "Honey spice cakes coated in chocolate.",
+   "prepMin": 30,
+   "cookMin": 25,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Flour",
+     "amount": 250,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Honey",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Cocoa",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Milk",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Chocolate",
+     "amount": 150,
+     "unit": "g",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Mix batter and bake at 180C for 25 minutes.",
+    "Cool and cover in melted chocolate."
+   ],
+   "kcalPerServing": 250
+  },
+  {
+   "name": "Quindim",
+   "aliases": [],
+   "category": "dessert",
+   "tags": [
+    "sweet",
+    "gluten-free"
+   ],
+   "spiceLevel": 0,
+   "description": "Coconut and egg yolk custards.",
+   "prepMin": 20,
+   "cookMin": 40,
+   "servings": 12,
+   "ingredients": [
+    {
+     "name": "Egg yolks",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Coconut",
+     "amount": 100,
+     "unit": "g",
+     "aisle": "produce"
+    },
+    {
+     "name": "Butter",
+     "amount": 30,
+     "unit": "g",
+     "aisle": "dairy"
+    }
+   ],
+   "steps": [
+    "Whisk yolks, sugar, melted butter and coconut.",
+    "Bake in a water bath at 170C for 40 minutes."
+   ],
+   "kcalPerServing": 200
+  },
+  {
+   "name": "Pamonha",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "vegan"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh corn paste steamed in husk.",
+   "prepMin": 30,
+   "cookMin": 50,
+   "servings": 6,
+   "ingredients": [
+    {
+     "name": "Corn",
+     "amount": 8,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 60,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Corn husks",
+     "amount": 12,
+     "unit": "piece",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Blend corn with sugar into a paste.",
+    "Wrap in husks and steam 50 minutes."
+   ],
+   "kcalPerServing": 220
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Caipirinha Limão (Alcohol-free)",
+   "aliases": [
+    "Caipirinha sem álcool"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Muddled lime, sugar and sparkling water.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Sparkling water",
+     "amount": 200,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Muddle lime with sugar 1 minute.",
+    "Add ice and sparkling water."
+   ],
+   "kcalPerServing": 70,
+   "isHot": false
+  },
+  {
+   "name": "Guaraná",
+   "aliases": [
+    "Guaraná soda"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Sparkling guaraná soft drink.",
+   "prepMin": 1,
+   "cookMin": 0,
+   "servings": 1,
+   "ingredients": [
+    {
+     "name": "Guaraná soda",
+     "amount": 330,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Lime",
+     "amount": 1,
+     "unit": "slice",
+     "aisle": "produce"
+    }
+   ],
+   "steps": [
+    "Chill the soda for 1 hour.",
+    "Pour over ice and add a lime wedge."
+   ],
+   "kcalPerServing": 120,
+   "isHot": false
+  },
+  {
+   "name": "Caldo de Cana",
+   "aliases": [
+    "Sugarcane juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Fresh pressed cane juice.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Sugarcane",
+     "amount": 1,
+     "unit": "kg",
+     "aisle": "produce"
+    },
+    {
+     "name": "Lemon",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Ice",
+     "amount": 1,
+     "unit": "handful",
+     "aisle": "frozen"
+    }
+   ],
+   "steps": [
+    "Wash cane and press through a juicer.",
+    "Add lemon and serve over ice."
+   ],
+   "kcalPerServing": 150,
+   "isHot": false
+  },
+  {
+   "name": "Suco de Maracujá",
+   "aliases": [
+    "Passion fruit juice"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "refreshing"
+   ],
+   "spiceLevel": 0,
+   "description": "Passion fruit juice.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 4,
+   "ingredients": [
+    {
+     "name": "Passion fruit",
+     "amount": 6,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Sugar",
+     "amount": 50,
+     "unit": "g",
+     "aisle": "pantry"
+    },
+    {
+     "name": "Water",
+     "amount": 800,
+     "unit": "ml",
+     "aisle": "drinks"
+    }
+   ],
+   "steps": [
+    "Blend pulp with sugar and water 30 seconds.",
+    "Strain and chill 30 minutes."
+   ],
+   "kcalPerServing": 90,
+   "isHot": false
+  },
+  {
+   "name": "Cafezinho",
+   "aliases": [],
+   "category": "snack",
+   "tags": [
+    "hot-drink",
+    "caffeinated"
+   ],
+   "spiceLevel": 0,
+   "description": "Small strong sweet coffee.",
+   "prepMin": 3,
+   "cookMin": 5,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Coffee",
+     "amount": 3,
+     "unit": "tbsp",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Water",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "drinks"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Boil water and sugar.",
+    "Add coffee, stir and steep 3 minutes, then strain."
+   ],
+   "kcalPerServing": 40,
+   "isHot": true
+  },
+  {
+   "name": "Vitamina de Abacate",
+   "aliases": [
+    "Avocado smoothie"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "dairy"
+   ],
+   "spiceLevel": 0,
+   "description": "Avocado milk.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Avocado",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Milk",
+     "amount": 300,
+     "unit": "ml",
+     "aisle": "dairy"
+    },
+    {
+     "name": "Sugar",
+     "amount": 2,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend avocado, milk and sugar for 1 minute.",
+    "Serve cold."
+   ],
+   "kcalPerServing": 300,
+   "isHot": false
+  },
+  {
+   "name": "Açaí Smoothie",
+   "aliases": [
+    "Açaí na tigela"
+   ],
+   "category": "snack",
+   "tags": [
+    "cold-drink",
+    "healthy"
+   ],
+   "spiceLevel": 0,
+   "description": "Frozen açaí.",
+   "prepMin": 5,
+   "cookMin": 0,
+   "servings": 2,
+   "ingredients": [
+    {
+     "name": "Frozen açaí",
+     "amount": 200,
+     "unit": "g",
+     "aisle": "frozen"
+    },
+    {
+     "name": "Banana",
+     "amount": 1,
+     "unit": "piece",
+     "aisle": "produce"
+    },
+    {
+     "name": "Guaraná syrup",
+     "amount": 1,
+     "unit": "tbsp",
+     "aisle": "pantry"
+    }
+   ],
+   "steps": [
+    "Blend frozen açaí with banana and syrup 1 minute.",
+    "Serve at once."
+   ],
+   "kcalPerServing": 250,
+   "isHot": false
+  }
+ ]
+}
