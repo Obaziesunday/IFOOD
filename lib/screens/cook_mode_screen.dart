@@ -15,7 +15,7 @@ import '../services/voice_command_service.dart';
 import '../state/cook_session_provider.dart';
 import '../state/settings_provider.dart';
 import '../widgets/video_player.dart';
-import '../widgets/ifee_mascot.dart';
+import '../widgets/ifee_icon.dart';
 import 'cook_finish_screen.dart';
 import 'photo_check_screen.dart';
 import 'rescue_screen.dart';
@@ -465,7 +465,7 @@ class _CookModeScreenState extends State<CookModeScreen> {
                   onPressed: () => Navigator.of(context).push(MaterialPageRoute(
                     builder: (_) => RescueScreen(recipe: r, fromCookMode: true),
                   )),
-                  icon: const IfeeMascot(pose: IfeePose.rescue, dimension: 34, animate: false),
+                  icon: const IfeeIcon(pose: IfeePose.rescue, dimension: 34),
                   label: Text(context.tr('rescue_my_dish')),
                 ),
               ),

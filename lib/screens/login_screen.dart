@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-import '../widgets/ifee_mascot.dart';
+import '../widgets/ifee_icon.dart';
 import '../core/design.dart';
 import '../core/l10n.dart';
 import '../services/auth_service.dart';
@@ -132,7 +132,7 @@ class _LoginScreenState extends State<LoginScreen> {
             ),
           ]),
           const SizedBox(height: 28),
-          const Center(child: IfeeMascot(pose: IfeePose.jollof, dimension: 220)),
+          const Center(child: IfeeIcon(pose: IfeePose.bowl, dimension: 220)),
           const SizedBox(height: 8),
           Text(context.tr('welcome_to_ifood'), textAlign: TextAlign.center, style: t.textTheme.headlineMedium),
           const SizedBox(height: 6),

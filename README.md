@@ -14,9 +14,27 @@
 ## Design system & Ifee
 
 - **Look:** clean, soft, calm. Background is a light blue (#A8C8E8) to white gradient with white cards (20px corners), a 24px hero card and 28px pills. Headings use Poppins Bold and body text uses Inter. Primary is a blue gradient (#4A7DFF → #6BA8E8), buttons and text are navy (#1A2A4A), and small labels are grey (#8A94A6) in small caps. Tokens live in `lib/core/design.dart` and the theme in `lib/core/theme.dart`. Country colours appear only as accents on country cards and pages.
-- **Ifee mascot:** `lib/widgets/ifee_mascot.dart` defines `IfeeMascot(pose:, size:)`. Poses are wave, cooking, shopping, rescue, happy, empty, thinking, fridge, jollof and face; sizes are small, medium and large. It is drawn in code and the full character brief is in the file's comments. To use final artwork, a designer can swap the painter for images and every screen updates automatically.
+- **Ifee:** the supplied 3D renders are in `assets/ifee/` and are shown through one component, `IfeeIcon(pose:)` in `lib/widgets/ifee_icon.dart`. The poses are waving, fridge, allergies, bowl and rescue, plus a face-only crop for the nav button. App icons for web, Android and iOS are generated from the waving render.
 - **Home figures are real:** cooking score (from your ratings), Signature recipe count, dishes and countries cooked with their 7-day / 7-week bars, and "recipes need review" (cooked dishes you haven't rated yet).
 - **IFOOD AI** (`lib/screens/ai_chat_screen.dart`) uses the `assistant` Cloud Function (Claude) when Firebase is connected. Otherwise it answers on the device from IFOOD's Signature recipes, Rescue fixes, Fridge matching and pantry swaps.
+
+## Check My Allergies (Allergy Guard)
+
+- **Setup:** choose from the 14 major allergens (UK/EU list), add custom allergies, and pick a severity of Mild, Severe or Anaphylaxis (EpiPen). Signed-in users' choices are saved in Profile > My Allergies; guests get one check without saving.
+- **Check:** take a photo and/or type a dish name. The app shows the dish and its confidence, then predicts the ingredients (High / Medium / Low), including hidden ones such as stock cubes, dressings, sauces and batter. It cross-checks them against your allergies and gives one of three verdicts: SAFE TO EAT (green), CHECK CAREFULLY (amber) or NOT SAFE (red). Below the banner it groups findings into Danger / Hidden risk / Safe, with a "Why?" line and a Safe Swap.
+- **Sources, best first:**
+  1. An IFOOD recipe, which gives its exact ingredient list.
+  2. Claude through the `vision` function (`mode: "allergy"`) when Firebase is connected.
+  3. The dish knowledge base in `assets/data/allergy_dishes.json` (80 common dishes).
+  4. The dish name itself.
+  Without the cloud, photos are recognised on the device (MobileNet), and an uncertain photo never comes back green.
+- **Rules (`lib/services/allergen_rules.dart`):** these map ingredients to the allergens they contain or may hide, with exceptions for look-alikes (coconut milk, peanut butter, butternut squash, crayfish, rice flour, buckwheat and others).
+- **Safety:** the app never claims anything is "100% safe"; green means "looks safe based on typical recipe". For anaphylaxis, CHECK CAREFULLY becomes NOT SAFE, and the disclaimer appears on every result.
+- **Integrations:**
+  - Fridge To Feast flags red cards and has "Hide unsafe for me".
+  - Rescue My Dish warns when a fix adds your allergen and suggests a safe alternative.
+  - Eat On A Budget skips dishes containing your allergens.
+  - Every recipe page has an Allergy Check button.
 
 ## Run it
 

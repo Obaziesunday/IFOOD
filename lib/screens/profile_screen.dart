@@ -7,7 +7,7 @@ import 'package:provider/provider.dart';
 import '../core/design.dart';
 import '../core/l10n.dart';
 import '../models/plan.dart';
-import '../widgets/ifee_mascot.dart';
+import '../widgets/ifee_icon.dart';
 import 'home_widgets.dart' show StatsRow;
 import '../core/units.dart';
 import '../models/recipe.dart';
@@ -18,6 +18,8 @@ import '../state/library_provider.dart';
 import '../state/settings_provider.dart';
 import '../state/taste_provider.dart';
 import '../widgets/recipe_card.dart';
+import '../state/allergy_provider.dart';
+import 'allergy_screen.dart';
 import 'budget_screen.dart';
 import 'language_settings_screen.dart';
 import 'login_screen.dart';
@@ -42,7 +44,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
     return SafeArea(
       bottom: false,
       child: DefaultTabController(
-        length: 6,
+        length: 7,
         child: NestedScrollView(
           headerSliverBuilder: (ctx, _) => [
             const SliverToBoxAdapter(child: _Header()),
@@ -61,6 +63,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   Tab(text: context.tr('my_pantry')),
                   Tab(text: context.tr('my_budget')),
                   Tab(text: context.tr('my_requests')),
+                  Tab(text: context.tr('my_allergies')),
                   Tab(text: context.tr('settings')),
                 ],
               ),
@@ -72,6 +75,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
             const _PantryTab(),
             const _BudgetTab(),
             const _RequestsTab(),
+            const _AllergiesTab(),
             const _SettingsTab(),
           ]),
         ),
@@ -611,6 +615,44 @@ class _RequestsTab extends StatelessWidget {
   }
 }
 
+class _AllergiesTab extends StatelessWidget {
+  const _AllergiesTab();
+  @override
+  Widget build(BuildContext context) {
+    final auth = context.watch<AuthService>();
+    final allergies = context.watch<AllergyProvider>();
+    return ListView(padding: const EdgeInsets.fromLTRB(16, 12, 16, 30), children: [
+      FilledButton.tonalIcon(
+        onPressed: () => openAllergyCheck(context),
+        icon: const Icon(Icons.health_and_safety_rounded),
+        label: Text(context.tr('check_my_allergies')),
+      ),
+      const SizedBox(height: 16),
+      if (!auth.isSignedIn)
+        SoftCard(
+          child: Column(children: [
+            const IfeeIcon(pose: IfeePose.allergies, dimension: 96),
+            Text(context.tr('login_reason_allergy'), textAlign: TextAlign.center),
+            const SizedBox(height: 8),
+            FilledButton(
+              onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const LoginScreen(returnAfter: true))),
+              child: Text(context.tr('log_in_or_sign_up')),
+            ),
+          ]),
+        )
+      else
+        AllergyForm(
+          key: ValueKey(allergies.profile.allergens.length + allergies.profile.custom.length),
+          initial: allergies.profile,
+          onSave: (p) {
+            allergies.save(p);
+            ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(context.tr('allergies_saved'))));
+          },
+        ),
+    ]);
+  }
+}
+
 class _SettingsTab extends StatelessWidget {
   const _SettingsTab();
   @override
@@ -742,7 +784,7 @@ class _Empty extends StatelessWidget {
   Widget build(BuildContext context) => Padding(
         padding: const EdgeInsets.symmetric(vertical: 18),
         child: Column(children: [
-          const IfeeMascot(pose: IfeePose.empty, size: IfeeSize.medium),
+          const IfeeIcon(pose: IfeePose.waving, size: IfeeSize.medium),
           const SizedBox(height: 6),
           Text(text, textAlign: TextAlign.center, style: Theme.of(context).textTheme.titleMedium),
         ]),

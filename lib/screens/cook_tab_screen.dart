@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../core/l10n.dart';
-import '../widgets/ifee_mascot.dart';
+import '../widgets/ifee_icon.dart';
 import '../models/filters.dart';
 import '../models/recipe.dart';
 import '../state/content_provider.dart';
@@ -66,7 +66,7 @@ class CookTabScreen extends StatelessWidget {
             child: Padding(
               padding: const EdgeInsets.all(18),
               child: Row(children: [
-                const IfeeMascot(pose: IfeePose.cooking, dimension: 80),
+                const IfeeIcon(pose: IfeePose.waving, dimension: 80),
                 const SizedBox(width: 14),
                 Expanded(child: Text(context.tr('cook_tab_intro'), style: t.textTheme.bodyLarge)),
               ]),

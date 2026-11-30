@@ -6,7 +6,7 @@ import '../core/l10n.dart';
 import '../services/ifood_assistant.dart';
 import '../state/content_provider.dart';
 import '../state/settings_provider.dart';
-import '../widgets/ifee_mascot.dart';
+import '../widgets/ifee_icon.dart';
 import '../widgets/recipe_card.dart';
 import 'budget_screen.dart';
 import 'fridge_screen.dart';
@@ -107,7 +107,7 @@ class _AiChatScreenState extends State<AiChatScreen> {
           child: ListView(controller: _scroll, padding: const EdgeInsets.fromLTRB(16, 4, 16, 16), children: [
             if (_turns.isEmpty) ...[
               const SizedBox(height: 8),
-              const Center(child: IfeeMascot(pose: IfeePose.thinking, size: IfeeSize.large)),
+              const Center(child: IfeeIcon(pose: IfeePose.waving, size: IfeeSize.large)),
               const SizedBox(height: 8),
               Text(context.tr('ai_hi'), textAlign: TextAlign.center, style: t.textTheme.headlineMedium),
               const SizedBox(height: 22),
@@ -128,7 +128,7 @@ class _AiChatScreenState extends State<AiChatScreen> {
               Padding(
                 padding: const EdgeInsets.only(top: 6),
                 child: Row(children: [
-                  const IfeeMascot(pose: IfeePose.cooking, dimension: 48),
+                  const IfeeLoading(dimension: 48),
                   const SizedBox(width: 8),
                   Text(context.tr('ai_thinking'), style: t.textTheme.bodyMedium?.copyWith(color: Ds.grey)),
                 ]),
@@ -235,7 +235,7 @@ class _IfeeBubble extends StatelessWidget {
           width: 38,
           height: 38,
           decoration: const BoxDecoration(shape: BoxShape.circle, gradient: Ds.blueGradient),
-          child: const IfeeMascot(pose: IfeePose.face, dimension: 36, animate: false),
+          child: const IfeeIcon(faceOnly: true, dimension: 36),
         ),
         const SizedBox(width: 8),
         Expanded(

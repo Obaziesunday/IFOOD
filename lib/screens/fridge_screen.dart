@@ -3,11 +3,13 @@ import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:provider/provider.dart';
 
-import '../widgets/ifee_mascot.dart';
+import '../widgets/ifee_icon.dart';
 import '../core/design.dart';
 import '../core/l10n.dart';
 import '../core/units.dart';
+import '../services/allergy_checker.dart';
 import '../services/fridge_matcher.dart';
+import '../state/allergy_provider.dart';
 import '../services/vision_service.dart';
 import '../services/shopping_service.dart';
 import '../state/content_provider.dart';
@@ -36,6 +38,7 @@ class _FridgeScreenState extends State<FridgeScreen> {
   /// AI suggestions from the photo, awaiting the user's confirm / delete.
   List<DetectedIngredient> _detected = const [];
   final Set<String> _keep = {};
+  bool _hideUnsafe = false;
 
   @override
   void initState() {
@@ -126,7 +129,7 @@ class _FridgeScreenState extends State<FridgeScreen> {
       body: ListView(padding: const EdgeInsets.fromLTRB(20, 4, 20, 32), children: [
         Row(children: [
           Expanded(child: Text(context.tr('fridge_sub'), style: t.textTheme.bodyLarge)),
-          const IfeeMascot(pose: IfeePose.fridge, dimension: 110),
+          const IfeeIcon(pose: IfeePose.fridge, dimension: 110),
         ]),
         const SizedBox(height: 10),
         Row(children: [
@@ -254,26 +257,43 @@ class _FridgeScreenState extends State<FridgeScreen> {
                 return Padding(
                   padding: const EdgeInsets.all(28),
                   child: Column(children: [
-                    const IfeeMascot(pose: IfeePose.cooking, size: IfeeSize.medium),
+                    const IfeeLoading(size: IfeeSize.medium),
                     const SizedBox(height: 6),
                     Text(context.tr('fridge_searching')),
                   ]),
                 );
               }
-              final res = snap.data ?? const [];
+              final allergy = context.watch<AllergyProvider>().profile;
+              final hits = {
+                for (final m in snap.data ?? const <FridgeMatch>[])
+                  m.recipe.id: allergy.isEmpty ? null : AllergyChecker.recipeHits(m.recipe, allergy),
+              };
+              bool unsafe(FridgeMatch m) {
+                final h = hits[m.recipe.id];
+                return h != null && (h.definite.isNotEmpty || (allergy.strict && h.possible.isNotEmpty));
+              }
+              final res = (snap.data ?? const <FridgeMatch>[]).where((m) => !_hideUnsafe || !unsafe(m)).toList();
               return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
                 const SizedBox(height: 22),
                 Text(context.tr('fridge_results', {'n': res.length}), style: t.textTheme.titleLarge),
+                if (!allergy.isEmpty)
+                  SwitchListTile(
+                    contentPadding: EdgeInsets.zero,
+                    secondary: const Icon(Icons.health_and_safety_outlined, color: Ds.blue),
+                    title: Text(context.tr('hide_unsafe_for_me')),
+                    value: _hideUnsafe,
+                    onChanged: (v) => setState(() => _hideUnsafe = v),
+                  ),
                 const SizedBox(height: 10),
                 if (res.isEmpty)
                   SoftCard(
                     padding: const EdgeInsets.all(18),
                     child: Column(children: [
-                      const IfeeMascot(pose: IfeePose.empty, size: IfeeSize.medium),
+                      const IfeeIcon(pose: IfeePose.waving, size: IfeeSize.medium),
                       Text(context.tr('fridge_none'), textAlign: TextAlign.center, style: t.textTheme.bodyLarge),
                     ]),
                   ),
-                for (final m in res.take(60)) _MatchCard(match: m),
+                for (final m in res.take(60)) _MatchCard(match: m, hits: hits[m.recipe.id]),
                 if (res.length > 60)
                   Text(context.tr('fridge_more', {'n': res.length - 60}), textAlign: TextAlign.center),
               ]);
@@ -285,8 +305,11 @@ class _FridgeScreenState extends State<FridgeScreen> {
 }
 
 class _MatchCard extends StatelessWidget {
-  const _MatchCard({required this.match});
+  const _MatchCard({required this.match, this.hits});
   final FridgeMatch match;
+
+  /// The user's allergens in this recipe (null = no allergies saved).
+  final ({Set<String> definite, Set<String> possible})? hits;
 
   @override
   Widget build(BuildContext context) {
@@ -324,6 +347,20 @@ class _MatchCard extends StatelessWidget {
                 ]),
               ),
             ]),
+            if (hits != null && hits!.definite.isNotEmpty)
+              Container(
+                margin: const EdgeInsets.only(top: 10),
+                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+                decoration: BoxDecoration(color: const Color(0xFFEF4444), borderRadius: BorderRadius.circular(10)),
+                child: Text('❌ ${context.tr('not_safe_for_you', {'list': hits!.definite.map((k) => k.startsWith('custom:') ? k.substring(7) : context.tr(k)).join(', ')})}',
+                    style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700)),
+              )
+            else if (hits != null && hits!.possible.isNotEmpty)
+              Padding(
+                padding: const EdgeInsets.only(top: 8),
+                child: Text('⚠️ ${context.tr('may_contain_list', {'list': hits!.possible.map((k) => k.startsWith('custom:') ? k.substring(7) : context.tr(k)).join(', ')})}',
+                    style: t.textTheme.bodySmall?.copyWith(fontWeight: FontWeight.w600)),
+              ),
             if (match.noShopping)
               Container(
                 margin: const EdgeInsets.only(top: 10),

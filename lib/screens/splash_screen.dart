@@ -3,7 +3,7 @@ import 'package:provider/provider.dart';
 
 import '../core/l10n.dart';
 import '../core/design.dart';
-import '../widgets/ifee_mascot.dart';
+import '../widgets/ifee_icon.dart';
 import '../services/auth_service.dart';
 import '../state/settings_provider.dart';
 import 'login_screen.dart';
@@ -23,7 +23,7 @@ class IfoodLogo extends StatelessWidget {
         height: size * 1.15,
         decoration: BoxDecoration(gradient: Ds.blueGradient, borderRadius: BorderRadius.circular(size * 0.36)),
         alignment: Alignment.center,
-        child: IfeeMascot(pose: IfeePose.face, dimension: size * 1.05, animate: false),
+        child: IfeeIcon(faceOnly: true, dimension: size * 1.05),
       ),
       SizedBox(width: size * 0.25),
       Text('IFOOD',
@@ -77,7 +77,7 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
           child: ScaleTransition(
             scale: Tween(begin: 0.9, end: 1.0).animate(CurvedAnimation(parent: _a, curve: Curves.easeOutBack)),
             child: Column(mainAxisSize: MainAxisSize.min, children: [
-              const IfeeMascot(pose: IfeePose.cooking, size: IfeeSize.large),
+              const IfeeLoading(size: IfeeSize.large),
               const SizedBox(height: 18),
               const IfoodLogo(size: 40),
               const SizedBox(height: 10),

@@ -13,7 +13,7 @@ import '../state/library_provider.dart';
 import '../state/planner_provider.dart';
 import '../state/taste_provider.dart';
 import '../widgets/food_image.dart';
-import '../widgets/ifee_mascot.dart';
+import '../widgets/ifee_icon.dart';
 import '../widgets/recipe_card.dart';
 import 'ai_chat_screen.dart';
 import 'all_countries_screen.dart';
@@ -83,7 +83,7 @@ Future<void> showUpdatesSheet(BuildContext context) => showModalBottomSheet(
               const SizedBox(height: 12),
               if (items.isEmpty)
                 Column(children: [
-                  const IfeeMascot(pose: IfeePose.happy, size: IfeeSize.medium),
+                  const IfeeIcon(pose: IfeePose.bowl, size: IfeeSize.medium),
                   Text(ctx.tr('all_caught_up'), style: Theme.of(ctx).textTheme.titleMedium),
                 ])
               else
@@ -161,7 +161,7 @@ class HomeHeader extends StatelessWidget {
               ),
             ),
           ),
-          const IfeeMascot(pose: IfeePose.wave, dimension: 118),
+          const IfeeIcon(pose: IfeePose.waving, dimension: 118),
         ]),
       ]),
     );
@@ -203,7 +203,8 @@ class _HeroScoreCardState extends State<HeroScoreCard> {
       child: SoftCard(
         radius: Ds.rHero,
         padding: const EdgeInsets.fromLTRB(22, 20, 22, 20),
-        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        child: Row(children: [
+          Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           CapsLabel(context.tr(score != null ? 'cooking_score' : 'signature_recipes_label')),
           const SizedBox(height: 6),
           Text(
@@ -219,6 +220,9 @@ class _HeroScoreCardState extends State<HeroScoreCard> {
             ].join(' • '),
             size: 10.5,
           ),
+        ])),
+          const SizedBox(width: 8),
+          const IfeeIcon(pose: IfeePose.bowl, dimension: 92),
         ]),
       ),
     );
@@ -428,7 +432,7 @@ class _ContinueCookingState extends State<ContinueCooking> {
       SizedBox(
         height: 214,
         child: _items.isEmpty
-            ? const Center(child: IfeeMascot(pose: IfeePose.cooking, size: IfeeSize.small))
+            ? const Center(child: IfeeLoading(size: IfeeSize.small))
             : ListView.separated(
                 scrollDirection: Axis.horizontal,
                 padding: const EdgeInsets.fromLTRB(20, 0, 20, 8),

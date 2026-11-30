@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:provider/provider.dart';
 
-import '../widgets/ifee_mascot.dart';
+import '../widgets/ifee_icon.dart';
 import '../core/l10n.dart';
 import '../models/plan.dart';
 import '../models/recipe.dart';
@@ -60,7 +60,7 @@ class _CookFinishScreenState extends State<CookFinishScreen> {
     return Scaffold(
       body: SafeArea(
         child: ListView(padding: const EdgeInsets.all(24), children: [
-          const Center(child: IfeeMascot(pose: IfeePose.happy, size: IfeeSize.large)),
+          const Center(child: IfeeIcon(pose: IfeePose.bowl, size: IfeeSize.large)),
           Text(context.tr('you_did_it'), textAlign: TextAlign.center, style: t.textTheme.displaySmall),
           const SizedBox(height: 6),
           Text(

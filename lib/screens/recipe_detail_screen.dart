@@ -20,6 +20,7 @@ import '../widgets/nutrition_bars.dart';
 import '../widgets/recipe_card.dart';
 import '../widgets/sheets.dart';
 import '../widgets/video_player.dart';
+import 'allergy_screen.dart';
 import 'cook_mode_screen.dart';
 import 'login_screen.dart';
 
@@ -185,14 +186,19 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
                 ),
               ]),
               const SizedBox(height: 8),
-              Align(
-                alignment: Alignment.centerLeft,
-                child: TextButton.icon(
+              Row(children: [
+                TextButton.icon(
                   onPressed: () => _save(context, r.id),
                   icon: Icon(lib.isSaved(r.id) ? Icons.favorite_rounded : Icons.favorite_border_rounded),
                   label: Text(context.tr(lib.isSaved(r.id) ? 'saved' : 'save')),
                 ),
-              ),
+                const Spacer(),
+                TextButton.icon(
+                  onPressed: () => openAllergyCheck(context, recipe: r),
+                  icon: const Icon(Icons.health_and_safety_outlined),
+                  label: Text(context.tr('allergy_check')),
+                ),
+              ]),
             ]),
           ),
         ),

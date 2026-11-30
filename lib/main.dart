@@ -13,6 +13,7 @@ import 'services/firebase_bootstrap.dart';
 import 'services/nutrition_service.dart';
 import 'services/photo_check_service.dart';
 import 'services/vision_service.dart';
+import 'state/allergy_provider.dart';
 import 'state/content_provider.dart';
 import 'state/cook_session_provider.dart';
 import 'state/library_provider.dart';
@@ -43,6 +44,10 @@ Future<void> main() async {
       ChangeNotifierProvider(create: (_) => TasteProvider(prefs)),
       ChangeNotifierProxyProvider<AuthService, PlannerProvider>(
         create: (_) => PlannerProvider(prefs),
+        update: (_, a, p) => p!..uid = a.uid,
+      ),
+      ChangeNotifierProxyProvider<AuthService, AllergyProvider>(
+        create: (_) => AllergyProvider(prefs),
         update: (_, a, p) => p!..uid = a.uid,
       ),
       ChangeNotifierProxyProvider<AuthService, CookSessionProvider>(

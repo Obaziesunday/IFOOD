@@ -1,8 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-import '../widgets/ifee_mascot.dart';
+import '../widgets/ifee_icon.dart';
+import '../core/design.dart';
 import '../core/l10n.dart';
+import '../services/allergy_checker.dart';
+import '../state/allergy_provider.dart';
 import '../core/units.dart';
 import '../models/plan.dart';
 import '../services/budget_planner.dart';
@@ -42,10 +45,17 @@ class _BudgetScreenState extends State<BudgetScreen> {
     final content = context.read<ContentProvider>();
     final taste = context.read<TasteProvider>();
     final budget = kBudgetTiers[_shop]![_tier];
+    final allergy = context.read<AllergyProvider>().profile;
     setState(() {
       _applied = false;
       _plan = content.allRecipes().then((all) => BudgetPlanner.build(
-            recipes: all,
+            // Never plan meals with the user's allergens (anaphylaxis: not even "may contain").
+            recipes: allergy.isEmpty
+                ? all
+                : all.where((r) {
+                    final h = AllergyChecker.recipeHits(r, allergy);
+                    return h.definite.isEmpty && (!allergy.strict || h.possible.isEmpty);
+                  }).toList(),
             family: _family,
             location: _shop,
             budget: budget,
@@ -91,7 +101,7 @@ class _BudgetScreenState extends State<BudgetScreen> {
       body: ListView(padding: const EdgeInsets.fromLTRB(20, 4, 20, 32), children: [
         Row(children: [
           Expanded(child: Text(context.tr('budget_sub'), style: t.textTheme.bodyLarge)),
-          const IfeeMascot(pose: IfeePose.shopping, dimension: 110),
+          const IfeeIcon(pose: IfeePose.bowl, dimension: 110),
         ]),
         const SizedBox(height: 14),
         Text(context.tr('family_size'), style: t.textTheme.titleSmall),
@@ -137,6 +147,15 @@ class _BudgetScreenState extends State<BudgetScreen> {
               }),
             ),
         ]),
+        if (context.watch<AllergyProvider>().hasAllergies)
+          Padding(
+            padding: const EdgeInsets.only(top: 14),
+            child: Row(children: [
+              const Icon(Icons.health_and_safety_outlined, size: 18, color: Ds.blue),
+              const SizedBox(width: 6),
+              Expanded(child: Text(context.tr('budget_skips_allergens'), style: t.textTheme.bodySmall)),
+            ]),
+          ),
         const SizedBox(height: 20),
         SizedBox(
           height: 56,
@@ -151,7 +170,7 @@ class _BudgetScreenState extends State<BudgetScreen> {
             future: _plan,
             builder: (ctx, snap) {
               if (snap.connectionState != ConnectionState.done) {
-                return const Padding(padding: EdgeInsets.all(20), child: Center(child: IfeeMascot(pose: IfeePose.cooking, size: IfeeSize.medium)));
+                return const Padding(padding: EdgeInsets.all(20), child: Center(child: IfeeLoading(size: IfeeSize.medium)));
               }
               if (snap.data == null || snap.data!.slots.isEmpty) {
                 return Padding(padding: const EdgeInsets.all(20), child: Text(context.tr('budget_failed')));

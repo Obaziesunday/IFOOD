@@ -5,24 +5,28 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:ifood/data/local_content_repository.dart';
 import 'package:ifood/models/filters.dart';
 import 'package:ifood/services/ifood_assistant.dart';
-import 'package:ifood/widgets/ifee_mascot.dart';
+import 'package:ifood/widgets/ifee_icon.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
   setUp(() => SharedPreferences.setMockInitialValues({}));
 
-  testWidgets('Ifee renders every pose at every size', (t) async {
+  testWidgets('Ifee: one set of renders — every pose exists as an asset', (t) async {
+    for (final p in IfeePose.values) {
+      expect(File(IfeeIcon.asset(p)).existsSync(), isTrue, reason: p.name);
+    }
+    expect(File(IfeeIcon.asset(IfeePose.waving, faceOnly: true)).existsSync(), isTrue);
     await t.pumpWidget(MaterialApp(
       home: Scaffold(
         body: SingleChildScrollView(
           child: Wrap(children: [
             for (final p in IfeePose.values)
-              for (final s in IfeeSize.values) IfeeMascot(pose: p, size: s, animate: false),
+              for (final s in IfeeSize.values) IfeeIcon(pose: p, size: s),
           ]),
         ),
       ),
     ));
-    expect(find.byType(IfeeMascot), findsNWidgets(IfeePose.values.length * IfeeSize.values.length));
+    expect(find.byType(IfeeIcon), findsNWidgets(IfeePose.values.length * IfeeSize.values.length));
     expect(t.takeException(), isNull);
   });
 

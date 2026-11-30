@@ -3,7 +3,7 @@ import 'package:provider/provider.dart';
 
 import '../core/design.dart';
 import '../core/l10n.dart';
-import '../widgets/ifee_mascot.dart';
+import '../widgets/ifee_icon.dart';
 import '../models/country.dart';
 import '../models/filters.dart';
 import '../models/recipe.dart';
@@ -13,6 +13,7 @@ import '../state/settings_provider.dart';
 import '../state/taste_provider.dart';
 import '../widgets/recipe_card.dart';
 import 'all_countries_screen.dart';
+import 'allergy_screen.dart';
 import 'budget_screen.dart';
 import 'country_detail_screen.dart';
 import 'fridge_screen.dart';
@@ -292,10 +293,18 @@ class _HeadlineFeatures extends StatelessWidget {
           big: true,
         ),
         const SizedBox(height: 12),
+        _FeatureCard(
+          pose: IfeePose.allergies,
+          title: context.tr('check_my_allergies'),
+          body: context.tr('allergy_card_sub'),
+          onTap: () => openAllergyCheck(context),
+          big: true,
+        ),
+        const SizedBox(height: 12),
         Row(children: [
           Expanded(
             child: _FeatureCard(
-              pose: IfeePose.shopping,
+              pose: IfeePose.bowl,
               title: context.tr('eat_on_a_budget'),
               body: context.tr('budget_card_sub'),
               onTap: () => go(const BudgetScreen(), loginReason: 'login_reason_budget'),
@@ -331,7 +340,7 @@ class _FeatureCard extends StatelessWidget {
       padding: EdgeInsets.all(big ? 16 : 14),
       child: big
           ? Row(children: [
-              IfeeMascot(pose: pose, dimension: 84),
+              IfeeIcon(pose: pose, dimension: 84),
               const SizedBox(width: 12),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -350,7 +359,7 @@ class _FeatureCard extends StatelessWidget {
           : SizedBox(
               height: 150,
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                IfeeMascot(pose: pose, dimension: 64),
+                IfeeIcon(pose: pose, dimension: 64),
                 const Spacer(),
                 Text(title, style: t.textTheme.titleSmall),
                 Text(body, maxLines: 2, overflow: TextOverflow.ellipsis, style: t.textTheme.bodySmall?.copyWith(color: Ds.grey)),

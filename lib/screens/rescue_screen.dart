@@ -2,12 +2,15 @@ import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:provider/provider.dart';
 
-import '../widgets/ifee_mascot.dart';
+import '../widgets/ifee_icon.dart';
 import '../core/l10n.dart';
 import '../models/recipe.dart';
 import 'package:flutter/foundation.dart' show Uint8List;
 
+import '../models/allergy.dart';
+import '../services/allergen_rules.dart';
 import '../services/vision_service.dart';
+import '../state/allergy_provider.dart';
 import '../state/cook_session_provider.dart';
 import '../state/library_provider.dart';
 
@@ -176,7 +179,7 @@ class _RescueScreenState extends State<RescueScreen> {
           Text(context.tr('rescue_for', {'dish': widget.recipe!.localizedTitle(context.lang)}), style: t.textTheme.bodyMedium),
         Row(children: [
           Expanded(child: Text(context.tr('rescue_whats_wrong'), style: t.textTheme.headlineSmall)),
-          const IfeeMascot(pose: IfeePose.rescue, dimension: 104),
+          const IfeeIcon(pose: IfeePose.rescue, dimension: 104),
         ]),
         const SizedBox(height: 14),
         GridView.count(
@@ -225,7 +228,7 @@ class _RescueScreenState extends State<RescueScreen> {
           Padding(
             padding: const EdgeInsets.all(20),
             child: Row(children: [
-              const IfeeMascot(pose: IfeePose.cooking, dimension: 64),
+              const IfeeLoading(dimension: 64),
               const SizedBox(width: 12),
               Expanded(child: Text(context.tr('rescue_diagnosing'))),
             ]),
@@ -293,6 +296,34 @@ class _RescueScreenState extends State<RescueScreen> {
   }
 }
 
+/// "This fix contains Dairy — unsafe for you. Here is a safe alternative: …"
+List<Widget> _allergyWarnings(BuildContext context, List<String> steps) {
+  final profile = context.watch<AllergyProvider>().profile;
+  if (profile.isEmpty) return const [];
+  final out = <Widget>[];
+  final seen = <Allergen>{};
+  for (final s in steps) {
+    final (contains, _) = allergensOf(s);
+    for (final a in contains.intersection(profile.allergens)) {
+      if (!seen.add(a)) continue;
+      out.add(Container(
+        margin: const EdgeInsets.only(bottom: 10),
+        padding: const EdgeInsets.all(12),
+        decoration: BoxDecoration(
+          color: Theme.of(context).colorScheme.surfaceContainerLowest,
+          borderRadius: BorderRadius.circular(14),
+          border: Border(left: const BorderSide(color: Color(0xFFEF4444), width: 5), top: BorderSide(color: Theme.of(context).colorScheme.outlineVariant)),
+        ),
+        child: Text(
+          '⚠️ ${context.tr('fix_contains_allergen', {'allergen': context.tr(a.l10nKey), 'swap': context.tr(swapFor(s, a))})}',
+          style: Theme.of(context).textTheme.bodyMedium?.copyWith(fontWeight: FontWeight.w600),
+        ),
+      ));
+    }
+  }
+  return out;
+}
+
 class _FixCard extends StatelessWidget {
   const _FixCard({required this.problem, required this.variant});
   final String problem;
@@ -339,6 +370,7 @@ class _FixCard extends StatelessWidget {
                 Expanded(child: Text(step(i), style: t.textTheme.bodyLarge)),
               ]),
             ),
+          ..._allergyWarnings(context, [for (var i = 1; i <= 3; i++) step(i)]),
           Row(children: [
             const Icon(Icons.timer_outlined, size: 18),
             const SizedBox(width: 6),

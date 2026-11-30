@@ -3,7 +3,7 @@ import 'package:provider/provider.dart';
 
 import '../core/design.dart';
 import '../core/l10n.dart';
-import '../widgets/ifee_mascot.dart';
+import '../widgets/ifee_icon.dart';
 import '../state/cook_session_provider.dart';
 import 'cook_tab_screen.dart';
 import 'drinks_screen.dart';
@@ -140,7 +140,7 @@ class _FloatingNav extends StatelessWidget {
                       boxShadow: [BoxShadow(color: Ds.blue.withValues(alpha: 0.35), blurRadius: 18, offset: const Offset(0, 8))],
                     ),
                     child: Stack(alignment: Alignment.center, children: [
-                      const IfeeMascot(pose: IfeePose.face, dimension: 54, animate: false),
+                      const IfeeIcon(faceOnly: true, dimension: 54),
                       if (cooking)
                         Positioned(
                           right: 2,

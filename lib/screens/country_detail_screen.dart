@@ -5,7 +5,7 @@ import 'package:provider/provider.dart';
 
 import '../core/design.dart';
 import '../core/l10n.dart';
-import '../widgets/ifee_mascot.dart';
+import '../widgets/ifee_icon.dart';
 import '../models/country.dart';
 import '../models/filters.dart';
 import '../models/recipe.dart';
@@ -378,7 +378,7 @@ class _CommunityActions extends StatelessWidget {
           padding: const EdgeInsets.all(18),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Row(children: [
-              const IfeeMascot(pose: IfeePose.thinking, dimension: 76),
+              const IfeeIcon(pose: IfeePose.waving, dimension: 76),
               const SizedBox(width: 8),
               Expanded(child: Text(context.tr('coming_soon_title'), style: t.textTheme.titleLarge)),
             ]),

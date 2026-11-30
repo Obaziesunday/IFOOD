@@ -64,6 +64,41 @@ const FRIDGE_PROMPT =
   "Only include items that are visible; give a lower confidence when an item is partly hidden or the label is unreadable. " +
   "Do not list containers, appliances or drinks unless they are a cooking ingredient.";
 
+const ALLERGENS = ["peanuts", "treeNuts", "dairy", "eggs", "gluten", "soy", "fish", "shellfish", "sesame", "mustard", "celery", "lupin", "sulphites"] as const;
+
+const ALLERGY_SCHEMA = {
+  type: "object",
+  properties: {
+    dish: { type: "string", description: "Most likely dish name" },
+    dishConfidence: { type: "number", description: "0 to 1: how sure you are what the dish is" },
+    ingredients: {
+      type: "array",
+      items: {
+        type: "object",
+        properties: {
+          name: { type: "string" },
+          confidence: { type: "string", enum: ["high", "medium", "low"] },
+          contains: { type: "array", items: { type: "string", enum: [...ALLERGENS] } },
+          mayContain: { type: "array", items: { type: "string", enum: [...ALLERGENS] } },
+          note: { type: "string", description: "Where it is / why it may be hidden, e.g. 'in the sauce'" },
+        },
+        required: ["name", "confidence", "contains", "mayContain", "note"],
+        additionalProperties: false,
+      },
+    },
+  },
+  required: ["dish", "dishConfidence", "ingredients"],
+  additionalProperties: false,
+};
+
+const allergyPrompt = (dishName?: string, language?: string) =>
+  (dishName ? `The user says the dish is: "${dishName}". ` : "") +
+  "Identify the dish (from the photo if one is attached) and list ALL ingredients it typically or possibly contains, " +
+  "including hidden ones (stock cubes, sauces, dressings, marinades, batters, garnishes, frying oil). Rate each: high = core " +
+  "ingredient, medium = common, low = sometimes. For each, list the major allergens it contains and those it may contain. " +
+  "Be cautious: when unsure, add it with low confidence rather than leave it out. If the photo is unclear, lower dishConfidence." +
+  (language && language !== "en" ? ` Write ingredient names and notes in the language with code "${language}".` : "");
+
 const rescuePrompt = (dish?: string, language?: string) =>
   `This is a photo of a pot or pan of food being cooked${dish ? ` (the dish is ${dish})` : ""}. ` +
   `Diagnose what has gone wrong. Allowed problems: ${PROBLEMS.join(", ")}. Rank your best guesses, most likely first ` +
@@ -74,9 +109,10 @@ const rescuePrompt = (dish?: string, language?: string) =>
 
 export const vision = onCall({ secrets: [ANTHROPIC_API_KEY], memory: "512MiB", timeoutSeconds: 120 }, async (req) => {
   if (!req.auth) throw new HttpsError("unauthenticated", "Sign in first.");
-  const { mode, imageBase64, mediaType, dish, language } = (req.data ?? {}) as Record<string, string | undefined>;
-  if ((mode !== "fridge" && mode !== "rescue") || !imageBase64) {
-    throw new HttpsError("invalid-argument", "mode and imageBase64 are required");
+  const { mode, imageBase64, mediaType, dish, dishName, language } = (req.data ?? {}) as Record<string, string | undefined>;
+  const allergy = mode === "allergy";
+  if (!["fridge", "rescue", "allergy"].includes(mode ?? "") || (!imageBase64 && !(allergy && dishName))) {
+    throw new HttpsError("invalid-argument", "mode and an image (or, for allergy, a dish name) are required");
   }
   const media = (["image/jpeg", "image/png", "image/webp", "image/gif"] as const).find((m) => m === mediaType) ?? "image/jpeg";
   const client = new Anthropic({ apiKey: ANTHROPIC_API_KEY.value() });
@@ -88,14 +124,14 @@ export const vision = onCall({ secrets: [ANTHROPIC_API_KEY], memory: "512MiB", t
     fallbacks: "default",
     output_config: {
       effort: "low",
-      format: { type: "json_schema", schema: mode === "fridge" ? FRIDGE_SCHEMA : RESCUE_SCHEMA },
+      format: { type: "json_schema", schema: allergy ? ALLERGY_SCHEMA : mode === "fridge" ? FRIDGE_SCHEMA : RESCUE_SCHEMA },
     },
     messages: [
       {
         role: "user",
         content: [
-          { type: "image", source: { type: "base64", media_type: media, data: imageBase64 } },
-          { type: "text", text: mode === "fridge" ? FRIDGE_PROMPT : rescuePrompt(dish, language) },
+          ...(imageBase64 ? [{ type: "image" as const, source: { type: "base64" as const, media_type: media, data: imageBase64 } }] : []),
+          { type: "text", text: allergy ? allergyPrompt(dishName, language) : mode === "fridge" ? FRIDGE_PROMPT : rescuePrompt(dish, language) },
         ],
       },
     ],
