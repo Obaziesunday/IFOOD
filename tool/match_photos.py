@@ -65,10 +65,15 @@ GENERIC_DISH = set('food dish soup stew rice fish chicken beef lamb goat pork me
                    'fresh homemade style traditional plate bowl'.split())
 
 
+def main_dish(name):
+    """"Chicken Tagine with Preserved Lemon & Olives" -> "Chicken Tagine"."""
+    return re.split(r'\s+(?:with|and|&|served with|on|in)\s+', re.sub(r'\s*\(.*?\)', '', name), maxsplit=1, flags=re.I)[0].strip()
+
+
 def general_of(article, dish):
     """Article title is the general dish our dish is a variant of: all its words are in our name and it has a
     distinctive (non-generic) word, e.g. "Carbonara" for "Spaghetti Carbonara", "Katsu curry" for "Chicken Katsu Curry"."""
-    ta, td = set(tokens(article)), set(tokens(dish))
+    ta, td = set(tokens(article)), set(tokens(main_dish(dish)))
     return bool(ta) and ta <= td and any(t not in GENERIC_DISH and len(t) >= 4 for t in ta)
 
 

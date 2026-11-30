@@ -56,6 +56,8 @@ def main():
         ws = {m.norm(c.get('adjective', ''))} | ({m.norm(c['name'])} if m.norm(c['name']) not in AMBIGUOUS_NAMES else set())
         cwords[c['id']] = {w for w in ws if w}
 
+    region = {c['id']: c.get('region', '') for c in countries.values()}
+
     def other_country(text, cid):
         t = ' ' + m.norm(text) + ' '
         mine = any(f' {w} ' in t for w in cwords.get(cid, ()))
@@ -79,7 +81,7 @@ def main():
             cats[p['title'].split(':', 1)[1]] = ' '.join(c['title'] for c in p.get('categories', []))
         time.sleep(0.5)
 
-    dropped = {'A': 0, 'B': 0, 'C': 0, 'D': 0}
+    dropped = {'A': 0, 'B': 0, 'C': 0, 'D': 0, 'E': 0}
     examples = []
     for k, v in list(cache.items()):
         if not v or k not in info:
@@ -91,7 +93,7 @@ def main():
         reason = None
         latin = bool(re.search(r'[A-Za-z]{3}', fname))
         # Exact article match: the article's lead photo was chosen by Wikipedia editors for this very dish.
-        exact = not v.get('commons') and any(m.same_name(re.sub(r'\s*\(.*?\)\s*$', '', v.get('title', '')), n) for n in [name, *aliases])
+        exact = v.get('redirect') or not v.get('commons') and any(m.same_name(re.sub(r'\s*\(.*?\)\s*$', '', v.get('title', '')), n) for n in [name, *aliases])
         low = m.norm(fname)
         dish_words = m.norm(' '.join([name, *aliases]))
         if NON_FOOD.search(low) or ('cheese' in low and 'cheese' not in dish_words and 'fromage' not in dish_words and 'queso' not in dish_words):
@@ -99,8 +101,17 @@ def main():
         elif latin and not exact and not mentions(v['file'].rsplit('.', 1)[0], [name, *aliases, v.get('title', '')]):
             reason = 'A'
         desc = '' if v.get('commons') else (pages.get(v['title'], {}) or {}).get('description', '') or ''
-        if not reason and ((not exact and other_country(fname, cid)) or other_country(desc, cid)):
-            reason = 'B'
+        if not reason:
+            if exact:
+                # The article IS this dish; only reject a same-named dish from another part of the world
+                # (Peru's butifarra vs the Catalan sausage), not a shared regional dish (Pupusas, Thieboudienne).
+                o = other_country(desc, cid)
+                if o and region.get(o) != region.get(cid):
+                    reason = 'B'
+            elif other_country(fname, cid) or other_country(desc, cid):
+                reason = 'B'
+        if not reason and not exact and not v.get('commons') and not any(m.general_of(v.get('title', ''), n) or m.same_name(v.get('title', ''), n) for n in [name, *aliases]):
+            reason = 'E'
         if not reason and v.get('commons'):
             c = cats.get(v['file']) or cats.get(v['file'].replace('_', ' ')) or ''
             cat_names = [x.strip() for x in re.split(r'Category:', c) if x.strip()]
