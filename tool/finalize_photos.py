@@ -57,8 +57,12 @@ def main():
     ids = {d[0] for d in items}
     todo = [(k, v) for k, v in cache.items() if v and k in ids and v.get('license')]
     # Wikipedia-pass entries got their licence in match_photos step 3; Commons-pass entries carry one.
-    with ThreadPoolExecutor(4) as ex:
-        res = dict(ex.map(resolve, todo))
+    res = {}
+    with ThreadPoolExecutor(12) as ex:
+        for n, (k, url) in enumerate(ex.map(resolve, todo)):
+            res[k] = url
+            if n % 250 == 0:
+                print(f'checked {n}/{len(todo)}', flush=True)
     photos, failed = {}, []
     for k, v in todo:
         url = res.get(k)
