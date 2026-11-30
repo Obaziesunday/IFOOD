@@ -21,7 +21,11 @@
   "order": 0,
   "signature": true,
   "iso2": "NG",
-  "region": "Africa"
+  "region": "Africa",
+  "language": "Yoruba",
+  "dishCount": 125,
+  "signatureDishId": "nigeria-jollof-rice",
+  "signatureDishName": "Jollof Rice"
  },
  {
   "id": "ghana",
@@ -45,7 +49,11 @@
   "order": 1,
   "signature": true,
   "iso2": "GH",
-  "region": "Africa"
+  "region": "Africa",
+  "language": "Twi",
+  "dishCount": 106,
+  "signatureDishId": "ghana-jollof-rice-ghana-style",
+  "signatureDishName": "Ghana Jollof Rice"
  },
  {
   "id": "jamaica",
@@ -69,7 +77,11 @@
   "order": 2,
   "signature": true,
   "iso2": "JM",
-  "region": "Caribbean"
+  "region": "Caribbean",
+  "language": "Patois",
+  "dishCount": 106,
+  "signatureDishId": "jamaica-jerk-chicken",
+  "signatureDishName": "Jerk Chicken"
  },
  {
   "id": "india",
@@ -93,7 +105,11 @@
   "order": 3,
   "signature": true,
   "iso2": "IN",
-  "region": "Asia"
+  "region": "Asia",
+  "language": "Hindi",
+  "dishCount": 157,
+  "signatureDishId": "india-butter-chicken",
+  "signatureDishName": "Butter Chicken"
  },
  {
   "id": "italy",
@@ -117,7 +133,11 @@
   "order": 4,
   "signature": true,
   "iso2": "IT",
-  "region": "Europe"
+  "region": "Europe",
+  "language": "Italian",
+  "dishCount": 149,
+  "signatureDishId": "italy-spaghetti-carbonara",
+  "signatureDishName": "Spaghetti Carbonara"
  },
  {
   "id": "japan",
@@ -141,7 +161,11 @@
   "order": 5,
   "signature": true,
   "iso2": "JP",
-  "region": "Asia"
+  "region": "Asia",
+  "language": "Japanese",
+  "dishCount": 140,
+  "signatureDishId": "japan-tonkotsu-ramen",
+  "signatureDishName": "Tonkotsu Ramen"
  },
  {
   "id": "mexico",
@@ -165,7 +189,11 @@
   "order": 6,
   "signature": true,
   "iso2": "MX",
-  "region": "Americas"
+  "region": "Americas",
+  "language": "Spanish",
+  "dishCount": 148,
+  "signatureDishId": "mexico-birria-tacos",
+  "signatureDishName": "Birria Tacos"
  },
  {
   "id": "turkey",
@@ -189,7 +217,11 @@
   "order": 7,
   "signature": true,
   "iso2": "TR",
-  "region": "Middle East"
+  "region": "Middle East",
+  "language": "Turkish",
+  "dishCount": 154,
+  "signatureDishId": "turkey-adana-kebab",
+  "signatureDishName": "Adana Kebab"
  },
  {
   "id": "morocco",
@@ -213,7 +245,11 @@
   "order": 8,
   "signature": true,
   "iso2": "MA",
-  "region": "Africa"
+  "region": "Africa",
+  "language": "Arabic",
+  "dishCount": 118,
+  "signatureDishId": "morocco-chicken-tagine",
+  "signatureDishName": "Chicken Tagine with Preserved Lemon & Olives"
  },
  {
   "id": "uk",
@@ -237,7 +273,11 @@
   "order": 9,
   "signature": true,
   "iso2": "GB",
-  "region": "Europe"
+  "region": "Europe",
+  "language": "British",
+  "dishCount": 133,
+  "signatureDishId": "uk-sunday-roast",
+  "signatureDishName": "Sunday Roast"
  },
  {
   "id": "afghanistan",
@@ -261,7 +301,11 @@
   },
   "flagEmoji": "🇦🇫",
   "signature": false,
-  "order": 100
+  "order": 100,
+  "language": "Dari",
+  "dishCount": 18,
+  "signatureDishId": "afghanistan-c-kabuli-pulao",
+  "signatureDishName": "Kabuli Pulao"
  },
  {
   "id": "albania",
@@ -285,7 +329,11 @@
   },
   "flagEmoji": "🇦🇱",
   "signature": false,
-  "order": 101
+  "order": 101,
+  "language": "Albanian",
+  "dishCount": 19,
+  "signatureDishId": "albania-c-tave-kosi",
+  "signatureDishName": "Tavë Kosi"
  },
  {
   "id": "algeria",
@@ -309,7 +357,11 @@
   },
   "flagEmoji": "🇩🇿",
   "signature": false,
-  "order": 102
+  "order": 102,
+  "language": "Arabic",
+  "dishCount": 21,
+  "signatureDishId": "algeria-c-couscous-with-lamb",
+  "signatureDishName": "Couscous with Lamb"
  },
  {
   "id": "andorra",
@@ -333,7 +385,11 @@
   },
   "flagEmoji": "🇦🇩",
   "signature": false,
-  "order": 103
+  "order": 103,
+  "language": "Catalan",
+  "dishCount": 15,
+  "signatureDishId": "andorra-c-escudella",
+  "signatureDishName": "Escudella"
  },
  {
   "id": "angola",
@@ -357,7 +413,11 @@
   },
   "flagEmoji": "🇦🇴",
   "signature": false,
-  "order": 104
+  "order": 104,
+  "language": "Portuguese",
+  "dishCount": 17,
+  "signatureDishId": "angola-c-muamba-de-galinha",
+  "signatureDishName": "Muamba de Galinha"
  },
  {
   "id": "antigua-and-barbuda",
@@ -381,7 +441,11 @@
   },
   "flagEmoji": "🇦🇬",
   "signature": false,
-  "order": 105
+  "order": 105,
+  "language": "English",
+  "dishCount": 17,
+  "signatureDishId": "antigua-and-barbuda-c-fungi-and-pepperpot",
+  "signatureDishName": "Fungi and Pepperpot"
  },
  {
   "id": "argentina",
@@ -405,7 +469,11 @@
   },
   "flagEmoji": "🇦🇷",
   "signature": false,
-  "order": 106
+  "order": 106,
+  "language": "Spanish",
+  "dishCount": 27,
+  "signatureDishId": "argentina-c-asado",
+  "signatureDishName": "Asado"
  },
  {
   "id": "armenia",
@@ -429,7 +497,11 @@
   },
   "flagEmoji": "🇦🇲",
   "signature": false,
-  "order": 107
+  "order": 107,
+  "language": "Armenian",
+  "dishCount": 24,
+  "signatureDishId": "armenia-c-khorovats",
+  "signatureDishName": "Khorovats"
  },
  {
   "id": "australia",
@@ -453,7 +525,11 @@
   },
   "flagEmoji": "🇦🇺",
   "signature": false,
-  "order": 108
+  "order": 108,
+  "language": "Australian English",
+  "dishCount": 25,
+  "signatureDishId": "australia-c-meat-pie",
+  "signatureDishName": "Meat Pie"
  },
  {
   "id": "austria",
@@ -477,7 +553,11 @@
   },
   "flagEmoji": "🇦🇹",
   "signature": false,
-  "order": 109
+  "order": 109,
+  "language": "German",
+  "dishCount": 26,
+  "signatureDishId": "austria-c-wiener-schnitzel",
+  "signatureDishName": "Wiener Schnitzel"
  },
  {
   "id": "azerbaijan",
@@ -501,7 +581,11 @@
   },
   "flagEmoji": "🇦🇿",
   "signature": false,
-  "order": 110
+  "order": 110,
+  "language": "Azerbaijani",
+  "dishCount": 20,
+  "signatureDishId": "azerbaijan-c-plov",
+  "signatureDishName": "Plov"
  },
  {
   "id": "bahamas",
@@ -525,7 +609,11 @@
   },
   "flagEmoji": "🇧🇸",
   "signature": false,
-  "order": 111
+  "order": 111,
+  "language": "English",
+  "dishCount": 19,
+  "signatureDishId": "bahamas-c-cracked-conch",
+  "signatureDishName": "Cracked Conch"
  },
  {
   "id": "bahrain",
@@ -549,7 +637,11 @@
   },
   "flagEmoji": "🇧🇭",
   "signature": false,
-  "order": 112
+  "order": 112,
+  "language": "Arabic",
+  "dishCount": 16,
+  "signatureDishId": "bahrain-c-machboos",
+  "signatureDishName": "Machboos"
  },
  {
   "id": "bangladesh",
@@ -573,7 +665,11 @@
   },
   "flagEmoji": "🇧🇩",
   "signature": false,
-  "order": 113
+  "order": 113,
+  "language": "Bengali",
+  "dishCount": 29,
+  "signatureDishId": "bangladesh-c-hilsa-curry",
+  "signatureDishName": "Hilsa Curry"
  },
  {
   "id": "barbados",
@@ -597,7 +693,11 @@
   },
   "flagEmoji": "🇧🇧",
   "signature": false,
-  "order": 114
+  "order": 114,
+  "language": "English",
+  "dishCount": 16,
+  "signatureDishId": "barbados-c-cou-cou-and-flying-fish",
+  "signatureDishName": "Cou-Cou and Flying Fish"
  },
  {
   "id": "belarus",
@@ -621,7 +721,11 @@
   },
   "flagEmoji": "🇧🇾",
   "signature": false,
-  "order": 115
+  "order": 115,
+  "language": "Belarusian",
+  "dishCount": 20,
+  "signatureDishId": "belarus-c-draniki",
+  "signatureDishName": "Draniki"
  },
  {
   "id": "belgium",
@@ -645,7 +749,11 @@
   },
   "flagEmoji": "🇧🇪",
   "signature": false,
-  "order": 116
+  "order": 116,
+  "language": "Dutch",
+  "dishCount": 17,
+  "signatureDishId": "belgium-c-moules-frites",
+  "signatureDishName": "Moules-Frites"
  },
  {
   "id": "belize",
@@ -669,7 +777,11 @@
   },
   "flagEmoji": "🇧🇿",
   "signature": false,
-  "order": 117
+  "order": 117,
+  "language": "English",
+  "dishCount": 18,
+  "signatureDishId": "belize-c-rice-and-beans-with-stew-chicken",
+  "signatureDishName": "Rice and Beans with Stew Chicken"
  },
  {
   "id": "benin",
@@ -693,7 +805,11 @@
   },
   "flagEmoji": "🇧🇯",
   "signature": false,
-  "order": 118
+  "order": 118,
+  "language": "French",
+  "dishCount": 18,
+  "signatureDishId": "benin-c-pate-rouge",
+  "signatureDishName": "Pâte Rouge"
  },
  {
   "id": "bhutan",
@@ -717,7 +833,11 @@
   },
   "flagEmoji": "🇧🇹",
   "signature": false,
-  "order": 119
+  "order": 119,
+  "language": "Dzongkha",
+  "dishCount": 17,
+  "signatureDishId": "bhutan-c-ema-datshi",
+  "signatureDishName": "Ema Datshi"
  },
  {
   "id": "bolivia",
@@ -741,7 +861,11 @@
   },
   "flagEmoji": "🇧🇴",
   "signature": false,
-  "order": 120
+  "order": 120,
+  "language": "Spanish",
+  "dishCount": 26,
+  "signatureDishId": "bolivia-c-saltenas",
+  "signatureDishName": "Salteñas"
  },
  {
   "id": "bosnia-and-herzegovina",
@@ -765,7 +889,11 @@
   },
   "flagEmoji": "🇧🇦",
   "signature": false,
-  "order": 121
+  "order": 121,
+  "language": "Bosnian",
+  "dishCount": 27,
+  "signatureDishId": "bosnia-and-herzegovina-c-cevapi",
+  "signatureDishName": "Ćevapi"
  },
  {
   "id": "botswana",
@@ -789,7 +917,11 @@
   },
   "flagEmoji": "🇧🇼",
   "signature": false,
-  "order": 122
+  "order": 122,
+  "language": "Setswana",
+  "dishCount": 14,
+  "signatureDishId": "botswana-c-seswaa",
+  "signatureDishName": "Seswaa"
  },
  {
   "id": "brazil",
@@ -813,7 +945,11 @@
   },
   "flagEmoji": "🇧🇷",
   "signature": false,
-  "order": 123
+  "order": 123,
+  "language": "Portuguese",
+  "dishCount": 28,
+  "signatureDishId": "brazil-c-feijoada",
+  "signatureDishName": "Feijoada"
  },
  {
   "id": "brunei",
@@ -837,7 +973,11 @@
   },
   "flagEmoji": "🇧🇳",
   "signature": false,
-  "order": 124
+  "order": 124,
+  "language": "Malay",
+  "dishCount": 14,
+  "signatureDishId": "brunei-c-ambuyat",
+  "signatureDishName": "Ambuyat"
  },
  {
   "id": "bulgaria",
@@ -861,7 +1001,11 @@
   },
   "flagEmoji": "🇧🇬",
   "signature": false,
-  "order": 125
+  "order": 125,
+  "language": "Bulgarian",
+  "dishCount": 22,
+  "signatureDishId": "bulgaria-c-shopska-salad",
+  "signatureDishName": "Shopska Salad"
  },
  {
   "id": "burkina-faso",
@@ -885,7 +1029,11 @@
   },
   "flagEmoji": "🇧🇫",
   "signature": false,
-  "order": 126
+  "order": 126,
+  "language": "French",
+  "dishCount": 14,
+  "signatureDishId": "burkina-faso-c-to",
+  "signatureDishName": "Tô"
  },
  {
   "id": "burundi",
@@ -909,7 +1057,11 @@
   },
   "flagEmoji": "🇧🇮",
   "signature": false,
-  "order": 127
+  "order": 127,
+  "language": "Kirundi",
+  "dishCount": 16,
+  "signatureDishId": "burundi-c-ibiharage",
+  "signatureDishName": "Ibiharage"
  },
  {
   "id": "cabo-verde",
@@ -933,7 +1085,11 @@
   },
   "flagEmoji": "🇨🇻",
   "signature": false,
-  "order": 128
+  "order": 128,
+  "language": "Portuguese",
+  "dishCount": 17,
+  "signatureDishId": "cabo-verde-c-cachupa",
+  "signatureDishName": "Cachupa"
  },
  {
   "id": "cambodia",
@@ -957,7 +1113,11 @@
   },
   "flagEmoji": "🇰🇭",
   "signature": false,
-  "order": 129
+  "order": 129,
+  "language": "Khmer",
+  "dishCount": 20,
+  "signatureDishId": "cambodia-c-fish-amok",
+  "signatureDishName": "Fish Amok"
  },
  {
   "id": "cameroon",
@@ -981,7 +1141,11 @@
   },
   "flagEmoji": "🇨🇲",
   "signature": false,
-  "order": 130
+  "order": 130,
+  "language": "French",
+  "dishCount": 19,
+  "signatureDishId": "cameroon-c-ndole",
+  "signatureDishName": "Ndolé"
  },
  {
   "id": "canada",
@@ -1005,7 +1169,11 @@
   },
   "flagEmoji": "🇨🇦",
   "signature": false,
-  "order": 131
+  "order": 131,
+  "language": "English and French",
+  "dishCount": 22,
+  "signatureDishId": "canada-c-poutine",
+  "signatureDishName": "Poutine"
  },
  {
   "id": "central-african-republic",
@@ -1029,7 +1197,11 @@
   },
   "flagEmoji": "🇨🇫",
   "signature": false,
-  "order": 132
+  "order": 132,
+  "language": "French",
+  "dishCount": 13,
+  "signatureDishId": "central-african-republic-c-gozo-with-groundnut-sauce",
+  "signatureDishName": "Gozo with Groundnut Sauce"
  },
  {
   "id": "chad",
@@ -1053,7 +1225,11 @@
   },
   "flagEmoji": "🇹🇩",
   "signature": false,
-  "order": 133
+  "order": 133,
+  "language": "Arabic",
+  "dishCount": 11,
+  "signatureDishId": "chad-c-daraba",
+  "signatureDishName": "Daraba"
  },
  {
   "id": "chile",
@@ -1077,7 +1253,11 @@
   },
   "flagEmoji": "🇨🇱",
   "signature": false,
-  "order": 134
+  "order": 134,
+  "language": "Spanish",
+  "dishCount": 25,
+  "signatureDishId": "chile-c-pastel-de-choclo",
+  "signatureDishName": "Pastel de Choclo"
  },
  {
   "id": "china",
@@ -1101,7 +1281,11 @@
   },
   "flagEmoji": "🇨🇳",
   "signature": false,
-  "order": 135
+  "order": 135,
+  "language": "Mandarin",
+  "dishCount": 35,
+  "signatureDishId": "china-c-peking-duck",
+  "signatureDishName": "Peking Duck"
  },
  {
   "id": "colombia",
@@ -1125,7 +1309,11 @@
   },
   "flagEmoji": "🇨🇴",
   "signature": false,
-  "order": 136
+  "order": 136,
+  "language": "Spanish",
+  "dishCount": 26,
+  "signatureDishId": "colombia-c-bandeja-paisa",
+  "signatureDishName": "Bandeja Paisa"
  },
  {
   "id": "comoros",
@@ -1149,7 +1337,11 @@
   },
   "flagEmoji": "🇰🇲",
   "signature": false,
-  "order": 137
+  "order": 137,
+  "language": "Comorian",
+  "dishCount": 13,
+  "signatureDishId": "comoros-c-langouste-a-la-vanille",
+  "signatureDishName": "Langouste à la Vanille"
  },
  {
   "id": "congo",
@@ -1173,7 +1365,11 @@
   },
   "flagEmoji": "🇨🇬",
   "signature": false,
-  "order": 138
+  "order": 138,
+  "language": "Lingala",
+  "dishCount": 17,
+  "signatureDishId": "congo-c-poulet-moambe",
+  "signatureDishName": "Poulet Moambe"
  },
  {
   "id": "costa-rica",
@@ -1197,7 +1393,11 @@
   },
   "flagEmoji": "🇨🇷",
   "signature": false,
-  "order": 139
+  "order": 139,
+  "language": "Spanish",
+  "dishCount": 22,
+  "signatureDishId": "costa-rica-c-gallo-pinto",
+  "signatureDishName": "Gallo Pinto"
  },
  {
   "id": "croatia",
@@ -1221,7 +1421,11 @@
   },
   "flagEmoji": "🇭🇷",
   "signature": false,
-  "order": 140
+  "order": 140,
+  "language": "Croatian",
+  "dishCount": 25,
+  "signatureDishId": "croatia-c-peka",
+  "signatureDishName": "Peka"
  },
  {
   "id": "cuba",
@@ -1245,7 +1449,11 @@
   },
   "flagEmoji": "🇨🇺",
   "signature": false,
-  "order": 141
+  "order": 141,
+  "language": "Spanish",
+  "dishCount": 26,
+  "signatureDishId": "cuba-c-ropa-vieja",
+  "signatureDishName": "Ropa Vieja"
  },
  {
   "id": "cyprus",
@@ -1269,7 +1477,11 @@
   },
   "flagEmoji": "🇨🇾",
   "signature": false,
-  "order": 142
+  "order": 142,
+  "language": "Greek",
+  "dishCount": 27,
+  "signatureDishId": "cyprus-c-halloumi-grill",
+  "signatureDishName": "Halloumi Grill"
  },
  {
   "id": "czechia",
@@ -1293,7 +1505,11 @@
   },
   "flagEmoji": "🇨🇿",
   "signature": false,
-  "order": 143
+  "order": 143,
+  "language": "Czech",
+  "dishCount": 28,
+  "signatureDishId": "czechia-c-svickova",
+  "signatureDishName": "Svíčková"
  },
  {
   "id": "cote-d-ivoire",
@@ -1317,7 +1533,11 @@
   },
   "flagEmoji": "🇨🇮",
   "signature": false,
-  "order": 144
+  "order": 144,
+  "language": "French",
+  "dishCount": 18,
+  "signatureDishId": "cote-d-ivoire-c-attieke-with-grilled-fish",
+  "signatureDishName": "Attiéké with Grilled Fish"
  },
  {
   "id": "dr-congo",
@@ -1341,7 +1561,11 @@
   },
   "flagEmoji": "🇨🇩",
   "signature": false,
-  "order": 145
+  "order": 145,
+  "language": "Lingala",
+  "dishCount": 18,
+  "signatureDishId": "dr-congo-c-poulet-a-la-moambe",
+  "signatureDishName": "Poulet à la Moambe"
  },
  {
   "id": "denmark",
@@ -1365,7 +1589,11 @@
   },
   "flagEmoji": "🇩🇰",
   "signature": false,
-  "order": 146
+  "order": 146,
+  "language": "Danish",
+  "dishCount": 24,
+  "signatureDishId": "denmark-c-stegt-fl-sk-med-persillesovs",
+  "signatureDishName": "Stegt Flæsk med Persillesovs"
  },
  {
   "id": "djibouti",
@@ -1389,7 +1617,11 @@
   },
   "flagEmoji": "🇩🇯",
   "signature": false,
-  "order": 147
+  "order": 147,
+  "language": "Somali",
+  "dishCount": 11,
+  "signatureDishId": "djibouti-c-skoudehkaris",
+  "signatureDishName": "Skoudehkaris"
  },
  {
   "id": "dominica",
@@ -1413,7 +1645,11 @@
   },
   "flagEmoji": "🇩🇲",
   "signature": false,
-  "order": 148
+  "order": 148,
+  "language": "Dominican Creole",
+  "dishCount": 11,
+  "signatureDishId": "dominica-c-callaloo-soup",
+  "signatureDishName": "Callaloo Soup"
  },
  {
   "id": "dominican-republic",
@@ -1437,7 +1673,11 @@
   },
   "flagEmoji": "🇩🇴",
   "signature": false,
-  "order": 149
+  "order": 149,
+  "language": "Spanish",
+  "dishCount": 23,
+  "signatureDishId": "dominican-republic-c-la-bandera-dominicana",
+  "signatureDishName": "La Bandera Dominicana"
  },
  {
   "id": "ecuador",
@@ -1461,7 +1701,11 @@
   },
   "flagEmoji": "🇪🇨",
   "signature": false,
-  "order": 150
+  "order": 150,
+  "language": "Spanish",
+  "dishCount": 20,
+  "signatureDishId": "ecuador-c-ceviche-de-camaron",
+  "signatureDishName": "Ceviche de Camarón"
  },
  {
   "id": "egypt",
@@ -1485,7 +1729,11 @@
   },
   "flagEmoji": "🇪🇬",
   "signature": false,
-  "order": 151
+  "order": 151,
+  "language": "Arabic",
+  "dishCount": 22,
+  "signatureDishId": "egypt-c-koshari",
+  "signatureDishName": "Koshari"
  },
  {
   "id": "el-salvador",
@@ -1509,7 +1757,11 @@
   },
   "flagEmoji": "🇸🇻",
   "signature": false,
-  "order": 152
+  "order": 152,
+  "language": "Spanish",
+  "dishCount": 19,
+  "signatureDishId": "el-salvador-c-pupusas",
+  "signatureDishName": "Pupusas"
  },
  {
   "id": "equatorial-guinea",
@@ -1533,7 +1785,11 @@
   },
   "flagEmoji": "🇬🇶",
   "signature": false,
-  "order": 153
+  "order": 153,
+  "language": "Spanish",
+  "dishCount": 15,
+  "signatureDishId": "equatorial-guinea-c-pepe-soup",
+  "signatureDishName": "Pepe Soup"
  },
  {
   "id": "eritrea",
@@ -1557,7 +1813,11 @@
   },
   "flagEmoji": "🇪🇷",
   "signature": false,
-  "order": 154
+  "order": 154,
+  "language": "Tigrinya",
+  "dishCount": 20,
+  "signatureDishId": "eritrea-c-zigni",
+  "signatureDishName": "Zigni"
  },
  {
   "id": "estonia",
@@ -1581,7 +1841,11 @@
   },
   "flagEmoji": "🇪🇪",
   "signature": false,
-  "order": 155
+  "order": 155,
+  "language": "Estonian",
+  "dishCount": 18,
+  "signatureDishId": "estonia-c-mulgipuder",
+  "signatureDishName": "Mulgipuder"
  },
  {
   "id": "eswatini",
@@ -1605,7 +1869,11 @@
   },
   "flagEmoji": "🇸🇿",
   "signature": false,
-  "order": 156
+  "order": 156,
+  "language": "siSwati",
+  "dishCount": 14,
+  "signatureDishId": "eswatini-c-pap-with-beef-stew",
+  "signatureDishName": "Pap with Beef Stew"
  },
  {
   "id": "ethiopia",
@@ -1629,7 +1897,11 @@
   },
   "flagEmoji": "🇪🇹",
   "signature": false,
-  "order": 157
+  "order": 157,
+  "language": "Amharic",
+  "dishCount": 29,
+  "signatureDishId": "ethiopia-c-doro-wat",
+  "signatureDishName": "Doro Wat"
  },
  {
   "id": "fiji",
@@ -1653,7 +1925,11 @@
   },
   "flagEmoji": "🇫🇯",
   "signature": false,
-  "order": 158
+  "order": 158,
+  "language": "Fijian",
+  "dishCount": 21,
+  "signatureDishId": "fiji-c-kokoda",
+  "signatureDishName": "Kokoda"
  },
  {
   "id": "finland",
@@ -1677,7 +1953,11 @@
   },
   "flagEmoji": "🇫🇮",
   "signature": false,
-  "order": 159
+  "order": 159,
+  "language": "Finnish",
+  "dishCount": 30,
+  "signatureDishId": "finland-c-karjalanpiirakka",
+  "signatureDishName": "Karjalanpiirakka"
  },
  {
   "id": "france",
@@ -1701,7 +1981,11 @@
   },
   "flagEmoji": "🇫🇷",
   "signature": false,
-  "order": 160
+  "order": 160,
+  "language": "French",
+  "dishCount": 44,
+  "signatureDishId": "france-c-boeuf-bourguignon",
+  "signatureDishName": "Boeuf Bourguignon"
  },
  {
   "id": "gabon",
@@ -1725,7 +2009,11 @@
   },
   "flagEmoji": "🇬🇦",
   "signature": false,
-  "order": 161
+  "order": 161,
+  "language": "French",
+  "dishCount": 14,
+  "signatureDishId": "gabon-c-poulet-nyembwe",
+  "signatureDishName": "Poulet Nyembwe"
  },
  {
   "id": "gambia",
@@ -1749,7 +2037,11 @@
   },
   "flagEmoji": "🇬🇲",
   "signature": false,
-  "order": 162
+  "order": 162,
+  "language": "greeting",
+  "dishCount": 17,
+  "signatureDishId": "gambia-c-domoda",
+  "signatureDishName": "Domoda"
  },
  {
   "id": "georgia",
@@ -1773,7 +2065,11 @@
   },
   "flagEmoji": "🇬🇪",
   "signature": false,
-  "order": 163
+  "order": 163,
+  "language": "Georgian",
+  "dishCount": 30,
+  "signatureDishId": "georgia-c-khachapuri-adjaruli",
+  "signatureDishName": "Khachapuri Adjaruli"
  },
  {
   "id": "germany",
@@ -1797,7 +2093,11 @@
   },
   "flagEmoji": "🇩🇪",
   "signature": false,
-  "order": 164
+  "order": 164,
+  "language": "German",
+  "dishCount": 39,
+  "signatureDishId": "germany-c-schnitzel",
+  "signatureDishName": "Schnitzel"
  },
  {
   "id": "greece",
@@ -1821,7 +2121,11 @@
   },
   "flagEmoji": "🇬🇷",
   "signature": false,
-  "order": 165
+  "order": 165,
+  "language": "Greek",
+  "dishCount": 43,
+  "signatureDishId": "greece-c-moussaka",
+  "signatureDishName": "Moussaka"
  },
  {
   "id": "grenada",
@@ -1845,7 +2149,11 @@
   },
   "flagEmoji": "🇬🇩",
   "signature": false,
-  "order": 166
+  "order": 166,
+  "language": "English",
+  "dishCount": 19,
+  "signatureDishId": "grenada-c-oil-down",
+  "signatureDishName": "Oil Down"
  },
  {
   "id": "guatemala",
@@ -1869,7 +2177,11 @@
   },
   "flagEmoji": "🇬🇹",
   "signature": false,
-  "order": 167
+  "order": 167,
+  "language": "Spanish",
+  "dishCount": 27,
+  "signatureDishId": "guatemala-c-pepian",
+  "signatureDishName": "Pepián"
  },
  {
   "id": "guinea",
@@ -1893,7 +2205,11 @@
   },
   "flagEmoji": "🇬🇳",
   "signature": false,
-  "order": 168
+  "order": 168,
+  "language": "French",
+  "dishCount": 16,
+  "signatureDishId": "guinea-c-riz-gras",
+  "signatureDishName": "Riz Gras"
  },
  {
   "id": "guinea-bissau",
@@ -1917,7 +2233,11 @@
   },
   "flagEmoji": "🇬🇼",
   "signature": false,
-  "order": 169
+  "order": 169,
+  "language": "Portuguese",
+  "dishCount": 17,
+  "signatureDishId": "guinea-bissau-c-caldo-de-mancarra",
+  "signatureDishName": "Caldo de Mancarra"
  },
  {
   "id": "guyana",
@@ -1941,7 +2261,11 @@
   },
   "flagEmoji": "🇬🇾",
   "signature": false,
-  "order": 170
+  "order": 170,
+  "language": "English",
+  "dishCount": 27,
+  "signatureDishId": "guyana-c-pepperpot",
+  "signatureDishName": "Pepperpot"
  },
  {
   "id": "haiti",
@@ -1965,7 +2289,11 @@
   },
   "flagEmoji": "🇭🇹",
   "signature": false,
-  "order": 171
+  "order": 171,
+  "language": "Haitian Creole",
+  "dishCount": 25,
+  "signatureDishId": "haiti-c-griot",
+  "signatureDishName": "Griot"
  },
  {
   "id": "holy-see",
@@ -1989,7 +2317,11 @@
   },
   "flagEmoji": "🇻🇦",
   "signature": false,
-  "order": 172
+  "order": 172,
+  "language": "Italian",
+  "dishCount": 29,
+  "signatureDishId": "holy-see-c-spaghetti-alla-carbonara",
+  "signatureDishName": "Spaghetti alla Carbonara"
  },
  {
   "id": "honduras",
@@ -2013,7 +2345,11 @@
   },
   "flagEmoji": "🇭🇳",
   "signature": false,
-  "order": 173
+  "order": 173,
+  "language": "Spanish",
+  "dishCount": 25,
+  "signatureDishId": "honduras-c-baleadas",
+  "signatureDishName": "Baleadas"
  },
  {
   "id": "hungary",
@@ -2037,7 +2373,11 @@
   },
   "flagEmoji": "🇭🇺",
   "signature": false,
-  "order": 174
+  "order": 174,
+  "language": "Hungarian",
+  "dishCount": 34,
+  "signatureDishId": "hungary-c-goulash-gulyasleves",
+  "signatureDishName": "Goulash (Gulyásleves)"
  },
  {
   "id": "iceland",
@@ -2061,7 +2401,11 @@
   },
   "flagEmoji": "🇮🇸",
   "signature": false,
-  "order": 175
+  "order": 175,
+  "language": "Icelandic",
+  "dishCount": 30,
+  "signatureDishId": "iceland-c-kjotsupa-lamb-soup",
+  "signatureDishName": "Kjötsúpa (Lamb Soup)"
  },
  {
   "id": "indonesia",
@@ -2085,7 +2429,11 @@
   },
   "flagEmoji": "🇮🇩",
   "signature": false,
-  "order": 176
+  "order": 176,
+  "language": "Indonesian",
+  "dishCount": 45,
+  "signatureDishId": "indonesia-c-beef-rendang",
+  "signatureDishName": "Beef Rendang"
  },
  {
   "id": "iran",
@@ -2109,7 +2457,11 @@
   },
   "flagEmoji": "🇮🇷",
   "signature": false,
-  "order": 177
+  "order": 177,
+  "language": "Persian",
+  "dishCount": 40,
+  "signatureDishId": "iran-c-chelo-kabab-koobideh",
+  "signatureDishName": "Chelo Kabab Koobideh"
  },
  {
   "id": "iraq",
@@ -2133,7 +2485,11 @@
   },
   "flagEmoji": "🇮🇶",
   "signature": false,
-  "order": 178
+  "order": 178,
+  "language": "Arabic",
+  "dishCount": 28,
+  "signatureDishId": "iraq-c-masgouf",
+  "signatureDishName": "Masgouf"
  },
  {
   "id": "ireland",
@@ -2157,7 +2513,11 @@
   },
   "flagEmoji": "🇮🇪",
   "signature": false,
-  "order": 179
+  "order": 179,
+  "language": "Irish",
+  "dishCount": 27,
+  "signatureDishId": "ireland-c-irish-stew",
+  "signatureDishName": "Irish Stew"
  },
  {
   "id": "israel",
@@ -2181,7 +2541,11 @@
   },
   "flagEmoji": "🇮🇱",
   "signature": false,
-  "order": 180
+  "order": 180,
+  "language": "Hebrew",
+  "dishCount": 35,
+  "signatureDishId": "israel-c-shakshuka",
+  "signatureDishName": "Shakshuka"
  },
  {
   "id": "jordan",
@@ -2205,7 +2569,11 @@
   },
   "flagEmoji": "🇯🇴",
   "signature": false,
-  "order": 181
+  "order": 181,
+  "language": "Arabic",
+  "dishCount": 30,
+  "signatureDishId": "jordan-c-mansaf",
+  "signatureDishName": "Mansaf"
  },
  {
   "id": "kazakhstan",
@@ -2229,7 +2597,11 @@
   },
   "flagEmoji": "🇰🇿",
   "signature": false,
-  "order": 182
+  "order": 182,
+  "language": "Kazakh",
+  "dishCount": 21,
+  "signatureDishId": "kazakhstan-c-beshbarmak",
+  "signatureDishName": "Beshbarmak"
  },
  {
   "id": "kenya",
@@ -2253,7 +2625,11 @@
   },
   "flagEmoji": "🇰🇪",
   "signature": false,
-  "order": 183
+  "order": 183,
+  "language": "Swahili",
+  "dishCount": 33,
+  "signatureDishId": "kenya-c-ugali",
+  "signatureDishName": "Ugali"
  },
  {
   "id": "kiribati",
@@ -2277,7 +2653,11 @@
   },
   "flagEmoji": "🇰🇮",
   "signature": false,
-  "order": 184
+  "order": 184,
+  "language": "Gilbertese",
+  "dishCount": 14,
+  "signatureDishId": "kiribati-c-fish-in-coconut-cream",
+  "signatureDishName": "Fish in Coconut Cream"
  },
  {
   "id": "kuwait",
@@ -2301,7 +2681,11 @@
   },
   "flagEmoji": "🇰🇼",
   "signature": false,
-  "order": 185
+  "order": 185,
+  "language": "Arabic",
+  "dishCount": 25,
+  "signatureDishId": "kuwait-c-machboos",
+  "signatureDishName": "Machboos"
  },
  {
   "id": "kyrgyzstan",
@@ -2325,7 +2709,11 @@
   },
   "flagEmoji": "🇰🇬",
   "signature": false,
-  "order": 186
+  "order": 186,
+  "language": "Kyrgyz",
+  "dishCount": 19,
+  "signatureDishId": "kyrgyzstan-c-beshbarmak",
+  "signatureDishName": "Beshbarmak"
  },
  {
   "id": "laos",
@@ -2349,7 +2737,11 @@
   },
   "flagEmoji": "🇱🇦",
   "signature": false,
-  "order": 187
+  "order": 187,
+  "language": "Lao",
+  "dishCount": 24,
+  "signatureDishId": "laos-c-larb",
+  "signatureDishName": "Larb"
  },
  {
   "id": "latvia",
@@ -2373,7 +2765,11 @@
   },
   "flagEmoji": "🇱🇻",
   "signature": false,
-  "order": 188
+  "order": 188,
+  "language": "Latvian",
+  "dishCount": 22,
+  "signatureDishId": "latvia-c-grey-peas-with-bacon-pelekie-zirni-ar-speki",
+  "signatureDishName": "Grey Peas with Bacon (Pelēkie zirņi ar speķi)"
  },
  {
   "id": "lebanon",
@@ -2397,7 +2793,11 @@
   },
   "flagEmoji": "🇱🇧",
   "signature": false,
-  "order": 189
+  "order": 189,
+  "language": "Arabic",
+  "dishCount": 34,
+  "signatureDishId": "lebanon-c-kibbeh",
+  "signatureDishName": "Kibbeh"
  },
  {
   "id": "lesotho",
@@ -2421,7 +2821,11 @@
   },
   "flagEmoji": "🇱🇸",
   "signature": false,
-  "order": 190
+  "order": 190,
+  "language": "Sesotho",
+  "dishCount": 17,
+  "signatureDishId": "lesotho-c-papa",
+  "signatureDishName": "Papa"
  },
  {
   "id": "liberia",
@@ -2445,7 +2849,11 @@
   },
   "flagEmoji": "🇱🇷",
   "signature": false,
-  "order": 191
+  "order": 191,
+  "language": "English",
+  "dishCount": 21,
+  "signatureDishId": "liberia-c-palm-butter",
+  "signatureDishName": "Palm Butter"
  },
  {
   "id": "libya",
@@ -2469,7 +2877,11 @@
   },
   "flagEmoji": "🇱🇾",
   "signature": false,
-  "order": 192
+  "order": 192,
+  "language": "Arabic",
+  "dishCount": 21,
+  "signatureDishId": "libya-c-bazin",
+  "signatureDishName": "Bazin"
  },
  {
   "id": "liechtenstein",
@@ -2493,7 +2905,11 @@
   },
   "flagEmoji": "🇱🇮",
   "signature": false,
-  "order": 193
+  "order": 193,
+  "language": "Alemannic German",
+  "dishCount": 17,
+  "signatureDishId": "liechtenstein-c-kasknopfle",
+  "signatureDishName": "Käsknöpfle"
  },
  {
   "id": "lithuania",
@@ -2517,7 +2933,11 @@
   },
   "flagEmoji": "🇱🇹",
   "signature": false,
-  "order": 194
+  "order": 194,
+  "language": "Lithuanian",
+  "dishCount": 26,
+  "signatureDishId": "lithuania-c-cepelinai",
+  "signatureDishName": "Cepelinai"
  },
  {
   "id": "luxembourg",
@@ -2541,7 +2961,11 @@
   },
   "flagEmoji": "🇱🇺",
   "signature": false,
-  "order": 195
+  "order": 195,
+  "language": "Luxembourgish",
+  "dishCount": 15,
+  "signatureDishId": "luxembourg-c-judd-mat-gaardebounen",
+  "signatureDishName": "Judd mat Gaardebounen"
  },
  {
   "id": "madagascar",
@@ -2565,7 +2989,11 @@
   },
   "flagEmoji": "🇲🇬",
   "signature": false,
-  "order": 196
+  "order": 196,
+  "language": "Malagasy",
+  "dishCount": 16,
+  "signatureDishId": "madagascar-c-romazava",
+  "signatureDishName": "Romazava"
  },
  {
   "id": "malawi",
@@ -2589,7 +3017,11 @@
   },
   "flagEmoji": "🇲🇼",
   "signature": false,
-  "order": 197
+  "order": 197,
+  "language": "Chichewa",
+  "dishCount": 20,
+  "signatureDishId": "malawi-c-nsima",
+  "signatureDishName": "Nsima"
  },
  {
   "id": "malaysia",
@@ -2613,7 +3045,11 @@
   },
   "flagEmoji": "🇲🇾",
   "signature": false,
-  "order": 198
+  "order": 198,
+  "language": "Malay",
+  "dishCount": 50,
+  "signatureDishId": "malaysia-c-nasi-lemak",
+  "signatureDishName": "Nasi Lemak"
  },
  {
   "id": "maldives",
@@ -2637,7 +3073,11 @@
   },
   "flagEmoji": "🇲🇻",
   "signature": false,
-  "order": 199
+  "order": 199,
+  "language": "Dhivehi",
+  "dishCount": 20,
+  "signatureDishId": "maldives-c-garudhiya",
+  "signatureDishName": "Garudhiya"
  },
  {
   "id": "mali",
@@ -2661,7 +3101,11 @@
   },
   "flagEmoji": "🇲🇱",
   "signature": false,
-  "order": 200
+  "order": 200,
+  "language": "Bambara",
+  "dishCount": 19,
+  "signatureDishId": "mali-c-tigadeguenan",
+  "signatureDishName": "Tigadèguènan"
  },
  {
   "id": "malta",
@@ -2685,7 +3129,11 @@
   },
   "flagEmoji": "🇲🇹",
   "signature": false,
-  "order": 201
+  "order": 201,
+  "language": "Maltese",
+  "dishCount": 25,
+  "signatureDishId": "malta-c-pastizzi",
+  "signatureDishName": "Pastizzi"
  },
  {
   "id": "marshall-islands",
@@ -2709,7 +3157,11 @@
   },
   "flagEmoji": "🇲🇭",
   "signature": false,
-  "order": 202
+  "order": 202,
+  "language": "Marshallese",
+  "dishCount": 15,
+  "signatureDishId": "marshall-islands-c-grilled-reef-fish",
+  "signatureDishName": "Grilled Reef Fish"
  },
  {
   "id": "mauritania",
@@ -2733,7 +3185,11 @@
   },
   "flagEmoji": "🇲🇷",
   "signature": false,
-  "order": 203
+  "order": 203,
+  "language": "Arabic",
+  "dishCount": 13,
+  "signatureDishId": "mauritania-c-thieboudienne",
+  "signatureDishName": "Thieboudienne"
  },
  {
   "id": "mauritius",
@@ -2757,7 +3213,11 @@
   },
   "flagEmoji": "🇲🇺",
   "signature": false,
-  "order": 204
+  "order": 204,
+  "language": "French",
+  "dishCount": 25,
+  "signatureDishId": "mauritius-c-dholl-puri",
+  "signatureDishName": "Dholl Puri"
  },
  {
   "id": "micronesia",
@@ -2781,7 +3241,11 @@
   },
   "flagEmoji": "🇫🇲",
   "signature": false,
-  "order": 205
+  "order": 205,
+  "language": "Pohnpeian",
+  "dishCount": 12,
+  "signatureDishId": "micronesia-c-grilled-fish-with-coconut",
+  "signatureDishName": "Grilled Fish with Coconut"
  },
  {
   "id": "moldova",
@@ -2805,7 +3269,11 @@
   },
   "flagEmoji": "🇲🇩",
   "signature": false,
-  "order": 206
+  "order": 206,
+  "language": "Romanian",
+  "dishCount": 24,
+  "signatureDishId": "moldova-c-mamaliga",
+  "signatureDishName": "Mămăligă"
  },
  {
   "id": "monaco",
@@ -2829,7 +3297,11 @@
   },
   "flagEmoji": "🇲🇨",
   "signature": false,
-  "order": 207
+  "order": 207,
+  "language": "French",
+  "dishCount": 22,
+  "signatureDishId": "monaco-c-barbajuan",
+  "signatureDishName": "Barbajuan"
  },
  {
   "id": "mongolia",
@@ -2853,7 +3325,11 @@
   },
   "flagEmoji": "🇲🇳",
   "signature": false,
-  "order": 208
+  "order": 208,
+  "language": "Mongolian",
+  "dishCount": 19,
+  "signatureDishId": "mongolia-c-buuz",
+  "signatureDishName": "Buuz"
  },
  {
   "id": "montenegro",
@@ -2877,7 +3353,11 @@
   },
   "flagEmoji": "🇲🇪",
   "signature": false,
-  "order": 209
+  "order": 209,
+  "language": "Montenegrin",
+  "dishCount": 24,
+  "signatureDishId": "montenegro-c-kacamak",
+  "signatureDishName": "Kačamak"
  },
  {
   "id": "mozambique",
@@ -2901,7 +3381,11 @@
   },
   "flagEmoji": "🇲🇿",
   "signature": false,
-  "order": 210
+  "order": 210,
+  "language": "Portuguese",
+  "dishCount": 25,
+  "signatureDishId": "mozambique-c-frango-a-zambeziana",
+  "signatureDishName": "Frango à Zambeziana"
  },
  {
   "id": "myanmar",
@@ -2925,7 +3409,11 @@
   },
   "flagEmoji": "🇲🇲",
   "signature": false,
-  "order": 211
+  "order": 211,
+  "language": "Burmese",
+  "dishCount": 25,
+  "signatureDishId": "myanmar-c-mohinga",
+  "signatureDishName": "Mohinga"
  },
  {
   "id": "namibia",
@@ -2949,7 +3437,11 @@
   },
   "flagEmoji": "🇳🇦",
   "signature": false,
-  "order": 212
+  "order": 212,
+  "language": "Afrikaans",
+  "dishCount": 26,
+  "signatureDishId": "namibia-c-kapana",
+  "signatureDishName": "Kapana"
  },
  {
   "id": "nauru",
@@ -2973,7 +3465,11 @@
   },
   "flagEmoji": "🇳🇷",
   "signature": false,
-  "order": 213
+  "order": 213,
+  "language": "Nauruan",
+  "dishCount": 9,
+  "signatureDishId": "nauru-c-coconut-fish",
+  "signatureDishName": "Coconut Fish"
  },
  {
   "id": "nepal",
@@ -2997,7 +3493,11 @@
   },
   "flagEmoji": "🇳🇵",
   "signature": false,
-  "order": 214
+  "order": 214,
+  "language": "Nepali",
+  "dishCount": 22,
+  "signatureDishId": "nepal-c-dal-bhat",
+  "signatureDishName": "Dal Bhat"
  },
  {
   "id": "netherlands",
@@ -3021,7 +3521,11 @@
   },
   "flagEmoji": "🇳🇱",
   "signature": false,
-  "order": 215
+  "order": 215,
+  "language": "Dutch",
+  "dishCount": 24,
+  "signatureDishId": "netherlands-c-stamppot",
+  "signatureDishName": "Stamppot"
  },
  {
   "id": "new-zealand",
@@ -3045,7 +3549,11 @@
   },
   "flagEmoji": "🇳🇿",
   "signature": false,
-  "order": 216
+  "order": 216,
+  "language": "Māori",
+  "dishCount": 23,
+  "signatureDishId": "new-zealand-c-meat-pie",
+  "signatureDishName": "Meat Pie"
  },
  {
   "id": "nicaragua",
@@ -3069,7 +3577,11 @@
   },
   "flagEmoji": "🇳🇮",
   "signature": false,
-  "order": 217
+  "order": 217,
+  "language": "Spanish",
+  "dishCount": 28,
+  "signatureDishId": "nicaragua-c-gallo-pinto",
+  "signatureDishName": "Gallo Pinto"
  },
  {
   "id": "niger",
@@ -3093,7 +3605,11 @@
   },
   "flagEmoji": "🇳🇪",
   "signature": false,
-  "order": 218
+  "order": 218,
+  "language": "French",
+  "dishCount": 19,
+  "signatureDishId": "niger-c-riz-gras",
+  "signatureDishName": "Riz Gras"
  },
  {
   "id": "north-korea",
@@ -3117,7 +3633,11 @@
   },
   "flagEmoji": "🇰🇵",
   "signature": false,
-  "order": 219
+  "order": 219,
+  "language": "Korean",
+  "dishCount": 28,
+  "signatureDishId": "north-korea-c-pyongyang-naengmyeon",
+  "signatureDishName": "Pyongyang Naengmyeon"
  },
  {
   "id": "north-macedonia",
@@ -3141,7 +3661,11 @@
   },
   "flagEmoji": "🇲🇰",
   "signature": false,
-  "order": 220
+  "order": 220,
+  "language": "Macedonian",
+  "dishCount": 27,
+  "signatureDishId": "north-macedonia-c-tavce-gravce",
+  "signatureDishName": "Tavče Gravče"
  },
  {
   "id": "norway",
@@ -3165,7 +3689,11 @@
   },
   "flagEmoji": "🇳🇴",
   "signature": false,
-  "order": 221
+  "order": 221,
+  "language": "Norwegian",
+  "dishCount": 34,
+  "signatureDishId": "norway-c-farikal",
+  "signatureDishName": "Fårikål"
  },
  {
   "id": "oman",
@@ -3189,7 +3717,11 @@
   },
   "flagEmoji": "🇴🇲",
   "signature": false,
-  "order": 222
+  "order": 222,
+  "language": "Arabic",
+  "dishCount": 23,
+  "signatureDishId": "oman-c-majboos",
+  "signatureDishName": "Majboos"
  },
  {
   "id": "pakistan",
@@ -3213,7 +3745,11 @@
   },
   "flagEmoji": "🇵🇰",
   "signature": false,
-  "order": 223
+  "order": 223,
+  "language": "Urdu",
+  "dishCount": 51,
+  "signatureDishId": "pakistan-c-nihari",
+  "signatureDishName": "Nihari"
  },
  {
   "id": "palau",
@@ -3237,7 +3773,11 @@
   },
   "flagEmoji": "🇵🇼",
   "signature": false,
-  "order": 224
+  "order": 224,
+  "language": "Palauan",
+  "dishCount": 14,
+  "signatureDishId": "palau-c-coconut-fish-soup",
+  "signatureDishName": "Coconut Fish Soup"
  },
  {
   "id": "palestine",
@@ -3261,7 +3801,11 @@
   },
   "flagEmoji": "🇵🇸",
   "signature": false,
-  "order": 225
+  "order": 225,
+  "language": "Arabic",
+  "dishCount": 43,
+  "signatureDishId": "palestine-c-musakhan",
+  "signatureDishName": "Musakhan"
  },
  {
   "id": "panama",
@@ -3285,7 +3829,11 @@
   },
   "flagEmoji": "🇵🇦",
   "signature": false,
-  "order": 226
+  "order": 226,
+  "language": "Spanish",
+  "dishCount": 29,
+  "signatureDishId": "panama-c-sancocho",
+  "signatureDishName": "Sancocho"
  },
  {
   "id": "papua-new-guinea",
@@ -3309,7 +3857,11 @@
   },
   "flagEmoji": "🇵🇬",
   "signature": false,
-  "order": 227
+  "order": 227,
+  "language": "Tok Pisin",
+  "dishCount": 12,
+  "signatureDishId": "papua-new-guinea-c-mumu",
+  "signatureDishName": "Mumu"
  },
  {
   "id": "paraguay",
@@ -3333,7 +3885,11 @@
   },
   "flagEmoji": "🇵🇾",
   "signature": false,
-  "order": 228
+  "order": 228,
+  "language": "Guaraní",
+  "dishCount": 19,
+  "signatureDishId": "paraguay-c-sopa-paraguaya",
+  "signatureDishName": "Sopa Paraguaya"
  },
  {
   "id": "peru",
@@ -3357,7 +3913,11 @@
   },
   "flagEmoji": "🇵🇪",
   "signature": false,
-  "order": 229
+  "order": 229,
+  "language": "Spanish",
+  "dishCount": 46,
+  "signatureDishId": "peru-c-ceviche",
+  "signatureDishName": "Ceviche"
  },
  {
   "id": "philippines",
@@ -3381,7 +3941,11 @@
   },
   "flagEmoji": "🇵🇭",
   "signature": false,
-  "order": 230
+  "order": 230,
+  "language": "Filipino",
+  "dishCount": 67,
+  "signatureDishId": "philippines-c-chicken-adobo",
+  "signatureDishName": "Chicken Adobo"
  },
  {
   "id": "poland",
@@ -3405,7 +3969,11 @@
   },
   "flagEmoji": "🇵🇱",
   "signature": false,
-  "order": 231
+  "order": 231,
+  "language": "Polish",
+  "dishCount": 48,
+  "signatureDishId": "poland-c-bigos",
+  "signatureDishName": "Bigos"
  },
  {
   "id": "portugal",
@@ -3429,7 +3997,11 @@
   },
   "flagEmoji": "🇵🇹",
   "signature": false,
-  "order": 232
+  "order": 232,
+  "language": "Portuguese",
+  "dishCount": 49,
+  "signatureDishId": "portugal-c-bacalhau-a-bras",
+  "signatureDishName": "Bacalhau à Brás"
  },
  {
   "id": "qatar",
@@ -3453,7 +4025,11 @@
   },
   "flagEmoji": "🇶🇦",
   "signature": false,
-  "order": 233
+  "order": 233,
+  "language": "Arabic",
+  "dishCount": 22,
+  "signatureDishId": "qatar-c-machboos",
+  "signatureDishName": "Machboos"
  },
  {
   "id": "romania",
@@ -3477,7 +4053,11 @@
   },
   "flagEmoji": "🇷🇴",
   "signature": false,
-  "order": 234
+  "order": 234,
+  "language": "Romanian",
+  "dishCount": 35,
+  "signatureDishId": "romania-c-sarmale",
+  "signatureDishName": "Sarmale"
  },
  {
   "id": "russia",
@@ -3501,7 +4081,11 @@
   },
   "flagEmoji": "🇷🇺",
   "signature": false,
-  "order": 235
+  "order": 235,
+  "language": "Russian",
+  "dishCount": 35,
+  "signatureDishId": "russia-c-borscht",
+  "signatureDishName": "Borscht"
  },
  {
   "id": "rwanda",
@@ -3525,7 +4109,11 @@
   },
   "flagEmoji": "🇷🇼",
   "signature": false,
-  "order": 236
+  "order": 236,
+  "language": "Kinyarwanda",
+  "dishCount": 25,
+  "signatureDishId": "rwanda-c-isombe",
+  "signatureDishName": "Isombe"
  },
  {
   "id": "saint-kitts-and-nevis",
@@ -3549,7 +4137,11 @@
   },
   "flagEmoji": "🇰🇳",
   "signature": false,
-  "order": 237
+  "order": 237,
+  "language": "English",
+  "dishCount": 17,
+  "signatureDishId": "saint-kitts-and-nevis-c-stewed-saltfish-with-spicy-plantains",
+  "signatureDishName": "Stewed Saltfish with Spicy Plantains"
  },
  {
   "id": "saint-lucia",
@@ -3573,7 +4165,11 @@
   },
   "flagEmoji": "🇱🇨",
   "signature": false,
-  "order": 238
+  "order": 238,
+  "language": "Kwéyòl",
+  "dishCount": 16,
+  "signatureDishId": "saint-lucia-c-green-fig-and-saltfish",
+  "signatureDishName": "Green Fig and Saltfish"
  },
  {
   "id": "saint-vincent-and-the-grenadines",
@@ -3597,7 +4193,11 @@
   },
   "flagEmoji": "🇻🇨",
   "signature": false,
-  "order": 239
+  "order": 239,
+  "language": "English",
+  "dishCount": 15,
+  "signatureDishId": "saint-vincent-and-the-grenadines-c-roasted-breadfruit-and-fried-jackfish",
+  "signatureDishName": "Roasted Breadfruit and Fried Jackfish"
  },
  {
   "id": "samoa",
@@ -3621,7 +4221,11 @@
   },
   "flagEmoji": "🇼🇸",
   "signature": false,
-  "order": 240
+  "order": 240,
+  "language": "Samoan",
+  "dishCount": 18,
+  "signatureDishId": "samoa-c-palusami",
+  "signatureDishName": "Palusami"
  },
  {
   "id": "san-marino",
@@ -3645,7 +4249,11 @@
   },
   "flagEmoji": "🇸🇲",
   "signature": false,
-  "order": 241
+  "order": 241,
+  "language": "Italian",
+  "dishCount": 15,
+  "signatureDishId": "san-marino-c-piadina-sammarinese",
+  "signatureDishName": "Piadina Sammarinese"
  },
  {
   "id": "saudi-arabia",
@@ -3669,7 +4277,11 @@
   },
   "flagEmoji": "🇸🇦",
   "signature": false,
-  "order": 242
+  "order": 242,
+  "language": "Arabic",
+  "dishCount": 21,
+  "signatureDishId": "saudi-arabia-c-kabsa",
+  "signatureDishName": "Kabsa"
  },
  {
   "id": "senegal",
@@ -3693,7 +4305,11 @@
   },
   "flagEmoji": "🇸🇳",
   "signature": false,
-  "order": 243
+  "order": 243,
+  "language": "Wolof",
+  "dishCount": 18,
+  "signatureDishId": "senegal-c-thieboudienne",
+  "signatureDishName": "Thieboudienne"
  },
  {
   "id": "serbia",
@@ -3717,7 +4333,11 @@
   },
   "flagEmoji": "🇷🇸",
   "signature": false,
-  "order": 244
+  "order": 244,
+  "language": "Serbian",
+  "dishCount": 26,
+  "signatureDishId": "serbia-c-sarma",
+  "signatureDishName": "Sarma"
  },
  {
   "id": "seychelles",
@@ -3741,7 +4361,11 @@
   },
   "flagEmoji": "🇸🇨",
   "signature": false,
-  "order": 245
+  "order": 245,
+  "language": "Seychellois Creole",
+  "dishCount": 15,
+  "signatureDishId": "seychelles-c-fish-curry-creole",
+  "signatureDishName": "Fish Curry Créole"
  },
  {
   "id": "sierra-leone",
@@ -3765,7 +4389,11 @@
   },
   "flagEmoji": "🇸🇱",
   "signature": false,
-  "order": 246
+  "order": 246,
+  "language": "Krio",
+  "dishCount": 15,
+  "signatureDishId": "sierra-leone-c-cassava-leaves",
+  "signatureDishName": "Cassava Leaves"
  },
  {
   "id": "singapore",
@@ -3789,7 +4417,11 @@
   },
   "flagEmoji": "🇸🇬",
   "signature": false,
-  "order": 247
+  "order": 247,
+  "language": "Malay",
+  "dishCount": 30,
+  "signatureDishId": "singapore-c-hainanese-chicken-rice",
+  "signatureDishName": "Hainanese Chicken Rice"
  },
  {
   "id": "slovakia",
@@ -3813,7 +4445,11 @@
   },
   "flagEmoji": "🇸🇰",
   "signature": false,
-  "order": 248
+  "order": 248,
+  "language": "Slovak",
+  "dishCount": 20,
+  "signatureDishId": "slovakia-c-bryndzove-halusky",
+  "signatureDishName": "Bryndzové Halušky"
  },
  {
   "id": "slovenia",
@@ -3837,7 +4473,11 @@
   },
   "flagEmoji": "🇸🇮",
   "signature": false,
-  "order": 249
+  "order": 249,
+  "language": "Slovene",
+  "dishCount": 15,
+  "signatureDishId": "slovenia-c-kranjska-klobasa",
+  "signatureDishName": "Kranjska Klobasa"
  },
  {
   "id": "solomon-islands",
@@ -3861,7 +4501,11 @@
   },
   "flagEmoji": "🇸🇧",
   "signature": false,
-  "order": 250
+  "order": 250,
+  "language": "Solomon Islands Pijin",
+  "dishCount": 11,
+  "signatureDishId": "solomon-islands-c-poi",
+  "signatureDishName": "Poi"
  },
  {
   "id": "somalia",
@@ -3885,7 +4529,11 @@
   },
   "flagEmoji": "🇸🇴",
   "signature": false,
-  "order": 251
+  "order": 251,
+  "language": "Somali",
+  "dishCount": 17,
+  "signatureDishId": "somalia-c-bariis-iskukaris",
+  "signatureDishName": "Bariis Iskukaris"
  },
  {
   "id": "south-africa",
@@ -3909,7 +4557,11 @@
   },
   "flagEmoji": "🇿🇦",
   "signature": false,
-  "order": 252
+  "order": 252,
+  "language": "Afrikaans",
+  "dishCount": 19,
+  "signatureDishId": "south-africa-c-bobotie",
+  "signatureDishName": "Bobotie"
  },
  {
   "id": "south-korea",
@@ -3933,7 +4585,11 @@
   },
   "flagEmoji": "🇰🇷",
   "signature": false,
-  "order": 253
+  "order": 253,
+  "language": "Korean",
+  "dishCount": 30,
+  "signatureDishId": "south-korea-c-bibimbap",
+  "signatureDishName": "Bibimbap"
  },
  {
   "id": "south-sudan",
@@ -3957,7 +4613,11 @@
   },
   "flagEmoji": "🇸🇸",
   "signature": false,
-  "order": 254
+  "order": 254,
+  "language": "English",
+  "dishCount": 14,
+  "signatureDishId": "south-sudan-c-kisra",
+  "signatureDishName": "Kisra"
  },
  {
   "id": "spain",
@@ -3981,7 +4641,11 @@
   },
   "flagEmoji": "🇪🇸",
   "signature": false,
-  "order": 255
+  "order": 255,
+  "language": "Spanish",
+  "dishCount": 45,
+  "signatureDishId": "spain-c-paella-valenciana",
+  "signatureDishName": "Paella Valenciana"
  },
  {
   "id": "sri-lanka",
@@ -4005,7 +4669,11 @@
   },
   "flagEmoji": "🇱🇰",
   "signature": false,
-  "order": 256
+  "order": 256,
+  "language": "Sinhala",
+  "dishCount": 33,
+  "signatureDishId": "sri-lanka-c-rice-and-curry",
+  "signatureDishName": "Rice and Curry"
  },
  {
   "id": "sudan",
@@ -4029,7 +4697,11 @@
   },
   "flagEmoji": "🇸🇩",
   "signature": false,
-  "order": 257
+  "order": 257,
+  "language": "Arabic",
+  "dishCount": 20,
+  "signatureDishId": "sudan-c-ful-sudani",
+  "signatureDishName": "Ful Sudani"
  },
  {
   "id": "suriname",
@@ -4053,7 +4725,11 @@
   },
   "flagEmoji": "🇸🇷",
   "signature": false,
-  "order": 258
+  "order": 258,
+  "language": "Dutch",
+  "dishCount": 18,
+  "signatureDishId": "suriname-c-pom",
+  "signatureDishName": "Pom"
  },
  {
   "id": "sweden",
@@ -4077,7 +4753,11 @@
   },
   "flagEmoji": "🇸🇪",
   "signature": false,
-  "order": 259
+  "order": 259,
+  "language": "Swedish",
+  "dishCount": 28,
+  "signatureDishId": "sweden-c-kottbullar",
+  "signatureDishName": "Köttbullar"
  },
  {
   "id": "switzerland",
@@ -4101,7 +4781,11 @@
   },
   "flagEmoji": "🇨🇭",
   "signature": false,
-  "order": 260
+  "order": 260,
+  "language": "Swiss German",
+  "dishCount": 28,
+  "signatureDishId": "switzerland-c-cheese-fondue",
+  "signatureDishName": "Cheese Fondue"
  },
  {
   "id": "syria",
@@ -4125,7 +4809,11 @@
   },
   "flagEmoji": "🇸🇾",
   "signature": false,
-  "order": 261
+  "order": 261,
+  "language": "Arabic",
+  "dishCount": 41,
+  "signatureDishId": "syria-c-kibbeh",
+  "signatureDishName": "Kibbeh"
  },
  {
   "id": "sao-tome-and-principe",
@@ -4149,7 +4837,11 @@
   },
   "flagEmoji": "🇸🇹",
   "signature": false,
-  "order": 262
+  "order": 262,
+  "language": "Portuguese",
+  "dishCount": 14,
+  "signatureDishId": "sao-tome-and-principe-c-calulu-de-peixe",
+  "signatureDishName": "Calulu de Peixe"
  },
  {
   "id": "tajikistan",
@@ -4173,7 +4865,11 @@
   },
   "flagEmoji": "🇹🇯",
   "signature": false,
-  "order": 263
+  "order": 263,
+  "language": "Tajik",
+  "dishCount": 21,
+  "signatureDishId": "tajikistan-c-oshi-palov",
+  "signatureDishName": "Oshi Palov"
  },
  {
   "id": "tanzania",
@@ -4197,7 +4893,11 @@
   },
   "flagEmoji": "🇹🇿",
   "signature": false,
-  "order": 264
+  "order": 264,
+  "language": "Swahili",
+  "dishCount": 28,
+  "signatureDishId": "tanzania-c-ugali-na-sukuma",
+  "signatureDishName": "Ugali na Sukuma"
  },
  {
   "id": "thailand",
@@ -4221,7 +4921,11 @@
   },
   "flagEmoji": "🇹🇭",
   "signature": false,
-  "order": 265
+  "order": 265,
+  "language": "Thai",
+  "dishCount": 40,
+  "signatureDishId": "thailand-c-pad-thai",
+  "signatureDishName": "Pad Thai"
  },
  {
   "id": "timor-leste",
@@ -4245,7 +4949,11 @@
   },
   "flagEmoji": "🇹🇱",
   "signature": false,
-  "order": 266
+  "order": 266,
+  "language": "Tetum",
+  "dishCount": 13,
+  "signatureDishId": "timor-leste-c-ikan-pepes",
+  "signatureDishName": "Ikan Pepes"
  },
  {
   "id": "togo",
@@ -4269,7 +4977,11 @@
   },
   "flagEmoji": "🇹🇬",
   "signature": false,
-  "order": 267
+  "order": 267,
+  "language": "French",
+  "dishCount": 15,
+  "signatureDishId": "togo-c-fufu-with-peanut-soup",
+  "signatureDishName": "Fufu with Peanut Soup"
  },
  {
   "id": "tonga",
@@ -4293,7 +5005,11 @@
   },
   "flagEmoji": "🇹🇴",
   "signature": false,
-  "order": 268
+  "order": 268,
+  "language": "Tongan",
+  "dishCount": 13,
+  "signatureDishId": "tonga-c-lu-pulu",
+  "signatureDishName": "Lu Pulu"
  },
  {
   "id": "trinidad-and-tobago",
@@ -4317,7 +5033,11 @@
   },
   "flagEmoji": "🇹🇹",
   "signature": false,
-  "order": 269
+  "order": 269,
+  "language": "English",
+  "dishCount": 26,
+  "signatureDishId": "trinidad-and-tobago-c-doubles",
+  "signatureDishName": "Doubles"
  },
  {
   "id": "tunisia",
@@ -4341,7 +5061,11 @@
   },
   "flagEmoji": "🇹🇳",
   "signature": false,
-  "order": 270
+  "order": 270,
+  "language": "Arabic",
+  "dishCount": 21,
+  "signatureDishId": "tunisia-c-couscous-with-lamb",
+  "signatureDishName": "Couscous with Lamb"
  },
  {
   "id": "turkmenistan",
@@ -4365,7 +5089,11 @@
   },
   "flagEmoji": "🇹🇲",
   "signature": false,
-  "order": 271
+  "order": 271,
+  "language": "Turkmen",
+  "dishCount": 13,
+  "signatureDishId": "turkmenistan-c-plov",
+  "signatureDishName": "Plov"
  },
  {
   "id": "tuvalu",
@@ -4389,7 +5117,11 @@
   },
   "flagEmoji": "🇹🇻",
   "signature": false,
-  "order": 272
+  "order": 272,
+  "language": "Tuvaluan",
+  "dishCount": 10,
+  "signatureDishId": "tuvalu-c-pulaka-with-coconut-cream",
+  "signatureDishName": "Pulaka with Coconut Cream"
  },
  {
   "id": "uganda",
@@ -4413,7 +5145,11 @@
   },
   "flagEmoji": "🇺🇬",
   "signature": false,
-  "order": 273
+  "order": 273,
+  "language": "Luganda",
+  "dishCount": 17,
+  "signatureDishId": "uganda-c-matoke",
+  "signatureDishName": "Matoke"
  },
  {
   "id": "ukraine",
@@ -4437,7 +5173,11 @@
   },
   "flagEmoji": "🇺🇦",
   "signature": false,
-  "order": 274
+  "order": 274,
+  "language": "Ukrainian",
+  "dishCount": 22,
+  "signatureDishId": "ukraine-c-borshch",
+  "signatureDishName": "Borshch"
  },
  {
   "id": "united-arab-emirates",
@@ -4461,7 +5201,11 @@
   },
   "flagEmoji": "🇦🇪",
   "signature": false,
-  "order": 275
+  "order": 275,
+  "language": "Arabic",
+  "dishCount": 21,
+  "signatureDishId": "united-arab-emirates-c-machboos",
+  "signatureDishName": "Machboos"
  },
  {
   "id": "united-states",
@@ -4485,7 +5229,11 @@
   },
   "flagEmoji": "🇺🇸",
   "signature": false,
-  "order": 276
+  "order": 276,
+  "language": "English",
+  "dishCount": 44,
+  "signatureDishId": "united-states-c-cheeseburger",
+  "signatureDishName": "Cheeseburger"
  },
  {
   "id": "uruguay",
@@ -4509,7 +5257,11 @@
   },
   "flagEmoji": "🇺🇾",
   "signature": false,
-  "order": 277
+  "order": 277,
+  "language": "Spanish",
+  "dishCount": 23,
+  "signatureDishId": "uruguay-c-chivito",
+  "signatureDishName": "Chivito"
  },
  {
   "id": "uzbekistan",
@@ -4533,7 +5285,11 @@
   },
   "flagEmoji": "🇺🇿",
   "signature": false,
-  "order": 278
+  "order": 278,
+  "language": "Uzbek",
+  "dishCount": 23,
+  "signatureDishId": "uzbekistan-c-plov",
+  "signatureDishName": "Plov"
  },
  {
   "id": "vanuatu",
@@ -4557,7 +5313,11 @@
   },
   "flagEmoji": "🇻🇺",
   "signature": false,
-  "order": 279
+  "order": 279,
+  "language": "Bislama",
+  "dishCount": 11,
+  "signatureDishId": "vanuatu-c-lap-lap",
+  "signatureDishName": "Lap Lap"
  },
  {
   "id": "venezuela",
@@ -4581,7 +5341,11 @@
   },
   "flagEmoji": "🇻🇪",
   "signature": false,
-  "order": 280
+  "order": 280,
+  "language": "Spanish",
+  "dishCount": 31,
+  "signatureDishId": "venezuela-c-pabellon-criollo",
+  "signatureDishName": "Pabellón Criollo"
  },
  {
   "id": "vietnam",
@@ -4605,7 +5369,11 @@
   },
   "flagEmoji": "🇻🇳",
   "signature": false,
-  "order": 281
+  "order": 281,
+  "language": "Vietnamese",
+  "dishCount": 36,
+  "signatureDishId": "vietnam-c-pho-bo",
+  "signatureDishName": "Phở Bò"
  },
  {
   "id": "yemen",
@@ -4629,7 +5397,11 @@
   },
   "flagEmoji": "🇾🇪",
   "signature": false,
-  "order": 282
+  "order": 282,
+  "language": "Arabic",
+  "dishCount": 17,
+  "signatureDishId": "yemen-c-saltah",
+  "signatureDishName": "Saltah"
  },
  {
   "id": "zambia",
@@ -4653,7 +5425,11 @@
   },
   "flagEmoji": "🇿🇲",
   "signature": false,
-  "order": 283
+  "order": 283,
+  "language": "Bemba",
+  "dishCount": 13,
+  "signatureDishId": "zambia-c-nshima-with-ifisashi",
+  "signatureDishName": "Nshima with Ifisashi"
  },
  {
   "id": "zimbabwe",
@@ -4677,6 +5453,10 @@
   },
   "flagEmoji": "🇿🇼",
   "signature": false,
-  "order": 284
+  "order": 284,
+  "language": "Shona",
+  "dishCount": 14,
+  "signatureDishId": "zimbabwe-c-sadza-with-beef-stew",
+  "signatureDishName": "Sadza with Beef Stew"
  }
 ]
