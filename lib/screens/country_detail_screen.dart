@@ -268,7 +268,7 @@ class _TabPill extends StatelessWidget {
               child: Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 14),
                 child: Center(
-                  child: Text(label, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w600, fontSize: 13)),
+                  child: Text(label, style: TextStyle(color: selected ? Colors.white : Ds.ink, fontWeight: FontWeight.w600, fontSize: 13)),
                 ),
               ),
             ),

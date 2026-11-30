@@ -51,36 +51,57 @@ def resolve(item):
     return k, None
 
 
+def api_thumbs(files):
+    """file -> verified 500px image URL from the Wikimedia API (file must exist; original used if
+    it is narrower than 500px). No CDN downloads, so no rate-limit trouble."""
+    out = {}
+    for api in ('https://commons.wikimedia.org/w/api.php', m.API):
+        need = [f for f in files if f not in out]
+        for i in range(0, len(need), 50):
+            chunk = need[i:i + 50]
+            data = m.get({'action': 'query', 'titles': '|'.join('File:' + f for f in chunk), 'prop': 'imageinfo',
+                          'iiprop': 'url|size|mime', 'iiurlwidth': '500'}, api=api)
+            norm = {n['to']: n['from'] for n in data.get('query', {}).get('normalized', [])}
+            for p in data.get('query', {}).get('pages', []):
+                ii = (p.get('imageinfo') or [None])[0]
+                if not ii or 'missing' in p or not str(ii.get('mime', '')).startswith('image/'):
+                    continue
+                url = ii.get('thumburl') if (ii.get('width') or 0) > 500 else ii.get('url')
+                if not url:
+                    continue
+                url = re.sub(r'\?.*$', '', url).replace('://thumb.wikimedia.org/', '://upload.wikimedia.org/')
+                name = norm.get(p['title'], p['title']).split(':', 1)[1]
+                for key in {name, name.replace(' ', '_'), name.replace('_', ' ')}:
+                    out[key] = url
+            time.sleep(0.3)
+            if (i // 50) % 10 == 0:
+                print(f'api {api.split("/")[2]} {i}/{len(need)}', flush=True)
+    return out
+
+
 def main():
     cache = json.load(open(m.CACHE))
     items, _ = m.dishes()
     ids = {d[0] for d in items}
     todo = [(k, v) for k, v in cache.items() if v and k in ids and v.get('license')]
-    # Wikipedia-pass entries got their licence in match_photos step 3; Commons-pass entries carry one.
-    res = {}
-    with ThreadPoolExecutor(12) as ex:
-        for n, (k, url) in enumerate(ex.map(resolve, todo)):
-            res[k] = url
-            if n % 250 == 0:
-                print(f'checked {n}/{len(todo)}', flush=True)
+    thumbs = api_thumbs(sorted({v['file'] for _, v in todo}))
     photos, failed = {}, []
     for k, v in todo:
-        url = res.get(k)
+        url = thumbs.get(v['file']) or thumbs.get(v['file'].replace('_', ' '))
         if not url:
             failed.append(k)
             continue
-        page = v.get('filePage') or ''
         photos[k] = {
             'url': url,
             'page': '' if v.get('commons') else 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(v['title'].replace(' ', '_')),
-            'file': page,
+            'file': v.get('filePage') or '',
             'artist': v.get('artist', ''),
             'license': v.get('license', ''),
         }
     json.dump(photos, open(m.D('assets/data/photos.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
     missing = sorted(ids - set(photos))
     json.dump(missing, open(m.D('tool/photos_missing.json'), 'w'), indent=0)
-    print(f'photos.json: {len(photos)} of {len(ids)} dishes; {len(failed)} URLs failed to load; {len(missing)} without a photo')
+    print(f'photos.json: {len(photos)} of {len(ids)} dishes; {len(failed)} files not found; {len(missing)} without a photo')
 
 
 if __name__ == '__main__':

@@ -29,6 +29,8 @@ FOOD = re.compile(r'\b(dish|dishes|food|soup|stew|bread|flatbread|drink|beverage
                   r'sorghum|millet|tortilla|taco|wrap|roll|tart|bun|doughnut|cracker|crisps|chips|candy|halva|halwa|ice cream|'
                   r'sorbet|custard|jelly|stuffed|baked|steamed|boiled|cured|smoked|dried|fermented|spice|seasoning|marinade|dip|'
                   r'spread|filling|stuffing|garnish|side|accompaniment|preparation|recipe|cooked|cooking)\b', re.I)
+INGREDIENT = re.compile(r'\b(fruit|plant|seed|seeds|species|tree|cultivar|vegetable|herb|spice|genus|crop|nut|legume|tuber|root|'
+                        r'mollusc|mollusk|animal|bird|breed|ingredient|grain|cereal|flower|leaf|leaves|mushroom|fungus)\b', re.I)
 BAD_FILE = re.compile(r'(map|flag|logo|coat[_ ]of[_ ]arms|\.svg$|icon|diagram|locator|seal|emblem|banner)', re.I)
 
 
@@ -58,7 +60,19 @@ def same_name(a, b):
     return ta == tb or (len(ta & tb) / len(ta | tb) >= 0.75 and min(len(ta), len(tb)) >= 2)
 
 
-def get(params, tries=6, api=None):
+GENERIC_DISH = set('food dish soup stew rice fish chicken beef lamb goat pork meat grilled fried roasted baked boiled steamed '
+                   'with and sauce salad bread curry cake tea juice drink coffee milk fruit vegetable vegetables spicy sweet hot cold '
+                   'fresh homemade style traditional plate bowl'.split())
+
+
+def general_of(article, dish):
+    """Article title is the general dish our dish is a variant of: all its words are in our name and it has a
+    distinctive (non-generic) word, e.g. "Carbonara" for "Spaghetti Carbonara", "Katsu curry" for "Chicken Katsu Curry"."""
+    ta, td = set(tokens(article)), set(tokens(dish))
+    return bool(ta) and ta <= td and any(t not in GENERIC_DISH and len(t) >= 4 for t in ta)
+
+
+def get(params, tries=10, api=None):
     api = api or API
     params = {**params, 'format': 'json', 'formatversion': '2', 'maxlag': '5'}
     body = urllib.parse.urlencode(params).encode()
@@ -73,8 +87,8 @@ def get(params, tries=6, api=None):
             return data
         except Exception as e:  # 429 / network: back off
             print('retry', i, type(e).__name__, str(e)[:80], flush=True)
-            time.sleep(4 * (i + 1))
-    return {}
+            time.sleep(min(60, 6 * (i + 1)))
+    raise RuntimeError('wikimedia request failed after retries')
 
 
 def pages_for_titles(titles):
@@ -119,8 +133,13 @@ def usable(page, names):
     if BAD_FILE.search(page['pageimage']) or not re.search(r'\.(jpe?g|png|webp)$', page['pageimage'], re.I):
         return False
     title = re.sub(r'\s*\(.*?\)\s*$', '', page['title'])
-    if not any(same_name(title, re.sub(r'\s*\(.*?\)\s*$', '', n)) for n in names):
-        return False
+    exact = any(same_name(title, re.sub(r'\s*\(.*?\)\s*$', '', n)) for n in names)
+    if not exact:
+        if not any(general_of(title, n) for n in names):
+            return False
+        # Looser "general dish" match: the article must be about a dish, never an ingredient.
+        if INGREDIENT.search(page.get('description', '') or ''):
+            return False
     return bool(FOOD.search(page.get('description', '') or '')) or bool(FOOD.search(page['title']))
 
 

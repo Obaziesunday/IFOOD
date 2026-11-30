@@ -32,8 +32,8 @@ class FoodImage extends StatelessWidget {
         : Image.network(
             url,
             fit: BoxFit.cover,
-            width: width,
-            height: height,
+            width: width ?? double.infinity,
+            height: height ?? double.infinity,
             errorBuilder: (_, _, _) => fallback,
             loadingBuilder: (c, w, p) => p == null ? w : const ColoredBox(color: Ds.creamDeep),
           );
