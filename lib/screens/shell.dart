@@ -1,24 +1,24 @@
 import 'package:flutter/material.dart';
-import 'package:provider/provider.dart';
 
 import '../core/design.dart';
 import '../core/l10n.dart';
-import '../state/cook_session_provider.dart';
-import '../widgets/ifee_icon.dart';
 import 'ai_chat_screen.dart';
 import 'all_countries_screen.dart';
+import 'allergy_screen.dart';
+import 'chef_screen.dart';
 import 'home_screen.dart';
-import 'planner_screen.dart';
 import 'profile_screen.dart';
+import 'saved_screen.dart';
 
-/// App frame. The bottom bar (Home · Countries · Ifee AI · Planner · Profile) stays on every
-/// screen: pages opened from a tab are pushed on a nested navigator above it. Only Cook Mode
+/// App frame. One flat bottom bar on every screen:
+/// Home · Countries · Chef · Ask AI · Allergies · Saved · Profile.
+/// Pages opened from a tab are pushed on a nested navigator above the bar; only Cook Mode
 /// and the login screens cover it (they use the root navigator).
 class Shell extends StatefulWidget {
   const Shell({super.key, this.initialTab = 0});
   final int initialTab;
 
-  static const home = 0, countries = 1, ai = 2, planner = 3, profile = 4;
+  static const home = 0, countries = 1, chef = 2, ai = 3, allergies = 4, saved = 5, profile = 6;
 
   static void goToTab(BuildContext context, int tab) => context.findAncestorStateOfType<_ShellState>()?.setTab(tab);
 
@@ -44,7 +44,6 @@ class _ShellState extends State<Shell> {
 
   @override
   Widget build(BuildContext context) {
-    final cooking = context.watch<CookSessionProvider>().active;
     return PopScope(
       canPop: false,
       onPopInvokedWithResult: (didPop, _) async {
@@ -57,14 +56,12 @@ class _ShellState extends State<Shell> {
         }
       },
       child: Scaffold(
+        backgroundColor: Ds.night,
         body: Navigator(
           key: _nav,
-          onGenerateRoute: (settings) => PageRouteBuilder(
-            settings: settings,
-            pageBuilder: (_, _, _) => _Tabs(tab: _tabN),
-          ),
+          onGenerateRoute: (settings) => PageRouteBuilder(settings: settings, pageBuilder: (_, _, _) => _Tabs(tab: _tabN)),
         ),
-        bottomNavigationBar: _BottomBar(tab: _tab, cooking: cooking, onTap: setTab),
+        bottomNavigationBar: _BottomBar(tab: _tab, onTap: setTab),
       ),
     );
   }
@@ -82,35 +79,45 @@ class _TabsState extends State<_Tabs> {
 
   @override
   Widget build(BuildContext context) {
-    const pages = [HomeScreen(), AllCountriesScreen(asTab: true), AiChatScreen(asTab: true), PlannerScreen(), ProfileScreen()];
-    return GradientBackground(
-      child: ValueListenableBuilder<int>(
-        valueListenable: widget.tab,
-        builder: (_, current, _) {
-          _visited.add(current);
-          return IndexedStack(
-            index: current,
-            children: [for (var i = 0; i < pages.length; i++) _visited.contains(i) ? pages[i] : const SizedBox.shrink()],
-          );
-        },
-      ),
+    const pages = [
+      HomeScreen(),
+      AllCountriesScreen(asTab: true),
+      ChefScreen(),
+      AiChatScreen(asTab: true),
+      AllergyTab(),
+      SavedScreen(),
+      ProfileScreen(),
+    ];
+    return ValueListenableBuilder<int>(
+      valueListenable: widget.tab,
+      builder: (_, current, _) {
+        _visited.add(current);
+        return IndexedStack(
+          index: current,
+          children: [
+            for (var i = 0; i < pages.length; i++)
+              _visited.contains(i)
+                  ? (i == Shell.home ? pages[i] : GradientBackground(child: pages[i]))
+                  : const SizedBox.shrink(),
+          ],
+        );
+      },
     );
   }
 }
 
-/// White bar with 5 labelled tabs; the centre one is a big blue circle with Ifee (Ask IFOOD AI).
+/// One flat dark bar, 7 tabs on the same baseline. Active = orange. Ask AI is a blue circle
+/// with a sparkle sitting IN the bar (not raised, not floating).
 class _BottomBar extends StatelessWidget {
-  const _BottomBar({required this.tab, required this.cooking, required this.onTap});
+  const _BottomBar({required this.tab, required this.onTap});
   final int tab;
-  final bool cooking;
   final ValueChanged<int> onTap;
 
   @override
   Widget build(BuildContext context) {
-    final t = Theme.of(context);
-    Widget item(int i, IconData on, IconData off, String label) {
+    Widget item(int i, IconData icon, String label, {bool ai = false}) {
       final active = tab == i;
-      final color = active ? Ds.blue : Ds.grey;
+      final color = active ? Ds.orange : Ds.nightText;
       return Expanded(
         child: Semantics(
           button: true,
@@ -121,13 +128,30 @@ class _BottomBar extends StatelessWidget {
           child: InkWell(
             onTap: () => onTap(i),
             child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
-              Icon(active ? on : off, size: 24, color: color),
+              SizedBox(
+                height: 30,
+                child: ai
+                    ? Container(
+                        width: 30,
+                        height: 30,
+                        decoration: BoxDecoration(
+                          shape: BoxShape.circle,
+                          gradient: Ds.blueGradient,
+                          border: active ? Border.all(color: Ds.orange, width: 1.5) : null,
+                        ),
+                        child: const Icon(Icons.auto_awesome_rounded, size: 17, color: Colors.white),
+                      )
+                    : Icon(icon, size: 24, color: color),
+              ),
               const SizedBox(height: 3),
               FittedBox(
                 fit: BoxFit.scaleDown,
                 child: Text(label,
                     maxLines: 1,
-                    style: TextStyle(fontSize: 11, fontWeight: active ? FontWeight.w700 : FontWeight.w500, color: color)),
+                    style: TextStyle(
+                        fontSize: 10.5,
+                        fontWeight: active ? FontWeight.w700 : FontWeight.w500,
+                        color: ai && !active ? const Color(0xFF7FA8FF) : color)),
               ),
             ]),
           ),
@@ -135,75 +159,23 @@ class _BottomBar extends StatelessWidget {
       );
     }
 
-    final aiLabel = context.tr('nav_ifee_ai');
     return Container(
-      decoration: BoxDecoration(
-        color: t.colorScheme.surfaceContainerLowest,
-        boxShadow: [BoxShadow(color: Ds.navy.withValues(alpha: 0.08), blurRadius: 20, offset: const Offset(0, -4))],
+      decoration: const BoxDecoration(
+        color: Ds.night,
+        border: Border(top: BorderSide(color: Ds.nightLine)),
       ),
       child: SafeArea(
         top: false,
         child: SizedBox(
-          height: 66,
+          height: 62,
           child: Row(children: [
-            item(Shell.home, Icons.home_rounded, Icons.home_outlined, context.tr('nav_home')),
-            item(Shell.countries, Icons.public_rounded, Icons.public_outlined, context.tr('nav_countries')),
-            Expanded(
-              child: Semantics(
-                button: true,
-                selected: tab == Shell.ai,
-                label: aiLabel,
-                excludeSemantics: true,
-                onTap: () => onTap(Shell.ai),
-                child: GestureDetector(
-                  behavior: HitTestBehavior.opaque,
-                  onTap: () => onTap(Shell.ai),
-                  child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
-                    Transform.translate(
-                      offset: const Offset(0, -10),
-                      child: Container(
-                        width: 58,
-                        height: 58,
-                        decoration: BoxDecoration(
-                          shape: BoxShape.circle,
-                          gradient: Ds.blueGradient,
-                          border: Border.all(color: Colors.white, width: 3),
-                          boxShadow: [BoxShadow(color: Ds.blue.withValues(alpha: 0.35), blurRadius: 14, offset: const Offset(0, 6))],
-                        ),
-                        child: Stack(alignment: Alignment.center, children: [
-                          const IfeeIcon(faceOnly: true, dimension: 46),
-                          if (cooking)
-                            Positioned(
-                              right: 0,
-                              top: 0,
-                              child: Container(
-                                width: 13,
-                                height: 13,
-                                decoration: BoxDecoration(
-                                    color: Ds.badgeRed, shape: BoxShape.circle, border: Border.all(color: Colors.white, width: 2)),
-                              ),
-                            ),
-                        ]),
-                      ),
-                    ),
-                    Transform.translate(
-                      offset: const Offset(0, -8),
-                      child: FittedBox(
-                        fit: BoxFit.scaleDown,
-                        child: Text(aiLabel,
-                            maxLines: 1,
-                            style: TextStyle(
-                                fontSize: 11,
-                                fontWeight: tab == Shell.ai ? FontWeight.w700 : FontWeight.w500,
-                                color: tab == Shell.ai ? Ds.blue : Ds.grey)),
-                      ),
-                    ),
-                  ]),
-                ),
-              ),
-            ),
-            item(Shell.planner, Icons.calendar_month_rounded, Icons.calendar_month_outlined, context.tr('nav_planner')),
-            item(Shell.profile, Icons.person_rounded, Icons.person_outline_rounded, context.tr('nav_profile')),
+            item(Shell.home, Icons.home_rounded, context.tr('nav_home')),
+            item(Shell.countries, Icons.public_rounded, context.tr('nav_countries')),
+            item(Shell.chef, Icons.soup_kitchen_outlined, context.tr('nav_chef')),
+            item(Shell.ai, Icons.auto_awesome_rounded, context.tr('nav_ask_ai'), ai: true),
+            item(Shell.allergies, Icons.verified_user_outlined, context.tr('nav_allergies')),
+            item(Shell.saved, Icons.bookmark_border_rounded, context.tr('nav_saved')),
+            item(Shell.profile, Icons.person_outline_rounded, context.tr('nav_profile')),
           ]),
         ),
       ),

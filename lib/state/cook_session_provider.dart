@@ -72,6 +72,17 @@ class CookSessionProvider extends ChangeNotifier {
   Timer? _ticker;
 
   Recipe? recipe;
+
+  /// A dish sent to the Chef tab (from Ask AI "Open in Chef") that hasn't been started yet.
+  Recipe? queued;
+  void queue(Recipe r) {
+    queued = r;
+    notifyListeners();
+  }
+
+  /// 0..1 progress through the live recipe.
+  double get progress => recipe == null || recipe!.steps.isEmpty ? 0 : (stepIndex + 1) / recipe!.steps.length;
+
   int stepIndex = 0;
   bool chefMode = false;
   bool finished = false;
@@ -94,6 +105,7 @@ class CookSessionProvider extends ChangeNotifier {
       .toList();
 
   void start(Recipe r, {required bool chef}) {
+    if (queued?.id == r.id) queued = null;
     recipe = r;
     stepIndex = 0;
     chefMode = chef;

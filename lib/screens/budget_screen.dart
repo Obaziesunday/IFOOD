@@ -17,7 +17,7 @@ import '../state/settings_provider.dart';
 import '../state/taste_provider.dart';
 import '../widgets/recipe_card.dart';
 import '../widgets/sheets.dart' show kDayKeys;
-import 'shell.dart';
+import 'planner_screen.dart';
 
 /// Eat On A Budget: family size + shop + budget → 7-day Lunch & Dinner plan.
 class BudgetScreen extends StatefulWidget {
@@ -208,8 +208,7 @@ class _BudgetScreenState extends State<BudgetScreen> {
       action: SnackBarAction(
         label: context.tr('nav_planner'),
         onPressed: () {
-          Navigator.of(context).popUntil((r) => r.isFirst);
-          Shell.goToTab(context, 3);
+          Navigator.of(context).push(MaterialPageRoute(builder: (_) => const PlannerScreen()));
         },
       ),
     ));

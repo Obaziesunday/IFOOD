@@ -2,6 +2,30 @@
 
 **Cook the world, with ingredients near you.** A Flutter app for picking a country, planning a week of meals and cooking step by step with a chef-like assistant. A Diaspora Pantry Engine swaps foreign ingredients for ones from your local supermarket.
 
+## What's new in v4.1 (owner's graphic)
+
+- **Home, dark navy, in this order:**
+  1. Header: date, bell and Saved, "Good morning, [name] ✨", "What are we cooking today?" and the Ifee avatar.
+  2. "Search dishes or countries...".
+  3. Stats: Dishes Cooked, Countries Cooked (N of 195) and Streak.
+  4. Continue Cooking: the live dish with its step, % progress and Resume. With no live dish it shows your last dish or a first pick.
+  5. For You Today: horizontal cards with **Match %**.
+  6. Explore Countries: three cuisine cards.
+  7. Three blue cards: Fridge To Feast, Rescue My Dish and Eat On A Budget.
+  8. Discover: "Discover a taste of the world" with Explore 195 Countries.
+- **Match %** (`lib/services/match.dart`) is a fit score from your tastes and your fridge/pantry, bounded 50–99. Dishes with your saved allergens get no Match % and are never picked. It is not a rating.
+- **One flat bottom bar on every screen:** Home, Countries, Chef, Ask AI, Allergies, Saved and Profile. The active tab is orange. Ask AI is a blue circle inside the bar. Nothing floats and there is no other Ask AI button.
+- **Ask AI** is chat only. Its header reads "Ask IFOOD AI" / "Ask anything, get a recipe". Suggested dishes show a Match % and an Open button. "Cook this" or "start cooking" returns an **Open in Chef** button, which sends the dish to Chef. There are no steps, timers or Resume in chat, and the history is kept.
+- **Chef** ("Your Personal Chef", "I cook with you, step by step") has four sections:
+  - Cook Now: the live dish with Resume, or a dish sent from Ask AI.
+  - Chef Mode: hands-free voice guidance plus auto timers.
+  - My Recipes.
+  - Chef Picks for Tonight: 3 picks.
+
+  Chef is not a chat and never shows a NOT SAFE dish. Inside a recipe it shows one step at a time with a timer, Back and Next, and **Ask Chef while cooking**, which gives quick fixes such as "too salty" without leaving the step.
+- **Allergies tab:** "Is this safe for you?", your saved allergies, and a check for any dish by name or photo (SAFE / CAUTION / NOT SAFE).
+- **Saved tab:** every saved dish. The Planner opens from the bell and from Budget.
+
 ## What's new in v4.0
 
 - **All 195 countries are live.** Nothing says "Coming Soon". Every country opens to a page with its flag, greeting, "X dishes", its **Signature dish** (with "Cook This Signature") and every dish in five tabs: Soups & Stews, Rice & Grains, Meat & Fish, Street Food, Desserts & Drinks. Empty tabs are hidden, and there are Veggie, Budget, Allergy-safe and Quick filters.

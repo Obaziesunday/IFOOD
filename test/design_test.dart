@@ -34,6 +34,17 @@ void main() {
     final repo = LocalContentRepository(reader: (p) async => File(p).readAsString());
     final ai = IfoodAssistant(repo, allRecipes: () async => (await repo.recipes(const RecipeQuery(), limit: 1000)).items, location: 'uk', lang: 'en');
 
+    test('"cook this" never cooks in chat: it offers Open in Chef with the dish', () async {
+      final first = await ai.ask('jollof rice', const []);
+      expect(first.recipes, isNotEmpty);
+      final r = await ai.ask('cook this', [const ChatTurn.user('jollof rice'), ChatTurn.ifee(first)]);
+      expect(r.actions, [AssistantAction.chef]);
+      expect(r.recipes.single.id, first.recipes.first.id);
+      final named = await ai.ask("Let's cook egusi soup", const []);
+      expect(named.actions, [AssistantAction.chef]);
+      expect(named.recipes.single.title.toLowerCase(), contains('egusi'));
+    });
+
     test('rescue question → 3-step fix + Rescue action', () async {
       final r = await ai.ask('My stew is too salty', const []);
       expect(r.textKey, 'ai_rescue_intro');

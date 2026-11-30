@@ -187,9 +187,12 @@ class AllergySetupScreen extends StatelessWidget {
 // ---------------------------------------------------------------------- check screen
 
 class AllergyCheckScreen extends StatefulWidget {
-  const AllergyCheckScreen({super.key, this.recipe, this.guestProfile});
+  const AllergyCheckScreen({super.key, this.recipe, this.guestProfile, this.asTab = false});
   final Recipe? recipe;
   final AllergyProfile? guestProfile;
+
+  /// Shown as the Allergies tab of the bottom bar.
+  final bool asTab;
 
   @override
   State<AllergyCheckScreen> createState() => _AllergyCheckScreenState();
@@ -259,14 +262,25 @@ class _AllergyCheckScreenState extends State<AllergyCheckScreen> {
   @override
   Widget build(BuildContext context) {
     final t = Theme.of(context);
-    final p = _profile;
+    final p = widget.guestProfile ?? context.watch<AllergyProvider>().profile;
     return Scaffold(
-      appBar: AppBar(title: Text(context.tr('check_my_allergies'))),
+      appBar: AppBar(
+        automaticallyImplyLeading: !widget.asTab,
+        title: Text(context.tr('check_my_allergies')),
+        actions: [
+          if (widget.asTab)
+            IconButton(
+              tooltip: context.tr('edit_allergies'),
+              icon: const Icon(Icons.edit_outlined),
+              onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const AllergySetupScreen())),
+            ),
+        ],
+      ),
       body: ListView(padding: const EdgeInsets.fromLTRB(20, 0, 20, 32), children: [
         Row(children: [
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(context.tr('allergy_check_title'), style: t.textTheme.headlineSmall),
+              Text(context.tr(widget.asTab ? 'allergy_tab_title' : 'allergy_check_title'), style: t.textTheme.headlineSmall),
               const SizedBox(height: 6),
               Wrap(spacing: 6, runSpacing: 6, children: [
                 for (final a in p.allergens) _Tag('${a.emoji} ${context.tr(a.l10nKey)}'),
@@ -534,6 +548,57 @@ class _LineCard extends StatelessWidget {
         Text(title, style: t.textTheme.titleSmall),
         const SizedBox(height: 2),
         Text(titleCase(subtitle.isEmpty ? '' : subtitle[0]) + (subtitle.length > 1 ? subtitle.substring(1) : ''), style: t.textTheme.bodySmall),
+      ]),
+    );
+  }
+}
+
+/// Allergies tab: "Is this safe for you?" + saved allergies + check a dish by name or photo.
+class AllergyTab extends StatelessWidget {
+  const AllergyTab({super.key});
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final allergies = context.watch<AllergyProvider>();
+    final auth = context.watch<AuthService>();
+    if (allergies.setupDone && !allergies.profile.isEmpty) return const AllergyCheckScreen(asTab: true);
+    return Scaffold(
+      appBar: AppBar(automaticallyImplyLeading: false, title: Text(context.tr('check_my_allergies'))),
+      body: ListView(padding: const EdgeInsets.fromLTRB(20, 8, 20, 32), children: [
+        const Center(child: IfeeIcon(pose: IfeePose.allergies, dimension: 150)),
+        const SizedBox(height: 12),
+        Text(context.tr('allergy_tab_title'), textAlign: TextAlign.center, style: t.textTheme.headlineSmall),
+        const SizedBox(height: 6),
+        Text(context.tr('allergy_tab_intro'), textAlign: TextAlign.center, style: t.textTheme.bodyLarge?.copyWith(color: Ds.grey)),
+        const SizedBox(height: 18),
+        Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+          for (final (c, k) in const [(kSafe, 'allergy_safe_short'), (kCareful, 'allergy_careful_short'), (kUnsafe, 'allergy_unsafe_short')])
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 4),
+              child: Container(
+                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+                decoration: BoxDecoration(color: c, borderRadius: BorderRadius.circular(20)),
+                child: Text(context.tr(k), style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 12)),
+              ),
+            ),
+        ]),
+        const SizedBox(height: 22),
+        SizedBox(
+          height: 54,
+          child: FilledButton.icon(
+            onPressed: () {
+              if (auth.isSignedIn) {
+                Navigator.of(context).push(MaterialPageRoute(builder: (_) => const AllergySetupScreen()));
+              } else {
+                openAllergyCheck(context);
+              }
+            },
+            icon: const Icon(Icons.health_and_safety_rounded),
+            label: Text(context.tr('set_up_my_allergies')),
+          ),
+        ),
+        const SizedBox(height: 18),
+        _Disclaimer(),
       ]),
     );
   }

@@ -7,7 +7,15 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../core/design.dart';
 import '../core/l10n.dart';
 import '../services/ifood_assistant.dart';
+import '../state/allergy_provider.dart';
 import '../state/content_provider.dart';
+import '../state/cook_session_provider.dart';
+import '../state/library_provider.dart';
+import '../state/taste_provider.dart';
+import '../models/recipe.dart';
+import '../services/match.dart';
+import '../widgets/food_image.dart';
+import 'home_screen.dart' show MatchBadge;
 import '../state/settings_provider.dart';
 import '../widgets/ifee_icon.dart';
 import '../widgets/recipe_card.dart';
@@ -17,6 +25,7 @@ import 'login_screen.dart';
 import 'pantry_search_screen.dart';
 import 'rescue_screen.dart';
 import 'search_screen.dart';
+import 'planner_screen.dart';
 import 'shell.dart';
 
 /// IFOOD AI: "Hi, What Shall We Cook Today?" — chat with Ifee.
@@ -125,10 +134,11 @@ class _AiChatScreenState extends State<AiChatScreen> {
       case AssistantAction.pantry:
         nav.push(MaterialPageRoute(builder: (_) => const PantrySearchScreen()));
       case AssistantAction.planner:
-        nav.popUntil((r) => r.isFirst);
-        if (mounted) Shell.goToTab(context, 3);
+        nav.push(MaterialPageRoute(builder: (_) => const PlannerScreen()));
       case AssistantAction.search:
         nav.push(MaterialPageRoute(builder: (_) => const SearchScreen()));
+      case AssistantAction.chef:
+        break; // handled with the dish by the bubble ("Open in Chef")
     }
   }
 
@@ -142,10 +152,14 @@ class _AiChatScreenState extends State<AiChatScreen> {
           if (_turns.isNotEmpty)
             IconButton(tooltip: context.tr('ai_new_chat'), icon: const Icon(Icons.add_comment_outlined), onPressed: _clear),
         ],
-        title: Row(mainAxisSize: MainAxisSize.min, children: [
-          const Icon(Icons.auto_awesome_rounded, color: Ds.blue, size: 20),
-          const SizedBox(width: 8),
-          Text(context.tr('ifood_ai')),
+        toolbarHeight: 70,
+        title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Row(mainAxisSize: MainAxisSize.min, children: [
+            const Icon(Icons.auto_awesome_rounded, color: Ds.blue, size: 20),
+            const SizedBox(width: 8),
+            Text(context.tr('ask_ifood_ai')),
+          ]),
+          Text(context.tr('ask_ai_sub'), style: t.textTheme.bodySmall?.copyWith(color: Ds.grey)),
         ]),
       ),
       body: Column(children: [
@@ -198,7 +212,7 @@ class _AiChatScreenState extends State<AiChatScreen> {
                     textInputAction: TextInputAction.send,
                     onSubmitted: _send,
                     decoration: InputDecoration(
-                      hintText: context.tr('ask_ifood_anything'),
+                      hintText: context.tr('ask_about_any_dish'),
                       filled: false,
                       border: InputBorder.none,
                       enabledBorder: InputBorder.none,
@@ -308,13 +322,22 @@ class _IfeeBubble extends StatelessWidget {
                     Expanded(child: Text(_line(context, reply.lines[i]))),
                   ]),
                 ),
-              for (final r in reply.recipes)
-                Padding(padding: const EdgeInsets.only(top: 10), child: RecipeTile(recipe: r)),
+              for (final r in reply.recipes) _ChatDish(recipe: r),
               if (reply.actions.isNotEmpty)
                 Padding(
                   padding: const EdgeInsets.only(top: 10),
                   child: Wrap(spacing: 8, runSpacing: 8, children: [
                     for (final a in reply.actions)
+                      if (a == AssistantAction.chef && reply.recipes.isNotEmpty)
+                        FilledButton.icon(
+                          icon: const Icon(Icons.soup_kitchen_outlined),
+                          label: Text(context.tr('open_in_chef')),
+                          onPressed: () {
+                            context.read<CookSessionProvider>().queue(reply.recipes.first);
+                            Shell.goToTab(context, Shell.chef);
+                          },
+                        )
+                      else if (a != AssistantAction.chef)
                       OutlinedButton(
                         style: OutlinedButton.styleFrom(minimumSize: const Size(40, 40)),
                         onPressed: () => onAction(a),
@@ -326,6 +349,41 @@ class _IfeeBubble extends StatelessWidget {
           ),
         ),
       ]),
+    );
+  }
+}
+
+/// A suggested dish in the chat: Match %, name, country, time and an Open button.
+class _ChatDish extends StatelessWidget {
+  const _ChatDish({required this.recipe});
+  final Recipe recipe;
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final r = recipe;
+    final lib = context.watch<LibraryProvider>();
+    final m = matchPercent(r, context.watch<TasteProvider>(),
+        have: lib.fridge, allergies: context.watch<AllergyProvider>().profile);
+    final country = context.read<ContentProvider>().country(r.countryId);
+    return Padding(
+      padding: const EdgeInsets.only(top: 10),
+      child: Container(
+        padding: const EdgeInsets.all(8),
+        decoration: BoxDecoration(border: Border.all(color: Ds.line), borderRadius: BorderRadius.circular(14)),
+        child: Row(children: [
+          FoodImage(recipe: r, width: 60, height: 60, radius: 12, emojiSize: 26),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              if (m != null) MatchBadge(m) else Text(context.tr('not_safe_short'), style: const TextStyle(color: Color(0xFFEF4444), fontWeight: FontWeight.w700, fontSize: 12)),
+              const SizedBox(height: 4),
+              Text(r.localizedTitle(context.lang), maxLines: 2, overflow: TextOverflow.ellipsis, style: t.textTheme.titleSmall),
+              Text('${country?.flagEmoji ?? ''} ${timeLabel(context, r.totalMin)}', style: t.textTheme.bodySmall),
+            ]),
+          ),
+          TextButton(onPressed: () => openRecipe(context, r), child: Text(context.tr('open'))),
+        ]),
+      ),
     );
   }
 }

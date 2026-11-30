@@ -10,7 +10,7 @@ import 'firebase_bootstrap.dart';
 import 'fridge_matcher.dart';
 
 /// What an answer can offer besides text.
-enum AssistantAction { rescue, fridge, budget, pantry, planner, search }
+enum AssistantAction { rescue, fridge, budget, pantry, planner, search, chef }
 
 class AssistantReply {
   const AssistantReply({this.text = '', this.textKey, this.args = const {}, this.lines = const [], this.recipes = const [], this.actions = const [], this.fromCloud = false});
@@ -92,6 +92,7 @@ class IfoodAssistant {
     return null;
   }
 
+  static final _cookRe = RegExp(r"\b(cook this|cook that|cook it|start cooking|let s cook|lets cook|i want to cook|cook now)\b");
   static final _haveRe = RegExp(r'(?:cook|make|do) with (.+)|i (?:have|got) (.+)|(?:using|from) (?:only |just )?(.+?) (?:in my fridge|at home)');
   static final _swapRe = RegExp(r'(?:substitute|swap|replacement|alternative|instead of|replace)(?: for| of)? (.+)|where (?:can|do) i (?:find|buy|get) (.+?)(?: in .+)?$');
 
@@ -117,6 +118,28 @@ class IfoodAssistant {
   Future<AssistantReply> ask(String question, List<ChatTurn> history) async {
     final q = question.trim();
     final n = normalize(q);
+    // "Cook this" / "start cooking": hand the dish to the Chef tab (Ask AI never cooks).
+    if (_cookRe.hasMatch(n)) {
+      final rest = n.replaceAll(_cookRe, ' ').replaceAll(RegExp(r'\b(the|a|an|it|this|that|now|please|lets|let s|me)\b'), ' ').trim();
+      Recipe? dish;
+      if (rest.isNotEmpty) {
+        final f = (await repo.recipes(RecipeQuery(search: rest), limit: 1)).items;
+        if (f.isNotEmpty) dish = f.first;
+      }
+      if (dish == null) {
+        for (final h in history.reversed) {
+          final rs = h.reply?.recipes ?? const <Recipe>[];
+          if (rs.isNotEmpty) {
+            dish = rs.first;
+            break;
+          }
+        }
+      }
+      if (dish != null) {
+        return AssistantReply(textKey: 'ai_open_in_chef_text', args: {'dish': dish.title}, recipes: [dish], actions: const [AssistantAction.chef]);
+      }
+      return const AssistantReply(textKey: 'ai_which_dish');
+    }
     final cloud = await _cloud(history, q);
     final local = await _local(q, n);
     if (cloud != null) {

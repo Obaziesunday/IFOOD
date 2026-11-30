@@ -8,6 +8,13 @@ class Ds {
   static const blueLight = Color(0xFF60A5FA);
   static const sky = Color(0xFFBFD3F5);
   static const pillGrey = Color(0xFF374151);
+
+  /// Dark navy Home + bottom bar.
+  static const night = Color(0xFF0B1630);
+  static const nightCard = Color(0xFF14213F);
+  static const nightLine = Color(0x2EFFFFFF);
+  static const nightText = Color(0xFFB8C2D8);
+  static const orange = Color(0xFFFF9F43);
   static const navy = Color(0xFF1A2A4A);
   static const bg = Color(0xFFF5F8FC);
   static const card = Colors.white;

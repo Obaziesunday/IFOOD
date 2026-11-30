@@ -6,8 +6,7 @@ import '../core/l10n.dart';
 import '../models/country.dart';
 import '../models/recipe.dart';
 import '../services/auth_service.dart';
-import '../services/dish_facts.dart';
-import '../state/allergy_provider.dart';
+import '../services/picks.dart';
 import '../state/content_provider.dart';
 import '../state/cook_session_provider.dart';
 import '../state/library_provider.dart';
@@ -18,10 +17,8 @@ import '../widgets/food_image.dart';
 import '../widgets/ifee_icon.dart';
 import '../widgets/recipe_card.dart';
 import 'all_countries_screen.dart';
-import 'allergy_screen.dart';
 import 'budget_screen.dart';
 import 'cook_mode_screen.dart';
-import 'cook_tab_screen.dart';
 import 'country_detail_screen.dart';
 import 'fridge_screen.dart';
 import 'home_widgets.dart';
@@ -39,39 +36,11 @@ void openCountry(BuildContext context, Country c, {String? search}) {
   );
 }
 
-/// The 5 feature tabs under the search bar (they filter Home).
-enum HomeFeature {
-  fridge('fridge_to_feast', 'fridge_card_sub', IfeePose.fridge),
-  budget('eat_on_a_budget', 'budget_card_sub', IfeePose.bowl),
-  rescue('rescue_my_dish', 'rescue_card_sub', IfeePose.rescue),
-  allergies('check_my_allergies', 'allergy_card_sub', IfeePose.allergies),
-  ai('ask_ifood_ai', 'ai_card_sub', IfeePose.waving);
+const _white = Colors.white;
+const _sub = Ds.nightText;
 
-  const HomeFeature(this.titleKey, this.subKey, this.pose);
-  final String titleKey, subKey;
-  final IfeePose pose;
-
-  Future<void> open(BuildContext context) async {
-    Future<void> push(Widget w, {String? loginReason}) async {
-      if (loginReason != null && !await requireLogin(context, loginReason)) return;
-      if (context.mounted) Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
-    }
-
-    switch (this) {
-      case HomeFeature.fridge:
-        return push(const FridgeScreen(), loginReason: 'login_reason_fridge');
-      case HomeFeature.budget:
-        return push(const BudgetScreen(), loginReason: 'login_reason_budget');
-      case HomeFeature.rescue:
-        return push(const RescueScreen());
-      case HomeFeature.allergies:
-        return openAllergyCheck(context);
-      case HomeFeature.ai:
-        Shell.goToTab(context, Shell.ai);
-    }
-  }
-}
-
+/// Home — dark navy, top to bottom: header · search · stats · Continue Cooking · For You Today ·
+/// Explore Countries · Fridge / Rescue / Budget · Discover.
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
   @override
@@ -79,10 +48,8 @@ class HomeScreen extends StatefulWidget {
 }
 
 class _HomeScreenState extends State<HomeScreen> {
-  HomeFeature? _feature;
-  List<Recipe> _popular = const [];
-  List<Recipe> _signatures = const [];
-  List<Recipe> _budget = const [];
+  List<(Recipe, int)> _forYou = const [];
+  List<(Country, List<String>)> _countries = const [];
   String? _loadedFor;
 
   @override
@@ -90,112 +57,144 @@ class _HomeScreenState extends State<HomeScreen> {
     super.didChangeDependencies();
     final s = context.watch<SettingsProvider>();
     final taste = context.watch<TasteProvider>();
-    final key = '${s.location}|${taste.weights.hashCode}';
+    final lib = context.watch<LibraryProvider>();
+    final key = '${s.location}|${s.countryId}|${taste.weights.hashCode}|${lib.fridge.length}|${lib.myPantry.length}';
     if (key != _loadedFor) {
       _loadedFor = key;
       _load();
     }
   }
 
-  /// Countries in the order this cook likes them (curated launch countries first).
-  List<Country> _topCountries() {
-    final content = context.read<ContentProvider>();
-    final taste = context.read<TasteProvider>();
-    return taste.orderCountries(content.countries.map((c) => c.id).toList()).map(content.country).whereType<Country>().toList();
-  }
-
   Future<void> _load() async {
     final content = context.read<ContentProvider>();
-    final s = context.read<SettingsProvider>();
     final taste = context.read<TasteProvider>();
-
-    // Signature This Week: one Signature dish per top country.
-    final sigIds = [for (final c in _topCountries().take(10)) ?c.signatureDishId];
-    final signatures = await content.recipes(sigIds);
-
-    // Popular This Week: what's trending where you live, then Signature dishes.
-    final tr = await content.repo.trending(s.location);
-    final popular = [...await content.recipes(tr.recipeIds)];
-    for (final r in signatures) {
-      if (popular.length >= 10) break;
-      if (!popular.any((p) => p.id == r.id)) popular.add(r);
+    final picks = await personalPicks(context, count: 10);
+    final top = taste
+        .orderCountries(content.countries.map((c) => c.id).toList())
+        .take(3)
+        .map(content.country)
+        .whereType<Country>();
+    final countries = <(Country, List<String>)>[];
+    for (final c in top) {
+      final dishes = (await content.countryDishes(c.id)).where((r) => !r.isDrink).take(3).map((r) => r.title).toList();
+      countries.add((c, dishes));
     }
-    popular.sort((a, b) => taste.score(b).compareTo(taste.score(a)));
-
-    final budget = [...popular, ...signatures].where((r) => isBudget(r, s.location)).toSet().take(10).toList();
     if (!mounted) return;
     setState(() {
-      _signatures = signatures;
-      _popular = popular;
-      _budget = budget;
+      _forYou = picks;
+      _countries = countries;
     });
   }
 
   @override
   Widget build(BuildContext context) {
-    final content = context.watch<ContentProvider>();
-    return SafeArea(
-      bottom: false,
-      child: RefreshIndicator(
-        onRefresh: _load,
-        child: CustomScrollView(
-          slivers: [
-            const SliverToBoxAdapter(child: _Header()),
-            SliverPersistentHeader(
-              pinned: true,
-              delegate: _FeatureTabsDelegate(
-                selected: _feature,
-                onTap: (f) => setState(() => _feature = _feature == f ? null : f),
+    return ColoredBox(
+      color: Ds.night,
+      child: SafeArea(
+        bottom: false,
+        child: RefreshIndicator(
+          onRefresh: _load,
+          child: ListView(
+            padding: const EdgeInsets.fromLTRB(16, 8, 16, 28),
+            children: [
+              const _Header(),
+              const SizedBox(height: 14),
+              const _SearchBar(),
+              const SizedBox(height: 14),
+              const _Stats(),
+              const _ContinueCooking(),
+              _Title(
+                context.tr('for_you_today'),
+                onSeeAll: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const SearchScreen())),
               ),
-            ),
-            if (_feature != null) ...[
-              SliverToBoxAdapter(
-                child: _FeaturePanel(feature: _feature!, budgetDishes: _budget),
+              SizedBox(
+                height: 226,
+                child: _forYou.isEmpty
+                    ? const Center(child: IfeeLoading(size: IfeeSize.small))
+                    : ListView.separated(
+                        scrollDirection: Axis.horizontal,
+                        itemCount: _forYou.length,
+                        separatorBuilder: (_, _) => const SizedBox(width: 12),
+                        itemBuilder: (_, i) => MatchCard(
+                          recipe: _forYou[i].$1,
+                          match: _forYou[i].$2,
+                          width: ((MediaQuery.sizeOf(context).width - 32 - 24) / 3).clamp(112.0, 180.0),
+                        ),
+                      ),
               ),
-            ] else ...[
-              const SliverToBoxAdapter(child: StatsRow(padding: EdgeInsets.fromLTRB(20, 4, 20, 0))),
-              const SliverToBoxAdapter(child: _FeatureGrid()),
-              SliverToBoxAdapter(child: _ContinueCooking(popular: _popular)),
-              if (_signatures.isNotEmpty) ...[
-                SliverToBoxAdapter(
-                  child: _SectionTitle(
-                    context.tr('signature_this_week'),
-                    action: context.tr('view_all_arrow'),
-                    onAction: () => Shell.goToTab(context, Shell.countries),
-                  ),
+              _Title(context.tr('explore_countries'), onSeeAll: () => Shell.goToTab(context, Shell.countries)),
+              for (var i = 0; i < _countries.length; i++)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 10),
+                  child: _CountryCard(country: _countries[i].$1, dishes: _countries[i].$2, big: i == 0),
                 ),
-                SliverToBoxAdapter(child: _DishRow(recipes: _signatures, showCountry: true)),
-              ],
-              SliverToBoxAdapter(
-                child: _SectionTitle(
-                  context.tr('explore_countries'),
-                  action: context.tr('view_all_n_arrow', {'n': content.countries.length}),
-                  onAction: () => Shell.goToTab(context, Shell.countries),
-                ),
-              ),
-              SliverPadding(
-                padding: const EdgeInsets.fromLTRB(20, 0, 20, 28),
-                sliver: SliverList.separated(
-                  itemCount: _topCountries().take(6).length,
-                  separatorBuilder: (_, _) => const SizedBox(height: 10),
-                  itemBuilder: (ctx, i) => CountryRow(country: _topCountries()[i]),
-                ),
-              ),
+              const SizedBox(height: 6),
+              const _FeatureRow(),
+              const SizedBox(height: 16),
+              const _Discover(),
             ],
-          ],
+          ),
         ),
       ),
     );
   }
 }
 
-/// Deep blue header: date · Saved · Bell / greeting + Ifee / ONE search bar with Ask IFOOD AI.
+/// Dark card with a thin light border (graphic style).
+class NightCard extends StatelessWidget {
+  const NightCard({super.key, required this.child, this.onTap, this.padding = const EdgeInsets.all(14), this.radius = 18});
+  final Widget child;
+  final VoidCallback? onTap;
+  final EdgeInsets padding;
+  final double radius;
+  @override
+  Widget build(BuildContext context) => Material(
+    color: Ds.nightCard,
+    shape: RoundedRectangleBorder(
+      borderRadius: BorderRadius.circular(radius),
+      side: const BorderSide(color: Ds.nightLine),
+    ),
+    clipBehavior: Clip.antiAlias,
+    child: InkWell(
+      onTap: onTap,
+      child: Padding(padding: padding, child: child),
+    ),
+  );
+}
+
+class _Title extends StatelessWidget {
+  const _Title(this.text, {this.onSeeAll});
+  final String text;
+  final VoidCallback? onSeeAll;
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.fromLTRB(4, 22, 0, 10),
+    child: Row(
+      children: [
+        Expanded(
+          child: Text(
+            '$text ✨',
+            style: const TextStyle(color: _white, fontSize: 20, fontWeight: FontWeight.w700, fontFamily: 'Poppins'),
+          ),
+        ),
+        if (onSeeAll != null)
+          TextButton(
+            onPressed: onSeeAll,
+            child: Text(
+              '${context.tr('see_all')} ›',
+              style: const TextStyle(color: Ds.orange, fontSize: 15, fontWeight: FontWeight.w700),
+            ),
+          ),
+      ],
+    ),
+  );
+}
+
+/// 1. Date · bell · bookmark / "Good morning, Name" / "What are we cooking today?" / avatar.
 class _Header extends StatelessWidget {
   const _Header();
-
   @override
   Widget build(BuildContext context) {
-    final t = Theme.of(context);
     final auth = context.watch<AuthService>();
     context.watch<LibraryProvider>();
     context.watch<CookSessionProvider>();
@@ -203,32 +202,26 @@ class _Header extends StatelessWidget {
     final now = DateTime.now();
     final name = auth.displayName.isNotEmpty ? auth.displayName.split(' ').first : context.tr('chef');
     final badge = updates(context).length;
-    const white = Colors.white;
     return Container(
-      margin: const EdgeInsets.fromLTRB(12, 8, 12, 0),
       decoration: BoxDecoration(
-        gradient: Ds.blueGradient,
-        borderRadius: BorderRadius.circular(Ds.rHero),
-        boxShadow: [BoxShadow(color: Ds.blueDeep.withValues(alpha: 0.25), blurRadius: 24, offset: const Offset(0, 10))],
+        borderRadius: BorderRadius.circular(28),
+        gradient: const LinearGradient(
+          begin: Alignment.topCenter,
+          end: Alignment.bottomCenter,
+          colors: [Ds.blueDeep, Color(0xFF14254D), Ds.night],
+        ),
       ),
-      padding: const EdgeInsets.fromLTRB(18, 8, 8, 18),
+      padding: const EdgeInsets.fromLTRB(20, 10, 8, 18),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          // (1) Top bar: date left, Saved + Bell right.
           Row(
             children: [
-              CapsLabel(formattedDate(context, now), color: white.withValues(alpha: 0.85)),
+              CapsLabel(formattedDate(context, now), color: const Color(0xFF6E9BFF)),
               const Spacer(),
               IconButton(
-                tooltip: context.tr('saved'),
-                color: white,
-                icon: const Icon(Icons.bookmark_border_rounded),
-                onPressed: () => Shell.goToTab(context, Shell.profile),
-              ),
-              IconButton(
                 tooltip: context.tr('updates'),
-                color: white,
+                color: _white,
                 onPressed: () => showUpdatesSheet(context),
                 icon: Badge(
                   isLabelVisible: badge > 0,
@@ -237,86 +230,45 @@ class _Header extends StatelessWidget {
                   child: const Icon(Icons.notifications_none_rounded),
                 ),
               ),
+              IconButton(
+                tooltip: context.tr('saved'),
+                color: _white,
+                icon: const Icon(Icons.bookmark_border_rounded),
+                onPressed: () => Shell.goToTab(context, Shell.saved),
+              ),
             ],
           ),
-          // (2) Greeting + ONE waving Ifee.
           Row(
+            crossAxisAlignment: CrossAxisAlignment.center,
             children: [
               Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      context.tr(greetingKey(now), {'name': name}).replaceAll('\n', ' '),
-                      style: t.textTheme.headlineSmall?.copyWith(color: white, fontWeight: FontWeight.w700, height: 1.15),
+                      '${context.tr(greetingKey(now), {'name': name})} ✨',
+                      style: const TextStyle(
+                        color: _white,
+                        fontSize: 25,
+                        height: 1.15,
+                        fontWeight: FontWeight.w800,
+                        fontFamily: 'Poppins',
+                      ),
                     ),
-                    const SizedBox(height: 4),
-                    Text(
-                      context.tr('what_to_cook_today'),
-                      style: t.textTheme.bodyLarge?.copyWith(color: white.withValues(alpha: 0.9)),
-                    ),
+                    const SizedBox(height: 10),
+                    Text(context.tr('what_are_we_cooking'), style: const TextStyle(color: _white, fontSize: 15)),
+                    const SizedBox(height: 6),
+                    Text(context.tr('ai_picks_line'), style: const TextStyle(color: _sub, fontSize: 13)),
                   ],
                 ),
               ),
-              const IfeeIcon(pose: IfeePose.waving, dimension: 96),
-            ],
-          ),
-          const SizedBox(height: 12),
-          // (3) ONE search bar with "Ask IFOOD AI" inside.
-          Padding(
-            padding: const EdgeInsets.only(right: 10),
-            child: Container(
-              height: 54,
-              decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(Ds.rPill)),
-              child: Row(
-                children: [
-                  Expanded(
-                    child: Semantics(
-                      button: true,
-                      label: context.tr('search_everything_hint'),
-                      excludeSemantics: true,
-                      onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const SearchScreen())),
-                      child: InkWell(
-                        borderRadius: BorderRadius.circular(Ds.rPill),
-                        onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const SearchScreen())),
-                        child: Row(
-                          children: [
-                            const SizedBox(width: 16),
-                            const Icon(Icons.search_rounded, color: Ds.grey),
-                            const SizedBox(width: 8),
-                            Expanded(
-                              child: Text(
-                                context.tr('search_everything_hint'),
-                                maxLines: 1,
-                                overflow: TextOverflow.ellipsis,
-                                style: const TextStyle(color: Ds.grey, fontSize: 14),
-                              ),
-                            ),
-                          ],
-                        ),
-                      ),
-                    ),
-                  ),
-                  Padding(
-                    padding: const EdgeInsets.all(6),
-                    child: FilledButton.icon(
-                      style: FilledButton.styleFrom(
-                        backgroundColor: Ds.blue,
-                        padding: const EdgeInsets.symmetric(horizontal: 12),
-                        minimumSize: const Size(0, 42),
-                        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(Ds.rPill)),
-                      ),
-                      onPressed: () => Shell.goToTab(context, Shell.ai),
-                      icon: const Icon(Icons.auto_awesome_rounded, size: 16),
-                      label: Text(
-                        context.tr('ask_ifood_ai_short'),
-                        style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700),
-                      ),
-                    ),
-                  ),
-                ],
+              Container(
+                width: 118,
+                height: 118,
+                decoration: const BoxDecoration(shape: BoxShape.circle, color: Color(0xFF2350C8)),
+                child: const IfeeIcon(pose: IfeePose.waving, dimension: 118),
               ),
-            ),
+            ],
           ),
         ],
       ),
@@ -324,56 +276,28 @@ class _Header extends StatelessWidget {
   }
 }
 
-/// (5) Sticky feature tabs: active = blue pill, inactive = dark grey pill.
-class _FeatureTabsDelegate extends SliverPersistentHeaderDelegate {
-  _FeatureTabsDelegate({required this.selected, required this.onTap});
-  final HomeFeature? selected;
-  final ValueChanged<HomeFeature> onTap;
-
+/// 2. "Search dishes or countries..."
+class _SearchBar extends StatelessWidget {
+  const _SearchBar();
   @override
-  double get minExtent => 60;
-  @override
-  double get maxExtent => 60;
-
-  @override
-  bool shouldRebuild(_FeatureTabsDelegate old) => old.selected != selected;
-
-  @override
-  Widget build(BuildContext context, double shrinkOffset, bool overlapsContent) {
-    final pinned = overlapsContent || shrinkOffset > 0;
-    final dark = Theme.of(context).brightness == Brightness.dark;
-    return ColoredBox(
-      color: pinned ? (dark ? const Color(0xFF121A2B) : Ds.bg) : Colors.transparent,
-      child: SizedBox.expand(
-        child: ListView(
-          scrollDirection: Axis.horizontal,
-          padding: const EdgeInsets.fromLTRB(16, 10, 16, 10),
+  Widget build(BuildContext context) {
+    final hint = context.tr('search_dishes_countries');
+    return Semantics(
+      button: true,
+      label: hint,
+      excludeSemantics: true,
+      onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const SearchScreen())),
+      child: NightCard(
+        radius: 28,
+        padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 15),
+        onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const SearchScreen())),
+        child: Row(
           children: [
-            for (final f in HomeFeature.values)
-              Padding(
-                padding: const EdgeInsets.only(right: 8),
-                child: Semantics(
-                  button: true,
-                  selected: selected == f,
-                  child: Material(
-                    color: selected == f ? Ds.blue : Ds.pillGrey,
-                    borderRadius: BorderRadius.circular(Ds.rPill),
-                    child: InkWell(
-                      borderRadius: BorderRadius.circular(Ds.rPill),
-                      onTap: () => onTap(f),
-                      child: Padding(
-                        padding: const EdgeInsets.symmetric(horizontal: 16),
-                        child: Center(
-                          child: Text(
-                            context.tr(f.titleKey),
-                            style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w600, fontSize: 13.5),
-                          ),
-                        ),
-                      ),
-                    ),
-                  ),
-                ),
-              ),
+            const Icon(Icons.search_rounded, color: _sub),
+            const SizedBox(width: 10),
+            Expanded(
+              child: Text(hint, style: const TextStyle(color: _sub, fontSize: 15)),
+            ),
           ],
         ),
       ),
@@ -381,390 +305,236 @@ class _FeatureTabsDelegate extends SliverPersistentHeaderDelegate {
   }
 }
 
-/// (6) 2×2 grid: Fridge · Budget · Rescue · Allergies — icon, title, 1 line, "Open →".
-class _FeatureGrid extends StatelessWidget {
-  const _FeatureGrid();
+/// 3. Dishes Cooked · Countries Cooked N of 195 · Streak.
+class _Stats extends StatelessWidget {
+  const _Stats();
   @override
   Widget build(BuildContext context) {
-    const grid = [HomeFeature.fridge, HomeFeature.budget, HomeFeature.rescue, HomeFeature.allergies];
-    Widget cell(HomeFeature f) => Expanded(child: FeatureCard(feature: f));
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(20, 14, 20, 0),
+    final lib = context.watch<LibraryProvider>();
+    final total = context.read<ContentProvider>().countries.length;
+    final streak = cookingStreak(lib);
+    Widget cell(String label, String value) => Expanded(
       child: Column(
         children: [
-          IntrinsicHeight(
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [cell(grid[0]), const SizedBox(width: 12), cell(grid[1])],
-            ),
-          ),
-          const SizedBox(height: 12),
-          IntrinsicHeight(
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [cell(grid[2]), const SizedBox(width: 12), cell(grid[3])],
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-class FeatureCard extends StatelessWidget {
-  const FeatureCard({super.key, required this.feature});
-  final HomeFeature feature;
-  @override
-  Widget build(BuildContext context) {
-    final t = Theme.of(context);
-    return SoftCard(
-      onTap: () => feature.open(context),
-      padding: const EdgeInsets.all(14),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          IfeeIcon(pose: feature.pose, dimension: 64),
-          const SizedBox(height: 8),
-          Text(context.tr(feature.titleKey), style: t.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w700)),
-          const SizedBox(height: 2),
           Text(
-            context.tr(feature.subKey),
+            label,
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
-            style: t.textTheme.bodySmall?.copyWith(color: Ds.grey),
+            style: const TextStyle(color: _sub, fontSize: 12.5),
           ),
-          const SizedBox(height: 8),
-          Text(
-            context.tr('open_arrow'),
-            style: const TextStyle(color: Ds.blue, fontWeight: FontWeight.w700, fontSize: 13),
+          const SizedBox(height: 4),
+          FittedBox(
+            fit: BoxFit.scaleDown,
+            child: Text(
+              value,
+              style: const TextStyle(color: _white, fontSize: 24, fontWeight: FontWeight.w800, fontFamily: 'Poppins'),
+            ),
           ),
+        ],
+      ),
+    );
+    Widget line() => Container(width: 1, height: 40, color: Ds.nightLine);
+    return NightCard(
+      padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 6),
+      child: Row(
+        children: [
+          cell(context.tr('stat_dishes_cooked_short'), '${lib.dishesCooked}'),
+          line(),
+          cell(context.tr('stat_countries_cooked_short'), context.tr('n_of_m', {'n': lib.countriesCooked.length, 'm': total})),
+          line(),
+          cell(context.tr('stat_streak'), context.tr('n_day', {'n': streak})),
         ],
       ),
     );
   }
 }
 
-/// What Home shows when a feature tab is selected.
-class _FeaturePanel extends StatelessWidget {
-  const _FeaturePanel({required this.feature, required this.budgetDishes});
-  final HomeFeature feature;
-  final List<Recipe> budgetDishes;
-
-  @override
-  Widget build(BuildContext context) {
-    final t = Theme.of(context);
-    final allergies = context.watch<AllergyProvider>();
-    final extra = <Widget>[];
-    switch (feature) {
-      case HomeFeature.fridge:
-        extra.addAll([
-          for (final k in ['fridge_how_1', 'fridge_how_2', 'fridge_how_3']) _Bullet(context.tr(k)),
-        ]);
-      case HomeFeature.budget:
-        extra.addAll([
-          for (final k in ['budget_how_1', 'budget_how_2', 'budget_how_3']) _Bullet(context.tr(k)),
-          if (budgetDishes.isNotEmpty) ...[
-            const SizedBox(height: 12),
-            Text(context.tr('budget_friendly_dishes'), style: t.textTheme.titleMedium),
-            const SizedBox(height: 8),
-            _DishRow(recipes: budgetDishes, showCountry: true, padding: EdgeInsets.zero),
-          ],
-        ]);
-      case HomeFeature.rescue:
-        extra.addAll([
-          Wrap(
-            spacing: 8,
-            runSpacing: 8,
-            children: [
-              for (final k in [
-                'rescue_p_salty',
-                'rescue_p_burnt',
-                'rescue_p_watery',
-                'rescue_p_spicy',
-                'rescue_p_bland',
-                'rescue_p_rice_hard',
-              ])
-                ActionChip(label: Text(context.tr(k)), onPressed: () => feature.open(context)),
-            ],
-          ),
-        ]);
-      case HomeFeature.allergies:
-        final p = allergies.profile;
-        extra.addAll([
-          Text(context.tr(p.isEmpty ? 'allergy_none_set' : 'allergy_your_list'), style: t.textTheme.titleSmall),
-          const SizedBox(height: 6),
-          if (!p.isEmpty)
-            Wrap(
-              spacing: 6,
-              runSpacing: 6,
-              children: [
-                for (final a in p.allergens) Chip(label: Text('${a.emoji} ${context.tr(a.l10nKey)}')),
-                for (final c in p.custom) Chip(label: Text(c)),
-              ],
-            ),
-        ]);
-      case HomeFeature.ai:
-        extra.addAll([
-          for (final k in ['ai_try_1', 'ai_try_2', 'ai_try_3']) _Bullet('“${context.tr(k)}”'),
-        ]);
-    }
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(20, 4, 20, 28),
-      child: SoftCard(
-        radius: Ds.rHero,
-        padding: const EdgeInsets.all(18),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Row(
-              children: [
-                IfeeIcon(pose: feature.pose, dimension: 88),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(context.tr(feature.titleKey), style: t.textTheme.titleLarge),
-                      const SizedBox(height: 2),
-                      Text(context.tr(feature.subKey), style: t.textTheme.bodyMedium?.copyWith(color: Ds.grey)),
-                    ],
-                  ),
-                ),
-              ],
-            ),
-            const SizedBox(height: 14),
-            ...extra,
-            const SizedBox(height: 16),
-            FilledButton.icon(
-              onPressed: () => feature.open(context),
-              icon: const Icon(Icons.arrow_forward_rounded),
-              label: Text(context.tr('open_feature', {'feature': context.tr(feature.titleKey)})),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-class _Bullet extends StatelessWidget {
-  const _Bullet(this.text);
-  final String text;
-  @override
-  Widget build(BuildContext context) => Padding(
-    padding: const EdgeInsets.only(bottom: 6),
-    child: Row(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        const Padding(
-          padding: EdgeInsets.only(top: 2),
-          child: Icon(Icons.check_circle_rounded, size: 18, color: Ds.blue),
-        ),
-        const SizedBox(width: 8),
-        Expanded(child: Text(text)),
-      ],
-    ),
-  );
-}
-
-class _SectionTitle extends StatelessWidget {
-  const _SectionTitle(this.title, {this.action, this.onAction});
-  final String title;
-  final String? action;
-  final VoidCallback? onAction;
-  @override
-  Widget build(BuildContext context) => Padding(
-    padding: const EdgeInsets.fromLTRB(20, 22, 10, 8),
-    child: Row(
-      children: [
-        Expanded(child: Text(title, style: Theme.of(context).textTheme.titleLarge)),
-        if (action != null)
-          TextButton(
-            onPressed: onAction,
-            child: Text(
-              action!,
-              style: const TextStyle(color: Ds.blue, fontWeight: FontWeight.w700),
-            ),
-          ),
-      ],
-    ),
-  );
-}
-
-/// (7) Continue Cooking (live session + history) — or Popular This Week for new cooks.
+/// 4. Continue Cooking: the live dish with progress % and Resume (or your last / a first dish).
 class _ContinueCooking extends StatefulWidget {
-  const _ContinueCooking({required this.popular});
-  final List<Recipe> popular;
+  const _ContinueCooking();
   @override
   State<_ContinueCooking> createState() => _ContinueCookingState();
 }
 
 class _ContinueCookingState extends State<_ContinueCooking> {
-  List<Recipe> _items = const [];
+  Recipe? _fallback;
   String _key = '';
 
   Future<void> _load() async {
     final content = context.read<ContentProvider>();
     final lib = context.read<LibraryProvider>();
-    final session = context.read<CookSessionProvider>();
-    final ids = <String>[
-      if (session.active && session.recipe != null) session.recipe!.id,
-      for (final h in lib.history) h.recipeId,
-    ];
-    final items = await content.recipes(ids.toSet().take(10).toList());
-    if (mounted) setState(() => _items = items);
+    Recipe? r;
+    if (lib.history.isNotEmpty) r = await content.recipe(lib.history.first.recipeId);
+    if (r == null && mounted) {
+      final picks = await personalPicks(context, count: 1, mainsOnly: true);
+      if (picks.isNotEmpty) r = picks.first.$1;
+    }
+    if (mounted) setState(() => _fallback = r);
   }
 
   @override
   Widget build(BuildContext context) {
-    final lib = context.watch<LibraryProvider>();
     final session = context.watch<CookSessionProvider>();
-    final key = '${lib.history.length}|${session.recipe?.id}|${session.active}';
+    final lib = context.watch<LibraryProvider>();
+    final key = '${lib.history.length}';
     if (key != _key) {
       _key = key;
       WidgetsBinding.instance.addPostFrameCallback((_) => _load());
     }
-    final started = _items.isNotEmpty;
-    final list = started ? _items : widget.popular;
-    if (list.isEmpty) return const SizedBox(height: 8);
+    final live = session.active ? session.recipe : null;
+    final r = live ?? _fallback;
+    if (r == null) return const SizedBox.shrink();
+    final country = context.read<ContentProvider>().country(r.countryId);
+    final kcal = r.nutrition.kcal > 0 ? ' • ${r.nutrition.kcal.round()} kcal' : '';
+    final cooked = live == null && lib.history.any((h) => h.recipeId == r.id);
+    final pct = live != null ? (session.progress * 100).round() : 0;
+    void go() => live != null
+        ? Navigator.of(context, rootNavigator: true).push(MaterialPageRoute(builder: (_) => const CookModeScreen()))
+        : startCooking(context, r);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        _SectionTitle(
-          context.tr(started ? 'continue_cooking' : 'popular_this_week'),
-          action: context.tr('view_all_arrow'),
-          onAction: () => Navigator.of(context).push(
-            MaterialPageRoute(
-              builder: (_) => started
-                  ? Scaffold(
-                      appBar: AppBar(title: Text(context.tr('continue_cooking'))),
-                      body: const CookTabScreen(),
-                    )
-                  : const SearchScreen(),
-            ),
+        _Title(context.tr('continue_cooking'), onSeeAll: () => Shell.goToTab(context, Shell.chef)),
+        NightCard(
+          onTap: go,
+          padding: const EdgeInsets.all(12),
+          child: Row(
+            children: [
+              FoodImage(recipe: r, width: 104, height: 104, radius: 14, emojiSize: 44),
+              const SizedBox(width: 14),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      r.localizedTitle(context.lang),
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(color: _white, fontSize: 17, fontWeight: FontWeight.w700),
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      '${country?.flagEmoji ?? ''} ${country?.localizedName(context.lang) ?? ''} • ${timeLabel(context, r.totalMin)}$kcal',
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(color: _sub, fontSize: 13),
+                    ),
+                    const SizedBox(height: 4),
+                    if (live != null && session.step != null)
+                      Text(
+                        '${context.tr('step_x_of_y', {'x': session.stepIndex + 1, 'y': r.steps.length})} • ${shortStep(session.step!)}',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(color: _sub, fontSize: 13),
+                      )
+                    else
+                      Text(
+                        context.tr(cooked ? 'cook_again_line' : 'ready_when_you_are'),
+                        style: const TextStyle(color: _sub, fontSize: 13),
+                      ),
+                    const SizedBox(height: 8),
+                    Row(
+                      children: [
+                        if (live != null) ...[
+                          Expanded(
+                            child: ClipRRect(
+                              borderRadius: BorderRadius.circular(4),
+                              child: LinearProgressIndicator(
+                                value: session.progress,
+                                minHeight: 6,
+                                color: Ds.orange,
+                                backgroundColor: Ds.nightLine,
+                              ),
+                            ),
+                          ),
+                          const SizedBox(width: 8),
+                          Text(
+                            '$pct%',
+                            style: const TextStyle(color: _white, fontWeight: FontWeight.w700),
+                          ),
+                          const SizedBox(width: 8),
+                        ] else
+                          const Spacer(),
+                        FilledButton(
+                          style: FilledButton.styleFrom(
+                            backgroundColor: Ds.blue,
+                            minimumSize: const Size(0, 36),
+                            padding: const EdgeInsets.symmetric(horizontal: 16),
+                          ),
+                          onPressed: go,
+                          child: Text(context.tr(live != null ? 'resume' : (cooked ? 'cook_again' : 'start'))),
+                        ),
+                      ],
+                    ),
+                  ],
+                ),
+              ),
+            ],
           ),
-        ),
-        _DishRow(
-          recipes: list,
-          showCountry: true,
-          live: session.active ? session.recipe?.id : null,
-          liveLabel: session.active && session.recipe != null
-              ? context.tr('step_x_of_y', {'x': session.stepIndex + 1, 'y': session.recipe!.steps.length})
-              : null,
         ),
       ],
     );
   }
 }
 
-/// Horizontal row of full dish cards: photo, name, flag + country, time.
-class _DishRow extends StatelessWidget {
-  const _DishRow({
-    required this.recipes,
-    this.showCountry = false,
-    this.live,
-    this.liveLabel,
-    this.padding = const EdgeInsets.symmetric(horizontal: 20),
-  });
-  final List<Recipe> recipes;
-  final bool showCountry;
-  final String? live;
-  final String? liveLabel;
-  final EdgeInsets padding;
-
-  @override
-  Widget build(BuildContext context) => SizedBox(
-    height: 238,
-    child: ListView.separated(
-      scrollDirection: Axis.horizontal,
-      padding: padding.copyWith(bottom: 10),
-      itemCount: recipes.length,
-      separatorBuilder: (_, _) => const SizedBox(width: 12),
-      itemBuilder: (ctx, i) => DishCard(recipe: recipes[i], live: recipes[i].id == live, liveLabel: liveLabel),
-    ),
-  );
-}
-
-class DishCard extends StatelessWidget {
-  const DishCard({super.key, required this.recipe, this.live = false, this.liveLabel, this.width = 190});
+/// 5. For You Today card: Match % badge, photo, name, time • difficulty, label.
+class MatchCard extends StatelessWidget {
+  const MatchCard({super.key, required this.recipe, required this.match, this.width = 176});
   final Recipe recipe;
-  final bool live;
-  final String? liveLabel;
+  final int match;
   final double width;
-
   @override
   Widget build(BuildContext context) {
-    final t = Theme.of(context);
     final r = recipe;
-    final country = context.read<ContentProvider>().country(r.countryId);
+    final label = dishLabelKey(r);
     return SizedBox(
       width: width,
-      child: SoftCard(
-        padding: EdgeInsets.zero,
-        onTap: () => live
-            ? Navigator.of(context, rootNavigator: true).push(MaterialPageRoute(builder: (_) => const CookModeScreen()))
-            : openRecipe(context, r),
+      child: NightCard(
+        padding: const EdgeInsets.all(8),
+        onTap: () => openRecipe(context, r),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Stack(
               children: [
-                FoodImage(recipe: r, height: 136, width: width, radius: 0, emojiSize: 48),
-                if (r.isSignature)
-                  Positioned(
-                    left: 8,
-                    top: 8,
-                    child: Container(
-                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
-                      decoration: BoxDecoration(gradient: Ds.blueGradient, borderRadius: BorderRadius.circular(20)),
-                      child: Text(
-                        '★ ${context.tr('badge_signature')}',
-                        style: const TextStyle(color: Colors.white, fontSize: 10.5, fontWeight: FontWeight.w700),
-                      ),
-                    ),
-                  ),
-                if (live)
-                  Positioned(
-                    right: 8,
-                    top: 8,
-                    child: Container(
-                      padding: const EdgeInsets.all(4),
-                      decoration: const BoxDecoration(color: Ds.blue, shape: BoxShape.circle),
-                      child: const Icon(Icons.play_arrow_rounded, color: Colors.white, size: 18),
-                    ),
-                  ),
+                FoodImage(recipe: r, height: 104, width: width - 16, radius: 12, emojiSize: 44),
+                Positioned(left: 6, top: 6, child: MatchBadge(match)),
               ],
             ),
+            const SizedBox(height: 8),
             Padding(
-              padding: const EdgeInsets.fromLTRB(12, 10, 12, 0),
+              padding: const EdgeInsets.symmetric(horizontal: 4),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
                     r.localizedTitle(context.lang),
-                    maxLines: 1,
+                    maxLines: 2,
                     overflow: TextOverflow.ellipsis,
-                    style: t.textTheme.titleSmall,
+                    style: const TextStyle(color: _white, fontSize: 14.5, fontWeight: FontWeight.w700, height: 1.2),
                   ),
                   const SizedBox(height: 4),
                   Text(
-                    '${country?.flagEmoji ?? ''} ${country?.localizedName(context.lang) ?? ''}',
+                    '${timeLabel(context, r.totalMin)} • ${context.tr(_diff(r))}',
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
-                    style: t.textTheme.bodySmall,
+                    style: const TextStyle(color: _sub, fontSize: 11.5),
                   ),
-                  const SizedBox(height: 2),
+                  const SizedBox(height: 6),
                   Row(
                     children: [
-                      const Icon(Icons.schedule_rounded, size: 13, color: Ds.grey),
-                      const SizedBox(width: 3),
-                      Flexible(
+                      if (label != null && r.isVegetarian) const Text('🌿 ', style: TextStyle(fontSize: 13)),
+                      Expanded(
                         child: Text(
-                          live && liveLabel != null ? liveLabel! : timeLabel(context, r.totalMin),
+                          label == null ? '' : context.tr(label),
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
-                          style: t.textTheme.bodySmall?.copyWith(color: Ds.grey),
+                          style: const TextStyle(color: _white, fontSize: 12, fontWeight: FontWeight.w600),
                         ),
+                      ),
+                      Text(
+                        context.read<ContentProvider>().country(r.countryId)?.flagEmoji ?? '',
+                        style: const TextStyle(fontSize: 14),
                       ),
                     ],
                   ),
@@ -776,9 +546,231 @@ class DishCard extends StatelessWidget {
       ),
     );
   }
+
+  static String _diff(Recipe r) => switch (r.difficulty) {
+    Difficulty.beginner => 'diff_easy',
+    Difficulty.intermediate => 'diff_medium',
+    Difficulty.chef => 'diff_hard',
+  };
 }
 
-/// (9) Country row: flag, name, "X dishes • Signature: [dish]" → Country Page.
+class MatchBadge extends StatelessWidget {
+  const MatchBadge(this.match, {super.key});
+  final int match;
+  @override
+  Widget build(BuildContext context) => Container(
+    padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 3),
+    decoration: BoxDecoration(color: const Color(0xFF16A34A), borderRadius: BorderRadius.circular(10)),
+    child: Text(
+      context.tr('n_match', {'n': match}),
+      style: const TextStyle(color: _white, fontSize: 11, fontWeight: FontWeight.w700),
+    ),
+  );
+}
+
+/// 6. Country card: map thumbnail, "Japanese Cuisine", "12 dishes • Sushi, Ramen, Curry".
+class _CountryCard extends StatelessWidget {
+  const _CountryCard({required this.country, required this.dishes, this.big = false});
+  final Country country;
+  final List<String> dishes;
+  final bool big;
+  @override
+  Widget build(BuildContext context) {
+    final c = country;
+    return NightCard(
+      onTap: () => openCountry(context, c),
+      padding: const EdgeInsets.all(12),
+      child: Row(
+        children: [
+          Container(
+            width: big ? 150 : 72,
+            height: big ? 84 : 56,
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(12),
+              gradient: LinearGradient(
+                colors: [
+                  Color.lerp(c.primaryColor, Colors.white, 0.75)!,
+                  Color.lerp(c.accentColor, const Color(0xFFBFD3F5), 0.6)!,
+                ],
+              ),
+            ),
+            alignment: Alignment.center,
+            child: Text(big ? '🗺️ ${c.flagEmoji} ${c.heroEmoji}' : c.flagEmoji, style: TextStyle(fontSize: big ? 26 : 30)),
+          ),
+          const SizedBox(width: 14),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  context.tr('cuisine_of', {'adjective': c.adjective}),
+                  style: const TextStyle(color: _white, fontSize: 17, fontWeight: FontWeight.w700),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  [
+                    context.tr('n_dishes', {'n': c.dishCount}),
+                    if (dishes.isNotEmpty) dishes.join(', '),
+                  ].join(' • '),
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(color: _sub, fontSize: 13),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// 7. Three blue cards: Fridge To Feast · Rescue My Dish · Eat On A Budget.
+class _FeatureRow extends StatelessWidget {
+  const _FeatureRow();
+  @override
+  Widget build(BuildContext context) {
+    Future<void> push(Widget w, {String? loginReason}) async {
+      if (loginReason != null && !await requireLogin(context, loginReason)) return;
+      if (context.mounted) Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
+    }
+
+    Widget card(IconData icon, String title, String sub, VoidCallback onTap) => Expanded(
+      child: Material(
+        color: Colors.transparent,
+        child: Ink(
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(16),
+            gradient: const LinearGradient(
+              begin: Alignment.topCenter,
+              end: Alignment.bottomCenter,
+              colors: [Ds.blue, Ds.blueDeep],
+            ),
+            border: Border.all(color: const Color(0x55FFFFFF)),
+          ),
+          child: InkWell(
+            borderRadius: BorderRadius.circular(16),
+            onTap: onTap,
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(8, 14, 8, 14),
+              child: Column(
+                children: [
+                  Container(
+                    width: 46,
+                    height: 46,
+                    decoration: BoxDecoration(
+                      color: Colors.white.withValues(alpha: 0.14),
+                      borderRadius: BorderRadius.circular(12),
+                    ),
+                    child: Icon(icon, color: _white, size: 26),
+                  ),
+                  const SizedBox(height: 10),
+                  FittedBox(
+                    fit: BoxFit.scaleDown,
+                    child: Text(
+                      title,
+                      style: const TextStyle(color: _white, fontSize: 15, fontWeight: FontWeight.w700),
+                    ),
+                  ),
+                  const SizedBox(height: 3),
+                  Text(
+                    sub,
+                    textAlign: TextAlign.center,
+                    maxLines: 2,
+                    style: const TextStyle(color: Color(0xFFDCE6FF), fontSize: 11.5),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+    return IntrinsicHeight(
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          card(
+            Icons.kitchen_outlined,
+            context.tr('fridge_to_feast'),
+            context.tr('fridge_card_short'),
+            () => push(const FridgeScreen(), loginReason: 'login_reason_fridge'),
+          ),
+          const SizedBox(width: 10),
+          card(
+            Icons.handyman_outlined,
+            context.tr('rescue_my_dish'),
+            context.tr('rescue_card_short'),
+            () => push(const RescueScreen()),
+          ),
+          const SizedBox(width: 10),
+          card(
+            Icons.monetization_on_outlined,
+            context.tr('eat_on_a_budget'),
+            context.tr('budget_card_short'),
+            () => push(const BudgetScreen(), loginReason: 'login_reason_budget'),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// 8. Discover a taste of the world · map · Explore 195 Countries.
+class _Discover extends StatelessWidget {
+  const _Discover();
+  @override
+  Widget build(BuildContext context) {
+    final n = context.read<ContentProvider>().countries.length;
+    return NightCard(
+      padding: const EdgeInsets.all(16),
+      child: Row(
+        children: [
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  context.tr('discover'),
+                  style: const TextStyle(color: Ds.orange, fontSize: 12, fontWeight: FontWeight.w700, letterSpacing: 1.2),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  context.tr('discover_taste_world'),
+                  style: const TextStyle(color: _white, fontSize: 18, fontWeight: FontWeight.w700, height: 1.2),
+                ),
+                const SizedBox(height: 12),
+                FilledButton(
+                  style: FilledButton.styleFrom(backgroundColor: Ds.blue, minimumSize: const Size(0, 40)),
+                  onPressed: () => Shell.goToTab(context, Shell.countries),
+                  child: Text(context.tr('explore_n_countries', {'n': n})),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(width: 10),
+          Container(
+            width: 120,
+            height: 96,
+            decoration: BoxDecoration(color: const Color(0xFF1C3A7A), borderRadius: BorderRadius.circular(14)),
+            alignment: Alignment.center,
+            child: const Stack(
+              alignment: Alignment.center,
+              children: [
+                Text('🗺️', style: TextStyle(fontSize: 62)),
+                Positioned(left: 14, top: 12, child: Text('🍜', style: TextStyle(fontSize: 18))),
+                Positioned(right: 14, top: 22, child: Text('🌮', style: TextStyle(fontSize: 18))),
+                Positioned(left: 40, bottom: 10, child: Text('🍛', style: TextStyle(fontSize: 18))),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Country row used by Search: flag, name, "X dishes • Signature: [dish]".
 class CountryRow extends StatelessWidget {
   const CountryRow({super.key, required this.country});
   final Country country;

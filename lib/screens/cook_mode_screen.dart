@@ -4,6 +4,8 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
+
+import '../core/design.dart';
 import 'package:wakelock_plus/wakelock_plus.dart';
 
 import '../core/l10n.dart';
@@ -19,6 +21,7 @@ import '../widgets/ifee_icon.dart';
 import 'cook_finish_screen.dart';
 import 'photo_check_screen.dart';
 import 'rescue_screen.dart';
+import '../services/ifood_assistant.dart';
 
 /// Cooking terms explained in Beginner mode. key → word stems found in English steps.
 const kGlossary = <String, List<String>>{
@@ -462,11 +465,9 @@ class _CookModeScreenState extends State<CookModeScreen> {
                 height: 48,
                 child: FilledButton.icon(
                   style: FilledButton.styleFrom(backgroundColor: const Color(0xFFE3EEFC), foregroundColor: const Color(0xFF1A2A4A)),
-                  onPressed: () => Navigator.of(context).push(MaterialPageRoute(
-                    builder: (_) => RescueScreen(recipe: r, fromCookMode: true),
-                  )),
+                  onPressed: () => showAskChefSheet(context, r),
                   icon: const IfeeIcon(pose: IfeePose.rescue, dimension: 34),
-                  label: Text(context.tr('rescue_my_dish')),
+                  label: Text(context.tr('ask_chef_while_cooking')),
                 ),
               ),
             ),
@@ -600,4 +601,119 @@ class _RingPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(covariant _RingPainter old) => old.progress != progress || old.color != color;
+}
+
+/// "Ask Chef while cooking": quick fixes (too salty, burnt…) answered right here, over the
+/// current step — the recipe, step and timers stay exactly where they are.
+Future<void> showAskChefSheet(BuildContext context, Recipe r) => showModalBottomSheet(
+      context: context,
+      isScrollControlled: true,
+      useSafeArea: true,
+      builder: (_) => _AskChefSheet(recipe: r),
+    );
+
+class _AskChefSheet extends StatefulWidget {
+  const _AskChefSheet({required this.recipe});
+  final Recipe recipe;
+  @override
+  State<_AskChefSheet> createState() => _AskChefSheetState();
+}
+
+class _AskChefSheetState extends State<_AskChefSheet> {
+  final _q = TextEditingController();
+  String? _problem;
+  bool _unknown = false;
+
+  @override
+  void dispose() {
+    _q.dispose();
+    super.dispose();
+  }
+
+  void _ask(String text) {
+    final p = IfoodAssistant.rescueProblem(text);
+    setState(() {
+      _problem = p;
+      _unknown = p == null;
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final p = _problem;
+    String step(int i) {
+      final v = rescueVariant(p!, widget.recipe);
+      final k = 'rescue_${p}_${v}_$i';
+      final s = context.tr(k);
+      return s == k ? context.tr('rescue_${p}_$i') : s;
+    }
+
+    return Padding(
+      padding: EdgeInsets.fromLTRB(20, 4, 20, MediaQuery.of(context).viewInsets.bottom + 20),
+      child: SingleChildScrollView(
+        child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, mainAxisSize: MainAxisSize.min, children: [
+          Row(children: [
+            const IfeeIcon(pose: IfeePose.rescue, dimension: 48),
+            const SizedBox(width: 10),
+            Expanded(child: Text(context.tr('ask_chef_while_cooking'), style: t.textTheme.titleLarge)),
+          ]),
+          const SizedBox(height: 10),
+          Wrap(spacing: 8, runSpacing: 8, children: [
+            for (final e in kRescueProblems.entries)
+              ChoiceChip(
+                label: Text('${e.value.$1} ${context.tr('rescue_p_${e.key}')}'),
+                selected: p == e.key,
+                onSelected: (_) => setState(() {
+                  _problem = e.key;
+                  _unknown = false;
+                }),
+              ),
+          ]),
+          const SizedBox(height: 10),
+          TextField(
+            controller: _q,
+            textInputAction: TextInputAction.send,
+            onSubmitted: _ask,
+            decoration: InputDecoration(
+              hintText: context.tr('ask_chef_hint'),
+              suffixIcon: IconButton(icon: const Icon(Icons.send_rounded), onPressed: () => _ask(_q.text)),
+            ),
+          ),
+          if (_unknown)
+            Padding(
+              padding: const EdgeInsets.only(top: 10),
+              child: Text(context.tr('ask_chef_unknown'), style: t.textTheme.bodyMedium),
+            ),
+          if (p != null) ...[
+            const SizedBox(height: 14),
+            Text(context.tr('rescue_what_went_wrong'), style: t.textTheme.titleSmall),
+            const SizedBox(height: 4),
+            Text(context.tr('rescue_why_$p'), style: t.textTheme.bodyMedium),
+            const SizedBox(height: 12),
+            Text(context.tr('rescue_fix_3_steps'), style: t.textTheme.titleSmall),
+            for (var i = 1; i <= 3; i++)
+              Padding(
+                padding: const EdgeInsets.only(top: 8),
+                child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  CircleAvatar(radius: 12, backgroundColor: Ds.blue, child: Text('$i', style: const TextStyle(color: Colors.white, fontSize: 12))),
+                  const SizedBox(width: 8),
+                  Expanded(child: Text(step(i))),
+                ]),
+              ),
+          ],
+          const SizedBox(height: 16),
+          FilledButton(onPressed: () => Navigator.pop(context), child: Text(context.tr('back_to_cooking'))),
+          TextButton(
+            onPressed: () {
+              final nav = Navigator.of(context);
+              nav.pop();
+              nav.push(MaterialPageRoute(builder: (_) => RescueScreen(recipe: widget.recipe, fromCookMode: true)));
+            },
+            child: Text(context.tr('rescue_photo')),
+          ),
+        ]),
+      ),
+    );
+  }
 }

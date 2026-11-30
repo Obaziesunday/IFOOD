@@ -11,6 +11,7 @@ import '../state/library_provider.dart';
 import '../state/planner_provider.dart';
 import '../widgets/ifee_icon.dart';
 import 'cook_mode_screen.dart';
+import 'planner_screen.dart';
 import 'shell.dart';
 
 String formattedDate(BuildContext context, DateTime d) {
@@ -49,16 +50,16 @@ List<(IconData, String, VoidCallback)> updates(BuildContext context) {
       out.add((
         m.mealType == MealType.lunch ? Icons.wb_sunny_outlined : Icons.nightlight_outlined,
         context.tr('update_planned', {'meal': context.tr(m.mealType.name), 'dish': r?.localizedTitle(context.lang) ?? '…'}),
-        () => Shell.goToTab(context, 3),
+        () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const PlannerScreen())),
       ));
     }
   }
   final unrated = lib.history.where((h) => h.rating == null).length;
   if (unrated > 0) {
-    out.add((Icons.rate_review_outlined, context.tr('update_review', {'n': unrated}), () => Shell.goToTab(context, 4)));
+    out.add((Icons.rate_review_outlined, context.tr('update_review', {'n': unrated}), () => Shell.goToTab(context, Shell.profile)));
   }
   if (lib.requests.isNotEmpty) {
-    out.add((Icons.how_to_vote_outlined, context.tr('update_requests', {'n': lib.requests.length}), () => Shell.goToTab(context, 4)));
+    out.add((Icons.how_to_vote_outlined, context.tr('update_requests', {'n': lib.requests.length}), () => Shell.goToTab(context, Shell.profile)));
   }
   return out;
 }
