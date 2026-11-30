@@ -218,7 +218,10 @@ class _CountryCollection extends StatelessWidget {
         future: context.read<ContentProvider>().countryDishes(country.id),
         builder: (_, snap) => CollectionCard(
           country: country,
-          dishes: (snap.data ?? const <Recipe>[]).where((r) => !r.isDrink).take(4).toList(),
+          dishes: [
+            ...(snap.data ?? const <Recipe>[]).where((r) => !r.isDrink && r.imageUrl.isNotEmpty),
+            ...(snap.data ?? const <Recipe>[]).where((r) => !r.isDrink && r.imageUrl.isEmpty),
+          ].take(4).toList(),
           color: color,
         ),
       );

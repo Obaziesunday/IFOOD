@@ -176,7 +176,10 @@ class _HomeScreenState extends State<HomeScreen> {
     final top = taste.orderCountries(content.countries.map((c) => c.id).toList()).take(3).map(content.country).whereType<Country>();
     final countries = <(Country, List<Recipe>)>[];
     for (final c in top) {
-      countries.add((c, (await content.countryDishes(c.id)).where((r) => !r.isDrink).take(4).toList()));
+      final all = (await content.countryDishes(c.id)).where((r) => !r.isDrink);
+      // Show dishes that have a real photo first (keeping their order).
+      final foods = [...all.where((r) => r.imageUrl.isNotEmpty), ...all.where((r) => r.imageUrl.isEmpty)];
+      countries.add((c, foods.take(4).toList()));
     }
     if (!mounted) return;
     setState(() {
@@ -259,7 +262,22 @@ class _HomeScreenState extends State<HomeScreen> {
                   ]),
                 ),
                 const SizedBox(width: 12),
-                const Text('🗺️', style: TextStyle(fontSize: 64)),
+                // Three real dish photos from around the world.
+                SizedBox(
+                  width: 124,
+                  height: 104,
+                  child: Stack(children: [
+                    for (final (i, r) in _photoDishes().indexed)
+                      Positioned(
+                        left: i * 30.0,
+                        top: i.isEven ? 0 : 22,
+                        child: Container(
+                          decoration: BoxDecoration(border: Border.all(color: Colors.white, width: 2), borderRadius: BorderRadius.circular(14)),
+                          child: FoodImage(recipe: r, width: 62, height: 78, radius: 12),
+                        ),
+                      ),
+                  ]),
+                ),
               ]),
             ),
           ]),
@@ -267,6 +285,14 @@ class _HomeScreenState extends State<HomeScreen> {
       ),
     );
   }
+}
+
+extension on _HomeScreenState {
+  /// Up to 3 dishes with real photos (For You picks first, then the cuisines shown).
+  List<Recipe> _photoDishes() => [
+        ..._forYou.map((e) => e.$1),
+        for (final c in _countries) ...c.$2,
+      ].where((r) => r.imageUrl.isNotEmpty).toSet().take(3).toList();
 }
 
 class _Title extends StatelessWidget {

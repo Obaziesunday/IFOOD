@@ -13,6 +13,7 @@ import '../services/allergy_checker.dart';
 import '../services/auth_service.dart';
 import '../state/allergy_provider.dart';
 import '../state/content_provider.dart';
+import '../widgets/food_image.dart';
 import '../widgets/ifee_icon.dart';
 import 'login_screen.dart';
 
@@ -203,6 +204,7 @@ class _AllergyCheckScreenState extends State<AllergyCheckScreen> {
   Uint8List? _photo;
   bool _busy = false;
   AllergyResult? _result;
+  Recipe? _matched;
   late final AllergyChecker _checker;
 
   AllergyProfile get _profile => widget.guestProfile ?? context.read<AllergyProvider>().profile;
@@ -252,6 +254,19 @@ class _AllergyCheckScreenState extends State<AllergyCheckScreen> {
       lang: context.lang,
     );
     if (!mounted) return;
+    // The IFOOD dish with this name (to show its real photo).
+    Recipe? matched;
+    final n = normalize(r.dish);
+    if (n.isNotEmpty) {
+      for (final x in await context.read<ContentProvider>().allRecipes()) {
+        if (normalize(x.title) == n || x.aliases.any((a) => normalize(a) == n)) {
+          matched = x;
+          break;
+        }
+      }
+    }
+    if (!mounted) return;
+    _matched = matched;
     if (widget.guestProfile != null) context.read<AllergyProvider>().markGuestCheck();
     setState(() {
       _busy = false;
@@ -336,7 +351,7 @@ class _AllergyCheckScreenState extends State<AllergyCheckScreen> {
           ),
         ],
         if (_busy) const Padding(padding: EdgeInsets.all(24), child: Center(child: IfeeLoading(size: IfeeSize.small))),
-        if (_result != null) AllergyResultView(result: _result!, profile: p),
+        if (_result != null) AllergyResultView(result: _result!, profile: p, recipe: _matched ?? widget.recipe, photo: _photo),
         const SizedBox(height: 18),
         _Disclaimer(),
       ]),
@@ -374,9 +389,13 @@ class _Disclaimer extends StatelessWidget {
 // ---------------------------------------------------------------------- results
 
 class AllergyResultView extends StatelessWidget {
-  const AllergyResultView({super.key, required this.result, required this.profile});
+  const AllergyResultView({super.key, required this.result, required this.profile, this.recipe, this.photo});
   final AllergyResult result;
   final AllergyProfile profile;
+
+  /// The matching IFOOD dish (for its real photo) and/or the photo the user took.
+  final Recipe? recipe;
+  final Uint8List? photo;
 
   @override
   Widget build(BuildContext context) {
@@ -410,8 +429,13 @@ class AllergyResultView extends StatelessWidget {
       const SizedBox(height: 12),
       SoftCard(
         child: Row(children: [
-          const Icon(Icons.restaurant_rounded, color: Ds.blue),
-          const SizedBox(width: 10),
+          if (photo != null)
+            ClipRRect(borderRadius: BorderRadius.circular(12), child: Image.memory(photo!, width: 64, height: 64, fit: BoxFit.cover))
+          else if (recipe != null)
+            FoodImage(recipe: recipe!, width: 64, height: 64, radius: 12)
+          else
+            const Icon(Icons.restaurant_rounded, color: Ds.blue),
+          const SizedBox(width: 12),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               CapsLabel(context.tr('dish_identified')),

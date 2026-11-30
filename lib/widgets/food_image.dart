@@ -1,8 +1,12 @@
 import 'package:flutter/material.dart';
 
+import 'package:provider/provider.dart';
+
 import '../core/design.dart';
+import '../core/l10n.dart';
 import '../core/theme.dart';
 import '../models/recipe.dart';
+import '../state/content_provider.dart';
 
 /// Recipe image with graceful fallbacks: imageUrl → YouTube thumbnail → illustrated card.
 class FoodImage extends StatelessWidget {
@@ -16,7 +20,12 @@ class FoodImage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final fallback = _Illustrated(emoji: recipe.emoji, seed: recipe.id.codeUnits.fold(0, (a, c) => a + c), emojiSize: emojiSize);
+    final country = context.read<ContentProvider>().country(recipe.countryId);
+    final fallback = _NameCard(
+      title: recipe.localizedTitle(context.lang),
+      country: country?.localizedName(context.lang) ?? '',
+      seed: recipe.id.codeUnits.fold(0, (a, c) => a + c),
+    );
     final url = recipe.imageUrl.isNotEmpty ? recipe.imageUrl : (recipe.video?.thumbnailUrl ?? '');
     final child = url.isEmpty
         ? fallback
@@ -35,16 +44,43 @@ class FoodImage extends StatelessWidget {
   }
 }
 
-/// No photo yet: a flat pastel tile (peach / mint / butter / blush) with the dish emoji.
-class _Illustrated extends StatelessWidget {
-  const _Illustrated({required this.emoji, required this.seed, required this.emojiSize});
-  final String emoji;
+/// No real photo of this dish exists yet: an editorial name card (dish name in the serif
+/// heading font, country underneath) on a flat pastel — never an emoji or cartoon.
+class _NameCard extends StatelessWidget {
+  const _NameCard({required this.title, required this.country, required this.seed});
+  final String title;
+  final String country;
   final int seed;
-  final double emojiSize;
 
   @override
   Widget build(BuildContext context) => ColoredBox(
         color: Ds.pastels[seed % Ds.pastels.length],
-        child: Center(child: Text(emoji, style: TextStyle(fontSize: emojiSize))),
+        child: LayoutBuilder(builder: (context, box) {
+          final small = box.maxWidth < 110;
+          return Padding(
+            padding: EdgeInsets.all(small ? 6 : 14),
+            child: Center(
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                child: ConstrainedBox(
+                  constraints: BoxConstraints(maxWidth: small ? 90 : 240),
+                  child: Column(mainAxisSize: MainAxisSize.min, children: [
+                    Text(title,
+                        textAlign: TextAlign.center,
+                        maxLines: 3,
+                        overflow: TextOverflow.ellipsis,
+                        style: Ds.serif(small ? 13 : 22, height: 1.1)),
+                    if (!small && country.isNotEmpty) ...[
+                      const SizedBox(height: 6),
+                      Text(country.toUpperCase(),
+                          textAlign: TextAlign.center,
+                          style: const TextStyle(fontSize: 10.5, letterSpacing: 1.6, fontWeight: FontWeight.w700, color: Ds.grey)),
+                    ],
+                  ]),
+                ),
+              ),
+            ),
+          );
+        }),
       );
 }
