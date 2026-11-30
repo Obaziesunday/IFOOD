@@ -2,7 +2,30 @@
 
 **Cook the world, with ingredients near you.** A Flutter app for picking a country, planning a week of meals and cooking step by step with a chef-like assistant. A Diaspora Pantry Engine swaps foreign ingredients for ones from your local supermarket.
 
-## What's new in v4.1 (owner's graphic)
+## What's new in v4.2 (editorial cream design)
+
+This release is a UI/UX change only; features, flows and content are the same.
+
+- **Design system** (tokens in `lib/core/design.dart`, theme in `lib/core/theme.dart`):
+  - Cream background (#FFF9F0) with black text.
+  - Bold serif headings in Playfair Display, bundled under the SIL OFL in `assets/fonts/`; Inter for body text.
+  - Black pill tabs and buttons, a red "SAVED" pill and small red uppercase labels.
+  - Pastel cards (peach, mint, butter, blush) and pale-green chips.
+  - No gradients or shadows.
+  - Dishes without a photo show a flat pastel tile.
+- **Home** keeps its order and adds a cream search pill ("What would you like to cook?") with a grocery basket, plus For You / Discover / Saved pill tabs. For You Today is a "recipe of the day" hero with a SAVE pill, followed by large photo cards. Explore Countries and the feature cards are pastel collection cards.
+- **Countries** appears as "Collections": one pastel card per country, with a row of its dishes.
+- **Saved** is now "Your Recipe Box": a Saved Recipes count, cream rows showing servings, and "Browse by shelf".
+- **Recipe page:**
+  - A full-width image with the SAVE / SAVED pill.
+  - A serif title, the country and Signature status in caps, then YIELD / TIME, the description and a tag pill.
+  - An ingredients preview with "+ N more in cook mode".
+  - A white "START COOKING" pill at the bottom.
+  - All the earlier sections follow.
+- **Grocery List** is "Your Grocery List": back, share, Edit (quantity and "I have this" controls), grouped by planned dish and expandable.
+- **Bottom bar:** white, with black icons and the active tab in black. The same 7 tabs stay in the same order, with Ask AI 4th and inside the bar.
+
+## What's new in v4.1 (dark Home, superseded by v4.2's cream design)
 
 - **Home, dark navy, in this order:**
   1. Header: date, bell and Saved, "Good morning, [name] ✨", "What are we cooking today?" and the Ifee avatar.

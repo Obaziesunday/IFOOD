@@ -167,7 +167,7 @@ class _Header extends StatelessWidget {
             width: double.infinity,
             padding: const EdgeInsets.all(14),
             decoration: BoxDecoration(
-              color: t.brightness == Brightness.dark ? t.colorScheme.surfaceContainer : const Color(0xFFE3EEFC),
+              color: t.brightness == Brightness.dark ? t.colorScheme.surfaceContainer : Ds.mint,
               borderRadius: BorderRadius.circular(Ds.rCard),
             ),
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -235,7 +235,7 @@ class _ReviewBanner extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
       child: SoftCard(
-        color: const Color(0xFFE3EEFC),
+        color: Ds.mint,
         onTap: () => _rate(context, pending.first),
         padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
         child: Row(children: [

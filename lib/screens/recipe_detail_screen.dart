@@ -108,54 +108,113 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
 
     return Scaffold(
       body: CustomScrollView(slivers: [
+        // Full-width photo with back / share and the SAVE (black) / SAVED (red) pill.
         SliverAppBar(
           pinned: true,
-          expandedHeight: 330,
-          actions: [
-            IconButton(
-              tooltip: context.tr('save'),
-              icon: Icon(lib.isSaved(r.id) ? Icons.favorite_rounded : Icons.favorite_border_rounded),
-              onPressed: () => _save(context, r.id),
-            ),
-            IconButton(
-              tooltip: context.tr('share'),
-              icon: const Icon(Icons.ios_share_rounded),
-              onPressed: () => SharePlus.instance.share(ShareParams(
-                text: context.tr('share_recipe_text', {'dish': r.localizedTitle(lang), 'country': country?.name ?? ''}),
-              )),
-            ),
-          ],
-          backgroundColor: Theme.of(context).colorScheme.surface,
-          flexibleSpace: FlexibleSpaceBar(
-            background: SafeArea(
-              bottom: false,
-              child: Padding(
-                padding: const EdgeInsets.fromLTRB(16, kToolbarHeight, 16, 8),
-                child: Container(
-                  decoration: BoxDecoration(borderRadius: BorderRadius.circular(Ds.rHero), boxShadow: Ds.shadow(context)),
-                  child: FoodImage(recipe: r, radius: Ds.rHero, emojiSize: 96),
-                ),
+          expandedHeight: 400,
+          backgroundColor: Ds.cream,
+          leading: Padding(
+            padding: const EdgeInsets.all(6),
+            child: CircleAvatar(
+              backgroundColor: Colors.white.withValues(alpha: 0.9),
+              child: IconButton(
+                tooltip: MaterialLocalizations.of(context).backButtonTooltip,
+                icon: const Icon(Icons.arrow_back_rounded, color: Ds.ink),
+                onPressed: () => Navigator.maybePop(context),
               ),
             ),
           ),
+          actions: [
+            Padding(
+              padding: const EdgeInsets.only(right: 8),
+              child: CircleAvatar(
+                backgroundColor: Colors.white.withValues(alpha: 0.9),
+                child: IconButton(
+                  tooltip: context.tr('share'),
+                  icon: const Icon(Icons.ios_share_rounded, color: Ds.ink),
+                  onPressed: () => SharePlus.instance.share(ShareParams(
+                    text: context.tr('share_recipe_text', {'dish': r.localizedTitle(lang), 'country': country?.name ?? ''}),
+                  )),
+                ),
+              ),
+            ),
+          ],
+          flexibleSpace: FlexibleSpaceBar(
+            background: Stack(fit: StackFit.expand, children: [
+              FoodImage(recipe: r, radius: 0, emojiSize: 120),
+              Positioned(
+                right: 18,
+                bottom: 18,
+                child: Material(
+                  color: lib.isSaved(r.id) ? Ds.red : Ds.ink,
+                  shape: const StadiumBorder(),
+                  child: InkWell(
+                    customBorder: const StadiumBorder(),
+                    onTap: () => _save(context, r.id),
+                    child: Padding(
+                      padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
+                      child: Row(mainAxisSize: MainAxisSize.min, children: [
+                        Icon(lib.isSaved(r.id) ? Icons.bookmark_rounded : Icons.bookmark_border_rounded, color: Colors.white, size: 20),
+                        const SizedBox(width: 10),
+                        Text(context.tr(lib.isSaved(r.id) ? 'saved' : 'save').toUpperCase(),
+                            style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, letterSpacing: 1.4)),
+                      ]),
+                    ),
+                  ),
+                ),
+              ),
+            ]),
+          ),
         ),
+        // Serif title · "author" line (country) · YIELD / TIME · description · tag pill · ingredients preview.
         SliverToBoxAdapter(
           child: Padding(
-            padding: const EdgeInsets.fromLTRB(20, 8, 20, 0),
+            padding: const EdgeInsets.fromLTRB(22, 22, 22, 0),
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Wrap(spacing: 8, runSpacing: 6, children: [
-                if (country != null) _Pill('${country.flagEmoji} ${country.localizedName(context.lang)}'),
-                if (r.isSignature) _Pill('★ ${context.tr('badge_signature')}'),
-                _Pill(context.tr(DishTab.of(r).l10nKey)),
-                if (r.isDrink) _Pill(r.isHot ? context.tr('hot') : context.tr('cold')),
-                if (r.isDrink && r.isAlcoholFree) _Pill(context.tr('alcohol_free')),
+              Text(r.localizedTitle(lang), style: Ds.serif(30, height: 1.15)),
+              const SizedBox(height: 10),
+              Text(
+                [
+                  if (country != null) '${country.flagEmoji} ${country.localizedName(context.lang)}',
+                  if (r.isSignature) context.tr('badge_signature'),
+                ].join(' · ').toUpperCase(),
+                style: const TextStyle(fontWeight: FontWeight.w700, letterSpacing: 1.6, fontSize: 14),
+              ),
+              const SizedBox(height: 18),
+              Row(children: [
+                _Meta(context.tr('yield').toUpperCase(), context.tr('n_servings', {'n': r.servings})),
+                const SizedBox(width: 36),
+                _Meta(context.tr('time').toUpperCase(), timeLabel(context, r.totalMin)),
               ]),
-              const SizedBox(height: 8),
-              Text(r.localizedTitle(lang), style: t.textTheme.headlineMedium?.copyWith(height: 1.1)),
-              if (r.description.isNotEmpty) ...[
-                const SizedBox(height: 6),
-                Text(r.description, style: t.textTheme.bodyLarge?.copyWith(color: Ds.grey)),
+              if ((r.description.isNotEmpty ? r.description : r.story).isNotEmpty) ...[
+                const SizedBox(height: 18),
+                Text(r.description.isNotEmpty ? r.description : r.story,
+                    maxLines: 3, overflow: TextOverflow.ellipsis, style: const TextStyle(color: Ds.grey, fontSize: 17, height: 1.55)),
               ],
+              const SizedBox(height: 16),
+              Wrap(spacing: 8, runSpacing: 8, children: [
+                _Tag(context.tr(DishTab.of(r).l10nKey)),
+                if (r.isDrink) _Tag(r.isHot ? context.tr('hot') : context.tr('cold')),
+                if (r.isDrink && r.isAlcoholFree) _Tag(context.tr('alcohol_free')),
+              ]),
+              const SizedBox(height: 22),
+              Text(context.tr('ingredients_preview'), style: const TextStyle(fontSize: 19, fontWeight: FontWeight.w700)),
+              const SizedBox(height: 10),
+              for (final i in r.ingredients.take(5))
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 10),
+                  child: Text.rich(TextSpan(children: [
+                    if (i.unit != 'to taste')
+                      TextSpan(
+                        text: '${formatNumber(i.amount * servings / r.servings)}${i.unit == 'piece' ? '' : ' ${i.unit}'}  ',
+                        style: const TextStyle(fontWeight: FontWeight.w700),
+                      ),
+                    TextSpan(text: i.localizedName(lang)),
+                    if (i.unit == 'to taste') TextSpan(text: ', ${context.tr('to_taste')}'),
+                  ]), style: const TextStyle(fontSize: 16)),
+                ),
+              if (r.ingredients.length > 5)
+                Text(context.tr('n_more_in_cook_mode', {'n': r.ingredients.length - 5}), style: const TextStyle(color: Ds.grey, fontSize: 14)),
             ]),
           ),
         ),
@@ -307,7 +366,7 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
               if (hasSwaps) ...[
                 const SizedBox(height: 12),
                 Card(
-                  color: t.brightness == Brightness.dark ? t.colorScheme.surfaceContainer : const Color(0xFFE3EEFC),
+                  color: t.brightness == Brightness.dark ? t.colorScheme.surfaceContainer : Ds.mint,
                   child: Padding(
                     padding: const EdgeInsets.fromLTRB(14, 8, 8, 10),
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -396,11 +455,16 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
       ]),
       bottomNavigationBar: SafeArea(
         child: Padding(
-          padding: const EdgeInsets.fromLTRB(16, 8, 16, 8),
-          child: FilledButton.icon(
+          padding: const EdgeInsets.fromLTRB(20, 8, 20, 10),
+          child: OutlinedButton(
+            style: OutlinedButton.styleFrom(
+              backgroundColor: Colors.white,
+              minimumSize: const Size.fromHeight(58),
+              side: const BorderSide(color: Ds.ink, width: 1.6),
+            ),
             onPressed: () => startCooking(context, r),
-            icon: const Icon(Icons.soup_kitchen_rounded),
-            label: Text(context.tr('start_cooking')),
+            child: Text(context.tr('start_cooking').toUpperCase(),
+                style: const TextStyle(letterSpacing: 2, fontWeight: FontWeight.w700, fontSize: 15, color: Ds.ink)),
           ),
         ),
       ),
@@ -445,17 +509,6 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
   }
 }
 
-class _Pill extends StatelessWidget {
-  const _Pill(this.text);
-  final String text;
-  @override
-  Widget build(BuildContext context) => Container(
-        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-        decoration: BoxDecoration(color: Ds.blue.withValues(alpha: 0.1), borderRadius: BorderRadius.circular(20)),
-        child: Text(text.toUpperCase(),
-            style: const TextStyle(color: Ds.blue, fontWeight: FontWeight.w700, fontSize: 10.5, letterSpacing: 0.8)),
-      );
-}
 
 class _Fact extends StatelessWidget {
   const _Fact(this.icon, this.text, {this.onTap});
@@ -662,4 +715,27 @@ class _StepRow extends StatelessWidget {
       ]),
     );
   }
+}
+
+class _Meta extends StatelessWidget {
+  const _Meta(this.label, this.value);
+  final String label, value;
+  @override
+  Widget build(BuildContext context) => Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Text(label, style: const TextStyle(color: Ds.grey, fontSize: 13, letterSpacing: 1.4, fontWeight: FontWeight.w600)),
+        const SizedBox(height: 4),
+        Text(value, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w600)),
+      ]);
+}
+
+/// Pale green tag pill ("Dessert").
+class _Tag extends StatelessWidget {
+  const _Tag(this.text);
+  final String text;
+  @override
+  Widget build(BuildContext context) => Container(
+        padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 9),
+        decoration: BoxDecoration(color: Ds.sage, borderRadius: BorderRadius.circular(30)),
+        child: Text(text, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600)),
+      );
 }

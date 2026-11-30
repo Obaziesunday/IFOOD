@@ -19,24 +19,27 @@ class AppTheme {
   /// now used only as accents on country cards and pages, never for the whole app.
   static ThemeData build({required Brightness brightness, Country? country}) {
     final dark = brightness == Brightness.dark;
-    final scheme = ColorScheme.fromSeed(seedColor: Ds.blue, brightness: brightness).copyWith(
-      primary: dark ? Ds.blueLight : Ds.blue,
-      onPrimary: Colors.white,
-      secondary: dark ? Ds.blueLight : Ds.navy,
-      onSecondary: Colors.white,
-      tertiary: Ds.blueLight,
-      surface: dark ? const Color(0xFF121A2B) : Ds.bg,
-      onSurface: dark ? const Color(0xFFEFF3FA) : Ds.navy,
-      onSurfaceVariant: dark ? const Color(0xFFA9B4C7) : Ds.grey,
-      surfaceContainerLowest: dark ? const Color(0xFF1B2539) : Colors.white,
-      surfaceContainerLow: dark ? const Color(0xFF222D44) : const Color(0xFFF0F5FC),
-      surfaceContainer: dark ? const Color(0xFF28344D) : const Color(0xFFE8EFF9),
-      outlineVariant: dark ? const Color(0xFF34415C) : Ds.line,
-      error: Ds.badgeRed,
+    final scheme = ColorScheme.fromSeed(seedColor: const Color(0xFF8A6A4A), brightness: brightness).copyWith(
+      primary: dark ? const Color(0xFFF5EDE1) : Ds.ink,
+      onPrimary: dark ? Ds.ink : Colors.white,
+      secondary: dark ? const Color(0xFFF5EDE1) : Ds.ink,
+      onSecondary: dark ? Ds.ink : Colors.white,
+      tertiary: Ds.red,
+      surface: dark ? const Color(0xFF15110E) : Ds.cream,
+      onSurface: dark ? const Color(0xFFF5EDE1) : Ds.ink,
+      onSurfaceVariant: dark ? const Color(0xFFB5A898) : Ds.grey,
+      surfaceContainerLowest: dark ? const Color(0xFF221C17) : Ds.creamDeep,
+      surfaceContainerLow: dark ? const Color(0xFF2A231D) : const Color(0xFFF8F1E6),
+      surfaceContainer: dark ? const Color(0xFF332A22) : const Color(0xFFEFE5D6),
+      outlineVariant: dark ? const Color(0xFF3D332A) : Ds.line,
+      error: Ds.red,
     );
     final base = ThemeData(useMaterial3: true, colorScheme: scheme, brightness: brightness, fontFamily: 'Inter');
     final tt = base.textTheme.apply(bodyColor: scheme.onSurface, displayColor: scheme.onSurface);
-    TextStyle? h(TextStyle? s, FontWeight w) => s?.copyWith(fontFamily: 'Poppins', fontWeight: w, letterSpacing: -0.3);
+    // Headings: bold editorial serif. Titles in lists and body: clean sans.
+    TextStyle? h(TextStyle? s, FontWeight w) =>
+        s?.copyWith(fontFamily: 'Playfair', fontWeight: w, fontVariations: [FontVariation('wght', w.value.toDouble())], letterSpacing: -0.2);
+    TextStyle? sans(TextStyle? s, FontWeight w) => s?.copyWith(fontFamily: 'Inter', fontWeight: w);
     final text = tt.copyWith(
       displayLarge: h(tt.displayLarge, FontWeight.w700),
       displayMedium: h(tt.displayMedium, FontWeight.w700),
@@ -45,8 +48,10 @@ class AppTheme {
       headlineMedium: h(tt.headlineMedium, FontWeight.w700),
       headlineSmall: h(tt.headlineSmall, FontWeight.w700),
       titleLarge: h(tt.titleLarge, FontWeight.w700),
-      titleMedium: h(tt.titleMedium, FontWeight.w600),
-      titleSmall: h(tt.titleSmall, FontWeight.w600),
+      titleMedium: sans(tt.titleMedium, FontWeight.w600),
+      titleSmall: sans(tt.titleSmall, FontWeight.w600),
+      bodyMedium: tt.bodyMedium?.copyWith(color: scheme.onSurface),
+      bodySmall: tt.bodySmall?.copyWith(color: scheme.onSurfaceVariant),
     );
     final pill = RoundedRectangleBorder(borderRadius: BorderRadius.circular(Ds.rPill));
     return base.copyWith(
@@ -68,30 +73,31 @@ class AppTheme {
         elevation: 0,
         scrolledUnderElevation: 0,
         centerTitle: false,
-        titleTextStyle: text.titleLarge?.copyWith(color: scheme.onSurface),
+        titleTextStyle: text.titleLarge?.copyWith(color: scheme.onSurface, fontSize: 22),
       ),
       cardTheme: CardThemeData(
         color: scheme.surfaceContainerLowest,
         surfaceTintColor: Colors.transparent,
-        elevation: dark ? 0 : 3,
-        shadowColor: Ds.navy.withValues(alpha: 0.18),
+        elevation: 0,
         margin: EdgeInsets.zero,
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(Ds.rCard)),
         clipBehavior: Clip.antiAlias,
       ),
       chipTheme: base.chipTheme.copyWith(
         shape: const StadiumBorder(),
-        side: BorderSide(color: scheme.outlineVariant),
-        backgroundColor: scheme.surfaceContainerLowest,
-        selectedColor: Ds.blue.withValues(alpha: dark ? 0.35 : 0.12),
-        checkmarkColor: dark ? Colors.white : Ds.blue,
+        side: BorderSide.none,
+        backgroundColor: dark ? scheme.surfaceContainer : Ds.sage,
+        selectedColor: dark ? const Color(0xFFF5EDE1) : Ds.ink,
+        secondarySelectedColor: Ds.ink,
+        checkmarkColor: dark ? Ds.ink : Colors.white,
         labelStyle: text.labelLarge?.copyWith(color: scheme.onSurface),
+        secondaryLabelStyle: text.labelLarge?.copyWith(color: Colors.white),
         padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 4),
       ),
       filledButtonTheme: FilledButtonThemeData(
         style: FilledButton.styleFrom(
-          backgroundColor: dark ? Ds.blue : Ds.navy,
-          foregroundColor: Colors.white,
+          backgroundColor: dark ? const Color(0xFFF5EDE1) : Ds.ink,
+          foregroundColor: dark ? Ds.ink : Colors.white,
           minimumSize: const Size(48, 52),
           shape: pill,
           textStyle: text.titleSmall?.copyWith(letterSpacing: 0.2),
@@ -99,23 +105,25 @@ class AppTheme {
       ),
       outlinedButtonTheme: OutlinedButtonThemeData(
         style: OutlinedButton.styleFrom(
-          backgroundColor: scheme.surfaceContainerLowest,
+          backgroundColor: dark ? Colors.transparent : Colors.white,
           foregroundColor: scheme.onSurface,
-          side: BorderSide(color: scheme.outlineVariant),
+          side: BorderSide(color: scheme.onSurface, width: 1.4),
           minimumSize: const Size(48, 52),
           shape: pill,
           textStyle: text.titleSmall,
         ),
       ),
       textButtonTheme: TextButtonThemeData(
-        style: TextButton.styleFrom(foregroundColor: dark ? Ds.blueLight : Ds.blue, shape: pill, textStyle: text.labelLarge),
+        style: TextButton.styleFrom(foregroundColor: dark ? const Color(0xFFF5EDE1) : Ds.red, shape: pill, textStyle: text.labelLarge?.copyWith(fontWeight: FontWeight.w700)),
       ),
       segmentedButtonTheme: SegmentedButtonThemeData(
         style: ButtonStyle(
           shape: WidgetStatePropertyAll(pill),
           backgroundColor: WidgetStateProperty.resolveWith(
-              (s) => s.contains(WidgetState.selected) ? Ds.blue.withValues(alpha: 0.14) : scheme.surfaceContainerLowest),
-          side: WidgetStatePropertyAll(BorderSide(color: scheme.outlineVariant)),
+              (s) => s.contains(WidgetState.selected) ? (dark ? const Color(0xFFF5EDE1) : Ds.ink) : scheme.surfaceContainerLowest),
+          foregroundColor: WidgetStateProperty.resolveWith(
+              (s) => s.contains(WidgetState.selected) ? (dark ? Ds.ink : Colors.white) : scheme.onSurface),
+          side: const WidgetStatePropertyAll(BorderSide.none),
         ),
       ),
       inputDecorationTheme: InputDecorationTheme(
@@ -124,14 +132,13 @@ class AppTheme {
         hintStyle: TextStyle(color: scheme.onSurfaceVariant),
         contentPadding: const EdgeInsets.symmetric(horizontal: 20, vertical: 15),
         border: OutlineInputBorder(borderRadius: BorderRadius.circular(Ds.rPill), borderSide: BorderSide.none),
-        enabledBorder: OutlineInputBorder(
-            borderRadius: BorderRadius.circular(Ds.rPill), borderSide: BorderSide(color: scheme.outlineVariant)),
+        enabledBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(Ds.rPill), borderSide: BorderSide.none),
         focusedBorder: OutlineInputBorder(
-            borderRadius: BorderRadius.circular(Ds.rPill), borderSide: const BorderSide(color: Ds.blue, width: 1.6)),
+            borderRadius: BorderRadius.circular(Ds.rPill), borderSide: BorderSide(color: scheme.onSurface, width: 1.4)),
       ),
-      progressIndicatorTheme: const ProgressIndicatorThemeData(color: Ds.blue),
+      progressIndicatorTheme: const ProgressIndicatorThemeData(color: Ds.ink),
       switchTheme: SwitchThemeData(
-        trackColor: WidgetStateProperty.resolveWith((s) => s.contains(WidgetState.selected) ? Ds.blue : null),
+        trackColor: WidgetStateProperty.resolveWith((s) => s.contains(WidgetState.selected) ? Ds.ink : null),
       ),
       navigationBarTheme: NavigationBarThemeData(
         backgroundColor: scheme.surfaceContainerLowest,
@@ -139,20 +146,20 @@ class AppTheme {
         labelTextStyle: WidgetStatePropertyAll(text.labelSmall?.copyWith(fontWeight: FontWeight.w600)),
       ),
       bottomSheetTheme: BottomSheetThemeData(
-        backgroundColor: dark ? const Color(0xFF121A2B) : Colors.white,
+        backgroundColor: dark ? const Color(0xFF15110E) : Ds.cream,
         surfaceTintColor: Colors.transparent,
         showDragHandle: true,
         shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(Ds.rHero + 4))),
       ),
       dialogTheme: DialogThemeData(
-        backgroundColor: dark ? const Color(0xFF1B2539) : Colors.white,
+        backgroundColor: dark ? const Color(0xFF221C17) : Ds.cream,
         surfaceTintColor: Colors.transparent,
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(Ds.rHero)),
       ),
       floatingActionButtonTheme: FloatingActionButtonThemeData(shape: pill),
       snackBarTheme: SnackBarThemeData(
         behavior: SnackBarBehavior.floating,
-        backgroundColor: Ds.navy,
+        backgroundColor: Ds.ink,
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
       ),
       dividerTheme: DividerThemeData(color: scheme.outlineVariant),

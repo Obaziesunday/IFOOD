@@ -163,7 +163,7 @@ class AllergySetupScreen extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.only(bottom: 12),
             child: SoftCard(
-              color: const Color(0xFFE3EEFC),
+              color: Ds.mint,
               child: Text(context.tr('guest_one_check'), style: Theme.of(context).textTheme.bodyMedium),
             ),
           ),

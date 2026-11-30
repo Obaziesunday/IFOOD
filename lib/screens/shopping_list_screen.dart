@@ -3,33 +3,54 @@ import 'package:provider/provider.dart';
 import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../core/design.dart';
 import '../core/l10n.dart';
+import '../models/recipe.dart';
 import '../core/units.dart';
 import '../services/shopping_service.dart';
+import '../state/content_provider.dart';
 import '../state/library_provider.dart';
+import '../widgets/food_image.dart';
 import '../state/planner_provider.dart';
 import '../state/settings_provider.dart';
 import 'planner_screen.dart';
 
-/// Merged weekly shopping list grouped by aisle, with check-off, quantity
-/// adjustment, cost estimate and sharing.
-class ShoppingListScreen extends StatelessWidget {
+/// "Your Grocery List": this week's planned dishes, each expandable to the lines it needs.
+/// Edit shows quantity / "I have this" controls; share sends the merged list.
+class ShoppingListScreen extends StatefulWidget {
   const ShoppingListScreen({super.key});
+  @override
+  State<ShoppingListScreen> createState() => _ShoppingListScreenState();
+}
+
+class _ShoppingListScreenState extends State<ShoppingListScreen> {
+  bool _edit = false;
+  final Set<String> _open = {};
 
   @override
   Widget build(BuildContext context) {
     final planner = context.watch<PlannerProvider>();
     final settings = context.watch<SettingsProvider>();
     final lib = context.watch<LibraryProvider>();
+    final content = context.read<ContentProvider>();
     final t = Theme.of(context);
     final loc = priceLocation(settings.location);
     final key = '${planner.meals.length}|${lib.myPantry.length}|${planner.multipliers}|${settings.autoSwap}';
+
 
     return FutureBuilder<ShoppingData>(
       key: ValueKey(key),
       future: loadShopping(context),
       builder: (ctx, snap) {
         final data = snap.data;
+        // One entry per planned dish (servings summed when planned more than once).
+        final dishes = <String, (Recipe?, int)>{};
+        for (final m in planner.meals) {
+          final r = content.cached(m.recipeId);
+          final prev = dishes[m.recipeId];
+          dishes[m.recipeId] = (r, (prev?.$2 ?? 0) + (m.servings ?? r?.servings ?? 2));
+        }
+        final lines = [for (final g in (data?.groups.values ?? const <List<ShoppingLine>>[])) ...g];
         String text() => ShoppingListBuilder.toText(
               data!.groups,
               title: '🛒 ${context.tr('shopping_list')} — IFOOD',
@@ -37,76 +58,181 @@ class ShoppingListScreen extends StatelessWidget {
               checked: planner.checked,
               multipliers: planner.multipliers,
             );
-        return Scaffold(
-          appBar: AppBar(
-            title: Text(context.tr('shopping_list')),
-            actions: [
-              if (data != null) ...[
-                IconButton(
-                  tooltip: context.tr('share_whatsapp'),
-                  icon: const Icon(Icons.chat_rounded),
-                  onPressed: () => launchUrl(
-                    Uri.parse('https://wa.me/?text=${Uri.encodeComponent(text())}'),
-                    mode: LaunchMode.externalApplication,
+        void share() => showModalBottomSheet(
+              context: context,
+              builder: (sheet) => SafeArea(
+                child: Column(mainAxisSize: MainAxisSize.min, children: [
+                  ListTile(
+                    leading: const Icon(Icons.ios_share_rounded),
+                    title: Text(context.tr('share')),
+                    onTap: () {
+                      Navigator.pop(sheet);
+                      SharePlus.instance.share(ShareParams(text: text()));
+                    },
                   ),
-                ),
-                IconButton(
-                  tooltip: context.tr('share'),
-                  icon: const Icon(Icons.ios_share_rounded),
-                  onPressed: () => SharePlus.instance.share(ShareParams(text: text())),
+                  ListTile(
+                    leading: const Icon(Icons.chat_rounded),
+                    title: Text(context.tr('share_whatsapp')),
+                    onTap: () {
+                      Navigator.pop(sheet);
+                      launchUrl(Uri.parse('https://wa.me/?text=${Uri.encodeComponent(text())}'), mode: LaunchMode.externalApplication);
+                    },
+                  ),
+                ]),
+              ),
+            );
+        return Scaffold(
+          backgroundColor: Ds.cream,
+          appBar: AppBar(
+            backgroundColor: Colors.white,
+            centerTitle: true,
+            title: Text(context.tr('your_grocery_list'), style: const TextStyle(fontFamily: 'Inter', fontSize: 19, fontWeight: FontWeight.w600, color: Ds.ink)),
+            actions: [
+              if (data != null && lines.isNotEmpty) ...[
+                IconButton(tooltip: context.tr('share'), icon: const Icon(Icons.ios_share_rounded), onPressed: share),
+                TextButton(
+                  onPressed: () => setState(() => _edit = !_edit),
+                  child: Text(context.tr(_edit ? 'done' : 'edit'), style: const TextStyle(color: Ds.ink, fontSize: 16)),
                 ),
               ],
             ],
           ),
           body: data == null
               ? const Center(child: CircularProgressIndicator())
-              : ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 32), children: [
-                  Card(
-                    child: ListTile(
-                      leading: const Icon(Icons.payments_outlined),
-                      title: Text(formatMoney(data.total, loc), style: t.textTheme.titleLarge),
-                      subtitle: Text(context.tr('cost_basis_$loc')),
-                    ),
-                  ),
-                  SwitchListTile(
-                    value: settings.autoSwap,
-                    onChanged: settings.setAutoSwap,
-                    title: Text(context.tr('auto_swap_list')),
-                  ),
-                  for (final e in data.groups.entries) ...[
-                    Padding(
-                      padding: const EdgeInsets.fromLTRB(4, 18, 4, 6),
-                      child: Text(context.tr('aisle_${e.key}'), style: t.textTheme.titleMedium),
-                    ),
-                    Card(
-                      child: Column(children: [
-                        for (final l in e.value)
-                          _LineTile(
-                            line: l,
-                            checked: planner.checked.contains(l.key),
-                            multiplier: planner.multipliers[l.key] ?? 1,
-                          ),
-                      ]),
-                    ),
-                  ],
-                  if (data.excluded.isNotEmpty)
-                    ExpansionTile(
-                      title: Text(context.tr('already_in_pantry', {'n': data.excluded.length})),
-                      children: [
-                        for (final l in data.excluded)
-                          ListTile(
-                            dense: true,
-                            title: Text(l.name),
-                            trailing: TextButton(
-                              onPressed: () => lib.togglePantry(l.key),
-                              child: Text(context.tr('add_back')),
-                            ),
-                          ),
+              : lines.isEmpty && data.excluded.isEmpty
+                  ? ListView(padding: const EdgeInsets.all(28), children: [
+                      const Icon(Icons.shopping_cart_outlined, size: 56, color: Ds.grey),
+                      const SizedBox(height: 12),
+                      Text(context.tr('grocery_empty'), textAlign: TextAlign.center, style: t.textTheme.bodyLarge),
+                      const SizedBox(height: 16),
+                      Center(
+                        child: FilledButton(
+                          onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const PlannerScreen())),
+                          child: Text(context.tr('nav_planner')),
+                        ),
+                      ),
+                    ])
+                  : ListView(padding: const EdgeInsets.fromLTRB(16, 12, 16, 32), children: [
+                      for (final e in dishes.entries) ...[
+                        _DishGroup(
+                          recipe: e.value.$1,
+                          servings: e.value.$2,
+                          open: _open.contains(e.key) || (_open.isEmpty && e.key == dishes.keys.first),
+                          onToggle: () => setState(() {
+                            if (_open.isEmpty) _open.add(dishes.keys.first);
+                            _open.contains(e.key) ? _open.remove(e.key) : _open.add(e.key);
+                            if (_open.isEmpty) _open.add('__none__');
+                          }),
+                          lines: [
+                            for (final l in lines)
+                              if (e.value.$1 != null && l.recipeTitles.contains(e.value.$1!.title)) l,
+                          ],
+                          edit: _edit,
+                        ),
+                        const SizedBox(height: 14),
                       ],
-                    ),
-                ]),
+                      // Estimated cost + swaps (unchanged features), in a cream card.
+                      Container(
+                        decoration: BoxDecoration(color: Ds.creamDeep, borderRadius: BorderRadius.circular(Ds.rCard)),
+                        child: Column(children: [
+                          ListTile(
+                            leading: const Icon(Icons.payments_outlined, color: Ds.ink),
+                            title: Text(formatMoney(data.total, loc), style: Ds.serif(22)),
+                            subtitle: Text(context.tr('cost_basis_$loc')),
+                          ),
+                          SwitchListTile(
+                            value: settings.autoSwap,
+                            onChanged: settings.setAutoSwap,
+                            title: Text(context.tr('auto_swap_list')),
+                          ),
+                        ]),
+                      ),
+                      if (data.excluded.isNotEmpty)
+                        ExpansionTile(
+                          title: Text(context.tr('already_in_pantry', {'n': data.excluded.length})),
+                          children: [
+                            for (final l in data.excluded)
+                              ListTile(
+                                dense: true,
+                                title: Text(l.name),
+                                trailing: TextButton(onPressed: () => lib.togglePantry(l.key), child: Text(context.tr('add_back'))),
+                              ),
+                          ],
+                        ),
+                    ]),
         );
       },
+    );
+  }
+}
+
+/// One planned dish: thumbnail, title, servings, chevron; expands to its grocery lines.
+class _DishGroup extends StatelessWidget {
+  const _DishGroup({required this.recipe, required this.servings, required this.open, required this.onToggle, required this.lines, required this.edit});
+  final Recipe? recipe;
+  final int servings;
+  final bool open;
+  final VoidCallback onToggle;
+  final List<ShoppingLine> lines;
+  final bool edit;
+
+  @override
+  Widget build(BuildContext context) {
+    final planner = context.watch<PlannerProvider>();
+    final r = recipe;
+    return Container(
+      clipBehavior: Clip.antiAlias,
+      decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(Ds.rCard)),
+      child: Column(children: [
+        Material(
+          color: Ds.creamDeep,
+          child: InkWell(
+            onTap: onToggle,
+            child: Padding(
+              padding: const EdgeInsets.all(14),
+              child: Row(children: [
+                if (r != null) FoodImage(recipe: r, width: 60, height: 60, radius: 12, emojiSize: 26),
+                const SizedBox(width: 14),
+                Expanded(
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Text(r?.localizedTitle(context.lang) ?? '…', style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w600)),
+                    const SizedBox(height: 3),
+                    Text(context.tr('n_servings', {'n': servings}), style: const TextStyle(color: Ds.grey, fontSize: 14.5)),
+                  ]),
+                ),
+                Icon(open ? Icons.keyboard_arrow_up_rounded : Icons.keyboard_arrow_down_rounded, color: Ds.ink),
+              ]),
+            ),
+          ),
+        ),
+        if (open)
+          for (var i = 0; i < lines.length; i++) ...[
+            if (i > 0) const Divider(height: 1, indent: 18, endIndent: 18),
+            edit
+                ? _LineTile(line: lines[i], checked: planner.checked.contains(lines[i].key), multiplier: planner.multipliers[lines[i].key] ?? 1)
+                : InkWell(
+                    onTap: () => planner.toggleChecked(lines[i].key),
+                    child: Padding(
+                      padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
+                      child: Row(children: [
+                        Expanded(
+                          child: Text(
+                            [lines[i].amountLabel(planner.multipliers[lines[i].key] ?? 1), lines[i].name, if (lines[i].swapNote != null) '(${lines[i].swapNote})']
+                                .where((x) => x.isNotEmpty)
+                                .join(' '),
+                            style: TextStyle(
+                              fontSize: 16,
+                              decoration: planner.checked.contains(lines[i].key) ? TextDecoration.lineThrough : null,
+                              color: planner.checked.contains(lines[i].key) ? Ds.grey : Ds.ink,
+                            ),
+                          ),
+                        ),
+                        if (planner.checked.contains(lines[i].key)) const Icon(Icons.check_rounded, color: Ds.grey, size: 20),
+                      ]),
+                    ),
+                  ),
+          ],
+      ]),
     );
   }
 }

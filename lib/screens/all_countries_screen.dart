@@ -3,7 +3,9 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../core/design.dart';
 import '../core/l10n.dart';
+import '../models/recipe.dart';
 import '../models/country.dart';
 import '../state/content_provider.dart';
 import 'home_screen.dart';
@@ -91,8 +93,22 @@ class _AllCountriesScreenState extends State<AllCountriesScreen> {
     final t = Theme.of(context);
     final total = context.read<ContentProvider>().countries.length;
     return Scaffold(
-      appBar: AppBar(automaticallyImplyLeading: !widget.asTab, title: Text(context.tr(widget.pickMode ? 'pick_a_country_title' : 'all_countries_title', {'n': total}))),
+      appBar: widget.asTab ? null : AppBar(title: Text(context.tr(widget.pickMode ? 'pick_a_country_title' : 'all_countries_title', {'n': total}))),
       body: CustomScrollView(controller: _scroll, slivers: [
+        if (widget.asTab)
+          SliverToBoxAdapter(
+            child: SafeArea(
+              bottom: false,
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(20, 16, 20, 8),
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(context.tr('countries_collections_title'), style: Ds.serif(30)),
+                  const SizedBox(height: 6),
+                  Text(context.tr('countries_collections_sub', {'n': total}), style: const TextStyle(color: Ds.grey, fontSize: 15.5)),
+                ]),
+              ),
+            ),
+          ),
         SliverToBoxAdapter(
           child: Padding(
             padding: const EdgeInsets.fromLTRB(16, 4, 16, 8),
@@ -153,6 +169,12 @@ class _AllCountriesScreenState extends State<AllCountriesScreen> {
                 return const Padding(padding: EdgeInsets.all(16), child: Center(child: CircularProgressIndicator()));
               }
               final c = _items[i];
+              if (!widget.pickMode) {
+                return Padding(
+                  padding: const EdgeInsets.only(bottom: 14),
+                  child: _CountryCollection(country: c, color: Ds.pastels[i % Ds.pastels.length]),
+                );
+              }
               return Card(
                 margin: const EdgeInsets.only(bottom: 8),
                 child: ListTile(
@@ -185,3 +207,19 @@ String countryDishLine(BuildContext context, Country c) => [
       context.tr('n_dishes', {'n': c.dishCount}),
       if (c.signatureDishName != null) context.tr('signature_colon', {'dish': c.signatureDishName!}),
     ].join(' • ');
+
+/// Pastel "collection" card for a country with up to 4 of its dishes.
+class _CountryCollection extends StatelessWidget {
+  const _CountryCollection({required this.country, required this.color});
+  final Country country;
+  final Color color;
+  @override
+  Widget build(BuildContext context) => FutureBuilder<List<Recipe>>(
+        future: context.read<ContentProvider>().countryDishes(country.id),
+        builder: (_, snap) => CollectionCard(
+          country: country,
+          dishes: (snap.data ?? const <Recipe>[]).where((r) => !r.isDrink).take(4).toList(),
+          color: color,
+        ),
+      );
+}

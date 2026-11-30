@@ -464,7 +464,7 @@ class _CookModeScreenState extends State<CookModeScreen> {
                 width: double.infinity,
                 height: 48,
                 child: FilledButton.icon(
-                  style: FilledButton.styleFrom(backgroundColor: const Color(0xFFE3EEFC), foregroundColor: const Color(0xFF1A2A4A)),
+                  style: FilledButton.styleFrom(backgroundColor: Ds.mint, foregroundColor: Ds.ink),
                   onPressed: () => showAskChefSheet(context, r),
                   icon: const IfeeIcon(pose: IfeePose.rescue, dimension: 34),
                   label: Text(context.tr('ask_chef_while_cooking')),

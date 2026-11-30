@@ -2,52 +2,64 @@ import 'package:flutter/material.dart';
 
 /// IFOOD design tokens — clean, soft, premium, calm.
 class Ds {
-  /// Brand: deep blue gradient #1E3A8A → #2563EB.
-  static const blueDeep = Color(0xFF1E3A8A);
-  static const blue = Color(0xFF2563EB);
-  static const blueLight = Color(0xFF60A5FA);
-  static const sky = Color(0xFFBFD3F5);
-  static const pillGrey = Color(0xFF374151);
+  // ---- Editorial cream design system (owner's screenshots).
+  static const cream = Color(0xFFFFF9F0); // page background
+  static const creamDeep = Color(0xFFF5EDE1); // pills, rows, search bar
+  static const ink = Color(0xFF111111); // text, active, black pills
+  static const red = Color(0xFFB3261E); // small uppercase labels, SAVED pill, "See all"
+  static const peach = Color(0xFFF4DCCB);
+  static const mint = Color(0xFFDCE7D8);
+  static const butter = Color(0xFFF6EBC2);
+  static const blush = Color(0xFFFBE4E6);
+  static const sage = Color(0xFFDCE8D6); // chips
+  static const pastels = [peach, mint, butter, blush];
 
-  /// Dark navy Home + bottom bar.
-  static const night = Color(0xFF0B1630);
-  static const nightCard = Color(0xFF14213F);
-  static const nightLine = Color(0x2EFFFFFF);
-  static const nightText = Color(0xFFB8C2D8);
-  static const orange = Color(0xFFFF9F43);
-  static const navy = Color(0xFF1A2A4A);
-  static const bg = Color(0xFFF5F8FC);
+  /// Accent (was blue): now ink black everywhere.
+  static const blueDeep = ink;
+  static const blue = ink;
+  static const blueLight = Color(0xFF3A3A3A);
+  static const sky = creamDeep;
+  static const navy = ink;
+  static const bg = cream;
   static const card = Colors.white;
-  static const grey = Color(0xFF8A94A6);
-  static const line = Color(0xFFE6ECF4);
-  static const badgeRed = Color(0xFFFF4D5E);
+  static const grey = Color(0xFF6B6B6B);
+  static const line = Color(0xFFE9DFD1);
+  static const badgeRed = red;
+  static const pillGrey = creamDeep;
+
+  // Former dark-Home tokens, now cream.
+  static const night = cream;
+  static const nightCard = creamDeep;
+  static const nightLine = line;
+  static const nightText = grey;
+  static const orange = red;
 
   static const rCard = 20.0;
   static const rHero = 24.0;
   static const rPill = 28.0;
 
-  static const blueGradient = LinearGradient(colors: [blueDeep, blue], begin: Alignment.topLeft, end: Alignment.bottomRight);
+  /// Solid black (no gradients in this design).
+  static const blueGradient = LinearGradient(colors: [ink, ink]);
 
-  static List<BoxShadow> shadow(BuildContext context) => Theme.of(context).brightness == Brightness.dark
-      ? const []
-      : [
-          BoxShadow(color: navy.withValues(alpha: 0.07), blurRadius: 24, offset: const Offset(0, 8)),
-          BoxShadow(color: navy.withValues(alpha: 0.03), blurRadius: 4, offset: const Offset(0, 1)),
-        ];
+  /// Serif heading style (Playfair Display).
+  static TextStyle serif(double size, {Color color = ink, FontWeight weight = FontWeight.w700, double height = 1.15}) => TextStyle(
+        fontFamily: 'Playfair',
+        fontSize: size,
+        color: color,
+        height: height,
+        fontWeight: weight,
+        fontVariations: [FontVariation('wght', weight.value.toDouble())],
+      );
 
-  /// Page background: light blue at the top fading to white.
+  /// Small red uppercase label: "RECIPE OF THE DAY".
+  static const redLabel = TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700, letterSpacing: 1.4, color: red);
+
+  static List<BoxShadow> shadow(BuildContext context) => const [];
+
+  /// Page background: plain cream.
   static BoxDecoration pageBackground(BuildContext context) {
     final dark = Theme.of(context).brightness == Brightness.dark;
-    return BoxDecoration(
-      gradient: LinearGradient(
-        begin: Alignment.topCenter,
-        end: Alignment.bottomCenter,
-        colors: dark
-            ? const [Color(0xFF1C2B47), Color(0xFF121A2B), Color(0xFF0E1422)]
-            : const [sky, Color(0xFFDCE9F6), bg, Colors.white],
-        stops: dark ? const [0, 0.35, 1] : const [0, 0.16, 0.42, 1],
-      ),
-    );
+    return BoxDecoration(color: dark ? const Color(0xFF15110E) : cream);
   }
 }
 
@@ -82,6 +94,7 @@ class SoftCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = color ?? Theme.of(context).colorScheme.surfaceContainerLowest;
+    // Cream rows / cards with soft rounded corners (no shadow).
     return Container(
       decoration: BoxDecoration(color: c, borderRadius: BorderRadius.circular(radius), boxShadow: Ds.shadow(context)),
       child: Material(
