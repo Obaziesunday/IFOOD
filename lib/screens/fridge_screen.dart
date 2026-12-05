@@ -92,14 +92,15 @@ class _FridgeScreenState extends State<FridgeScreen> {
         _detecting = true;
         _detected = const [];
       });
-      final found = await vision.detectIngredients(bytes);
+      // Never spin forever: after 40 s fall back to ticking items by hand.
+      final found = await vision.detectIngredients(bytes).timeout(const Duration(seconds: 40), onTimeout: () => null);
       if (!mounted) return;
       setState(() {
         _detecting = false;
         _detected = (found ?? const []).where((d) => !_inv.has(d.name)).toList();
         _keep
           ..clear()
-          ..addAll(_detected.where((d) => d.confidence >= 0.5).map((d) => d.name));
+          ..addAll(_detected.where((d) => d.confidence >= 0.15).map((d) => d.name));
         if (found == null || _detected.isEmpty) _manual = true;
       });
       _inv.logScan(source == ImageSource.camera ? 'camera' : 'gallery', [for (final d in found ?? const <DetectedIngredient>[]) d.name]);

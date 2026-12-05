@@ -19,10 +19,18 @@ Future<void> openIncomingLink(NavigatorState nav, Uri uri) async {
   if (!ctx.mounted || q.isEmpty) return;
   Map<String, dynamic>? data(String k) => q[k] == null ? null : decodeLinkData(q[k]!);
 
-  if (data('approve') case final d?) {
-    nav.push(MaterialPageRoute(builder: (_) => MumApprovalScreen(recipe: FamilyRecipe.fromShareJson(d))));
-  } else if (data('family') case final d?) {
-    nav.push(MaterialPageRoute(builder: (_) => FamilyRecipeViewScreen(recipe: FamilyRecipe.fromShareJson(d))));
+  FamilyRecipe? recipe(Map<String, dynamic> d) {
+    try {
+      return FamilyRecipe.fromShareJson(d);
+    } catch (_) {
+      return null;
+    }
+  }
+
+  if (data('approve') case final d? when recipe(d) != null) {
+    nav.push(MaterialPageRoute(builder: (_) => MumApprovalScreen(recipe: recipe(d)!)));
+  } else if (data('family') case final d? when recipe(d) != null) {
+    nav.push(MaterialPageRoute(builder: (_) => FamilyRecipeViewScreen(recipe: recipe(d)!)));
   } else if (data('passport') case final d?) {
     nav.push(MaterialPageRoute(builder: (_) => PassportViewScreen(data: d)));
   } else if (q['approved'] != null || q['changes'] != null) {

@@ -54,7 +54,7 @@ class _CookFinishScreenState extends State<CookFinishScreen> {
           Text(context.tr('you_did_it'), textAlign: TextAlign.center, style: t.textTheme.displaySmall),
           const SizedBox(height: 6),
           Text(
-            context.tr('you_cooked', {'dish': widget.recipe.localizedTitle(context.lang), 'n': mins}),
+            context.tr('you_cooked', {'dish': widget.recipe.localizedTitle(context.lang), 'n': mins < 1 ? 1 : mins}),
             textAlign: TextAlign.center,
             style: t.textTheme.bodyLarge,
           ),

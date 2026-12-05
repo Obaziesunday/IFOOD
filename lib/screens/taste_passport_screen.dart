@@ -410,7 +410,13 @@ class PassportViewScreen extends StatelessWidget {
   final Map<String, dynamic> data;
   @override
   Widget build(BuildContext context) {
-    final recipes = (data['r'] as List? ?? const []).whereType<Map>().map(FamilyRecipe.fromShareJson).toList();
+    // Links come from outside the app: read every field defensively so a damaged link never crashes.
+    List<dynamic> list(Object? v) => v is List ? v : const [];
+    int count(Object? v) => v is num ? v.toInt() : (v is List ? v.length : int.tryParse('${v ?? ''}') ?? 0);
+    final recipes = <FamilyRecipe>[
+      for (final m in list(data['r']).whereType<Map>()) ?_tryRecipe(m),
+    ];
+    final dnaRaw = data['d'];
     final name = '${data['n'] ?? ''}';
     return Scaffold(
       backgroundColor: Ds.cream,
@@ -419,12 +425,12 @@ class PassportViewScreen extends StatelessWidget {
         Text(name.isEmpty ? context.tr('tp_someone') : context.tr('tp_passport_of', {'name': name}), style: Ds.serif(28)),
         const SizedBox(height: 14),
         PassportBody(
-          dna: TasteDna.fromJson(data['d'] as Map? ?? const {}),
-          cooks: (data['c'] as num?)?.toInt() ?? 0,
-          countries: (data['k'] as List? ?? const []).map((e) => '$e').toList(),
-          grandma: (data['g'] as num?)?.toInt() ?? 0,
-          verified: (data['v'] as num?)?.toInt() ?? 0,
-          shops: (data['s'] as List? ?? const []).map((e) => '$e').toList(),
+          dna: _tryDna(dnaRaw),
+          cooks: count(data['c']),
+          countries: list(data['k']).map((e) => '$e').toList(),
+          grandma: count(data['g']),
+          verified: count(data['v']),
+          shops: list(data['s']).map((e) => '$e').toList(),
         ),
         if (recipes.isNotEmpty) ...[
           const SizedBox(height: 18),
@@ -434,6 +440,22 @@ class PassportViewScreen extends StatelessWidget {
         ],
       ]),
     );
+  }
+}
+
+FamilyRecipe? _tryRecipe(Map m) {
+  try {
+    return FamilyRecipe.fromShareJson(Map<String, dynamic>.from(m));
+  } catch (_) {
+    return null;
+  }
+}
+
+TasteDna _tryDna(Object? v) {
+  try {
+    return TasteDna.fromJson(v is Map ? Map<String, dynamic>.from(v) : const {});
+  } catch (_) {
+    return TasteDna.fromJson(const {});
   }
 }
 

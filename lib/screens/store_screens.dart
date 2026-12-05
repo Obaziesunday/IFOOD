@@ -274,7 +274,7 @@ class StockBadge extends StatelessWidget {
     final inv = inventory;
     final status = inv?.status(DateTime.now()) ?? StockStatus.unknown;
     final (bg, text) = switch (status) {
-      StockStatus.inStock => (Ds.mint, context.tr('st_in_stock', {'ago': agoLabel(context, inv!.lastConfirmedAt!), 'n': inv.confirmCount})),
+      StockStatus.inStock => (Ds.mint, context.tr(inv!.confirmCount == 1 ? 'st_in_stock_1' : 'st_in_stock', {'ago': agoLabel(context, inv.lastConfirmedAt!), 'n': inv.confirmCount})),
       StockStatus.soldOut => (Ds.blush, context.tr('st_sold_out', {'ago': agoLabel(context, inv!.lastConfirmedAt!)})),
       StockStatus.stale => (Ds.butter, context.tr('st_last_seen', {'ago': agoLabel(context, inv!.lastConfirmedAt!)})),
       StockStatus.unknown => (Ds.creamDeep, context.tr('st_no_data_yet')),
@@ -309,7 +309,7 @@ class StoreCard extends StatelessWidget {
               const SizedBox(height: 2),
               Text(store.address, style: const TextStyle(color: Ds.grey, fontSize: 13)),
               if (distance != null)
-                Text(context.tr('st_km_from', {'km': distance!.toStringAsFixed(1), 'city': stores.city}), style: const TextStyle(color: Ds.grey, fontSize: 12.5)),
+                Text(context.tr('st_km_from', {'km': kmText(store, distance!), 'city': stores.city}), style: const TextStyle(color: Ds.grey, fontSize: 12.5)),
             ]),
           ),
           IconButton(
@@ -444,7 +444,7 @@ class _StoreDetailScreenState extends State<StoreDetailScreen> {
         const SizedBox(height: 8),
         Text(s.address, style: const TextStyle(fontSize: 15)),
         if (stores.distanceTo(s) != null)
-          Text(context.tr('st_km_from', {'km': stores.distanceTo(s)!.toStringAsFixed(1), 'city': stores.city}), style: const TextStyle(color: Ds.grey)),
+          Text(context.tr('st_km_from', {'km': kmText(s, stores.distanceTo(s)!), 'city': stores.city}), style: const TextStyle(color: Ds.grey)),
         const SizedBox(height: 12),
         Wrap(spacing: 8, runSpacing: 8, children: [
           OutlinedButton.icon(
@@ -630,7 +630,7 @@ class WhereToBuySection extends StatelessWidget {
               contentPadding: EdgeInsets.zero,
               leading: const CircleAvatar(backgroundColor: Ds.creamDeep, child: Icon(Icons.storefront_rounded, color: Ds.ink)),
               title: Text(s.name, style: const TextStyle(fontWeight: FontWeight.w600)),
-              subtitle: Text([s.area, if (stores.distanceTo(s) != null) '${stores.distanceTo(s)!.toStringAsFixed(1)} km'].where((x) => x.isNotEmpty).join(' · ')),
+              subtitle: Text([s.area, if (stores.distanceTo(s) != null) '${kmText(s, stores.distanceTo(s)!)} km'].where((x) => x.isNotEmpty).join(' · ')),
               trailing: const Icon(Icons.chevron_right_rounded),
               onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => StoreDetailScreen(store: s, ingredient: items.first))),
             ),
@@ -643,3 +643,6 @@ class WhereToBuySection extends StatelessWidget {
     );
   }
 }
+
+/// "5.2" for shops with an exact map pin; "~5" when only the area is known (no false precision).
+String kmText(Store s, double km) => s.lat == null || s.lng == null ? '~${km.round()}' : km.toStringAsFixed(1);

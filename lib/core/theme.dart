@@ -90,7 +90,10 @@ class AppTheme {
         selectedColor: dark ? const Color(0xFFF5EDE1) : Ds.ink,
         secondarySelectedColor: Ds.ink,
         checkmarkColor: dark ? Ds.ink : Colors.white,
-        labelStyle: text.labelLarge?.copyWith(color: scheme.onSurface),
+        // Selected chips (Filter and Choice) are filled dark, so their text flips to light.
+        labelStyle: text.labelLarge?.copyWith(
+          color: WidgetStateColor.resolveWith((s) => s.contains(WidgetState.selected) ? (dark ? Ds.ink : Colors.white) : scheme.onSurface),
+        ),
         secondaryLabelStyle: text.labelLarge?.copyWith(color: Colors.white),
         padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 4),
       ),

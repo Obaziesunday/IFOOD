@@ -102,7 +102,7 @@ Future<void> startCooking(BuildContext context, Recipe r) async {
           Text(ctx.tr('choose_mode'), style: Theme.of(ctx).textTheme.titleLarge),
           const SizedBox(height: 14),
           _ModeTile(
-            emoji: '🧑‍🍳',
+            emoji: '🍳',
             title: ctx.tr('beginner_mode'),
             body: ctx.tr('beginner_mode_desc'),
             selected: !settings.chefMode,
