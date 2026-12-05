@@ -61,7 +61,7 @@ class FamilyIngredientRow extends StatelessWidget {
         child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
           SizedBox(
             width: 104,
-            child: Text('${i.isEstimated ? '~' : ''}${fmtAmount(i.amount)} ${i.unit}',
+            child: Text('${i.isEstimated ? '~' : ''}${fmtAmount(i.amount)} ${unitLabel(i.unit, i.amount)}',
                 style: const TextStyle(fontWeight: FontWeight.w700, color: Ds.ink, fontSize: 15)),
           ),
           Expanded(
@@ -160,4 +160,11 @@ class FamilyRecipeBody extends StatelessWidget {
         Text(context.tr('gm_method'), style: Ds.serif(22)),
         for (final s in recipe.steps) FamilyStepRow(step: s),
       ]);
+}
+
+/// "cup" → "cups" when the amount is more than one (English units only).
+String unitLabel(String unit, double amount) {
+  if (amount <= 1 || unit.isEmpty) return unit;
+  const plural = {'cup': 'cups', 'piece': 'pieces', 'cooking spoon': 'cooking spoons', 'handful': 'handfuls', 'cube': 'cubes', 'clove': 'cloves', 'pinch': 'pinches', 'bunch': 'bunches', 'tin': 'tins', 'cupful': 'cupfuls', 'leaf': 'leaves', 'bulb': 'bulbs', 'wrap': 'wraps', 'sachet': 'sachets', 'bag': 'bags', 'can': 'cans'};
+  return plural[unit] ?? unit;
 }
