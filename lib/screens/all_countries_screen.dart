@@ -218,11 +218,23 @@ class _CountryCollection extends StatelessWidget {
         future: context.read<ContentProvider>().countryDishes(country.id),
         builder: (_, snap) => CollectionCard(
           country: country,
-          dishes: [
-            ...(snap.data ?? const <Recipe>[]).where((r) => !r.isDrink && r.imageUrl.isNotEmpty),
-            ...(snap.data ?? const <Recipe>[]).where((r) => !r.isDrink && r.imageUrl.isEmpty),
-          ].take(4).toList(),
+          dishes: _cardDishes(snap.data ?? const <Recipe>[]),
           color: color,
         ),
       );
+
+  /// The country's showcase dishes first (when they have a photo), then any other dishes with photos.
+  List<Recipe> _cardDishes(List<Recipe> all) {
+    final food = all.where((r) => !r.isDrink).toList();
+    final byId = {for (final r in food) r.id: r};
+    final picked = <Recipe>[
+      for (final id in country.showcase)
+        if (byId[id] case final r? when r.imageUrl.isNotEmpty) r,
+    ];
+    for (final r in [...food.where((r) => r.imageUrl.isNotEmpty), ...food.where((r) => r.imageUrl.isEmpty)]) {
+      if (picked.length >= 4) break;
+      if (!picked.contains(r)) picked.add(r);
+    }
+    return picked.take(4).toList();
+  }
 }

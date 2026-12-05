@@ -15,12 +15,12 @@ import match_photos as m
 
 def main():
     load = lambda f: json.load(open(os.path.join(HERE, f))) if os.path.exists(os.path.join(HERE, f)) else {}
-    pex, com = load('candidates_pexels.json'), load('candidates_commons.json')
+    pex, com = load('candidates_openverse.json'), load('candidates_commons.json')
+    photos = json.load(open(m.D('assets/data/photos.json')))  # keep every existing photo unless replaced
     manifest = load('review/manifest.json')
     decisions = {}
     for f in sorted(glob.glob(os.path.join(HERE, 'review', 'decisions', '*.json'))):
         decisions.update(json.load(open(f)))
-    photos = {}
     for did, dec in decisions.items():
         n = dec.get('pick')
         if not n:
@@ -28,10 +28,10 @@ def main():
         tile = next((t for t in manifest.get(did, {}).get('tiles', []) if t['n'] == n), None)
         if not tile:
             continue
-        if tile['source'] == 'pexels':
+        if tile['source'] == 'openverse':
             p = next((x for x in pex.get(did, []) if x['id'] == tile['ref']), None)
             if p:
-                photos[did] = {'url': p['url'], 'page': p['page'], 'file': p['page'], 'artist': p['photographer'], 'license': 'Pexels License'}
+                photos[did] = {'url': p['url'], 'page': p['landing'], 'file': p['landing'], 'artist': p['creator'], 'license': p['license'], 'site': p['provider'].title()}
         else:
             c = next((x for x in com.get(did, []) if x['file'] == tile['ref']), None)
             if c:
@@ -39,7 +39,7 @@ def main():
                 url = c['original'].replace('/commons/', '/commons/thumb/', 1) + '/960px-' + last if c['width'] > 960 else c['original']
                 photos[did] = {'url': url, 'page': '', 'file': c['filePage'], 'artist': c['artist'], 'license': c['license']}
     json.dump(photos, open(m.D('assets/data/photos.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
-    print(f'photos.json: {len(photos)} approved photos ({sum(1 for v in photos.values() if v["license"] == "Pexels License")} Pexels)')
+    print(f'photos.json: {len(photos)} photos ({sum(1 for v in photos.values() if v.get("site"))} from Openverse)')
 
 
 if __name__ == '__main__':

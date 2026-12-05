@@ -61,8 +61,8 @@ class LocalContentRepository extends ContentRepository {
     m['imageUrl'] = ph['url'];
     final who = '${ph['artist'] ?? ''}'.trim();
     final lic = '${ph['license'] ?? ''}';
-    final site = lic.startsWith('Pexels') ? 'Pexels' : 'Wikimedia Commons';
-    m['imageCredit'] = [if (who.isNotEmpty) who, if (!lic.startsWith('Pexels')) lic, site].where((x) => x.isNotEmpty).join(' · ');
+    final site = '${ph['site'] ?? ''}'.isNotEmpty ? '${ph['site']}' : 'Wikimedia Commons';
+    m['imageCredit'] = [if (who.isNotEmpty) who, lic, site].where((x) => x.isNotEmpty).join(' · ');
     m['imageSource'] = ph['file'] ?? ph['page'] ?? '';
   }
 

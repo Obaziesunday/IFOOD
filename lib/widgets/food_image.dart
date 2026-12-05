@@ -31,6 +31,8 @@ class FoodImage extends StatelessWidget {
         ? fallback
         : Image.network(
             url,
+            // Photo hosts without CORS headers still show (as a plain <img>) on the web.
+            webHtmlElementStrategy: WebHtmlElementStrategy.fallback,
             fit: BoxFit.cover,
             width: width ?? double.infinity,
             height: height ?? double.infinity,

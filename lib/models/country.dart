@@ -41,6 +41,7 @@ class Country {
     this.dishCount = 0,
     this.signatureDishId,
     this.signatureDishName,
+    this.showcase = const [],
   });
 
   final String id;
@@ -75,6 +76,9 @@ class Country {
   final String? signatureDishId;
   final String? signatureDishName;
 
+  /// The 4 dishes shown on this country's collection card (best first).
+  final List<String> showcase;
+
   String localizedName(String lang) => nameTranslations[lang] ?? name;
 
   static Color _hex(String? v, Color fallback) {
@@ -106,5 +110,6 @@ class Country {
         dishCount: (j['dishCount'] as num?)?.toInt() ?? 0,
         signatureDishId: j['signatureDishId'] as String?,
         signatureDishName: j['signatureDishName'] as String?,
+        showcase: [for (final x in (j['showcase'] as List? ?? const [])) '$x'],
       );
 }

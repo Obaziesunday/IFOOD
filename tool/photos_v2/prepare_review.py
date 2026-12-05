@@ -20,6 +20,7 @@ from PIL import Image, ImageDraw, ImageFont
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..'))
 import match_photos as m
+import gather_openverse as gov
 
 REV = os.path.join(HERE, 'review')
 SHEETS = os.path.join(REV, 'sheets')
@@ -29,7 +30,7 @@ UA = {'User-Agent': 'IFOOD-photo-tool/1.0 (review thumbnails)'}
 def fetch(url):
     for i in range(6):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={**UA, **(gov.auth() if 'openverse' in url else {})}), timeout=30) as r:
                 return Image.open(io.BytesIO(r.read())).convert('RGB')
         except urllib.error.HTTPError as e:
             if e.code in (404, 400, 403):
@@ -81,15 +82,15 @@ def sheet(tiles, path):
 
 def prepare(d, pex, com):
     did, cid, name, aliases = d
-    cands = [('pexels', p) for p in (pex.get(did) or [])[:4]] + [('commons', c) for c in (com.get(did) or [])[:4]]
+    cands = [('openverse', p) for p in (pex.get(did) or [])[:8]]
     tiles, meta = [], []
     for src, c in cands:
         img = fetch(c['thumb'])
         if img is None or not ok(img):
             continue
         tiles.append(img)
-        meta.append({'n': len(tiles), 'source': src, 'ref': c.get('id') or c.get('file'), 'alt': c.get('alt', '')})
-        if len(tiles) == 6:
+        meta.append({'n': len(tiles), 'source': src, 'ref': c.get('id') or c.get('file'), 'alt': c.get('alt') or (c.get('title', '') + ' | ' + ', '.join(c.get('tags', [])))})
+        if len(tiles) == 9:
             break
     if tiles:
         sheet(tiles, os.path.join(SHEETS, f'{did}.jpg'))
@@ -100,12 +101,12 @@ def main():
     os.makedirs(SHEETS, exist_ok=True)
     items, countries = m.dishes()
     load = lambda f: json.load(open(os.path.join(HERE, f))) if os.path.exists(os.path.join(HERE, f)) else {}
-    pex, com = load('candidates_pexels.json'), load('candidates_commons.json')
+    pex, com = load('candidates_openverse.json'), {}
     man_path = os.path.join(REV, 'manifest.json')
     manifest = json.load(open(man_path)) if os.path.exists(man_path) else {}
     todo = [d for d in items if d[0] not in manifest and (pex.get(d[0]) or com.get(d[0]))]
     print(f'{len(todo)} dishes to prepare', flush=True)
-    with ThreadPoolExecutor(3) as ex:
+    with ThreadPoolExecutor(4) as ex:
         for n, (did, name, cid, meta) in enumerate(ex.map(lambda d: prepare(d, pex, com), todo)):
             manifest[did] = {'dish': name, 'country': countries.get(cid, {}).get('name', cid), 'tiles': meta}
             if n % 50 == 0:
