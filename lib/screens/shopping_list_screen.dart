@@ -99,7 +99,7 @@ class _ShoppingListScreenState extends State<ShoppingListScreen> {
           ),
           body: data == null
               ? const Center(child: CircularProgressIndicator())
-              : lines.isEmpty && data.excluded.isEmpty
+              : lines.isEmpty && data.excluded.isEmpty && planner.extras.isEmpty
                   ? ListView(padding: const EdgeInsets.all(28), children: [
                       const Icon(Icons.shopping_cart_outlined, size: 56, color: Ds.grey),
                       const SizedBox(height: 12),
@@ -128,6 +128,16 @@ class _ShoppingListScreenState extends State<ShoppingListScreen> {
                               if (e.value.$1 != null && l.recipeTitles.contains(e.value.$1!.title)) l,
                           ],
                           edit: _edit,
+                        ),
+                        const SizedBox(height: 14),
+                      ],
+                      if (planner.extras.isNotEmpty) ...[
+                        _ExtrasGroup(
+                          extras: [
+                            for (final x in planner.extras)
+                              // Already on a planned dish's list → not shown twice.
+                              if (!lines.any((l) => l.name.toLowerCase() == '${x['name']}'.toLowerCase())) x,
+                          ],
                         ),
                         const SizedBox(height: 14),
                       ],
@@ -278,6 +288,44 @@ class _LineTile extends StatelessWidget {
           onSelected: (_) => context.read<LibraryProvider>().togglePantry(line.key),
           itemBuilder: (_) => [PopupMenuItem(value: 'have', child: Text(context.tr('i_have_this')))],
         ),
+      ]),
+    );
+  }
+}
+
+
+/// Items added from Fridge-to-Plate ("Add missing to shopping list").
+class _ExtrasGroup extends StatelessWidget {
+  const _ExtrasGroup({required this.extras});
+  final List<Map<String, dynamic>> extras;
+  @override
+  Widget build(BuildContext context) {
+    final planner = context.watch<PlannerProvider>();
+    String amt(Map x) {
+      final a = (x['amount'] as num?)?.toDouble() ?? 0;
+      final n = a == a.roundToDouble() ? '${a.toInt()}' : a.toStringAsFixed(1);
+      return a > 0 ? '$n ${x['unit'] ?? ''}'.trim() : '';
+    }
+    return Container(
+      decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(Ds.rCard)),
+      padding: const EdgeInsets.fromLTRB(16, 14, 8, 6),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Text(context.tr('extra_items'), style: Ds.serif(19)),
+        for (final x in extras)
+          ListTile(
+            dense: true,
+            contentPadding: EdgeInsets.zero,
+            onTap: () => planner.toggleChecked('extra:${x['name']}'),
+            leading: Icon(planner.checked.contains('extra:${x['name']}') ? Icons.check_circle_rounded : Icons.radio_button_unchecked, color: Ds.ink),
+            title: Text([amt(x), '${x['name']}'].where((e) => e.isNotEmpty).join(' '),
+                style: TextStyle(decoration: planner.checked.contains('extra:${x['name']}') ? TextDecoration.lineThrough : null)),
+            subtitle: '${x['from'] ?? ''}'.isEmpty ? null : Text('${x['from']}'),
+            trailing: IconButton(
+              tooltip: context.tr('remove'),
+              icon: const Icon(Icons.close_rounded, size: 20),
+              onPressed: () => planner.removeExtra('${x['name']}'),
+            ),
+          ),
       ]),
     );
   }

@@ -23,6 +23,11 @@ import '../widgets/recipe_card.dart';
 import '../widgets/sheets.dart';
 import '../widgets/video_player.dart';
 import 'allergy_screen.dart';
+import 'fridge_screen.dart' show FridgeBanner;
+import 'store_screens.dart' show WhereToBuySection;
+import '../models/taste_dna.dart';
+import '../state/v23_providers.dart';
+import '../widgets/adaptive_widgets.dart';
 import 'cook_mode_screen.dart';
 import 'login_screen.dart';
 
@@ -89,8 +94,13 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
     if (_missing) {
       return Scaffold(appBar: AppBar(), body: Center(child: Text(context.tr('recipe_not_found'))));
     }
-    final r = _r;
-    if (r == null) return const Scaffold(body: Center(child: CircularProgressIndicator()));
+    final base = _r;
+    if (base == null) return const Scaffold(body: Center(child: CircularProgressIndicator()));
+    // Adaptive Cook: show "Your Version" (Taste DNA) unless the cook picked Original.
+    final dnaP = context.watch<TasteDnaProvider>();
+    final mine = base.isDrink ? base : personalise(base, dnaP.dna, insight: dnaP.insight(base.id));
+    final diff = personalDiff(base, mine);
+    final r = dnaP.yourVersion ? mine : base;
     final t = Theme.of(context);
     final content = context.watch<ContentProvider>();
     final settings = context.watch<SettingsProvider>();
@@ -213,6 +223,9 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
                 if (r.isDrink) _Tag(r.isHot ? context.tr('hot') : context.tr('cold')),
                 if (r.isDrink && r.isAlcoholFree) _Tag(context.tr('alcohol_free')),
               ]),
+              CooksSay(recipeId: r.id),
+              if (!r.isDrink) YourVersionToggle(diff: diff),
+              FridgeBanner(recipe: r),
               const SizedBox(height: 22),
               Text(context.tr('ingredients_preview'), style: const TextStyle(fontSize: 19, fontWeight: FontWeight.w700)),
               const SizedBox(height: 10),
@@ -272,7 +285,7 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
               const SizedBox(height: 16),
               // Cook This · Allergy Check · Save
               FilledButton.icon(
-                onPressed: () => startCooking(context, r),
+                onPressed: () => startCooking(context, base),
                 icon: const Icon(Icons.play_arrow_rounded),
                 label: Text(context.tr(r.isSignature ? 'cook_this_signature' : 'cook_this')),
               ),
@@ -420,6 +433,7 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
                   original: swapOn && ing.pantryId != null ? _pantry[ing.pantryId] : null,
                   location: swapLoc,
                 ),
+              WhereToBuySection(recipe: r),
             ]),
           ),
         ),
@@ -478,7 +492,7 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
               minimumSize: const Size.fromHeight(58),
               side: const BorderSide(color: Ds.ink, width: 1.6),
             ),
-            onPressed: () => startCooking(context, r),
+            onPressed: () => startCooking(context, base),
             child: Text(context.tr('start_cooking').toUpperCase(),
                 style: const TextStyle(letterSpacing: 2, fontWeight: FontWeight.w700, fontSize: 15, color: Ds.ink)),
           ),

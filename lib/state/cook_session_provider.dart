@@ -8,6 +8,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../models/plan.dart';
 import '../models/recipe.dart';
 import '../services/firebase_bootstrap.dart';
+import 'v23_providers.dart' show CookTelemetry;
 
 enum TimerStatus { idle, running, paused, done }
 
@@ -90,6 +91,16 @@ class CookSessionProvider extends ChangeNotifier {
   CookSessionRecord? record;
   String? uid;
 
+  /// Silent telemetry for Adaptive Cook (F15). Never shown; used to learn confusing steps.
+  final List<CookTelemetry> telemetry = [];
+  final Map<int, DateTime> _pausedAt = {};
+
+  void _log(String type, int step, {int? value, String? detail}) =>
+      telemetry.add(CookTelemetry(type, step, now, value: value, detail: detail));
+
+  /// The cook used something else instead of an ingredient.
+  void logSwap(String detail) => _log('ingredient_swapped', stepIndex, detail: detail);
+
   Stream<CookEvent> get events => _events.stream;
   bool get active => recipe != null && !finished;
   DateTime get now => _clock();
@@ -111,6 +122,8 @@ class CookSessionProvider extends ChangeNotifier {
     chefMode = chef;
     finished = false;
     timers.clear();
+    telemetry.clear();
+    _pausedAt.clear();
     record = CookSessionRecord(
       id: '${r.id}-${now.millisecondsSinceEpoch}',
       recipeId: r.id,
@@ -149,7 +162,12 @@ class CookSessionProvider extends ChangeNotifier {
 
   void goTo(int i) {
     if (recipe == null) return;
-    stepIndex = i.clamp(0, recipe!.steps.length - 1);
+    final target = i.clamp(0, recipe!.steps.length - 1);
+    if (target > stepIndex) {
+      final t = timers[stepIndex];
+      if (t != null && t.status != TimerStatus.done && t.progress(now) < 0.5) _log('step_skipped', stepIndex);
+    }
+    stepIndex = target;
     _enterStep();
   }
 
@@ -158,6 +176,7 @@ class CookSessionProvider extends ChangeNotifier {
 
   void _enterStep() {
     final s = step;
+    _log('step_started', stepIndex);
     // Smart timer: auto-start when the step has a time.
     if (s != null && s.timerSec > 0 && !timers.containsKey(stepIndex)) {
       timers[stepIndex] = StepTimer(s.timerSec);
@@ -170,6 +189,8 @@ class CookSessionProvider extends ChangeNotifier {
   void startTimer(int i) {
     final t = timers[i] ??= StepTimer(recipe!.steps[i].timerSec);
     if (t.status == TimerStatus.paused) {
+      final since = _pausedAt.remove(i);
+      if (since != null) _log('step_paused', i, value: now.difference(since).inSeconds);
       t.endAt = now.add(Duration(milliseconds: t.pausedRemainingMs));
     } else if (t.status != TimerStatus.running) {
       t.endAt = now.add(Duration(seconds: t.durationSec));
@@ -185,10 +206,12 @@ class CookSessionProvider extends ChangeNotifier {
     if (t == null || t.status != TimerStatus.running) return;
     t.pausedRemainingMs = t.remainingMs(now);
     t.status = TimerStatus.paused;
+    _pausedAt[i] = now;
     _save();
   }
 
   void addTime(int i, int sec) {
+    _log('timer_extended', i, value: sec);
     final t = timers[i] ??= StepTimer(0);
     if (t.status == TimerStatus.done || t.status == TimerStatus.idle) {
       t.durationSec = sec;
@@ -257,6 +280,9 @@ class CookSessionProvider extends ChangeNotifier {
   CookSessionRecord? finish() {
     finished = true;
     record?.endTime = now;
+    // A pause still open when cooking ends counts too.
+    _pausedAt.forEach((i, since) => _log('step_paused', i, value: now.difference(since).inSeconds));
+    _pausedAt.clear();
     _ticker?.cancel();
     _ticker = null;
     _prefs.remove('cook_session');
@@ -264,12 +290,12 @@ class CookSessionProvider extends ChangeNotifier {
     return record;
   }
 
-  void saveRemote(CookSessionRecord r) {
+  void saveRemote(CookSessionRecord r, {Map<String, dynamic>? feedback}) {
     if (!FirebaseBootstrap.ready || uid == null) return;
     FirebaseFirestore.instance
         .collection('cook_sessions')
         .doc(r.id)
-        .set({...r.toJson(), 'userId': uid}).catchError((_) {});
+        .set({...r.toJson(), 'userId': uid, 'events': telemetry.map((e) => e.toJson()).toList(), 'feedback': ?feedback}).catchError((_) {});
   }
 
   void close() {

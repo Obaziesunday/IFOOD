@@ -15,9 +15,12 @@ import '../services/sound_service.dart';
 import '../services/tts_service.dart';
 import '../services/voice_command_service.dart';
 import '../state/cook_session_provider.dart';
+import '../state/v23_providers.dart';
+import '../models/taste_dna.dart';
 import '../state/settings_provider.dart';
 import '../widgets/video_player.dart';
 import '../widgets/ifee_icon.dart';
+import 'cook_feedback_sheet.dart';
 import 'cook_finish_screen.dart';
 import 'photo_check_screen.dart';
 import 'rescue_screen.dart';
@@ -119,7 +122,10 @@ Future<void> startCooking(BuildContext context, Recipe r) async {
   );
   if (chef == null || !context.mounted) return;
   settings.setChefMode(chef);
-  session.start(r, chef: chef);
+  // Adaptive Cook: cook "Your Version" (Taste DNA + what past cooks taught us) unless turned off.
+  final dna = context.read<TasteDnaProvider>();
+  final mine = dna.yourVersion && !r.id.startsWith('family-') ? personalise(r, dna.dna, insight: dna.insight(r.id)) : r;
+  session.start(mine, chef: chef);
   context.read<AnalyticsService>().cookStarted(r.id, chef ? 'chef' : 'beginner');
   nav.push(MaterialPageRoute(builder: (_) => const CookModeScreen()));
 }
@@ -244,9 +250,38 @@ class _CookModeScreenState extends State<CookModeScreen> {
     final rec = s.finish();
     _tts.stop();
     if (rec == null || !mounted) return;
+    // 10-second feedback sheet before "You did it!".
+    final fb = await showCookFeedbackSheet(context, s.recipe!);
+    if (!mounted) return;
+    if (fb != null) {
+      for (final sw in fb.swaps) {
+        s.logSwap(sw);
+      }
+      rec
+        ..rating = fb.rating
+        ..spiceRating = (3 - fb.spiceFeel).round().clamp(1, 5);
+    }
+    context.read<TasteDnaProvider>().recordTelemetry(s.recipe!.id, s.telemetry);
     await Navigator.of(context).pushReplacement(
-      MaterialPageRoute(builder: (_) => CookFinishScreen(recipe: s.recipe!, record: rec)),
+      MaterialPageRoute(builder: (_) => CookFinishScreen(recipe: s.recipe!, record: rec, feedback: fb)),
     );
+  }
+
+  List<Widget> _learntHints(BuildContext context, String recipeId, int step) {
+    final ins = context.watch<TasteDnaProvider>().insight(recipeId);
+    if (ins == null) return const [];
+    return [
+      if (ins.needsHint(step))
+        Padding(
+          padding: const EdgeInsets.only(top: 12),
+          child: Text('⏱ ${context.tr('ac_hint_longer', {'n': (ins.averageExtraSec(step) / 60).ceil()})}', style: const TextStyle(fontWeight: FontWeight.w600)),
+        ),
+      if (ins.confusingSteps.contains(step))
+        Padding(
+          padding: const EdgeInsets.only(top: 12),
+          child: Text('🤔 ${context.tr('ac_hint_confusing')}', style: const TextStyle(fontWeight: FontWeight.w600)),
+        ),
+    ];
   }
 
   Future<void> _close() async {
@@ -415,6 +450,7 @@ class _CookModeScreenState extends State<CookModeScreen> {
                           ?.copyWith(height: 1.3, fontWeight: FontWeight.w600),
                     ),
                   ),
+                  ..._learntHints(context, r.id, s.stepIndex),
                   if (!s.chefMode && tip.isNotEmpty) ...[
                     const SizedBox(height: 14),
                     Text('💡 $tip', style: t.textTheme.bodyLarge?.copyWith(color: t.colorScheme.onSurfaceVariant)),

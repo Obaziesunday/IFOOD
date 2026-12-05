@@ -12,6 +12,11 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { onCall, HttpsError } from "firebase-functions/v2/https";
 import { defineSecret } from "firebase-functions/params";
+import { onDocumentCreated } from "firebase-functions/v2/firestore";
+import { initializeApp, getApps } from "firebase-admin/app";
+import { getFirestore } from "firebase-admin/firestore";
+
+if (!getApps().length) initializeApp();
 
 const ANTHROPIC_API_KEY = defineSecret("ANTHROPIC_API_KEY");
 const MODEL = "claude-opus-5-5";
@@ -181,4 +186,192 @@ export const assistant = onCall({ secrets: [ANTHROPIC_API_KEY], timeoutSeconds: 
   });
   if (response.stop_reason === "refusal") return { text: "" };
   return { text: response.content.flatMap((b) => (b.type === "text" ? [b.text] : [])).join("").trim() };
+});
+
+// ============================================================================ PRD v2.3
+
+/**
+ * F12 Grandma Mode — voice → structured recipe.
+ * Request: { transcript?, audioPath?, language?, titleHint? }
+ *   audioPath: a Firebase Storage path (voice_captures/<uid>/<id>.m4a|mp3|ogg|wav) — transcribed
+ *   with Google Cloud Speech-to-Text v2 first (enable the Speech-to-Text API in the project).
+ * Response: { title, countryId, ingredients[{name, amount, unit, isEstimated, originalPhrase}],
+ *             steps[{order, instruction, timerSec, tip}], story, transcript }
+ */
+const GRANDMA_SCHEMA = {
+  type: "object",
+  properties: {
+    title: { type: "string" },
+    countryId: { type: "string", description: "Lowercase English country name with hyphens, e.g. 'nigeria', 'south-africa'; empty if unknown" },
+    ingredients: {
+      type: "array",
+      items: {
+        type: "object",
+        properties: {
+          name: { type: "string" },
+          amount: { type: "number", description: "Never 0: estimate when the speaker is vague" },
+          unit: { type: "string", description: "e.g. g, kg, cup, tbsp, tsp, cooking spoon, piece, clove, cube, tin, handful, pinch" },
+          isEstimated: { type: "boolean", description: "true when the speaker did not give an exact amount" },
+          originalPhrase: { type: "string", description: "The exact words used, e.g. 'small-small palm oil'" },
+        },
+        required: ["name", "amount", "unit", "isEstimated", "originalPhrase"],
+        additionalProperties: false,
+      },
+    },
+    steps: {
+      type: "array",
+      items: {
+        type: "object",
+        properties: {
+          order: { type: "integer" },
+          instruction: { type: "string" },
+          timerSec: { type: "integer", description: "0 when the step has no time" },
+          tip: { type: "string", description: "The speaker's advice for this step, or empty" },
+        },
+        required: ["order", "instruction", "timerSec", "tip"],
+        additionalProperties: false,
+      },
+    },
+    story: { type: "string", description: "Family memories / where the recipe comes from, in the speaker's words; empty if none" },
+  },
+  required: ["title", "countryId", "ingredients", "steps", "story"],
+  additionalProperties: false,
+};
+
+const GRANDMA_PROMPT =
+  "Below is a transcript of a family member (often a mother or grandmother) explaining how she cooks a dish, " +
+  "recorded by voice. Turn it into a recipe a beginner can follow. Rules:\n" +
+  "- Keep her dish name, her steps and her tips; don't add steps or ingredients she didn't mention.\n" +
+  "- Every ingredient must have an amount. When she is vague, estimate a realistic home-cooking amount and set " +
+  "isEstimated=true, keeping her exact words in originalPhrase. Example: \"small-small palm oil\" → amount 1, " +
+  "unit \"cooking spoon\", isEstimated true, originalPhrase \"small-small palm oil\".\n" +
+  "- Steps in order, one action each; timerSec when she gives a time (\"20 minutes\" → 1200).\n" +
+  "- Put memories and where the dish comes from in story, not in steps.\n" +
+  "- If the transcript is empty or not about cooking, return an empty title, empty ingredients and empty steps.";
+
+async function transcribe(audioPath: string, language: string): Promise<string> {
+  // Speech-to-Text v2 batch recognition handles long recordings (up to 30 min voice notes).
+  // TODO(deploy): enable "Cloud Speech-to-Text API" and give the functions service account the
+  // "Cloud Speech Client" role. Formats: m4a, mp3, ogg (opus), wav via auto decoding.
+  const { v2 } = await import("@google-cloud/speech");
+  const speech = new v2.SpeechClient();
+  const project = process.env.GCLOUD_PROJECT ?? process.env.GOOGLE_CLOUD_PROJECT ?? "";
+  const bucket = `${project}.appspot.com`;
+  const uri = `gs://${process.env.STORAGE_BUCKET ?? bucket}/${audioPath}`;
+  const lang = ({ en: "en-GB", fr: "fr-FR", es: "es-ES", pt: "pt-PT", hi: "hi-IN", pcm: "en-NG" } as Record<string, string>)[language] ?? "en-GB";
+  const [op] = await speech.batchRecognize({
+    recognizer: `projects/${project}/locations/global/recognizers/_`,
+    config: { autoDecodingConfig: {}, languageCodes: [lang], model: "long" },
+    files: [{ uri }],
+    recognitionOutputConfig: { inlineResponseConfig: {} },
+  });
+  const [res] = await op.promise();
+  const file = res.results?.[uri];
+  return (file?.transcript?.results ?? [])
+    .map((r) => r.alternatives?.[0]?.transcript ?? "")
+    .join(" ")
+    .trim();
+}
+
+export const grandma = onCall({ secrets: [ANTHROPIC_API_KEY], memory: "512MiB", timeoutSeconds: 540 }, async (req) => {
+  if (!req.auth) throw new HttpsError("unauthenticated", "Sign in first.");
+  const { transcript, audioPath, language, titleHint } = (req.data ?? {}) as Record<string, string | undefined>;
+  if (audioPath && !audioPath.startsWith(`voice_captures/${req.auth.uid}/`)) {
+    throw new HttpsError("permission-denied", "Not your recording.");
+  }
+  let text = (transcript ?? "").trim();
+  if (!text && audioPath) text = await transcribe(audioPath, language ?? "en");
+  // Silent audio: an empty recipe (the app explains), never an error.
+  if (!text) return { title: titleHint ?? "", countryId: "", ingredients: [], steps: [], story: "", transcript: "" };
+
+  const client = new Anthropic({ apiKey: ANTHROPIC_API_KEY.value() });
+  const response = await client.beta.messages.create({
+    model: MODEL,
+    max_tokens: 16000,
+    betas: ["server-side-fallback-2026-07-01"],
+    fallbacks: "default",
+    output_config: { effort: "low", format: { type: "json_schema", schema: GRANDMA_SCHEMA } },
+    messages: [
+      {
+        role: "user",
+        content:
+          GRANDMA_PROMPT +
+          (titleHint ? `\nThe family says the dish is: ${titleHint}.` : "") +
+          (language && language !== "en" ? `\nWrite the recipe in the language with code "${language}".` : "") +
+          `\n\n<transcript>\n${text.slice(0, 60000)}\n</transcript>`,
+      },
+    ],
+  });
+  if (response.stop_reason === "refusal") return { title: "", countryId: "", ingredients: [], steps: [], story: "", transcript: text };
+  const out = response.content.flatMap((b) => (b.type === "text" ? [b.text] : [])).join("");
+  try {
+    return { ...JSON.parse(out), transcript: text };
+  } catch {
+    throw new HttpsError("internal", "Unexpected response from the model.");
+  }
+});
+
+/**
+ * F14 — fold each stock confirmation into store_inventory/{storeId}_{ingredientId}.
+ * Status and "confirmed by N people" come only from real confirmations.
+ */
+export const onConfirmation = onDocumentCreated("confirmations/{id}", async (event) => {
+  const c = event.data?.data();
+  if (!c || !c.storeId || !c.ingredientId) return;
+  const db = getFirestore();
+  const ref = db.collection("store_inventory").doc(`${c.storeId}_${c.ingredientId}`);
+  await db.runTransaction(async (tx) => {
+    const prev = (await tx.get(ref)).data() ?? {};
+    const now = new Date();
+    const last = prev.lastConfirmedAt?.toDate?.() as Date | undefined;
+    const fresh = last && now.getTime() - last.getTime() < 24 * 3600 * 1000;
+    const inStock = c.kind === "price" ? (prev.inStock ?? true) : c.kind === "inStock";
+    const same = c.kind === "price" || prev.inStock === inStock;
+    tx.set(ref, {
+      storeId: c.storeId,
+      ingredientId: c.ingredientId,
+      inStock,
+      lastConfirmedAt: now,
+      confirmCount: same && fresh ? (prev.confirmCount ?? 0) + 1 : 1,
+      price: typeof c.price === "number" ? c.price : prev.price ?? null,
+      currency: c.currency || prev.currency || "",
+      priceHistory: typeof c.price === "number" ? [...(prev.priceHistory ?? []), { price: c.price, at: now.toISOString() }].slice(-30) : prev.priceHistory ?? [],
+    });
+  });
+});
+
+/**
+ * F15 — recipe_truth_scores/{recipeId}: averages of the feedback sheet + telemetry from every cook.
+ * The app shows "Cooks say:" once 10+ people have cooked a recipe.
+ */
+export const onCookSession = onDocumentCreated("cook_sessions/{id}", async (event) => {
+  const s = event.data?.data();
+  if (!s?.recipeId) return;
+  const db = getFirestore();
+  const ref = db.collection("recipe_truth_scores").doc(String(s.recipeId));
+  await db.runTransaction(async (tx) => {
+    const p = (await tx.get(ref)).data() ?? {};
+    const n = (p.cooks ?? 0) + 1;
+    const fb = s.feedback ?? {};
+    const avg = (old: number | undefined, v: unknown) => (typeof v === "number" ? ((old ?? 0) * (n - 1) + v) / n : old ?? 0);
+    const confusing: Record<string, number> = { ...(p.confusingSteps ?? {}) };
+    const extended: Record<string, number> = { ...(p.timerExtensions ?? {}) };
+    for (const e of (s.events ?? []) as { type: string; step: number; value?: number }[]) {
+      if (e.type === "step_paused" && (e.value ?? 0) >= 120) confusing[e.step] = (confusing[e.step] ?? 0) + 1;
+      if (e.type === "timer_extended") extended[e.step] = (extended[e.step] ?? 0) + 1;
+    }
+    const swaps: Record<string, number> = { ...(p.swaps ?? {}) };
+    for (const w of (fb.swaps ?? []) as string[]) swaps[w] = (swaps[w] ?? 0) + 1;
+    tx.set(ref, {
+      cooks: n,
+      spiceFeelAvg: avg(p.spiceFeelAvg, fb.spiceFeel),
+      saltFeelAvg: avg(p.saltFeelAvg, fb.saltFeel),
+      thickFeelAvg: avg(p.thickFeelAvg, fb.thickFeel),
+      confusingSteps: confusing,
+      timerExtensions: extended,
+      swaps,
+      topSwaps: Object.entries(swaps).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([k]) => k),
+      updatedAt: new Date(),
+    });
+  });
 });

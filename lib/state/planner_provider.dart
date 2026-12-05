@@ -78,6 +78,32 @@ class PlannerProvider extends ChangeNotifier {
     _persist(_wk);
   }
 
+  // ---- Extra items (Fridge-to-Plate "Add missing to shopping list"); never duplicated.
+  List<Map<String, dynamic>> get extras =>
+      (jsonDecode(_prefs.getString('shopExtras') ?? '[]') as List).whereType<Map>().map(Map<String, dynamic>.from).toList();
+
+  /// Adds items not already on the list; returns how many were new.
+  int addExtras(List<(String name, double amount, String unit)> items, {String from = ''}) {
+    final list = extras;
+    String k(String n) => n.toLowerCase().replaceAll(RegExp(r'[^a-z0-9]+'), ' ').trim();
+    final have = list.map((e) => k('${e['name']}')).toSet();
+    var added = 0;
+    for (final (name, amount, unit) in items) {
+      if (have.add(k(name))) {
+        list.add({'name': name, 'amount': amount, 'unit': unit, 'from': from});
+        added++;
+      }
+    }
+    _prefs.setString('shopExtras', jsonEncode(list));
+    notifyListeners();
+    return added;
+  }
+
+  void removeExtra(String name) {
+    _prefs.setString('shopExtras', jsonEncode(extras..removeWhere((e) => e['name'] == name)));
+    notifyListeners();
+  }
+
   void clearWeek() {
     _plans.remove(_wk);
     _checked.remove(_wk);

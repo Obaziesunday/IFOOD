@@ -112,6 +112,13 @@ async function main() {
     writes.push([e.drink ? 'drinks' : 'recipes', d.id, finalize(d, e.drink ? 'drink' : 'food', videos)]);
   }
   for (const [loc, t] of Object.entries(trending)) writes.push(['trending', loc, t]);
+  // F14: 50 real shops (seedData: true). No stock or prices are seeded — those only come
+  // from people's confirmations, so nothing is invented.
+  for (const st of read('stores.json', [])) writes.push(['stores', st.id, { ...st, seedData: true, cityKey: String(st.city || '').toLowerCase() }]);
+  // F14: ingredients collection (ids match store_inventory: <storeId>_<ingredientId>).
+  const ingNames = new Set();
+  for (const st of read('stores.json', [])) for (const c of st.carries || []) ingNames.add(c);
+  for (const n of ingNames) writes.push(['ingredients', normalize(n).replace(/ /g, '-'), { name: n, seedData: true }]);
 
   const counts = writes.reduce((a, [col]) => ((a[col] = (a[col] || 0) + 1), a), {});
   console.log('Documents to write:', counts);

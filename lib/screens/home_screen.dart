@@ -27,6 +27,7 @@ import 'rescue_screen.dart';
 import 'search_screen.dart';
 import 'shopping_list_screen.dart';
 import 'shell.dart';
+import '../widgets/v23_home_cards.dart';
 
 void openCountry(BuildContext context, Country c, {String? search}) {
   context.read<SettingsProvider>().selectCountry(c.id);
@@ -214,6 +215,7 @@ class _HomeScreenState extends State<HomeScreen> {
             const SizedBox(height: 18),
             const _Stats(),
             const _ContinueCooking(),
+            const V23HomeCards(),
             // For You Today: "Recipe of the day" hero + a row of large photo cards.
             const SizedBox(height: 26),
             Text(context.tr('for_you_today').toUpperCase(), style: Ds.redLabel),

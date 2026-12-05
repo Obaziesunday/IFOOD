@@ -35,6 +35,58 @@ service cloud.firestore {
     match /plans/{id} {
       allow read, write: if request.auth != null && id.matches(request.auth.uid + '_.*');
     }
+    // ---- PRD v2.3 ----
+    function signedIn() { return request.auth != null; }
+    function mine() { return signedIn() && resource.data.ownerId == request.auth.uid; }
+
+    // F12 Grandma Mode. Private recipes are readable by their owner only; Family recipes by
+    // anyone holding the link (get by id); Community recipes are listed per country.
+    match /family_recipes/{id} {
+      allow get: if mine() || resource.data.privacy in ['family', 'community'];
+      allow list: if mine() || resource.data.privacy == 'community';
+      allow create: if signedIn() && request.resource.data.ownerId == request.auth.uid;
+      allow update, delete: if mine() && request.resource.data.ownerId == request.auth.uid;
+    }
+    match /voice_captures/{id} {
+      allow read, delete: if mine();
+      allow create: if signedIn() && request.resource.data.ownerId == request.auth.uid;
+    }
+    match /recipe_versions/{id} {
+      allow read: if signedIn() && get(/databases/$(database)/documents/family_recipes/$(resource.data.recipeId)).data.ownerId == request.auth.uid;
+      allow create: if signedIn();
+    }
+
+    // F13 Fridge-to-Plate.
+    match /fridge_scans/{id} { allow create: if signedIn() && request.resource.data.userId == request.auth.uid; }
+    match /pantry_inventory/{uid} { allow read, write: if signedIn() && request.auth.uid == uid; }
+    match /recipe_match_scores/{id} {
+      allow read: if signedIn() && resource.data.userId == request.auth.uid;
+      allow write: if signedIn() && id.matches(request.auth.uid + '_.*');
+    }
+
+    // F14 Real Pantry Engine. Shops are public; new shops wait for review. Stock is only
+    // changed by the onConfirmation function from people's confirmations.
+    match /ingredients/{id} { allow read: if true; }
+    match /stores/{id} {
+      allow read: if true;
+      allow create: if signedIn() && request.resource.data.status == 'pending_review' && request.resource.data.name is string && request.resource.data.name.size() <= 120;
+    }
+    match /store_inventory/{id} { allow read: if true; }
+    match /confirmations/{id} {
+      allow create: if signedIn() && request.resource.data.userId == request.auth.uid
+        && request.resource.data.kind in ['inStock', 'soldOut', 'price'];
+    }
+
+    // F15 Adaptive Cook.
+    match /taste_profiles/{uid} { allow read, write: if signedIn() && request.auth.uid == uid; }
+    match /recipe_truth_scores/{id} { allow read: if true; }
+
+    // F16 Taste Passport: the public part is readable without login; the backup is private.
+    match /taste_passport/{uid} {
+      allow read, write: if signedIn() && request.auth.uid == uid;
+    }
+    match /taste_passport_public/{token} { allow read: if true; }
+
     match /cook_sessions/{id} {
       allow read: if request.auth != null && resource.data.userId == request.auth.uid;
       allow create, update: if request.auth != null && request.resource.data.userId == request.auth.uid;

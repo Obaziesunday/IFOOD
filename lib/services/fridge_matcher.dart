@@ -91,7 +91,7 @@ class FridgeMatcher {
       for (final i in needed) {
         (haves.any((h) => covers(h, i.name)) ? hit : miss).add(i);
       }
-      if (hit.length / needed.length < 0.45) continue;
+      if (hit.length / needed.length < (minPercent < 45 ? minPercent / 100 : 0.45)) continue;
       final viaSwap = <(String, String)>[];
       final missing = <MissingItem>[];
       Map<String, PantryItem>? pantry;

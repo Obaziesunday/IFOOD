@@ -1,3 +1,5 @@
+import '../state/v23_providers.dart';
+import 'taste_passport_screen.dart';
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
@@ -296,6 +298,24 @@ class _Passport extends StatelessWidget {
           Text('🛂 ${context.tr('taste_passport')}', style: t.textTheme.titleMedium),
           const Spacer(),
           Text(context.tr('passport_count', {'n': stamps.length, 'total': content.countries.length}), style: t.textTheme.bodySmall),
+        ]),
+        const SizedBox(height: 8),
+        Row(children: [
+          Expanded(
+            child: FilledButton.icon(
+              onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const TastePassportScreen())),
+              icon: const Icon(Icons.badge_rounded, size: 18),
+              label: Text(context.tr('tp_title'), overflow: TextOverflow.ellipsis),
+            ),
+          ),
+          const SizedBox(width: 8),
+          Expanded(
+            child: OutlinedButton.icon(
+              onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const FamilyRecipesScreen())),
+              icon: const Icon(Icons.mic_rounded, size: 18),
+              label: Text(context.tr('gm_grandma_recipes_n', {'n': context.watch<FamilyProvider>().all.length}), overflow: TextOverflow.ellipsis),
+            ),
+          ),
         ]),
         const SizedBox(height: 8),
         SizedBox(

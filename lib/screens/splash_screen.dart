@@ -1,3 +1,4 @@
+import 'link_router.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
@@ -55,6 +56,9 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
         pageBuilder: (_, _, _) => !chosen ? const LoginScreen() : (done ? const Shell() : const OnboardingScreen()),
         transitionsBuilder: (_, a, _, child) => FadeTransition(opacity: a, child: GradientBackground(child: child)),
       ));
+      // Links opened from WhatsApp / a share (no login needed to view).
+      final nav = Navigator.of(context);
+      Future.delayed(const Duration(milliseconds: 500), () => openIncomingLink(nav, Uri.base));
     });
   }
 

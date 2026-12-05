@@ -1,3 +1,5 @@
+import '../state/v23_providers.dart';
+import 'taste_passport_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
@@ -58,6 +60,22 @@ class _SavedScreenState extends State<SavedScreen> {
           const SizedBox(height: 6),
           Text(context.tr('recipe_box_sub'), style: const TextStyle(color: Ds.grey, fontSize: 15.5)),
           const SizedBox(height: 18),
+          _BoxRow(
+            color: Ds.peach,
+            icon: Icons.mic_rounded,
+            label: context.tr('gm_family_recipes'),
+            count: '${context.watch<FamilyProvider>().all.length}',
+            onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const FamilyRecipesScreen())),
+          ),
+          const SizedBox(height: 10),
+          _BoxRow(
+            color: Ds.mint,
+            icon: Icons.badge_rounded,
+            label: context.tr('tp_title'),
+            count: '',
+            onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const TastePassportScreen())),
+          ),
+          const SizedBox(height: 10),
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
             decoration: BoxDecoration(color: Ds.blush, borderRadius: BorderRadius.circular(Ds.rCard)),
@@ -163,6 +181,35 @@ class _ShelfScreen extends StatelessWidget {
           itemCount: recipes.length,
           separatorBuilder: (_, _) => const SizedBox(height: 10),
           itemBuilder: (_, i) => RecipeRow(recipe: recipes[i]),
+        ),
+      );
+}
+
+
+class _BoxRow extends StatelessWidget {
+  const _BoxRow({required this.color, required this.icon, required this.label, required this.count, required this.onTap});
+  final Color color;
+  final IconData icon;
+  final String label;
+  final String count;
+  final VoidCallback onTap;
+  @override
+  Widget build(BuildContext context) => Material(
+        color: color,
+        borderRadius: BorderRadius.circular(Ds.rCard),
+        child: InkWell(
+          borderRadius: BorderRadius.circular(Ds.rCard),
+          onTap: onTap,
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
+            child: Row(children: [
+              Icon(icon, color: Ds.ink),
+              const SizedBox(width: 12),
+              Expanded(child: Text(label, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w600))),
+              if (count.isNotEmpty) Text(count, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700)),
+              const Icon(Icons.chevron_right_rounded, color: Ds.ink),
+            ]),
+          ),
         ),
       );
 }

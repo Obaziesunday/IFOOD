@@ -1,3 +1,4 @@
+import '../widgets/community_family.dart';
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -240,6 +241,7 @@ class _CountryDetailScreenState extends State<CountryDetailScreen> {
                 ),
               ),
             ),
+          SliverToBoxAdapter(child: CommunityFamilyRecipes(countryId: country.id)),
           SliverToBoxAdapter(child: _CommunityActions(country: country)),
         ],
         const SliverToBoxAdapter(child: SizedBox(height: 32)),

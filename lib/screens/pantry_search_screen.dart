@@ -1,3 +1,4 @@
+import 'store_screens.dart';
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -105,6 +106,17 @@ class _PantrySearchScreenState extends State<PantrySearchScreen> {
             hintText: context.tr('pantry_search_hint'),
           ),
         ),
+        const SizedBox(height: 8),
+        Align(
+          alignment: Alignment.centerLeft,
+          child: OutlinedButton.icon(
+            onPressed: () => Navigator.of(context).push(MaterialPageRoute(
+              builder: (_) => StoreSearchScreen(initialQuery: _ctrl.text.trim().isEmpty ? 'Scotch bonnet' : _ctrl.text.trim()),
+            )),
+            icon: const Icon(Icons.storefront_rounded),
+            label: Text(context.tr('st_find_shops')),
+          ),
+        ),
         const SizedBox(height: 10),
         Wrap(spacing: 8, runSpacing: 6, children: [
           for (final ex in const [
@@ -198,6 +210,14 @@ class _PantryCard extends StatelessWidget {
                 onPressed: () => lib.togglePantry(item.id),
               ),
             ]),
+            Align(
+              alignment: Alignment.centerLeft,
+              child: TextButton.icon(
+                onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => StoreSearchScreen(initialIngredient: item.name))),
+                icon: const Icon(Icons.storefront_rounded, size: 18),
+                label: Text(context.tr('st_where_near_you')),
+              ),
+            ),
             if (item.aliases.isNotEmpty)
               Text(item.aliases.join(' · '), style: t.textTheme.bodySmall),
             const SizedBox(height: 8),
