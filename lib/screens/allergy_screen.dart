@@ -201,6 +201,7 @@ class AllergyCheckScreen extends StatefulWidget {
 
 class _AllergyCheckScreenState extends State<AllergyCheckScreen> {
   final _name = TextEditingController();
+  final _nameFocus = FocusNode();
   Uint8List? _photo;
   bool _busy = false;
   AllergyResult? _result;
@@ -222,6 +223,7 @@ class _AllergyCheckScreenState extends State<AllergyCheckScreen> {
   @override
   void dispose() {
     _name.dispose();
+    _nameFocus.dispose();
     super.dispose();
   }
 
@@ -335,6 +337,7 @@ class _AllergyCheckScreenState extends State<AllergyCheckScreen> {
           const SizedBox(height: 10),
           TextField(
             controller: _name,
+            focusNode: _nameFocus,
             textCapitalization: TextCapitalization.words,
             textInputAction: TextInputAction.search,
             onSubmitted: (_) => _run(),
@@ -351,7 +354,7 @@ class _AllergyCheckScreenState extends State<AllergyCheckScreen> {
           ),
         ],
         if (_busy) const Padding(padding: EdgeInsets.all(24), child: Center(child: IfeeLoading(size: IfeeSize.small))),
-        if (_result != null) AllergyResultView(result: _result!, profile: p, recipe: _matched ?? widget.recipe, photo: _photo),
+        if (_result != null) AllergyResultView(result: _result!, profile: p, recipe: _matched ?? widget.recipe, photo: _photo, onTypeName: _nameFocus.requestFocus),
         const SizedBox(height: 18),
         _Disclaimer(),
       ]),
@@ -389,8 +392,11 @@ class _Disclaimer extends StatelessWidget {
 // ---------------------------------------------------------------------- results
 
 class AllergyResultView extends StatelessWidget {
-  const AllergyResultView({super.key, required this.result, required this.profile, this.recipe, this.photo});
+  const AllergyResultView({super.key, required this.result, required this.profile, this.recipe, this.photo, this.onTypeName});
   final AllergyResult result;
+
+  /// Jumps to the dish-name box (shown when the photo couldn't be recognised).
+  final VoidCallback? onTypeName;
   final AllergyProfile profile;
 
   /// The matching IFOOD dish (for its real photo) and/or the photo the user took.
@@ -401,11 +407,15 @@ class AllergyResultView extends StatelessWidget {
   Widget build(BuildContext context) {
     final t = Theme.of(context);
     final r = result;
-    final (color, titleKey, subKey) = switch (r.verdict) {
-      AllergyVerdict.safe => (kSafe, 'verdict_safe_title', 'verdict_safe_sub'),
-      AllergyVerdict.careful => (kCareful, 'verdict_careful_title', 'verdict_careful_sub'),
-      AllergyVerdict.unsafe => (kUnsafe, 'verdict_unsafe_title', 'verdict_unsafe_sub'),
-    };
+    // Nothing recognised: never claim the dish "contains your allergens" — say we couldn't check it.
+    final unknown = r.ingredients.isEmpty && r.danger.isEmpty && (r.dish.isEmpty || r.dishConfidence == 0);
+    final (color, titleKey, subKey) = unknown
+        ? (r.strictApplied || r.verdict == AllergyVerdict.unsafe ? kUnsafe : kCareful, 'verdict_unknown_title', 'verdict_unknown_sub')
+        : switch (r.verdict) {
+            AllergyVerdict.safe => (kSafe, 'verdict_safe_title', 'verdict_safe_sub'),
+            AllergyVerdict.careful => (kCareful, 'verdict_careful_title', 'verdict_careful_sub'),
+            AllergyVerdict.unsafe => (kUnsafe, 'verdict_unsafe_title', 'verdict_unsafe_sub'),
+          };
     final dish = r.dish.isEmpty ? context.tr('unknown_dish') : r.dish;
     final whys = _whys(context, dish);
     final swaps = _swaps(context);
@@ -422,7 +432,7 @@ class AllergyResultView extends StatelessWidget {
           if (r.strictApplied)
             Padding(
               padding: const EdgeInsets.only(top: 6),
-              child: Text(context.tr('strict_applied'), style: const TextStyle(color: Colors.white, fontSize: 13)),
+              child: Text(context.tr(unknown ? 'strict_unknown' : 'strict_applied'), style: const TextStyle(color: Colors.white, fontSize: 13)),
             ),
         ]),
       ),
@@ -444,10 +454,11 @@ class AllergyResultView extends StatelessWidget {
               if (r.photoUnsure) Text(context.tr('photo_unsure_note'), style: t.textTheme.bodySmall),
             ]),
           ),
-          Column(children: [
-            Text('${(r.dishConfidence * 100).round()}%', style: t.textTheme.titleLarge?.copyWith(color: Ds.blue)),
-            CapsLabel(context.tr('confidence'), size: 9.5),
-          ]),
+          if (!unknown)
+            Column(children: [
+              Text('${(r.dishConfidence * 100).round()}%', style: t.textTheme.titleLarge?.copyWith(color: Ds.blue)),
+              CapsLabel(context.tr('confidence'), size: 9.5),
+            ]),
         ]),
       ),
       if (r.danger.isNotEmpty) ..._group(context, 'danger_for_you', r.danger.map((f) => _FindingCard(f, kUnsafe)).toList()),
@@ -464,7 +475,15 @@ class AllergyResultView extends StatelessWidget {
       if (r.ingredients.isEmpty)
         Padding(
           padding: const EdgeInsets.only(top: 12),
-          child: SoftCard(child: Text(context.tr('allergy_type_name_hint'))),
+          child: SoftCard(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+              Text(context.tr('allergy_type_name_hint')),
+              if (onTypeName != null) ...[
+                const SizedBox(height: 10),
+                OutlinedButton.icon(onPressed: onTypeName, icon: const Icon(Icons.keyboard_rounded), label: Text(context.tr('type_dish_name'))),
+              ],
+            ]),
+          ),
         ),
       if (whys.isNotEmpty) ...[
         const SizedBox(height: 16),
