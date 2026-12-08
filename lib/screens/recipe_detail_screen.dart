@@ -737,7 +737,7 @@ class _StepRow extends StatelessWidget {
                 padding: const EdgeInsets.only(top: 8),
                 child: ClipRRect(
                   borderRadius: BorderRadius.circular(kRadius),
-                  child: Image.network(step.imageUrl, errorBuilder: (_, _, _) => const SizedBox.shrink()),
+                  child: NetPhoto(url: step.imageUrl, height: 180, fallback: const SizedBox.shrink()),
                 ),
               ),
           ]),

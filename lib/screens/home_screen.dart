@@ -177,10 +177,8 @@ class _HomeScreenState extends State<HomeScreen> {
     final top = taste.orderCountries(content.countries.map((c) => c.id).toList()).take(3).map(content.country).whereType<Country>();
     final countries = <(Country, List<Recipe>)>[];
     for (final c in top) {
-      final all = (await content.countryDishes(c.id)).where((r) => !r.isDrink);
-      // Show dishes that have a real photo first (keeping their order).
-      final foods = [...all.where((r) => r.imageUrl.isNotEmpty), ...all.where((r) => r.imageUrl.isEmpty)];
-      countries.add((c, foods.take(4).toList()));
+      // Same 4 dishes as the country's card in Explore Countries (its showcase dishes first).
+      countries.add((c, cardDishes(c, await content.countryDishes(c.id))));
     }
     if (!mounted) return;
     setState(() {

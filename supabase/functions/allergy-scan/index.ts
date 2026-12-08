@@ -3,6 +3,8 @@
 // mode "identify"    { imageBase64, mediaType }        → { isFood, dish, confidence, alternatives, clues,
 //                                                          + ingredients when confidence ≥ 90 }
 // mode "ingredients" { name, imageBase64?, mediaType? } → { dish, ingredients, source, visualMatch? }
+// mode "photo_quality" { imageBase64, mediaType, dish? } → { professional, failed: [rule numbers], note }
+//                      (the IFOOD photo rules for dish photos people upload)
 //
 // Speed: identification uses Claude's fastest model with a tiny answer (name + confidence only).
 // Ingredients come from the dish_ingredients table; only dishes that are not there are written
@@ -85,6 +87,25 @@ const MATCH_SCHEMA = {
   additionalProperties: false,
 };
 
+const QUALITY_SCHEMA = {
+  type: "object",
+  properties: {
+    professional: { type: "boolean" },
+    failed: { type: "array", items: { type: "integer" } },
+    note: { type: "string" },
+  },
+  required: ["professional", "failed", "note"],
+  additionalProperties: false,
+};
+const QUALITY_RULES = `IFOOD photo rules for dish photos. A photo FAILS a rule when:
+2 it is blurry or out of focus;
+3 any person, face, hand or arm is visible;
+4 it shows a kitchen, stove, floor, street, market, a pot on the ground or food being cooked instead of a plated dish;
+5 lighting is dark, yellow/orange indoor light or harsh camera flash;
+6 there is a watermark, caption, logo, menu or other text;
+7 it is not the named dish (only when a dish name is given), or not food at all.
+Professional = passes every rule and looks like an editorial food-magazine photo of a plated dish.`;
+
 let client: Anthropic | null = null;
 async function ask(schema: object, content: Anthropic.ContentBlockParam[], maxTokens: number) {
   client ??= new Anthropic({ apiKey: Deno.env.get("ANTHROPIC_API_KEY"), timeout: 9000, maxRetries: 0 });
@@ -151,6 +172,13 @@ Deno.serve(async (req) => {
         if (ing) Object.assign(out, { dish: ing.dish, ingredients: ing.ingredients, source: ing.source });
       }
       return json(out);
+    }
+    if (mode === "photo_quality") {
+      if (!hasAi) return json({ error: "ai_not_configured" }, 503);
+      if (!img) return json({ error: "photo_required" }, 400);
+      const dish = String(body.dish ?? "").trim().slice(0, 120);
+      const r = await ask(QUALITY_SCHEMA, [...image, { type: "text", text: `${QUALITY_RULES}\n\n${dish ? `Named dish: "${dish}".` : "No dish name given."}\nCheck this photo. List the numbers of the rules it fails.` }], 300);
+      return json(r);
     }
     return json({ error: "bad_mode" }, 400);
   } catch (e) {
