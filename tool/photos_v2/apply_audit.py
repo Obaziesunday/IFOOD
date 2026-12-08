@@ -35,7 +35,8 @@ def commons_url(original, width):
 
 
 def main():
-    photos = json.load(open(P))
+    # always start from the pre-audit list so re-running after more of the audit is done is safe
+    photos = load('audit/photos_before.json', None) or json.load(open(P))
     audit, review = load('audit/audit.json', {}), load('audit/review.json', {})
     import glob
     manifest = {}
