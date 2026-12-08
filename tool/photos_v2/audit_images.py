@@ -49,9 +49,10 @@ def commons_sizes(titles):
         q = urllib.parse.urlencode({'action': 'query', 'format': 'json', 'prop': 'imageinfo', 'iiprop': 'size|url',
                                     'iiurlwidth': 1280, 'titles': '|'.join(chunk)})
         try:
-            raw = get('https://en.wikipedia.org/w/api.php?' + q, tries=12)  # Commons files via Wikipedia's API (Commons' own API throttles this workspace)
+            raw = get('https://en.wikipedia.org/w/api.php?' + q, tries=3)  # Commons files via Wikipedia's API (Commons' own API throttles this workspace)
         except Throttled:
-            continue
+            print('Wikipedia API throttled: using the photo cache for sizes', flush=True)
+            break
         if not raw:
             continue
         d = json.loads(raw)
@@ -77,6 +78,20 @@ def via_commons(url):
     else:
         name, w = parts[2], 500
     return 'https://commons.wikimedia.org/w/thumb.php?' + urllib.parse.urlencode({'f': urllib.parse.unquote(name), 'w': min(w, 500)})
+
+
+_pc = {}
+
+
+def cached_size(k):
+    """Fallback when Wikipedia's API is throttled: tool/photo_cache.json holds the 960 px thumbnail URL that
+    matched each photo. Commons only returns the unscaled original when it is narrower than 960 px."""
+    if not _pc:
+        _pc.update(json.load(open(os.path.join(ROOT, 'tool', 'photo_cache.json'))))
+    u = (_pc.get(k) or {}).get('url', '')
+    if not u:
+        return {}
+    return {'w': 960 if '/thumb/' in u else 959, 'approx': True}
 
 
 def cached_image(key, url, pace=1.0):
@@ -122,13 +137,13 @@ def main():
                 continue
             v = photos[k]
             t = urllib.parse.unquote(v['file'].rsplit('/wiki/', 1)[-1]).replace('_', ' ')
-            s = sizes.get(t, {})
-            r = {'url': v['url'], 'file': v['file'], 'w': s.get('w', 0), 'h': s.get('h', 0), 'thumb1280': s.get('thumb1280', '')}
+            s = sizes.get(t) or cached_size(k)
+            r = {'url': v['url'], 'file': v['file'], 'w': s.get('w', 0), 'h': s.get('h', 0), 'thumb1280': s.get('thumb1280', ''), 'w_approx': bool(s.get('approx'))}
             if img is None:
                 r['fails'] = ['0 broken (does not load)']
             else:
                 r.update(image_rules.analyze(img))
-            if r['w'] and r['w'] < 1000:
+            if r['w'] and r['w'] < (960 if r['w_approx'] else 1000):
                 r['fails'] = ['1 resolution'] + r['fails']
             audit[k] = r
             done += 1

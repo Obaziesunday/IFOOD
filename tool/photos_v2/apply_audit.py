@@ -37,7 +37,11 @@ def commons_url(original, width):
 def main():
     photos = json.load(open(P))
     audit, review = load('audit/audit.json', {}), load('audit/review.json', {})
-    manifest, picks = load('priority/manifest.json', {}), load('priority/picks.json', {})
+    import glob
+    manifest = {}
+    for f in sorted(glob.glob(os.path.join(HERE, 'priority', 'manifest*.json'))):
+        manifest.update(json.load(open(f)))
+    picks = load('priority/picks.json', {})
     total = len(photos)
     removed, upgraded, replaced, added = [], 0, [], []
 
@@ -51,7 +55,10 @@ def main():
             removed.append((k, (a.get('fails') or ['by-eye review'])[0]))
             del photos[k]
             continue
-        if a.get('w', 0) >= 1000 and a.get('thumb1280'):
+        if a.get('w_approx') and '/500px-' in photos[k]['url']:
+            photos[k]['url'] = photos[k]['url'].replace('/500px-', '/960px-')  # original is >= 960 px (exact width unknown)
+            upgraded += 1
+        elif a.get('w', 0) >= 1000 and a.get('thumb1280'):
             t = a['thumb1280'].split('?')[0]
             orig = ('https://upload.wikimedia.org/wikipedia/commons/' + t.split('/commons/thumb/', 1)[1].rsplit('/', 1)[0]) if '/commons/thumb/' in t \
                 else 'https://upload.wikimedia.org/wikipedia/commons/' + t.split('/commons/', 1)[1]
@@ -62,8 +69,17 @@ def main():
         tiles = manifest.get(did, {}).get('tiles', [])
         t = next((x for x in tiles if x['n'] == n), None) if n else None
         had = did in photos
-        if t is None or t['source'] == 'current':
-            if t is None and had:
+        if t is not None and t['source'] == 'current':
+            a = audit.get(did, {})
+            if any(f.startswith('1 ') for f in a.get('fails', [])):
+                removed.append((did, '1 resolution'))
+                del photos[did]
+            elif had and '/500px-' in photos[did]['url']:
+                photos[did]['url'] = photos[did]['url'].replace('/500px-', '/1280px-' if a.get('w', 0) >= 1280 and not a.get('w_approx') else '/960px-')
+                upgraded += 1
+            continue
+        if t is None:
+            if had:
                 removed.append((did, 'priority review: no professional photo'))
                 del photos[did]
             continue

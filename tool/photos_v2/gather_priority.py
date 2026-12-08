@@ -6,7 +6,7 @@ For each dish: Commons search (originals >= 1200 px wide, JPEG) + the Openverse 
 numbered contact sheet per dish for the by-eye pick:
   tool/photos_v2/priority/sheets/<dishId>.jpg  and  tool/photos_v2/priority/manifest.json
 """
-import glob, io, json, os, sys, time, urllib.parse
+import glob, io, json, os, sys, time, urllib.parse, urllib.request
 
 from PIL import Image, ImageDraw
 
@@ -36,30 +36,39 @@ def dishes():
     return out
 
 
-def commons_search(q, limit=40):
-    p = urllib.parse.urlencode({'action': 'query', 'format': 'json', 'generator': 'search', 'gsrnamespace': 6,
-                                'gsrsearch': f'{q} filetype:bitmap', 'gsrlimit': limit, 'prop': 'imageinfo',
-                                'iiprop': 'size|url|extmetadata|mime', 'iiurlwidth': 330})
-    try:
-        raw = au.get('https://commons.wikimedia.org/w/api.php?' + p, tries=12, pace=1.0)
-    except au.Throttled:
-        return []
-    if not raw:
+def openverse_search(q):
+    """Openverse search across Flickr AND Wikimedia Commons (Commons' own API throttles this workspace)."""
+    import gather_openverse as gov
+    url = gov.API + '?' + urllib.parse.urlencode({'q': q, 'page_size': 40, 'license_type': 'commercial,modification', 'mature': 'false'})
+    for i in range(4):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={**gov.UA, **gov.auth()}), timeout=40) as r:
+                results = json.load(r).get('results', [])
+            break
+        except Exception:
+            time.sleep(15 * (i + 1))
+    else:
         return []
     res = []
-    for pg in (json.loads(raw).get('query') or {}).get('pages', {}).values():
-        ii = (pg.get('imageinfo') or [{}])[0]
-        md = ii.get('extmetadata') or {}
-        lic = (md.get('LicenseShortName') or {}).get('value', '')
-        if ii.get('mime') != 'image/jpeg' or ii.get('width', 0) < 1200 or not any(x in lic for x in ('CC BY', 'CC0', 'Public domain', 'PD')):
+    for x in results:
+        w, h = x.get('width') or 0, x.get('height') or 0
+        title = (x.get('title') or '').lower()
+        if any(word in title for word in SKIP_WORDS):
             continue
-        if 'NC' in lic or 'ND' in lic or any(w in pg['title'].lower() for w in SKIP_WORDS):
-            continue
-        artist = (md.get('Artist') or {}).get('value', '')
-        import re
-        artist = re.sub('<[^>]+>', '', artist).strip()[:80]
-        res.append({'source': 'commons', 'ref': pg['title'], 'w': ii['width'], 'h': ii['height'], 'thumb': ii.get('thumburl', ''),
-                    'original': ii['url'], 'filePage': ii.get('descriptionurl', ''), 'license': lic, 'artist': artist})
+        lic = f"{(x.get('license') or '').upper().replace('PDM', 'Public domain mark').replace('CC0', 'CC0')} {x.get('license_version') or ''}".strip()
+        lic = lic if lic.startswith(('CC0', 'Public')) else 'CC ' + lic
+        if 'wikimedia' in (x.get('provider') or x.get('source') or ''):
+            if w < 1200:
+                continue
+            res.append({'source': 'commons', 'ref': x['id'], 'w': w, 'h': h, 'thumb': x['url'], 'original': x['url'],
+                        'filePage': x.get('foreign_landing_url', ''), 'license': lic, 'artist': (x.get('creator') or '')[:80], 'title': x.get('title')})
+        else:
+            u = x.get('url') or ''
+            if w < 1000 or 'staticflickr' not in u:
+                continue
+            res.append({'source': 'openverse', 'ref': x['id'], 'w': w, 'h': h, 'thumb': u.replace('_b.jpg', '_n.jpg'), 'url': u,
+                        'landing': x.get('foreign_landing_url', ''), 'creator': x.get('creator') or '', 'license': lic,
+                        'provider': x.get('provider') or 'flickr', 'title': x.get('title')})
     return res
 
 
@@ -67,11 +76,17 @@ def main():
     os.makedirs(os.path.join(OUT, 'sheets'), exist_ok=True)
     ov = json.load(open(os.path.join(HERE, 'candidates_openverse.json')))
     photos = json.load(open(os.path.join(ROOT, 'assets/data/photos.json')))
-    mpath = os.path.join(OUT, 'manifest.json')
+    part = os.environ.get('PART', '')  # run several parts in parallel: PART=1/3, 2/3, 3/3
+    mpath = os.path.join(OUT, f'manifest{"-" + part.replace("/", "of") if part else ""}.json')
+    done_elsewhere = {}
+    for f in glob.glob(os.path.join(OUT, 'manifest*.json')):
+        done_elsewhere.update(json.load(open(f)))
     manifest = json.load(open(mpath)) if os.path.exists(mpath) else {}
     only = set(sys.argv[1:])
-    for did, d in dishes().items():
-        if (only and did not in only) or (not only and did in manifest):
+    for i, (did, d) in enumerate(dishes().items()):
+        if (only and did not in only) or (not only and did in done_elsewhere):
+            continue
+        if part and i % int(part.split('/')[1]) != int(part.split('/')[0]) - 1:
             continue
         cands = []
         if did in photos:
@@ -81,9 +96,9 @@ def main():
             if (x.get('w') or 0) >= 1000:
                 cands.append({'source': 'openverse', 'ref': x['id'], 'w': x['w'], 'h': x.get('h'), 'thumb': x['url'].replace('_b.jpg', '_n.jpg'),
                               'url': x['url'], 'landing': x['landing'], 'creator': x['creator'], 'license': x['license'], 'provider': x['provider']})
-        seen = set()
-        for q in [d['name']]:
-            for c in commons_search(q)[:20]:
+        seen = {c['ref'] for c in cands}
+        for q in [d['name'], d['name'] + ' food']:
+            for c in openverse_search(q):
                 if c['ref'] not in seen:
                     seen.add(c['ref'])
                     cands.append(c)

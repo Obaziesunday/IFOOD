@@ -81,7 +81,14 @@ def analyze(img):
     labels = [(c.category_name, c.score) for c in m['cls'].classify(mi).classifications[0].categories]
     r['labels'] = [f'{n}:{s:.2f}' for n, s in labels]
     ocr, _ = m['ocr'](arr[:, :, ::-1])
-    words = [(t, s, box) for box, t, s in (ocr or []) if s > 0.75 and len(t.strip()) >= 3]
+    words = []
+    for item in ocr or []:
+        try:
+            box, t, s = item[0], str(item[1]), float(item[2])
+        except (ValueError, TypeError, IndexError):
+            continue
+        if s > 0.75 and len(t.strip()) >= 3:
+            words.append((t, s, box))
     r['text'] = [t for t, _, _ in words][:8]
     r['person'], r['faces'], r['hands'] = round(person, 2), faces, hands
 
