@@ -40,6 +40,10 @@ class AllergyProvider extends ChangeNotifier {
       Cloud.set('users', id, {
         'allergies': {'allergens': _set.map((a) => a.name).toList(), 'custom': _custom, 'severity': _severity.name},
       }, merge: true).catchError((_) {});
+      Cloud.client
+          .from('user_allergies')
+          .upsert({'user_id': id, 'allergens': _set.map((a) => a.name).toList(), 'custom': _custom, 'severity': _severity.name, 'updated_at': Cloud.now()})
+          .then((_) {}, onError: (_) {});
     }
     notifyListeners();
   }

@@ -125,6 +125,22 @@ class Cloud {
     return path;
   }
 
+  /// Calls an Edge Function and reports the HTTP status (data is null when it failed).
+  static Future<({Map<String, dynamic>? data, int status})> invoke(String name, Map<String, dynamic> body) async {
+    if (!ready) return (data: null, status: 0);
+    try {
+      final res = await client.functions.invoke(name, body: body);
+      final d = res.data;
+      return (data: d is Map ? Map<String, dynamic>.from(d) : null, status: res.status);
+    } on FunctionException catch (e) {
+      final d = e.details;
+      return (data: d is Map ? Map<String, dynamic>.from(d) : null, status: e.status);
+    } catch (e) {
+      debugPrint('Function $name failed: $e');
+      return (data: null, status: 0);
+    }
+  }
+
   /// Calls an AI function (Supabase Edge Function). Returns null when unavailable.
   static Future<Map<String, dynamic>?> callFunction(String name, Map<String, dynamic> body) async {
     if (!ready || !aiReady) return null;
