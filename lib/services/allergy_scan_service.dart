@@ -1,13 +1,16 @@
+import 'dart:async';
 import 'dart:convert';
 
+import 'package:crypto/crypto.dart';
 import 'package:flutter/foundation.dart';
+import 'package:image/image.dart' as img;
+import 'package:shared_preferences/shared_preferences.dart';
 
 import '../core/text_utils.dart';
 import '../models/allergy.dart';
 import '../models/recipe.dart';
 import 'allergy_checker.dart';
 import 'cloud.dart';
-import 'ondevice_vision_stub.dart' if (dart.library.js_interop) 'ondevice_vision_web.dart' as ondevice;
 
 /// One ingredient the scan found. The allergy check runs on these, never on the photo.
 class ScanIngredient {
@@ -52,27 +55,46 @@ class FirstScan {
     required this.isFood,
     required this.dishGuess,
     required this.confidence,
-    this.clues = const {},
+    this.clues = '',
     this.alternatives = const [],
     this.ingredients = const [],
     this.fromAi = false,
+    this.fromDatabase = false,
   });
   final bool isFood;
   final String dishGuess;
 
   /// 0-100.
   final int confidence;
-
-  /// colour / texture / container / garnish.
-  final Map<String, String> clues;
+  final String clues;
   final List<String> alternatives;
-  final List<ScanIngredient> ingredients;
-  final bool fromAi;
 
-  bool get sure => isFood && dishGuess.isNotEmpty && confidence >= AllergyScanService.sureAt;
+  /// Only filled when the AI is sure (≥90%).
+  final List<String> ingredients;
+  final bool fromAi, fromDatabase;
+
+  bool get sure => isFood && dishGuess.isNotEmpty && confidence >= AllergyScanService.sureAt && ingredients.isNotEmpty;
+
+  /// The AI could not run (no key, offline or too slow): ask for the name straight away.
+  static const none = FirstScan(isFood: true, dishGuess: '', confidence: 0);
+
+  Map<String, dynamic> toJson() => {
+        'isFood': isFood, 'dish': dishGuess, 'confidence': confidence, 'clues': clues,
+        'alternatives': alternatives, 'ingredients': ingredients, 'db': fromDatabase,
+      };
+  static FirstScan fromJson(Map m) => FirstScan(
+        isFood: m['isFood'] != false,
+        dishGuess: '${m['dish'] ?? ''}',
+        confidence: ((m['confidence'] as num?) ?? 0).round().clamp(0, 100),
+        clues: '${m['clues'] ?? ''}',
+        alternatives: [for (final a in (m['alternatives'] as List? ?? const [])) '$a'],
+        ingredients: [for (final i in (m['ingredients'] as List? ?? const [])) '$i'],
+        fromAi: true,
+        fromDatabase: m['db'] == true || m['source'] == 'database',
+      );
 }
 
-/// Stage 2 (photo + name), or a confident stage 1: the identified dish and its ingredients.
+/// The identified dish and its ingredients.
 class IdentifiedDish {
   const IdentifiedDish({
     required this.dish,
@@ -99,110 +121,186 @@ class IdentifiedDish {
   final bool fromDatabase, fromAi;
 }
 
-/// Check My Allergies — scan flow:
-/// 1. photo → dish guess + confidence (AI). ≥90% → straight to ingredients.
-/// 2. <90% → ask the name → rescan the same photo with the name → ingredients.
-/// 3. the user can remove wrong ingredients → allergies are checked against the ingredients.
+/// Check My Allergies — two equal ways in:
+/// • TYPE FOOD NAME: on-device cache → IFOOD's dish database (Supabase) → the AI writes the
+///   ingredient list once and saves it. No photo needed, never guessed from a photo.
+/// • SCAN PHOTO: the fast AI names the dish (one name + confidence). ≥90% → ingredients from
+///   the database; otherwise we ask for the name. Same photo twice = instant (cached).
+/// Every AI call gives up after 8 seconds and falls back to asking / the database.
 class AllergyScanService {
-  AllergyScanService({required this.allRecipes});
+  AllergyScanService({required this.allRecipes, this.prefs});
   final Future<List<Recipe>> Function() allRecipes;
+  SharedPreferences? prefs;
 
   static const sureAt = 90;
+  static const aiTimeout = Duration(seconds: 8);
 
-  /// null = not tried yet; false = the AI function isn't set up (no key) or unreachable.
+  /// null = not tried yet; false = the AI isn't set up (no key) — don't keep trying this session.
   static bool? aiAvailable;
 
   static String _mime(Uint8List b) => b.length > 4 && b[0] == 0x89 && b[1] == 0x50 ? 'image/png' : 'image/jpeg';
 
+  /// Photos are sent at most 1024 px / ~500 KB (the picker already resizes; this is the safety net).
+  static Future<Uint8List> shrink(Uint8List bytes) async {
+    if (bytes.length <= 500 * 1024) return bytes;
+    try {
+      final im = img.decodeImage(bytes);
+      if (im == null) return bytes;
+      final w = im.width >= im.height ? 1024 : null;
+      final small = (im.width > 1024 || im.height > 1024) ? img.copyResize(im, width: w, height: w == null ? 1024 : null) : im;
+      for (final q in [70, 55, 40]) {
+        final out = Uint8List.fromList(img.encodeJpg(small, quality: q));
+        if (out.length <= 500 * 1024 || q == 40) return out;
+      }
+    } catch (_) {}
+    return bytes;
+  }
+
   Future<Map<String, dynamic>?> _ai(Map<String, dynamic> body) async {
     if (aiAvailable == false || !Cloud.ready) return null;
-    await Cloud.ensureSession();
-    final r = await Cloud.invoke('allergy-scan', body);
-    if (r.status == 503 || r.status == 404 || r.status == 0) aiAvailable = false;
-    if (r.status == 200 && r.data != null && r.data!['error'] == null) {
-      aiAvailable = true;
-      return r.data;
+    try {
+      await Cloud.ensureSession().timeout(const Duration(seconds: 3));
+      final r = await Cloud.invoke('allergy-scan', body).timeout(aiTimeout);
+      if (r.status == 503 || r.status == 404) aiAvailable = false;
+      if (r.status == 200 && r.data != null && r.data!['error'] == null) {
+        aiAvailable = true;
+        return r.data;
+      }
+    } on TimeoutException {
+      debugPrint('allergy-scan: AI took longer than ${aiTimeout.inSeconds}s');
+    } catch (e) {
+      debugPrint('allergy-scan failed: $e');
     }
     return null;
   }
 
-  // ---------------------------------------------------------------- stage 1
-  Future<FirstScan> firstScan(Uint8List photo, {String lang = 'en'}) async {
-    final ai = await _ai({'stage': 1, 'imageBase64': base64Encode(photo), 'mediaType': _mime(photo), 'language': lang});
-    if (ai != null) {
-      return FirstScan(
-        isFood: ai['isFood'] != false,
-        dishGuess: '${ai['dbDish'] ?? ai['dishGuess'] ?? ''}',
-        confidence: ((ai['confidence'] as num?) ?? 0).round().clamp(0, 100),
-        clues: {for (final e in ((ai['visualClues'] as Map?) ?? const {}).entries) '${e.key}': '${e.value}'},
-        alternatives: [for (final a in (ai['alternatives'] as List? ?? const [])) '${(a as Map)['name']}'],
-        ingredients: [for (final i in (ai['ingredients'] as List? ?? const [])) ScanIngredient.fromJson(i as Map)],
-        fromAi: true,
-      );
-    }
-    // Without the AI: the small in-browser model. It rarely knows regional dishes,
-    // so it nearly always hands over to "What is this food called?".
-    final guesses = await ondevice.classifyDish('data:${_mime(photo)};base64,${base64Encode(photo)}') ?? const [];
-    if (guesses.isEmpty) return const FirstScan(isFood: true, dishGuess: '', confidence: 0);
-    return FirstScan(
-      isFood: true,
-      dishGuess: titleCase(guesses.first.$1),
-      confidence: (guesses.first.$2 * 100).round().clamp(0, 100),
-      alternatives: [for (final g in guesses.skip(1).take(3)) titleCase(g.$1)],
-    );
+  // ---------------------------------------------------------------- caches
+  static String _photoKey(Uint8List b) => 'scan_photo_${sha1.convert(b)}';
+  static String _nameKey(String n) => 'scan_dish_${normalize(n)}';
+
+  FirstScan? _cachedPhoto(Uint8List b) {
+    final raw = prefs?.getString(_photoKey(b));
+    return raw == null ? null : FirstScan.fromJson(jsonDecode(raw) as Map);
   }
 
-  /// The ingredients for a confident stage 1 (no name needed).
-  Future<IdentifiedDish> fromFirstScan(FirstScan s) async {
-    var ings = s.ingredients;
-    var db = false;
-    if (ings.isEmpty) {
-      final k = await _knowledge(s.dishGuess);
-      ings = k.$2;
-      db = k.$3;
-    }
-    return IdentifiedDish(dish: s.dishGuess, confidence: s.confidence, ingredients: ings, basis: 'photo_ingredients', fromAi: s.fromAi, fromDatabase: db);
+  (String, List<String>, bool)? _cachedDish(String name) {
+    final raw = prefs?.getString(_nameKey(name));
+    if (raw == null) return null;
+    final m = jsonDecode(raw) as Map;
+    return ('${m['dish']}', [for (final i in m['ingredients'] as List) '$i'], m['db'] == true);
   }
 
-  // ---------------------------------------------------------------- stage 2
-  Future<IdentifiedDish> rescanWithName(String name, {Uint8List? photo, FirstScan? first, String lang = 'en'}) async {
-    final ai = await _ai({
-      'stage': 2,
-      'name': name,
-      'stage1Guess': ?first?.dishGuess,
-      if (photo != null) 'imageBase64': base64Encode(photo),
-      if (photo != null) 'mediaType': _mime(photo),
-      'language': lang,
-    });
-    if (ai != null) {
-      return IdentifiedDish(
-        dish: '${ai['dish'] ?? titleCase(name)}',
-        confidence: ((ai['confidence'] as num?) ?? 0).round().clamp(0, 100),
-        nameMatch: (ai['nameMatch'] as num?)?.round(),
-        visualMatch: photo == null ? null : (ai['visualMatch'] as num?)?.round(),
-        ingredientMatch: (ai['ingredientMatch'] as num?)?.round(),
-        matchNote: '${ai['matchNote'] ?? ''}',
-        ingredients: [for (final i in (ai['ingredients'] as List? ?? const [])) ScanIngredient.fromJson(i as Map)],
-        basis: photo == null ? 'name_ingredients' : 'photo_name_ingredients',
-        fromDatabase: ai['ingredientSource'] == 'database',
+  void _remember(String name, String dish, List<String> ings, bool db) {
+    if (ings.isEmpty) return;
+    final v = jsonEncode({'dish': dish, 'ingredients': ings, 'db': db});
+    prefs?.setString(_nameKey(name), v);
+    prefs?.setString(_nameKey(dish), v);
+  }
+
+  // ---------------------------------------------------------------- photo
+  Future<FirstScan> scanPhoto(Uint8List photo) async {
+    final cached = _cachedPhoto(photo);
+    if (cached != null) return cached;
+    final ai = await _ai({'mode': 'identify', 'imageBase64': base64Encode(photo), 'mediaType': _mime(photo)});
+    if (ai == null) return FirstScan.none;
+    final s = FirstScan.fromJson(ai);
+    prefs?.setString(_photoKey(photo), jsonEncode({...s.toJson(), 'db': ai['source'] == 'database'}));
+    if (s.sure) _remember(s.dishGuess, s.dishGuess, s.ingredients, s.fromDatabase);
+    return s;
+  }
+
+  IdentifiedDish fromPhoto(FirstScan s) => IdentifiedDish(
+        dish: s.dishGuess,
+        confidence: s.confidence,
+        ingredients: [for (final i in s.ingredients) ScanIngredient(name: i)],
+        basis: 'photo_ingredients',
         fromAi: true,
+        fromDatabase: s.fromDatabase,
+        matchNote: s.clues,
       );
+
+  // ---------------------------------------------------------------- name
+  /// Ingredients for a dish NAME (the photo, if any, is only used to double-check the name).
+  Future<IdentifiedDish> byName(String name, {Uint8List? photo, FirstScan? first}) async {
+    // 1. This phone has looked it up before: instant.
+    var hit = _cachedDish(name);
+    var fromAi = false;
+    int? visual;
+    var note = '';
+    // 2. IFOOD's dish database.
+    hit ??= await _database(name);
+    // 3. Not there: the AI writes it once (and saves it for everyone).
+    if (hit == null || photo != null && aiAvailable != false) {
+      final ai = await _ai({
+        'mode': 'ingredients',
+        'name': name,
+        if (photo != null) 'imageBase64': base64Encode(photo),
+        if (photo != null) 'mediaType': _mime(photo),
+      });
+      if (ai != null) {
+        visual = (ai['visualMatch'] as num?)?.round();
+        note = '${ai['matchNote'] ?? ''}';
+        final ings = [for (final i in (ai['ingredients'] as List? ?? const [])) '$i'];
+        if (hit == null && ings.isNotEmpty) {
+          hit = ('${ai['dish'] ?? name}', ings, ai['source'] == 'database');
+          fromAi = ai['source'] != 'database';
+        }
+      }
     }
-    // Without the AI: IFOOD's dish database (online, then the copy in the app).
-    final (title, ings, known) = await _knowledge(name);
-    final firstAgrees = first != null && first.dishGuess.isNotEmpty && similarity(normalize(first.dishGuess), normalize(title)) >= 0.8;
-    final nameMatch = known ? 100 : 60;
-    final ingMatch = known ? 100 : 50;
-    final conf = photo != null && firstAgrees ? ((nameMatch + ingMatch + 100) / 3).round() : (0.7 * nameMatch + 0.3 * ingMatch).round();
+    // 4. Offline / no AI: the dish list inside the app.
+    if (hit == null) {
+      final (title, ings, known) = await AllergyChecker(allRecipes: allRecipes).knowledge(name);
+      if (known) hit = (title, [for (final i in ings) i.name], true);
+      if (!known) {
+        return IdentifiedDish(
+          dish: title,
+          confidence: 50,
+          nameMatch: 50,
+          ingredientMatch: 40,
+          ingredients: [for (final i in ings) ScanIngredient(name: i.name, confidence: i.confidence, note: i.note)],
+          basis: 'name_ingredients',
+        );
+      }
+    }
+    final (dish, ings, db) = hit!;
+    _remember(name, dish, ings, db || fromAi);
+    final nameMatch = db || fromAi ? 100 : 90;
+    // With a photo the AI also scores how well it matches the name.
+    final conf = photo != null && visual != null ? (0.6 * nameMatch + 0.4 * visual).round() : nameMatch;
     return IdentifiedDish(
-      dish: title,
+      dish: dish,
       confidence: conf,
       nameMatch: nameMatch,
-      ingredientMatch: ingMatch,
-      ingredients: ings,
-      basis: 'name_ingredients',
-      fromDatabase: known,
+      visualMatch: visual,
+      ingredientMatch: 100,
+      matchNote: note,
+      ingredients: [for (final i in ings) ScanIngredient(name: i)],
+      basis: photo != null && visual != null ? 'photo_name_ingredients' : 'name_ingredients',
+      fromDatabase: db,
+      fromAi: fromAi,
     );
+  }
+
+  Future<(String, List<String>, bool)?> _database(String name) async {
+    if (!Cloud.ready) return null;
+    try {
+      final n = name.trim().toLowerCase();
+      final q = Cloud.client.from('dish_ingredients');
+      var rows = await q.select('dish_name, ingredients').contains('search_names', [n]).limit(1).timeout(const Duration(seconds: 4));
+      if (rows.isEmpty) {
+        final words = normalize(name).split(' ').where((w) => w.length > 2 && !const {'soup', 'stew', 'rice', 'with', 'and', 'the'}.contains(w)).toList()
+          ..sort((a, b) => b.length.compareTo(a.length));
+        if (words.isEmpty) return null;
+        final like = await Cloud.client.from('dish_ingredients').select('dish_name, ingredients').ilike('dish_name', '%${words.first}%').limit(40).timeout(const Duration(seconds: 4));
+        rows = like.where((r) => words.every((w) => normalize('${r['dish_name']}').contains(w))).toList()
+          ..sort((a, b) => '${a['dish_name']}'.length.compareTo('${b['dish_name']}'.length));
+      }
+      if (rows.isEmpty) return null;
+      return ('${rows.first['dish_name']}', [for (final i in rows.first['ingredients'] as List) '$i'], true);
+    } catch (e) {
+      debugPrint('dish_ingredients lookup failed: $e');
+      return null;
+    }
   }
 
   /// IFOOD's own recipe (from a recipe page): exact ingredients.
@@ -215,30 +313,6 @@ class AllergyScanService {
           for (final i in r.ingredients) ScanIngredient(name: i.name, confidence: i.optional ? Confidence.low : Confidence.high),
         ],
       );
-
-  Future<(String, List<ScanIngredient>, bool)> _knowledge(String name) async {
-    if (Cloud.ready) {
-      try {
-        final n = name.trim().toLowerCase();
-        var rows = await Cloud.client.from('dish_ingredients').select('dish_name, ingredients').contains('search_names', [n]).limit(1);
-        if (rows.isEmpty) {
-          final words = normalize(name).split(' ').where((w) => w.length > 2 && !const {'soup', 'stew', 'rice', 'with', 'and', 'the'}.contains(w)).toList()
-            ..sort((a, b) => b.length.compareTo(a.length));
-          final key = words.isEmpty ? normalize(name) : words.first;
-          final like = await Cloud.client.from('dish_ingredients').select('dish_name, ingredients').ilike('dish_name', '%$key%').limit(40);
-          final all = like.where((r) => words.every((w) => normalize('${r['dish_name']}').contains(w))).toList();
-          rows = (all.isEmpty ? like : all)..sort((a, b) => '${a['dish_name']}'.length.compareTo('${b['dish_name']}'.length));
-        }
-        if (rows.isNotEmpty) {
-          return ('${rows.first['dish_name']}', [for (final i in rows.first['ingredients'] as List) ScanIngredient(name: '$i')], true);
-        }
-      } catch (e) {
-        debugPrint('dish_ingredients lookup failed: $e');
-      }
-    }
-    final (title, ings, known) = await AllergyChecker(allRecipes: allRecipes).knowledge(name);
-    return (title, [for (final i in ings) ScanIngredient(name: i.name, confidence: i.confidence, note: i.note)], known);
-  }
 
   // ---------------------------------------------------------------- stage 3
   /// Allergy check from the INGREDIENTS (after the user removed wrong ones).

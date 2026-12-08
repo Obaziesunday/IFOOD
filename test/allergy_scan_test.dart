@@ -57,4 +57,14 @@ void main() {
     const i = ScanIngredient(name: 'Secret sauce', contains: {Allergen.sesame});
     expect(i.toPredicted().contains, contains(Allergen.sesame));
   });
+
+  test('Usage notes in brackets do not count: "Coarse salt (for the pasta water)" is not gluten', () {
+    const d = IdentifiedDish(dish: 'x', confidence: 100, basis: 'name_ingredients', ingredients: [ScanIngredient(name: 'Coarse salt (for the pasta water)')]);
+    final r = AllergyScanService.check(d, d.ingredients, const AllergyProfile(allergens: {Allergen.gluten}));
+    expect(r.danger, isEmpty);
+    expect(r.hidden, isEmpty);
+    // A descriptive bracket still counts.
+    const e = IdentifiedDish(dish: 'y', confidence: 100, basis: 'name_ingredients', ingredients: [ScanIngredient(name: 'Noodles (wheat)')]);
+    expect(AllergyScanService.check(e, e.ingredients, const AllergyProfile(allergens: {Allergen.gluten})).danger, isNotEmpty);
+  });
 }

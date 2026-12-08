@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart' show Uint8List;
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:provider/provider.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:speech_to_text/speech_to_text.dart';
 
 import '../core/design.dart';
@@ -14,21 +15,22 @@ import '../services/allergen_rules.dart';
 import '../services/allergy_checker.dart';
 import '../services/allergy_scan_service.dart';
 import '../state/content_provider.dart';
-import '../widgets/ifee_icon.dart';
+import '../widgets/scan_loader.dart';
 
 const kSafe = Color(0xFF22C55E);
 const kCareful = Color(0xFFF59E0B);
 const kUnsafe = Color(0xFFEF4444);
 
-enum _Step { start, scanning, askName, rescanning, ingredients, result }
+enum _Step { start, askName, ingredients, result }
 
-/// Check My Allergies, photo first. The user only takes a photo (and, if the AI is not
-/// sure, says the dish's name). They never need to know or type the ingredients.
+/// Check My Allergies. Two equal ways in — SCAN PHOTO or TYPE FOOD NAME. Nobody needs to
+/// know the ingredients.
 ///
-/// 1. FIRST SCAN — photo only → dish guess + confidence. ≥90% → step 3.
-/// 2. ASK NAME + RESCAN — "What is this food called?" (type, speak or tap a suggestion) →
-///    the same photo is scanned again with the name → ingredients.
-/// 3. INGREDIENTS → tap to remove wrong ones → ALLERGY CHECK from the ingredients only.
+/// • Type name → ingredients straight from IFOOD's dish database (or written once by the AI
+///   and saved) → tap to remove wrong ones → allergy check.
+/// • Scan photo → the fast AI names the dish. ≥90% sure → ingredients; otherwise it asks
+///   "What is this food called?" (type, speak or tap a suggestion) → the name path.
+/// Allergies are always checked from the INGREDIENTS, never from the photo.
 class AllergyScanFlow extends StatefulWidget {
   const AllergyScanFlow({super.key, required this.profile, this.recipe, this.onChecked});
   final AllergyProfile profile;
@@ -46,6 +48,7 @@ class _AllergyScanFlowState extends State<AllergyScanFlow> {
   final _name = TextEditingController();
   final _nameFocus = FocusNode();
   final _stt = SpeechToText();
+  final _loader = ScanLoader();
   bool _listening = false;
 
   _Step _step = _Step.start;
@@ -57,10 +60,14 @@ class _AllergyScanFlowState extends State<AllergyScanFlow> {
   AllergyResult? _result;
   AllergyScanLog _log = AllergyScanLog();
 
+  /// Bumped by Cancel / a new scan so a late answer is ignored.
+  int _run = 0;
+
   @override
   void initState() {
     super.initState();
     _svc = AllergyScanService(allRecipes: context.read<ContentProvider>().allRecipes);
+    SharedPreferences.getInstance().then((p) => _svc.prefs = p);
     if (widget.recipe != null) {
       _dish = _svc.fromRecipe(widget.recipe!);
       _kept = [..._dish!.ingredients];
@@ -71,6 +78,7 @@ class _AllergyScanFlowState extends State<AllergyScanFlow> {
 
   @override
   void dispose() {
+    _loader.cancel();
     if (!_log.finished && _log.started) _log.save({'result': 'cancelled'});
     _name.dispose();
     _nameFocus.dispose();
@@ -78,27 +86,39 @@ class _AllergyScanFlowState extends State<AllergyScanFlow> {
     super.dispose();
   }
 
-  String get _lang => context.lang;
-
   // ------------------------------------------------------------------ actions
-  void _restart({bool keepPhoto = false}) {
+  void _newLog() {
     if (!_log.finished && _log.started) _log.save({'result': 'cancelled'});
     _log = AllergyScanLog();
+  }
+
+  void _reset() {
+    _newLog();
+    _run++;
     setState(() {
-      if (!keepPhoto) _photo = null;
+      _photo = null;
       _first = null;
       _dish = null;
       _kept = [];
       _removed.clear();
       _result = null;
+      _name.clear();
       _step = _Step.start;
     });
   }
 
-  Future<void> _takePhoto(ImageSource src) async {
+  void _cancelled() {
+    _run++;
+    _log.save({'result': 'cancelled'});
+    _log.finished = true;
+  }
+
+  Future<void> _scanPhoto(ImageSource src) async {
+    if (_listening) _stt.stop();
     Uint8List? bytes;
     try {
-      final x = await ImagePicker().pickImage(source: src, maxWidth: 1280, imageQuality: 85);
+      // Resized on the device before anything is sent: max 1024 px, JPEG 70%.
+      final x = await ImagePicker().pickImage(source: src, maxWidth: 1024, maxHeight: 1024, imageQuality: 70);
       if (x == null) return;
       bytes = await x.readAsBytes();
     } catch (_) {
@@ -106,41 +126,54 @@ class _AllergyScanFlowState extends State<AllergyScanFlow> {
       return;
     }
     if (!mounted) return;
-    _restart();
+    final run = ++_run;
+    _newLog();
+    _loader.show(context, photo: bytes, firstStep: 0, waitStep: 2, onCancel: _cancelled);
+    final small = await AllergyScanService.shrink(bytes);
     setState(() {
-      _photo = bytes;
-      _step = _Step.scanning;
+      _photo = small;
+      _first = null;
+      _dish = null;
+      _result = null;
+      _name.clear();
     });
-    unawaited(_log.photo(bytes));
-    final s = await _svc.firstScan(bytes, lang: _lang);
-    if (!mounted || _photo != bytes) return;
+    unawaited(_log.photo(small));
+    final s = await _svc.scanPhoto(small);
+    if (!mounted || run != _run) return;
     _first = s;
     unawaited(_log.save({
       'stage1_guess': s.dishGuess,
       'stage1_confidence': s.confidence,
-      'stage1_clues': s.clues,
+      'stage1_clues': {'clues': s.clues},
       'stage1_alternatives': s.alternatives,
-      'source': s.fromAi ? 'ai' : 'device',
+      'source': s.fromAi ? 'ai' : 'none',
     }));
     if (s.sure) {
-      final d = await _svc.fromFirstScan(s);
-      if (!mounted) return;
-      _identified(d);
+      _identified(_svc.fromPhoto(s));
     } else {
+      // Not sure (or the AI is off / too slow): ask for the name straight away.
       setState(() => _step = _Step.askName);
+      WidgetsBinding.instance.addPostFrameCallback((_) => _nameFocus.requestFocus());
     }
+    await _loader.finish(lastStep: 2);
   }
 
   void _typeName() {
     if (_listening) _stt.stop();
+    _run++;
+    _newLog();
     setState(() {
       _listening = false;
+      _photo = null;
+      _first = null;
+      _dish = null;
+      _result = null;
       _step = _Step.askName;
     });
     WidgetsBinding.instance.addPostFrameCallback((_) => _nameFocus.requestFocus());
   }
 
-  Future<void> _rescan([String? name]) async {
+  Future<void> _findByName([String? name]) async {
     final n = (name ?? _name.text).trim();
     if (n.isEmpty) {
       _nameFocus.requestFocus();
@@ -148,21 +181,21 @@ class _AllergyScanFlowState extends State<AllergyScanFlow> {
     }
     _name.text = n;
     if (_listening) _stt.stop();
-    setState(() {
-      _listening = false;
-      _step = _Step.rescanning;
-    });
-    unawaited(_log.save({'user_provided_name': n}));
-    final d = await _svc.rescanWithName(n, photo: _photo, first: _first, lang: _lang);
-    if (!mounted) return;
+    FocusScope.of(context).unfocus();
+    final run = ++_run;
+    setState(() => _listening = false);
+    _loader.show(context, photo: _photo, firstStep: 1, waitStep: 2, onCancel: _cancelled);
+    unawaited(_log.save({'user_provided_name': n, if (_photo == null) 'source': 'name'}));
+    final d = await _svc.byName(n, photo: _photo, first: _first);
+    if (!mounted || run != _run) return;
     unawaited(_log.save({
       'stage2_confidence': d.confidence,
       'name_match': d.nameMatch,
       'visual_match': d.visualMatch,
       'ingredient_match': d.ingredientMatch,
-      if (_log.id.isNotEmpty && _first == null) 'source': d.fromAi ? 'ai' : 'device',
     }));
     _identified(d);
+    await _loader.finish(lastStep: 2);
   }
 
   void _identified(IdentifiedDish d) {
@@ -175,23 +208,28 @@ class _AllergyScanFlowState extends State<AllergyScanFlow> {
     });
   }
 
-  void _check() {
+  Future<void> _check() async {
+    final run = ++_run;
+    _loader.show(context, photo: _photo, firstStep: 3, waitStep: 3, onCancel: () => _run++);
     final d = _dish!;
     final r = AllergyScanService.check(d, _kept, widget.profile);
     String key(AllergyFinding f) => f.allergen?.name ?? f.custom!;
     _log.finished = true;
-    _log.save({
+    unawaited(_log.save({
       'final_ingredients': [for (final i in _kept) i.name],
       'removed_ingredients': [for (final i in _removed) i.name],
       'allergens_found': {...r.danger.map(key)}.toList(),
       'possible_allergens': {...r.hidden.map(key)}.toList(),
       'result': r.danger.isNotEmpty ? 'unsafe' : (r.hidden.isNotEmpty ? 'check' : 'safe'),
-    });
+    }));
+    await Future<void>.delayed(const Duration(milliseconds: 350));
+    if (!mounted || run != _run) return;
     widget.onChecked?.call();
     setState(() {
       _result = r;
       _step = _Step.result;
     });
+    await _loader.finish(lastStep: 3);
   }
 
   Future<void> _mic() async {
@@ -215,10 +253,10 @@ class _AllergyScanFlowState extends State<AllergyScanFlow> {
     }
     setState(() => _listening = true);
     await _stt.listen(
-      localeId: _lang == 'pcm' ? 'en_NG' : null,
+      localeId: context.lang == 'pcm' ? 'en_NG' : null,
       onResult: (r) {
         _name.text = r.recognizedWords;
-        if (r.finalResult && r.recognizedWords.trim().isNotEmpty) _rescan();
+        if (r.finalResult && r.recognizedWords.trim().isNotEmpty) _findByName();
       },
     );
   }
@@ -230,114 +268,104 @@ class _AllergyScanFlowState extends State<AllergyScanFlow> {
       if (_photo != null && _step != _Step.start) _photoStrip(context),
       switch (_step) {
         _Step.start => _start(context),
-        _Step.scanning => _busy(context, 'scan_scanning'),
         _Step.askName => _askName(context),
-        _Step.rescanning => _busy(context, 'scan_rescanning'),
         _Step.ingredients => _ingredients(context),
         _Step.result => _resultView(context),
       },
-      if (widget.recipe == null) ...[const SizedBox(height: 16), _actions(context)],
+      if (widget.recipe == null && _step != _Step.start) ...[const SizedBox(height: 16), _actions(context)],
     ]);
   }
 
-  /// [Retake Photo] [Type Name] — on every step.
+  /// [Scan / Retake Photo] [Type Name] — on every step after the start.
   Widget _actions(BuildContext context) {
-    final busy = _step == _Step.scanning || _step == _Step.rescanning;
-    final pad = const EdgeInsets.symmetric(horizontal: 10, vertical: 14);
+    const pad = EdgeInsets.symmetric(horizontal: 10, vertical: 14);
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       Row(children: [
         Expanded(
           child: OutlinedButton.icon(
             style: OutlinedButton.styleFrom(padding: pad),
-            onPressed: busy ? null : () => _takePhoto(ImageSource.camera),
+            onPressed: () => _scanPhoto(ImageSource.camera),
             icon: const Icon(Icons.photo_camera_rounded, size: 20),
-            label: FittedBox(fit: BoxFit.scaleDown, child: Text(context.tr(_photo == null ? 'scan_take_photo' : 'scan_retake'))),
+            label: FittedBox(fit: BoxFit.scaleDown, child: Text(context.tr(_photo == null ? 'scan_photo_btn' : 'scan_retake'))),
           ),
         ),
         const SizedBox(width: 8),
         Expanded(
           child: OutlinedButton.icon(
             style: OutlinedButton.styleFrom(padding: pad),
-            onPressed: busy ? null : _typeName,
+            onPressed: _typeName,
             icon: const Icon(Icons.keyboard_rounded, size: 20),
             label: FittedBox(fit: BoxFit.scaleDown, child: Text(context.tr('scan_type_name'))),
           ),
         ),
       ]),
       TextButton.icon(
-        onPressed: busy ? null : () => _takePhoto(ImageSource.gallery),
+        onPressed: () => _scanPhoto(ImageSource.gallery),
         icon: const Icon(Icons.photo_library_outlined, size: 18),
         label: Text(context.tr('scan_from_gallery')),
       ),
     ]);
   }
 
-  Widget _photoStrip(BuildContext context) {
-    final t = Theme.of(context);
-    final f = _first;
-    final clues = f == null ? '' : [f.clues['colour'], f.clues['texture'], f.clues['container'], f.clues['garnish']].whereType<String>().where((s) => s.isNotEmpty).join(' · ');
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 12),
-      child: SoftCard(
+  Widget _photoStrip(BuildContext context) => Padding(
+        padding: const EdgeInsets.only(bottom: 12),
         child: Row(children: [
-          ClipRRect(borderRadius: BorderRadius.circular(12), child: Image.memory(_photo!, width: 72, height: 72, fit: BoxFit.cover)),
+          ClipRRect(borderRadius: BorderRadius.circular(12), child: Image.memory(_photo!, width: 56, height: 56, fit: BoxFit.cover)),
           const SizedBox(width: 12),
-          Expanded(
-            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              if (f != null && f.isFood && f.dishGuess.isNotEmpty) ...[
-                CapsLabel(context.tr('scan_first_look')),
-                Text(context.tr('scan_looks_like', {'dish': f.dishGuess, 'n': f.confidence}), style: t.textTheme.titleSmall),
-                if (clues.isNotEmpty) Text(clues, style: t.textTheme.bodySmall, maxLines: 3, overflow: TextOverflow.ellipsis),
-              ] else
-                Text(context.tr('scan_your_photo'), style: t.textTheme.titleSmall),
-            ]),
-          ),
+          Expanded(child: Text(context.tr('scan_your_photo'), style: Theme.of(context).textTheme.titleSmall)),
         ]),
-      ),
-    );
-  }
+      );
 
+  /// Two equal ways in.
   Widget _start(BuildContext context) {
     final t = Theme.of(context);
+    Widget tile(IconData icon, String key, VoidCallback onTap) => Expanded(
+          child: SizedBox(
+            height: 150,
+            child: FilledButton(
+              onPressed: onTap,
+              style: FilledButton.styleFrom(
+                padding: const EdgeInsets.all(12),
+                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(Ds.rCard)),
+              ),
+              child: Column(mainAxisSize: MainAxisSize.min, children: [
+                Icon(icon, size: 44),
+                const SizedBox(height: 10),
+                Text(context.tr(key), textAlign: TextAlign.center, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700)),
+              ]),
+            ),
+          ),
+        );
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-      Text(context.tr('scan_start'), style: t.textTheme.bodyLarge),
+      Text(context.tr('scan_start_two'), style: t.textTheme.bodyLarge),
       const SizedBox(height: 14),
-      SizedBox(
-        height: 120,
-        child: FilledButton(
-          onPressed: () => _takePhoto(ImageSource.camera),
-          style: FilledButton.styleFrom(shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(Ds.rCard))),
-          child: Column(mainAxisSize: MainAxisSize.min, children: [
-            const Icon(Icons.photo_camera_rounded, size: 40),
-            const SizedBox(height: 8),
-            Text(context.tr('allergy_photo'), style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700)),
-          ]),
-        ),
+      Row(children: [
+        tile(Icons.photo_camera_rounded, 'scan_photo_btn', () => _scanPhoto(ImageSource.camera)),
+        const SizedBox(width: 12),
+        tile(Icons.keyboard_rounded, 'scan_type_food_name', _typeName),
+      ]),
+      const SizedBox(height: 6),
+      TextButton.icon(
+        onPressed: () => _scanPhoto(ImageSource.gallery),
+        icon: const Icon(Icons.photo_library_outlined, size: 18),
+        label: Text(context.tr('scan_from_gallery')),
       ),
     ]);
   }
 
-  Widget _busy(BuildContext context, String key) => Padding(
-        padding: const EdgeInsets.symmetric(vertical: 24),
-        child: Column(children: [
-          const IfeeLoading(size: IfeeSize.small),
-          const SizedBox(height: 10),
-          Text(context.tr(key), textAlign: TextAlign.center, style: Theme.of(context).textTheme.titleMedium),
-        ]),
-      );
-
   Widget _askName(BuildContext context) {
     final t = Theme.of(context);
     final f = _first;
-    final notFood = f != null && !f.isFood;
+    final notFood = f != null && f.fromAi && !f.isFood;
+    // Suggestions only come from the AI's look-alike list (never a low-confidence verdict).
     final suggestions = <String>[
-      if (f != null && f.isFood && f.dishGuess.isNotEmpty) f.dishGuess,
-      ...?f?.alternatives,
+      if (f != null && f.fromAi && f.isFood && f.dishGuess.isNotEmpty) f.dishGuess,
+      if (f != null && f.fromAi) ...f.alternatives,
     ].fold(<String>[], (l, s) => l.any((x) => x.toLowerCase() == s.toLowerCase()) ? l : (l..add(s))).take(4).toList();
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-      Text(context.tr(_photo == null ? 'scan_what_called' : 'scan_not_sure'), style: t.textTheme.headlineSmall),
+      Text(context.tr(_photo == null ? 'scan_type_title' : 'scan_not_sure'), style: t.textTheme.headlineSmall),
       if (notFood) Padding(padding: const EdgeInsets.only(top: 6), child: Text(context.tr('scan_not_food'), style: t.textTheme.bodyMedium)),
-      if (AllergyScanService.aiAvailable == false && _photo != null)
+      if (_photo != null && (f == null || !f.fromAi))
         Padding(padding: const EdgeInsets.only(top: 6), child: Text(context.tr('scan_ai_offline'), style: t.textTheme.bodySmall)),
       const SizedBox(height: 12),
       TextField(
@@ -345,7 +373,7 @@ class _AllergyScanFlowState extends State<AllergyScanFlow> {
         focusNode: _nameFocus,
         textCapitalization: TextCapitalization.words,
         textInputAction: TextInputAction.search,
-        onSubmitted: (_) => _rescan(),
+        onSubmitted: (_) => _findByName(),
         decoration: InputDecoration(
           prefixIcon: const Icon(Icons.restaurant_menu_rounded),
           hintText: context.tr('scan_name_hint'),
@@ -362,7 +390,7 @@ class _AllergyScanFlowState extends State<AllergyScanFlow> {
         Text(context.tr('scan_is_it'), style: t.textTheme.titleSmall),
         const SizedBox(height: 6),
         Wrap(spacing: 8, runSpacing: 8, children: [
-          for (final s in suggestions) ActionChip(label: Text(s), onPressed: () => _rescan(s)),
+          for (final s in suggestions) ActionChip(label: Text(s), onPressed: () => _findByName(s)),
           ActionChip(avatar: const Icon(Icons.edit_rounded, size: 16), label: Text(context.tr('scan_other')), onPressed: () => _nameFocus.requestFocus()),
         ]),
       ],
@@ -370,9 +398,9 @@ class _AllergyScanFlowState extends State<AllergyScanFlow> {
       SizedBox(
         height: 52,
         child: FilledButton.icon(
-          onPressed: () => _rescan(),
-          icon: const Icon(Icons.center_focus_strong_rounded),
-          label: Text(context.tr(_photo == null ? 'scan_find_ingredients' : 'scan_rescan_btn')),
+          onPressed: () => _findByName(),
+          icon: const Icon(Icons.search_rounded),
+          label: Text(context.tr('scan_find_ingredients')),
         ),
       ),
     ]);
@@ -526,7 +554,7 @@ class _AllergyScanFlowState extends State<AllergyScanFlow> {
         if (widget.recipe == null) ...[
           const SizedBox(width: 8),
           Expanded(
-            child: FilledButton.icon(onPressed: _restart, icon: const Icon(Icons.refresh_rounded), label: Text(context.tr('scan_new'), overflow: TextOverflow.ellipsis)),
+            child: FilledButton.icon(onPressed: _reset, icon: const Icon(Icons.refresh_rounded), label: Text(context.tr('scan_new'), overflow: TextOverflow.ellipsis)),
           ),
         ],
       ]),

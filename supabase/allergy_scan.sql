@@ -77,3 +77,9 @@ create policy scan_photos_own_read on storage.objects for select to authenticate
 drop policy if exists scan_photos_own_update on storage.objects;
 create policy scan_photos_own_update on storage.objects for update to authenticated
   using (bucket_id = 'scan-photos' and (storage.foldername(name))[1] = auth.uid()::text);
+
+-- v2: AI-generated ingredient lists are saved for next time (source = 'ai').
+alter table public.dish_ingredients add column if not exists source text not null default 'ifood';
+alter table public.dish_ingredients add column if not exists created_at timestamptz not null default now();
+grant select, insert, update on public.dish_ingredients to service_role;
+grant select, insert, update on public.allergy_scans, public.user_allergies to service_role;

@@ -73,7 +73,9 @@ final _compiled = [
 
 /// (contains, mayContain) for an ingredient name (+ optional note).
 (Set<Allergen>, Set<Allergen>) allergensOf(String name, {String note = ''}) {
-  final n = normalize('$name ${note.isEmpty ? '' : note}').replaceAll('-', ' ');
+  // "Salt (for the pasta water)" is salt: drop usage notes in brackets before matching.
+  final clean = name.replaceAll(RegExp(r'\((?:for|to|from|used|optional|about|in|as)\b[^)]*\)', caseSensitive: false), ' ');
+  final n = normalize('$clean ${note.isEmpty ? '' : note}').replaceAll('-', ' ');
   final contains = <Allergen>{};
   final may = <Allergen>{};
   for (final (re, unless, c, m) in _compiled) {
