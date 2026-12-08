@@ -35,11 +35,6 @@ dependencies:
   cupertino_icons: ^1.0.8
   provider: ^6.1.5+1
   shared_preferences: ^2.5.6
-  firebase_core: ^5.2.0
-  cloud_firestore: ^7.2.0
-  firebase_auth: ^7.1.0
-  firebase_analytics: ^13.1.0
-  firebase_storage: ^14.1.0
   youtube_player_iframe: ^6.0.4
   flutter_tts: ^4.2.5
   speech_to_text: ^7.5.0
@@ -52,11 +47,11 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   crypto: ^3.0.8
-  cloud_functions: ^7.1.0
   intl: any
   record: ^7.2.0
   file_picker: ^13.4.1
   path_provider: ^2.1.6
+  supabase_flutter: ^2.18.4
 
 dev_dependencies:
   flutter_test:

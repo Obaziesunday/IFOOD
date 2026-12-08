@@ -1,10 +1,9 @@
 import 'dart:convert';
 
-import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/foundation.dart';
 
 import '../models/recipe.dart';
-import 'firebase_bootstrap.dart';
+import 'cloud.dart';
 import 'ondevice_vision_stub.dart' if (dart.library.js_interop) 'ondevice_vision_web.dart' as ondevice;
 import 'photo_check_service.dart';
 
@@ -33,18 +32,15 @@ class PotDiagnosis {
 enum VisionSource { cloud, device, none }
 
 /// Photo AI for Fridge To Feast and Rescue My Dish.
-/// Order: Claude vision via the `vision` Cloud Function (when Firebase is set up) →
+/// Order: Claude vision via the `vision` Cloud Function (when the AI functions are set up) →
 /// on-device TensorFlow.js models (web) → nothing (the UI falls back to manual).
 class VisionService {
   VisionSource lastSource = VisionSource.none;
 
   Future<Map<String, dynamic>?> _cloud(Map<String, Object?> data) async {
-    if (!FirebaseBootstrap.ready) return null;
+    if (!Cloud.aiReady) return null;
     try {
-      final res = await FirebaseFunctions.instance
-          .httpsCallable('vision', options: HttpsCallableOptions(timeout: const Duration(seconds: 90)))
-          .call(data);
-      return Map<String, dynamic>.from(res.data as Map);
+      return await Cloud.callFunction('vision', data);
     } catch (e) {
       debugPrint('Cloud vision unavailable: $e');
       return null;

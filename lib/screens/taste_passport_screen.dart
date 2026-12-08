@@ -1,6 +1,5 @@
 import 'dart:convert';
 
-import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
@@ -12,7 +11,7 @@ import '../models/family_recipe.dart';
 import '../models/page.dart';
 import '../models/taste_dna.dart';
 import '../services/auth_service.dart';
-import '../services/firebase_bootstrap.dart';
+import '../services/cloud.dart';
 import '../state/content_provider.dart';
 import '../state/library_provider.dart';
 import '../state/v23_providers.dart';
@@ -48,9 +47,9 @@ class TastePassportScreen extends StatelessWidget {
 
   Future<void> _share(BuildContext context) async {
     final data = _public(context);
-    final uid = context.read<AuthService>().uid;
-    if (FirebaseBootstrap.ready && uid != null && !uid.startsWith('local-')) {
-      FirebaseFirestore.instance.collection('taste_passport').doc(uid).set({'public': data, 'updatedAt': FieldValue.serverTimestamp()}, SetOptions(merge: true)).catchError((_) {});
+    final uid = Cloud.uid;
+    if (uid != null) {
+      Cloud.set('taste_passport', uid, {'public': data, 'updatedAt': Cloud.now()}, merge: true).catchError((_) {});
     }
     final link = '${appBaseUrl()}?passport=${encodeLinkData(data)}';
     await SharePlus.instance.share(ShareParams(text: context.tr('tp_share_msg', {'link': link})));
@@ -69,9 +68,9 @@ class TastePassportScreen extends StatelessWidget {
 
   Future<void> _export(BuildContext context) async {
     final code = encodeLinkData(_backup(context));
-    final uid = context.read<AuthService>().uid;
-    if (FirebaseBootstrap.ready && uid != null && !uid.startsWith('local-')) {
-      FirebaseFirestore.instance.collection('taste_passport').doc(uid).set({'backup': _backup(context), 'updatedAt': FieldValue.serverTimestamp()}, SetOptions(merge: true)).catchError((_) {});
+    final uid = Cloud.uid;
+    if (uid != null) {
+      Cloud.set('taste_passport', uid, {'backup': _backup(context), 'updatedAt': Cloud.now()}, merge: true).catchError((_) {});
     }
     await Clipboard.setData(ClipboardData(text: code));
     if (!context.mounted) return;
@@ -81,11 +80,10 @@ class TastePassportScreen extends StatelessWidget {
 
   Future<void> _restore(BuildContext context) async {
     Map<String, dynamic>? data;
-    final uid = context.read<AuthService>().uid;
-    if (FirebaseBootstrap.ready && uid != null && !uid.startsWith('local-')) {
+    final uid = Cloud.uid;
+    if (uid != null) {
       try {
-        final d = await FirebaseFirestore.instance.collection('taste_passport').doc(uid).get();
-        final b = d.data()?['backup'];
+        final b = (await Cloud.get('taste_passport', uid))?['backup'];
         if (b is Map) data = Map<String, dynamic>.from(b);
       } catch (_) {}
     }

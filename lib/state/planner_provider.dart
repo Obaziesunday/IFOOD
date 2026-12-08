@@ -1,11 +1,10 @@
 import 'dart:convert';
 
-import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/plan.dart';
-import '../services/firebase_bootstrap.dart';
+import '../services/cloud.dart';
 
 DateTime mondayOf(DateTime d) {
   final day = DateTime(d.year, d.month, d.day);
@@ -128,12 +127,12 @@ class PlannerProvider extends ChangeNotifier {
     _prefs.setString('shopChecked', jsonEncode(_checked.map((k, v) => MapEntry(k, v.toList()))));
     _prefs.setString('shopMult', jsonEncode(_mult));
     notifyListeners();
-    if (FirebaseBootstrap.ready && uid != null) {
-      FirebaseFirestore.instance.collection('plans').doc('${uid}_$wk').set({
-        'userId': uid,
+    if (Cloud.uid case final id?) {
+      Cloud.set('plans', '${id}_$wk', {
+        'userId': id,
         'weekStart': wk,
         'meals': (_plans[wk] ?? const []).map((e) => e.toJson()).toList(),
-        'updatedAt': FieldValue.serverTimestamp(),
+        'updatedAt': Cloud.now(),
       }).catchError((_) {});
     }
   }

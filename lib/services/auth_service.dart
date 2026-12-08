@@ -1,19 +1,19 @@
 import 'dart:convert';
 
-import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:crypto/crypto.dart';
-import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:supabase_flutter/supabase_flutter.dart';
 
-import 'firebase_bootstrap.dart';
+import 'cloud.dart';
 
 enum AccountMode { none, guest, user }
 
-/// Account + profile. With Firebase configured, Google / Apple / Email are real
-/// Firebase Auth sign-ins and the profile syncs to `users/{uid}`. Without Firebase
-/// (e.g. the web preview) Email creates a profile that lives on this device only,
-/// and Google / Apple report that they need the account service.
+/// Account + profile, backed by Supabase Auth. Every visitor quietly gets an anonymous
+/// account (so saved data can sync); Email sign-up creates a real account (confirmed by
+/// an email link) and the profile syncs to `users/{uid}`. If the backend can't be reached,
+/// Email falls back to a profile that lives on this device only.
+/// Google / Apple sign-in need provider keys set up in Supabase first ([oauthReady]).
 class AuthService extends ChangeNotifier {
   AuthService(this._prefs) {
     _mode = AccountMode.values.byName(_prefs.getString('acct_mode') ?? 'none');
@@ -21,6 +21,14 @@ class AuthService extends ChangeNotifier {
     _email = _prefs.getString('acct_email') ?? '';
     _method = _prefs.getString('acct_method') ?? '';
     _photo = _prefs.getString('acct_photo');
+    if (Cloud.ready) {
+      // Session changes (anonymous start, email-link confirmation, sign-out) refresh every
+      // screen that depends on the account id.
+      Cloud.auth.onAuthStateChange.listen((_) {
+        adoptCloudSession();
+        notifyListeners();
+      }, onError: (_) {});
+    }
   }
 
   final SharedPreferences _prefs;
@@ -30,9 +38,12 @@ class AuthService extends ChangeNotifier {
   late String _method;
   String? _photo;
 
-  bool get available => FirebaseBootstrap.ready;
-  User? get user => available ? FirebaseAuth.instance.currentUser : null;
-  String? get uid => user?.uid ?? (_mode == AccountMode.user ? 'local-${_email.hashCode}' : null);
+  bool get available => Cloud.ready;
+
+  /// Google / Apple buttons appear once those providers are configured in Supabase.
+  static const oauthReady = bool.fromEnvironment('IFOOD_OAUTH', defaultValue: false);
+  User? get user => Cloud.user;
+  String? get uid => user?.id ?? (_mode == AccountMode.user ? 'local-${_email.hashCode}' : null);
 
   AccountMode get mode => _mode;
 
@@ -49,14 +60,7 @@ class AuthService extends ChangeNotifier {
   String? get photoBase64 => _photo;
   Uint8List? get photoBytes => _photo == null ? null : base64Decode(_photo!);
 
-  Future<void> ensureSignedIn() async {
-    if (!available) return;
-    try {
-      if (FirebaseAuth.instance.currentUser == null) await FirebaseAuth.instance.signInAnonymously();
-    } catch (e) {
-      debugPrint('Anonymous sign-in failed: $e');
-    }
-  }
+  Future<void> ensureSignedIn() => Cloud.ensureSession();
 
   void continueAsGuest() {
     _mode = AccountMode.guest;
@@ -78,35 +82,25 @@ class AuthService extends ChangeNotifier {
   }
 
   /// Returns null on success, or an error key / message.
-  Future<String?> signInWithGoogle() => _provider(GoogleAuthProvider(), 'google');
+  Future<String?> signInWithGoogle() => _provider(OAuthProvider.google, 'google');
 
-  Future<String?> signInWithApple() => _provider(AppleAuthProvider()..addScope('email')..addScope('name'), 'apple');
+  Future<String?> signInWithApple() => _provider(OAuthProvider.apple, 'apple');
 
-  Future<String?> _provider(AuthProvider provider, String method) async {
-    if (!available) return 'login_needs_service';
+  Future<String?> _provider(OAuthProvider provider, String method) async {
+    if (!available || !oauthReady) return 'login_needs_service';
     try {
-      final cur = FirebaseAuth.instance.currentUser;
-      UserCredential cred;
-      if (kIsWeb) {
-        cred = cur != null && cur.isAnonymous ? await cur.linkWithPopup(provider) : await FirebaseAuth.instance.signInWithPopup(provider);
-      } else {
-        cred = cur != null && cur.isAnonymous
-            ? await cur.linkWithProvider(provider)
-            : await FirebaseAuth.instance.signInWithProvider(provider);
-      }
-      await _signedIn(method: method, name: cred.user?.displayName, email: cred.user?.email);
+      // On the web this leaves the page and comes back signed in.
+      await Cloud.auth.signInWithOAuth(provider, redirectTo: kIsWeb ? Uri.base.toString() : null);
+      _pendingMethod = method;
       return null;
-    } on FirebaseAuthException catch (e) {
-      if (e.code == 'credential-already-in-use' && e.credential != null) {
-        final c = await FirebaseAuth.instance.signInWithCredential(e.credential!);
-        await _signedIn(method: method, name: c.user?.displayName, email: c.user?.email);
-        return null;
-      }
-      return e.message ?? e.code;
+    } on AuthException catch (e) {
+      return e.message;
     } catch (e) {
       return '$e';
     }
   }
+
+  String? _pendingMethod;
 
   static String _hash(String email, String password) =>
       sha256.convert(utf8.encode('ifood:${email.toLowerCase()}:$password')).toString();
@@ -118,26 +112,35 @@ class AuthService extends ChangeNotifier {
     if (password.length < 6) return 'login_short_password';
     if (available) {
       try {
-        final auth = FirebaseAuth.instance;
-        final cur = auth.currentUser;
-        UserCredential cred;
         if (create) {
-          final c = EmailAuthProvider.credential(email: e, password: password);
-          cred = cur != null && cur.isAnonymous
-              ? await cur.linkWithCredential(c)
-              : await auth.createUserWithEmailAndPassword(email: e, password: password);
-          if (name != null && name.isNotEmpty) await cred.user?.updateDisplayName(name);
+          final res = await Cloud.auth.signUp(
+            email: e,
+            password: password,
+            data: {if (name != null && name.isNotEmpty) 'name': name},
+            emailRedirectTo: kIsWeb ? Uri.base.replace(query: '', fragment: '').toString() : null,
+          );
+          // Supabase answers an already-registered address with a user that has no identities.
+          if (res.user != null && (res.user!.identities ?? const []).isEmpty) return 'login_email_in_use';
+          if (res.session == null) {
+            // Confirmation email sent: they finish by tapping the link, then logging in.
+            if (name != null && name.isNotEmpty) await _prefs.setString('acct_name', name);
+            return 'login_confirm_email';
+          }
         } else {
-          cred = await auth.signInWithEmailAndPassword(email: e, password: password);
+          await Cloud.auth.signInWithPassword(email: e, password: password);
         }
-        await _signedIn(method: 'email', name: name ?? cred.user?.displayName, email: e);
+        final meta = '${Cloud.user?.userMetadata?['name'] ?? ''}'.trim();
+        await _signedIn(method: 'email', name: name ?? (meta.isNotEmpty ? meta : _prefs.getString('acct_name')), email: e);
         return null;
-      } on FirebaseAuthException catch (err) {
-        return switch (err.code) {
-          'wrong-password' || 'invalid-credential' || 'user-not-found' => 'login_wrong_password',
-          'email-already-in-use' => 'login_email_in_use',
-          _ => err.message ?? err.code,
-        };
+      } on AuthException catch (err) {
+        final m = err.message.toLowerCase();
+        if (m.contains('not confirmed')) return 'login_confirm_first';
+        if (m.contains('invalid login') || m.contains('invalid credentials')) return 'login_wrong_password';
+        if (m.contains('already registered') || m.contains('already been registered')) return 'login_email_in_use';
+        if (m.contains('rate limit')) return 'login_rate_limited';
+        return err.message;
+      } catch (err) {
+        debugPrint('Email sign-in failed, using device-only account: $err');
       }
     }
     // Device-only account (no account service connected).
@@ -174,14 +177,29 @@ class AuthService extends ChangeNotifier {
   void _syncRemote([Map<String, Object?> extra = const {}]) {
     final u = user;
     if (!available || u == null || _mode != AccountMode.user) return;
-    FirebaseFirestore.instance.collection('users').doc(u.uid).set({
+    Cloud.set('users', u.id, {
       'name': _name,
       'email': _email,
       'method': _method,
       'photo': _photo,
       ...extra,
-      'updatedAt': FieldValue.serverTimestamp(),
-    }, SetOptions(merge: true)).catchError((_) {});
+      'updatedAt': Cloud.now(),
+    }, merge: true).catchError((_) {});
+    if (!u.isAnonymous && _name.isNotEmpty && u.userMetadata?['name'] != _name) {
+      Cloud.auth.updateUser(UserAttributes(data: {'name': _name})).then((_) {}, onError: (_) {});
+    }
+  }
+
+  /// After an Email confirmation link or a Google / Apple redirect, pick up the real account.
+  void adoptCloudSession() {
+    final u = Cloud.user;
+    if (u == null || u.isAnonymous || _mode == AccountMode.user) return;
+    final provider = '${u.appMetadata['provider'] ?? 'email'}';
+    _signedIn(
+      method: _pendingMethod ?? (provider == 'email' ? 'email' : provider),
+      name: '${u.userMetadata?['name'] ?? u.userMetadata?['full_name'] ?? _prefs.getString('acct_name') ?? ''}',
+      email: u.email,
+    );
   }
 
   void syncPreferences({required String location, required String lang}) =>
@@ -190,7 +208,7 @@ class AuthService extends ChangeNotifier {
   Future<void> signOut() async {
     if (available) {
       try {
-        await FirebaseAuth.instance.signOut();
+        await Cloud.auth.signOut();
       } catch (_) {}
     }
     _mode = AccountMode.none;

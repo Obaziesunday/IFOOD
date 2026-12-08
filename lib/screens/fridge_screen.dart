@@ -1,4 +1,3 @@
-import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/foundation.dart' show Uint8List;
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
@@ -11,7 +10,7 @@ import '../core/units.dart';
 import '../data/ingredient_catalog.dart';
 import '../models/recipe.dart';
 import '../services/allergy_checker.dart';
-import '../services/firebase_bootstrap.dart';
+import '../services/cloud.dart';
 import '../services/fridge_matcher.dart';
 import '../services/shopping_service.dart';
 import '../services/vision_service.dart';
@@ -160,19 +159,17 @@ class _FridgeScreenState extends State<FridgeScreen> {
 
   /// recipe_match_scores (for "what can I cook" history).
   void _logScores(List<FridgeMatch> m) {
-    final uid = _inv.uid;
-    if (!FirebaseBootstrap.ready || uid == null || uid.startsWith('local-')) return;
-    final batch = FirebaseFirestore.instance.batch();
+    final uid = Cloud.uid;
+    if (uid == null) return;
     for (final x in m.take(20)) {
-      batch.set(FirebaseFirestore.instance.collection('recipe_match_scores').doc('${uid}_${x.recipe.id}'), {
+      Cloud.set('recipe_match_scores', '${uid}_${x.recipe.id}', {
         'userId': uid,
         'recipeId': x.recipe.id,
         'score': x.percent,
         'missing': [for (final i in x.missing) i.ingredient.name],
-        'computedAt': FieldValue.serverTimestamp(),
-      });
+        'computedAt': Cloud.now(),
+      }).catchError((_) {});
     }
-    batch.commit().catchError((_) {});
   }
 
   @override

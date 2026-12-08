@@ -5,7 +5,6 @@ import '../widgets/ifee_icon.dart';
 import '../core/design.dart';
 import '../core/l10n.dart';
 import '../services/auth_service.dart';
-import '../services/firebase_bootstrap.dart';
 import '../state/settings_provider.dart';
 import '../widgets/sheets.dart';
 import 'onboarding_screen.dart';
@@ -139,8 +138,8 @@ class _LoginScreenState extends State<LoginScreen> {
           const SizedBox(height: 6),
           Text(context.tr('welcome_sub'), textAlign: TextAlign.center, style: t.textTheme.bodyLarge?.copyWith(color: Ds.grey)),
           const SizedBox(height: 28),
-          // Google / Apple need the account service (Firebase); hidden until it is connected.
-          if (FirebaseBootstrap.ready) ...[
+          // Google / Apple need provider keys in the account service; hidden until set up.
+          if (AuthService.oauthReady) ...[
           btn(context.tr('continue_with_google'),
               const Text('G', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 20, color: Color(0xFF4285F4))),
               () => _run(auth.signInWithGoogle)),
@@ -205,6 +204,16 @@ class _EmailLoginScreenState extends State<EmailLoginScreen> {
     setState(() => _busy = false);
     if (err == null) {
       Navigator.pop(context, true);
+    } else if (err == 'login_confirm_email') {
+      setState(() => _create = false);
+      await showDialog<void>(
+        context: context,
+        builder: (ctx) => AlertDialog(
+          title: Text(ctx.tr('login_confirm_title')),
+          content: Text(ctx.tr('login_confirm_email', {'email': _email.text.trim()})),
+          actions: [FilledButton(onPressed: () => Navigator.pop(ctx), child: Text(ctx.tr('ok')))],
+        ),
+      );
     } else {
       ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(context.tr(err))));
     }

@@ -1,10 +1,9 @@
-import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/foundation.dart';
 
 import '../core/text_utils.dart';
 import '../data/ingredient_catalog.dart';
 import '../models/family_recipe.dart';
-import 'firebase_bootstrap.dart';
+import 'cloud.dart';
 
 /// A dish the parser can recognise in what Mum says ("this is my egusi soup").
 class KnownDish {
@@ -20,14 +19,14 @@ class KnownDish {
 /// {title, countryId, ingredients[{name, amount, unit, isEstimated, originalPhrase}],
 ///  steps[{order, instruction, timerSec, tip}], story}.
 ///
-/// When the Firebase `grandma` Cloud Function is deployed (functions/src/index.ts) the
+/// When the `grandma` AI function is deployed (functions/src/index.ts) the
 /// transcript (or uploaded audio) is structured by Claude in the cloud. Otherwise the
 /// on-device parser below does a realistic first draft that the family then approves.
 class GrandmaService {
   const GrandmaService();
 
   /// [transcript] from live speech-to-text / the guided interview. For an uploaded voice
-  /// note, pass [audioStoragePath] (Firebase Storage) — transcribed in the cloud.
+  /// note, pass [audioStoragePath] (cloud storage) — transcribed in the cloud.
   Future<StructuredRecipe> processVoiceToRecipe({
     required String transcript,
     String language = 'en',
@@ -35,18 +34,16 @@ class GrandmaService {
     String? titleHint,
     List<KnownDish> dishes = const [],
   }) async {
-    if (FirebaseBootstrap.ready) {
+    if (Cloud.aiReady) {
       try {
-        final res = await FirebaseFunctions.instance
-            .httpsCallable('grandma', options: HttpsCallableOptions(timeout: const Duration(seconds: 60)))
-            .call<Map<String, dynamic>>({
+        final res = await Cloud.callFunction('grandma', {
           'transcript': transcript,
           'language': language,
           'audioPath': ?audioStoragePath,
           'titleHint': ?titleHint,
         });
-        final r = StructuredRecipe.fromJson(res.data);
-        if (!r.isEmpty) return _ensureAmounts(r);
+        final r = res == null ? null : StructuredRecipe.fromJson(res);
+        if (r != null && !r.isEmpty) return _ensureAmounts(r);
       } catch (e) {
         debugPrint('grandma function unavailable, using on-device parser: $e');
       }

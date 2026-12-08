@@ -1,10 +1,9 @@
-import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/allergy.dart';
 import '../services/allergy_checker.dart';
-import '../services/firebase_bootstrap.dart';
+import '../services/cloud.dart';
 
 /// The user's saved allergies (Profile > My Allergies). Guests may run one check
 /// without saving anything.
@@ -37,10 +36,10 @@ class AllergyProvider extends ChangeNotifier {
     _prefs.setStringList('allergy_custom', _custom);
     _prefs.setString('allergy_severity', _severity.name);
     _prefs.setBool('allergy_setup', true);
-    if (FirebaseBootstrap.ready && uid != null) {
-      FirebaseFirestore.instance.collection('users').doc(uid).set({
+    if (Cloud.uid case final id?) {
+      Cloud.set('users', id, {
         'allergies': {'allergens': _set.map((a) => a.name).toList(), 'custom': _custom, 'severity': _severity.name},
-      }, SetOptions(merge: true)).catchError((_) {});
+      }, merge: true).catchError((_) {});
     }
     notifyListeners();
   }

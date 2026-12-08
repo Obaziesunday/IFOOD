@@ -1,4 +1,3 @@
-import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/foundation.dart';
 
 import '../core/text_utils.dart';
@@ -6,7 +5,7 @@ import '../core/units.dart';
 import '../data/content_repository.dart';
 import '../models/filters.dart';
 import '../models/recipe.dart';
-import 'firebase_bootstrap.dart';
+import 'cloud.dart';
 import 'fridge_matcher.dart';
 
 /// What an answer can offer besides text.
@@ -63,7 +62,7 @@ class ChatTurn {
   }
 }
 
-/// IFOOD AI. With Firebase set up it asks Claude (the `assistant` Cloud Function);
+/// IFOOD AI. With the AI functions set up it asks Claude (the `assistant` function);
 /// otherwise — and alongside, for recipe cards — it answers on the device from IFOOD's
 /// own Signature recipes, Rescue My Dish fixes, Fridge To Feast matching and pantry swaps.
 class IfoodAssistant {
@@ -97,17 +96,15 @@ class IfoodAssistant {
   static final _swapRe = RegExp(r'(?:substitute|swap|replacement|alternative|instead of|replace)(?: for| of)? (.+)|where (?:can|do) i (?:find|buy|get) (.+?)(?: in .+)?$');
 
   Future<String?> _cloud(List<ChatTurn> history, String q) async {
-    if (!FirebaseBootstrap.ready) return null;
+    if (!Cloud.aiReady) return null;
     try {
       final msgs = [
         for (final h in history.where((h) => h.userText != null || (h.reply?.text.isNotEmpty ?? false)))
           h.userText != null ? {'role': 'user', 'content': h.userText} : {'role': 'assistant', 'content': h.reply!.text},
         {'role': 'user', 'content': q},
       ];
-      final res = await FirebaseFunctions.instance
-          .httpsCallable('assistant', options: HttpsCallableOptions(timeout: const Duration(seconds: 60)))
-          .call({'messages': msgs, 'language': lang, 'location': location});
-      final text = '${(res.data as Map)['text'] ?? ''}'.trim();
+      final res = await Cloud.callFunction('assistant', {'messages': msgs, 'language': lang, 'location': location});
+      final text = '${res?['text'] ?? ''}'.trim();
       return text.isEmpty ? null : text;
     } catch (e) {
       debugPrint('Cloud assistant unavailable: $e');

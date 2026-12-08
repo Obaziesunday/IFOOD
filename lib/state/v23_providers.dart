@@ -1,6 +1,5 @@
 import 'dart:convert';
 
-import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -9,7 +8,7 @@ import '../data/v23_repository.dart';
 import '../models/family_recipe.dart';
 import '../models/store.dart';
 import '../models/taste_dna.dart';
-import '../services/firebase_bootstrap.dart';
+import '../services/cloud.dart';
 
 /// Base address used in WhatsApp / share links.
 String appBaseUrl() {
@@ -209,24 +208,15 @@ class PantryInventoryProvider extends ChangeNotifier {
 
   void _save() {
     _prefs.setString('pantry_inventory', jsonEncode(_items.map((e) => e.toJson()).toList()));
-    if (FirebaseBootstrap.ready && uid != null && !uid!.startsWith('local-')) {
-      FirebaseFirestore.instance.collection('pantry_inventory').doc(uid).set({
-        'items': _items.map((e) => e.toJson()).toList(),
-        'updatedAt': FieldValue.serverTimestamp(),
-      }).catchError((_) {});
+    if (Cloud.uid case final id?) {
+      Cloud.set('pantry_inventory', id, {'items': _items.map((e) => e.toJson()).toList(), 'updatedAt': Cloud.now()}).catchError((_) {});
     }
     notifyListeners();
   }
 
   /// fridge_scans: what a photo / manual scan found (for improving detection).
   void logScan(String source, List<String> detected) {
-    if (!FirebaseBootstrap.ready || uid == null) return;
-    FirebaseFirestore.instance.collection('fridge_scans').add({
-      'userId': uid,
-      'source': source,
-      'detected': detected,
-      'createdAt': FieldValue.serverTimestamp(),
-    }).catchError((_) => FirebaseFirestore.instance.collection('fridge_scans').doc());
+    Cloud.add('fridge_scans', {'userId': Cloud.uid, 'source': source, 'detected': detected, 'createdAt': Cloud.now()}).catchError((_) => null);
   }
 }
 
@@ -360,8 +350,8 @@ class TasteDnaProvider extends ChangeNotifier {
 
   void _save() {
     _prefs.setString('taste_dna', jsonEncode(_dna.toJson()));
-    if (FirebaseBootstrap.ready && uid != null && !uid!.startsWith('local-')) {
-      FirebaseFirestore.instance.collection('taste_profiles').doc(uid).set({..._dna.toJson(), 'updatedAt': FieldValue.serverTimestamp()}).catchError((_) {});
+    if (Cloud.uid case final id?) {
+      Cloud.set('taste_profiles', id, {..._dna.toJson(), 'updatedAt': Cloud.now()}).catchError((_) {});
     }
     notifyListeners();
   }

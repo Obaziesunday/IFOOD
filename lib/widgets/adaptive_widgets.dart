@@ -1,10 +1,9 @@
-import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../core/design.dart';
 import '../core/l10n.dart';
-import '../services/firebase_bootstrap.dart';
+import '../services/cloud.dart';
 import '../state/v23_providers.dart';
 
 /// "Your Version / Original" switch with what changed ("Scotch bonnet 3 (was 2)").
@@ -55,10 +54,9 @@ class CooksSay extends StatelessWidget {
   static final Map<String, Future<Map<String, dynamic>?>> _cache = {};
 
   static Future<Map<String, dynamic>?> _load(String id) async {
-    if (!FirebaseBootstrap.ready) return null;
+    if (!Cloud.ready) return null;
     try {
-      final d = await FirebaseFirestore.instance.collection('recipe_truth_scores').doc(id).get();
-      return d.data();
+      return await Cloud.get('recipe_truth_scores', id);
     } catch (_) {
       return null;
     }

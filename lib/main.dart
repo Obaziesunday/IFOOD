@@ -1,16 +1,14 @@
-import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'app.dart';
-import 'data/firestore_content_repository.dart';
 import 'data/hybrid_content_repository.dart';
 import 'data/local_content_repository.dart';
 import 'services/analytics_service.dart';
 import 'services/auth_service.dart';
+import 'services/cloud.dart';
 import 'services/grandma_service.dart';
-import 'services/firebase_bootstrap.dart';
 import 'services/nutrition_service.dart';
 import 'services/photo_check_service.dart';
 import 'services/vision_service.dart';
@@ -26,16 +24,13 @@ import 'state/v23_providers.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final prefs = await SharedPreferences.getInstance();
-  final firebase = await FirebaseBootstrap.init();
-  final repo = HybridContentRepository(
-    local: LocalContentRepository(),
-    remote: firebase ? FirestoreContentRepository(FirebaseFirestore.instance) : null,
-  );
-  await repo.probe();
+  await Cloud.init();
+  final repo = HybridContentRepository(local: LocalContentRepository());
   final content = ContentProvider(repo);
   await content.init();
   final auth = AuthService(prefs);
-  auth.ensureSignedIn();
+  // Quiet anonymous account so saved data can sync; never blocks the app from opening.
+  auth.ensureSignedIn().then((_) => repo.probe());
 
   runApp(MultiProvider(
     providers: [

@@ -1,13 +1,12 @@
 import 'dart:async';
 import 'dart:convert';
 
-import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/plan.dart';
 import '../models/recipe.dart';
-import '../services/firebase_bootstrap.dart';
+import '../services/cloud.dart';
 import 'v23_providers.dart' show CookTelemetry;
 
 enum TimerStatus { idle, running, paused, done }
@@ -291,11 +290,9 @@ class CookSessionProvider extends ChangeNotifier {
   }
 
   void saveRemote(CookSessionRecord r, {Map<String, dynamic>? feedback}) {
-    if (!FirebaseBootstrap.ready || uid == null) return;
-    FirebaseFirestore.instance
-        .collection('cook_sessions')
-        .doc(r.id)
-        .set({...r.toJson(), 'userId': uid, 'events': telemetry.map((e) => e.toJson()).toList(), 'feedback': ?feedback}).catchError((_) {});
+    // The database trigger `on_cook_session` turns these into each recipe's "Cooks say:" stats.
+    Cloud.set('cook_sessions', r.id, {...r.toJson(), 'userId': Cloud.uid, 'events': telemetry.map((e) => e.toJson()).toList(), 'feedback': ?feedback})
+        .catchError((_) {});
   }
 
   void close() {

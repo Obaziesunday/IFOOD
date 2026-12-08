@@ -1,7 +1,6 @@
 import 'dart:async';
 
 import 'package:file_picker/file_picker.dart';
-import 'package:firebase_storage/firebase_storage.dart';
 import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
@@ -13,7 +12,7 @@ import 'package:speech_to_text/speech_to_text.dart';
 import '../core/design.dart';
 import '../core/l10n.dart';
 import '../models/family_recipe.dart';
-import '../services/firebase_bootstrap.dart';
+import '../services/cloud.dart';
 import '../services/grandma_service.dart';
 import '../services/tts_service.dart';
 import '../state/content_provider.dart';
@@ -290,19 +289,17 @@ class _GrandmaCaptureScreenState extends State<GrandmaCaptureScreen> {
     try {
       // Upload the original recording so the family keeps Mum's voice (and the cloud can transcribe it).
       final bytes = _mode == CaptureMode.upload ? await _file?.readAsBytes() : null;
-      if (FirebaseBootstrap.ready && bytes != null) {
-        storagePath = 'voice_captures/$uid/$id.${_file!.extension ?? 'm4a'}';
-        await FirebaseStorage.instance.ref(storagePath).putData(bytes);
-      } else if (FirebaseBootstrap.ready && (audio != null || _videoPath != null)) {
+      if (bytes != null) {
+        storagePath = await Cloud.upload('voice', '$id.${_file!.extension ?? 'm4a'}', bytes);
+      } else if (audio != null || _videoPath != null) {
         final x = XFile(audio ?? _videoPath!);
-        storagePath = 'voice_captures/$uid/$id.${audio != null ? 'm4a' : 'mp4'}';
-        await FirebaseStorage.instance.ref(storagePath).putData(await x.readAsBytes());
+        storagePath = await Cloud.upload('voice', '$id.${audio != null ? 'm4a' : 'mp4'}', await x.readAsBytes());
       }
     } catch (_) {
       storagePath = null;
     }
     if (!mounted) return;
-    if (transcript.trim().isEmpty && storagePath == null) {
+    if (transcript.trim().isEmpty && (storagePath == null || !Cloud.aiReady)) {
       setState(() {
         _working = false;
         // Silent audio / nothing typed: a friendly message, never a crash.
@@ -356,7 +353,7 @@ class _GrandmaCaptureScreenState extends State<GrandmaCaptureScreen> {
       if (f != null && mounted) {
         setState(() {
           _file = f;
-          _showTyping = !FirebaseBootstrap.ready;
+          _showTyping = !Cloud.aiReady;
         });
       }
     } catch (_) {
@@ -517,7 +514,7 @@ class _GrandmaCaptureScreenState extends State<GrandmaCaptureScreen> {
             ),
           ]),
         ),
-        if (_file != null && !FirebaseBootstrap.ready) ...[
+        if (_file != null && !Cloud.aiReady) ...[
           const SizedBox(height: 10),
           Text(context.tr('gm_upload_offline'), style: t.textTheme.bodyMedium),
         ],

@@ -2,8 +2,8 @@ import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// Offline queue for dish requests / video suggestions. Flushed to Firestore when
-/// Firebase is available (see HybridContentRepository).
+/// Offline queue for dish requests / video suggestions. Sent to the online inbox when
+/// the backend is reachable (see HybridContentRepository).
 class RequestStore {
   static const _kReq = 'pending_requested_dishes';
   static const _kVid = 'pending_suggested_videos';

@@ -1,11 +1,8 @@
-import 'package:firebase_analytics/firebase_analytics.dart';
 import 'package:flutter/foundation.dart';
 
-import 'firebase_bootstrap.dart';
-
-/// Thin wrapper so screens don't care whether Firebase is configured.
+/// Thin wrapper for usage events. Events are only printed in debug builds for now;
+/// no third-party analytics service is connected.
 class AnalyticsService {
-  FirebaseAnalytics? get _fa => FirebaseBootstrap.ready ? FirebaseAnalytics.instance : null;
 
   Future<void> log(String name, [Map<String, Object?> params = const {}]) async {
     final clean = <String, Object>{
@@ -13,9 +10,6 @@ class AnalyticsService {
         if (e.value != null) e.key: e.value is num || e.value is String ? e.value! : '${e.value}',
     };
     if (kDebugMode) debugPrint('[analytics] $name $clean');
-    try {
-      await _fa?.logEvent(name: name, parameters: clean);
-    } catch (_) {}
   }
 
   Future<void> recipeViewed(String id) => log('recipe_viewed', {'recipe_id': id});

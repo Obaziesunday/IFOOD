@@ -1,6 +1,5 @@
 import 'dart:convert';
 
-import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
@@ -8,7 +7,7 @@ import '../core/text_utils.dart';
 import '../models/allergy.dart';
 import '../models/recipe.dart';
 import 'allergen_rules.dart';
-import 'firebase_bootstrap.dart';
+import 'cloud.dart';
 import 'ondevice_vision_stub.dart' if (dart.library.js_interop) 'ondevice_vision_web.dart' as ondevice;
 
 class AllergyProfile {
@@ -162,18 +161,16 @@ class AllergyChecker {
   static String _mime(Uint8List b) => b.length > 4 && b[0] == 0x89 && b[1] == 0x50 ? 'image/png' : 'image/jpeg';
 
   Future<(String, double, List<PredictedIngredient>)?> _cloud(String name, Uint8List? photo, String lang) async {
-    if (!FirebaseBootstrap.ready || (name.isEmpty && photo == null)) return null;
+    if (!Cloud.aiReady || (name.isEmpty && photo == null)) return null;
     try {
-      final res = await FirebaseFunctions.instance
-          .httpsCallable('vision', options: HttpsCallableOptions(timeout: const Duration(seconds: 90)))
-          .call({
+      final m = await Cloud.callFunction('vision', {
         'mode': 'allergy',
         'dishName': name,
         'imageBase64': photo == null ? null : base64Encode(photo),
         'mediaType': photo == null ? null : _mime(photo),
         'language': lang,
       });
-      final m = Map<String, dynamic>.from(res.data as Map);
+      if (m == null) return null;
       final ings = <PredictedIngredient>[];
       for (final e in (m['ingredients'] as List? ?? const []).whereType<Map>()) {
         final rule = ingredient('${e['name']}', _conf(e['confidence']), note: '${e['note'] ?? ''}');
